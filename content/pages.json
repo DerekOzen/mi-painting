@@ -164,7 +164,7 @@
   {
     "id": "pg-12",
     "path": "/blogs",
-    "type": "page",
+    "type": "post",
     "title": "Painting & Plastering Guides | Mi Painting Blog",
     "seoTitle": "Painting & Plastering Guides | Mi Painting Blog",
     "seoDescription": "Practical guides from Sydney painters and plasterers on costs, colours, paint problems, plaster and ceiling repairs, timber care and strata repaints.",
@@ -174,7 +174,7 @@
     "status": "draft",
     "createdAt": "2026-12-09T04:24:40.433Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T04:24:40.433Z",
+    "updatedAt": "2026-12-09T04:33:40.769Z",
     "updatedBy": "derek"
   },
   {
