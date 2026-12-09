@@ -78,5 +78,21 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-09T02:06:29.190Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-6",
+    "path": "/index",
+    "type": "page",
+    "title": "Painters Sydney | Painting & Plastering | Mi Painting",
+    "seoTitle": "Painters Sydney | Painting & Plastering | Mi Painting",
+    "seoDescription": "Licensed Sydney painters and plasterers with 40+ years on the tools. Interior, exterior, strata and plaster repairs. Book a free on-site quote today.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-09T02:34:33.496Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-09T02:34:33.496Z",
+    "updatedBy": "derek"
   }
 ]
