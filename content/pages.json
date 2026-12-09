@@ -1000,7 +1000,7 @@
   },
   {
     "id": "pg-63",
-    "path": "/areas-we-serve-2",
+    "path": "/areas-we-serve",
     "type": "painting-locations",
     "title": "Areas We Serve | Sydney, Central Coast & Newcastle",
     "seoTitle": "Areas We Serve | Sydney, Central Coast & Newcastle",
@@ -1008,11 +1008,11 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
-    "category": "Painting Locations",
+    "status": "published",
+    "category": "Locations",
     "createdAt": "2026-12-09T08:43:13.162Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T08:43:13.162Z",
+    "updatedAt": "2026-12-09T08:43:42.843Z",
     "updatedBy": "derek"
   },
   {
