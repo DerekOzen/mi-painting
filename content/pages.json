@@ -82,7 +82,7 @@
   },
   {
     "id": "pg-6",
-    "path": "/index",
+    "path": "/",
     "type": "page",
     "title": "Painters Sydney | Painting & Plastering | Mi Painting",
     "seoTitle": "Painters Sydney | Painting & Plastering | Mi Painting",
@@ -90,10 +90,11 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-09T02:34:33.496Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T02:34:33.496Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T02:34:57.304Z",
+    "updatedBy": "derek",
+    "isHome": true
   }
 ]
