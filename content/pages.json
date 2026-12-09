@@ -26,11 +26,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T03:27:41.443Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T03:29:43.760Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-5",
@@ -59,12 +60,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T03:27:41.443Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T03:30:09.666Z",
+    "updatedAt": "2026-12-09T07:38:36.612Z",
     "updatedBy": "derek",
-    "noindex": true
+    "noindex": true,
+    "isHome": false
   },
   {
     "id": "pg-7",
@@ -467,11 +469,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T04:24:40.433Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T04:33:27.228Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-32",
@@ -585,11 +588,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T04:24:46.356Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T04:33:27.228Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-39",
@@ -2216,12 +2220,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:16.083Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-145",
@@ -2233,12 +2238,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:16.083Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-146",
@@ -2250,12 +2256,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:16.083Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-147",
@@ -2267,12 +2274,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:16.083Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-148",
@@ -2284,12 +2292,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:16.083Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-149",
@@ -2301,12 +2310,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:16.083Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-150",
@@ -2318,12 +2328,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:16.083Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-151",
@@ -2335,12 +2346,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:16.083Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-152",
@@ -2352,12 +2364,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:16.083Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-153",
@@ -2369,12 +2382,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:16.083Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-154",
@@ -2386,12 +2400,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:16.083Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-155",
@@ -2403,12 +2418,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:16.083Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-156",
@@ -2420,12 +2436,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:16.083Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-157",
@@ -2437,12 +2454,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:16.083Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-158",
@@ -2454,12 +2472,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:16.083Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-159",
@@ -2471,12 +2490,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:16.083Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-160",
@@ -2488,12 +2508,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:16.083Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-161",
@@ -2505,12 +2526,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:16.083Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-162",
@@ -2522,12 +2544,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:16.083Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-163",
@@ -2539,12 +2562,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:16.083Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-164",
@@ -2556,12 +2580,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:16.083Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-165",
@@ -2573,12 +2598,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:16.083Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-166",
@@ -2590,12 +2616,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:16.083Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-167",
@@ -2607,12 +2634,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:16.083Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-168",
@@ -2624,12 +2652,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:16.083Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-169",
@@ -2641,12 +2670,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:21.736Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-170",
@@ -2658,12 +2688,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:21.736Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-171",
@@ -2675,12 +2706,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:21.736Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-172",
@@ -2692,12 +2724,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:21.736Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-173",
@@ -2709,12 +2742,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:21.736Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-174",
@@ -2726,12 +2760,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:21.736Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-175",
@@ -2743,12 +2778,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:21.736Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-176",
@@ -2760,12 +2796,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:21.736Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-177",
@@ -2777,12 +2814,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:21.736Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-178",
@@ -2794,12 +2832,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:21.736Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-179",
@@ -2811,12 +2850,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:21.736Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-180",
@@ -2828,12 +2868,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:21.736Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-181",
@@ -2845,12 +2886,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:21.736Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-182",
@@ -2862,12 +2904,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:21.736Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-183",
@@ -2879,12 +2922,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:21.736Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-184",
@@ -2896,12 +2940,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:21.736Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-185",
@@ -2913,12 +2958,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:21.736Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-186",
@@ -2930,12 +2976,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:21.736Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-187",
@@ -2947,12 +2994,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:21.736Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-188",
@@ -2964,12 +3012,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:21.736Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-189",
@@ -2981,12 +3030,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:21.736Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-190",
@@ -2998,12 +3048,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:21.736Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-191",
@@ -3015,12 +3066,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:21.736Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-192",
@@ -3032,12 +3084,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:21.736Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-193",
@@ -3049,12 +3102,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:21.736Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-194",
@@ -3066,12 +3120,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:26.359Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-195",
@@ -3083,12 +3138,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:26.359Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-196",
@@ -3100,12 +3156,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:26.359Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-197",
@@ -3117,12 +3174,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:26.359Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-198",
@@ -3134,12 +3192,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:26.359Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-199",
@@ -3151,12 +3210,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:26.359Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-200",
@@ -3168,12 +3228,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:26.359Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-201",
@@ -3185,12 +3246,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:26.359Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-202",
@@ -3202,12 +3264,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:26.359Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-203",
@@ -3219,12 +3282,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:26.359Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-204",
@@ -3236,12 +3300,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:26.359Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-205",
@@ -3253,12 +3318,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:26.359Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-206",
@@ -3270,12 +3336,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:26.359Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-207",
@@ -3287,12 +3354,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:26.359Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-208",
@@ -3304,12 +3372,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:26.359Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-209",
@@ -3321,12 +3390,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:26.359Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-210",
@@ -3338,12 +3408,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:26.359Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-211",
@@ -3355,12 +3426,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:26.359Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-212",
@@ -3372,12 +3444,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T06:14:26.359Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T06:19:49.507Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T07:38:36.612Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-213",
