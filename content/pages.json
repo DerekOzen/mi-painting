@@ -3496,10 +3496,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-09T07:33:21.514Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T07:33:21.514Z",
+    "updatedAt": "2026-12-09T07:33:39.330Z",
     "updatedBy": "derek"
   },
   {
@@ -3512,10 +3512,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-09T07:33:21.514Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T07:33:21.514Z",
+    "updatedAt": "2026-12-09T07:33:39.330Z",
     "updatedBy": "derek"
   },
   {
@@ -3528,11 +3528,11 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T07:33:21.514Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T07:33:21.514Z",
+    "updatedAt": "2026-12-09T07:33:39.330Z",
     "updatedBy": "derek"
   },
   {
@@ -3545,11 +3545,11 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T07:33:21.514Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T07:33:21.514Z",
+    "updatedAt": "2026-12-09T07:33:39.330Z",
     "updatedBy": "derek"
   },
   {
@@ -3562,11 +3562,11 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T07:33:21.514Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T07:33:21.514Z",
+    "updatedAt": "2026-12-09T07:33:39.330Z",
     "updatedBy": "derek"
   },
   {
@@ -3579,11 +3579,11 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T07:33:21.514Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T07:33:21.514Z",
+    "updatedAt": "2026-12-09T07:33:39.330Z",
     "updatedBy": "derek"
   },
   {
@@ -3596,11 +3596,11 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T07:33:21.514Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T07:33:21.514Z",
+    "updatedAt": "2026-12-09T07:33:39.330Z",
     "updatedBy": "derek"
   },
   {
@@ -3613,11 +3613,11 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T07:33:21.514Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T07:33:21.514Z",
+    "updatedAt": "2026-12-09T07:33:39.330Z",
     "updatedBy": "derek"
   }
 ]
