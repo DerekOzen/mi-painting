@@ -2648,5 +2648,22 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-09T08:48:12.814Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-159",
+    "path": "/painter-windsor",
+    "type": "painting-locations",
+    "title": "Painters Windsor NSW | Historic & Acreage Homes",
+    "seoTitle": "Painters Windsor NSW | Historic & Acreage Homes",
+    "seoDescription": "Windsor painters for historic homes, acreage properties and farm buildings, with colour advice for heritage streets and coatings for damp conditions.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "category": "Painting Locations",
+    "createdAt": "2026-12-09T08:48:19.541Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-09T08:48:19.541Z",
+    "updatedBy": "derek"
   }
 ]
