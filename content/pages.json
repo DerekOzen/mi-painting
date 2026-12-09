@@ -94,12 +94,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T02:34:33.496Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T02:35:00.991Z",
+    "updatedAt": "2026-12-09T02:49:34.655Z",
     "updatedBy": "derek",
-    "isHome": true
+    "isHome": false
   },
   {
     "id": "pg-7",
