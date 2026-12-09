@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "pg-1",
+    "path": "/home-test",
+    "type": "page",
+    "title": "Home Test",
+    "seoTitle": "Painters Sydney | Painting & Plastering | Mi Painting",
+    "seoDescription": "Licensed Sydney painters and plasterers with 40+ years on the tools. Interior, exterior, strata and plaster repairs. Book a free on-site quote today.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "updatedAt": "2026-12-09T03:27:00.771Z",
+    "updatedBy": "derek",
+    "createdAt": "2026-12-09T03:27:00.771Z",
+    "createdBy": "derek"
+  }
+]
