@@ -12752,7 +12752,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/how-to-repair-cracks-in-render/#webpage\",\"url\":\"https://mipainting.com.au/how-to-repair-cracks-in-render/\",\"name\":\"How to Repair Cracks in Render Before Repainting\",\"description\":\"How to Repair Cracks in Render Before Repainting. Covers hairline vs structural, fillers and flexible sealants and when to call an engineer.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/how-to-repair-cracks-in-render/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/how-to-repair-cracks-in-render-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/how-to-repair-cracks-in-render/#article\",\"headline\":\"How to Repair Cracks in Render Before Repainting\",\"description\":\"How to Repair Cracks in Render Before Repainting. Covers hairline vs structural, fillers and flexible sealants and when to call an engineer.\",\"url\":\"https://mipainting.com.au/how-to-repair-cracks-in-render/\",\"image\":[\"https://mipainting.com.au/uploads/how-to-repair-cracks-in-render-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/how-to-repair-cracks-in-render/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"repair cracks in render\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/how-to-repair-cracks-in-render/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How to Repair Cracks in Render Before Repainting\",\"item\":\"https://mipainting.com.au/how-to-repair-cracks-in-render/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/how-to-repair-cracks-in-render/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can You Paint Over Cracked Render?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Fill and seal the cracks first, then paint with a flexible exterior paint.\"}},{\"@type\":\"Question\",\"name\":\"What Is the Best Filler for Render Cracks?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"An exterior acrylic crack filler for fine cracks; a flexible sealant for cracks that move.\"}},{\"@type\":\"Question\",\"name\":\"Why Does My Render Keep Cracking?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually movement in the wall behind, or render that was mixed or cured poorly.\"}},{\"@type\":\"Question\",\"name\":\"When Are Render Cracks Serious?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"When they are wide, diagonal, growing, or the render sounds hollow. Get advice.\"}}]}]}",
       "hash": "24653c8ddd3c1724",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -12787,7 +12787,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05b.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:59.157Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0262",
@@ -12798,7 +12801,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/how-to-safely-store-leftover-paint-from-interior-projects/#webpage\",\"url\":\"https://mipainting.com.au/how-to-safely-store-leftover-paint-from-interior-projects/\",\"name\":\"How to Store Leftover Paint and Clean Brushes\",\"description\":\"How to Store Leftover Paint and Clean Brushes. Covers storing tins properly, cleaning brushes and rollers and disposing of old paint.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/how-to-safely-store-leftover-paint-from-interior-projects/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/how-to-safely-store-leftover-paint-from-interior-projects-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/how-to-safely-store-leftover-paint-from-interior-projects/#article\",\"headline\":\"How to Store Leftover Paint and Clean Brushes\",\"description\":\"How to Store Leftover Paint and Clean Brushes. Covers storing tins properly, cleaning brushes and rollers and disposing of old paint.\",\"url\":\"https://mipainting.com.au/how-to-safely-store-leftover-paint-from-interior-projects/\",\"image\":[\"https://mipainting.com.au/uploads/how-to-safely-store-leftover-paint-from-interior-projects-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/how-to-safely-store-leftover-paint-from-interior-projects/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"how to store leftover paint\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/how-to-safely-store-leftover-paint-from-interior-projects/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How to Store Leftover Paint and Clean Brushes\",\"item\":\"https://mipainting.com.au/how-to-safely-store-leftover-paint-from-interior-projects/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/how-to-safely-store-leftover-paint-from-interior-projects/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How Long Does Leftover Paint Last?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Water-based paint often lasts years if sealed well. Check it before use.\"}},{\"@type\":\"Question\",\"name\":\"Can I Store Paint in the Garage?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, if it does not get very hot or freeze. Keep it off the floor and away from heat.\"}},{\"@type\":\"Question\",\"name\":\"How Do I Dispose of Old Paint in Sydney?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Take it to a Paintback collection point or a Community Recycling Centre.\"}},{\"@type\":\"Question\",\"name\":\"Can I Wash Paint Brushes in the Sink?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Better in a bucket. Do not let paint or solvent go down the drain.\"}}]}]}",
       "hash": "6345f14a83c2cdee",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -12833,7 +12836,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05b.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:59.138Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0263",
@@ -12844,7 +12850,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/how-to-stop-a-houses-exterior-paint-from-peeling/#webpage\",\"url\":\"https://mipainting.com.au/how-to-stop-a-houses-exterior-paint-from-peeling/\",\"name\":\"How to Stop Exterior Paint From Peeling\",\"description\":\"How to Stop Exterior Paint Peeling. Covers why exterior paint peels, scraping and spot priming and moisture sources to fix first.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/how-to-stop-a-houses-exterior-paint-from-peeling/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/how-to-stop-a-houses-exterior-paint-from-peeling-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/how-to-stop-a-houses-exterior-paint-from-peeling/#article\",\"headline\":\"How to Stop Exterior Paint Peeling\",\"description\":\"How to Stop Exterior Paint Peeling. Covers why exterior paint peels, scraping and spot priming and moisture sources to fix first.\",\"url\":\"https://mipainting.com.au/how-to-stop-a-houses-exterior-paint-from-peeling/\",\"image\":[\"https://mipainting.com.au/uploads/how-to-stop-a-houses-exterior-paint-from-peeling-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/how-to-stop-a-houses-exterior-paint-from-peeling/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"exterior paint peeling\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/how-to-stop-a-houses-exterior-paint-from-peeling/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How to Stop Exterior Paint Peeling\",\"item\":\"https://mipainting.com.au/how-to-stop-a-houses-exterior-paint-from-peeling/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/how-to-stop-a-houses-exterior-paint-from-peeling/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can I Paint Over Peeling Exterior Paint?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Scrape back to firm paint, sand the edges and prime bare areas first, or the new paint will peel with the old.\"}},{\"@type\":\"Question\",\"name\":\"Why Is My Paint Peeling on One Side of the House Only?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Often moisture or sun. The side that gets the most weather, or has a gutter or garden problem, usually peels first.\"}},{\"@type\":\"Question\",\"name\":\"Is Peeling Paint on an Older House Dangerous?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Homes painted before the 1970s may have lead in the old layers. Scraping and sanding them needs lead-safe methods.\"}},{\"@type\":\"Question\",\"name\":\"How Long Should Exterior Paint Last?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A well-prepared exterior repaint usually lasts many years, but sun, salt and moisture shorten it.\"}}]}]}",
       "hash": "ff6c3f8b5a5c7bcc",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -12879,7 +12885,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05a.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:59.119Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0264",
@@ -12890,7 +12899,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/is-dark-exterior-paint-a-good-choice-for-sydney-homes-pros-cons-heat-considerations/#webpage\",\"url\":\"https://mipainting.com.au/is-dark-exterior-paint-a-good-choice-for-sydney-homes-pros-cons-heat-considerations/\",\"name\":\"Dark Exterior Paint in Sydney | Pros, Cons and Heat\",\"description\":\"Is dark exterior paint a good idea in Sydney? Heat gain, solar reflectance, what to know before painting a house black, and energy efficiency.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/is-dark-exterior-paint-a-good-choice-for-sydney-homes-pros-cons-heat-considerations/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/is-dark-exterior-paint-a-good-choice-for-sydney-homes-pros-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/is-dark-exterior-paint-a-good-choice-for-sydney-homes-pros-cons-heat-considerations/#article\",\"headline\":\"Is Dark Exterior Paint a Good Idea in Sydney?\",\"description\":\"Is dark exterior paint a good idea in Sydney? Heat gain, solar reflectance, what to know before painting a house black, and energy efficiency.\",\"url\":\"https://mipainting.com.au/is-dark-exterior-paint-a-good-choice-for-sydney-homes-pros-cons-heat-considerations/\",\"image\":[\"https://mipainting.com.au/uploads/is-dark-exterior-paint-a-good-choice-for-sydney-homes-pros-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/is-dark-exterior-paint-a-good-choice-for-sydney-homes-pros-cons-heat-considerations/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"dark exterior paint\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/is-dark-exterior-paint-a-good-choice-for-sydney-homes-pros-cons-heat-considerations/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Is Dark Exterior Paint a Good Idea in Sydney?\",\"item\":\"https://mipainting.com.au/is-dark-exterior-paint-a-good-choice-for-sydney-homes-pros-cons-heat-considerations/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/is-dark-exterior-paint-a-good-choice-for-sydney-homes-pros-cons-heat-considerations/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Does a Dark House Get Hotter?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Dark walls absorb more heat, which can raise surface and indoor temperatures.\"}},{\"@type\":\"Question\",\"name\":\"Can You Paint Weatherboards Black?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, but expect more movement and choose a heat-reflective product.\"}},{\"@type\":\"Question\",\"name\":\"Do Dark Colours Fade Faster?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"They show fading sooner, especially on sunny walls.\"}},{\"@type\":\"Question\",\"name\":\"Are There Cool Dark Paints?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Some ranges use heat-reflective technology for dark colours.\"}}]}]}",
       "hash": "7e9cbb28dca0ad86",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -12925,7 +12934,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05c.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:59.702Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0265",
@@ -12936,7 +12948,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/is-eco-friendly-house-paint-worth-the-extra-cost/#webpage\",\"url\":\"https://mipainting.com.au/is-eco-friendly-house-paint-worth-the-extra-cost/\",\"name\":\"Eco-Friendly and Low-VOC Paint | Is It Worth It?\",\"description\":\"Is Eco-Friendly and Low-VOC Paint Worth It? Covers what low-VOC means, indoor air quality and cost and performance.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/is-eco-friendly-house-paint-worth-the-extra-cost/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/is-eco-friendly-house-paint-worth-the-extra-cost-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/is-eco-friendly-house-paint-worth-the-extra-cost/#article\",\"headline\":\"Is Eco-Friendly and Low-VOC Paint Worth It?\",\"description\":\"Is Eco-Friendly and Low-VOC Paint Worth It? Covers what low-VOC means, indoor air quality and cost and performance.\",\"url\":\"https://mipainting.com.au/is-eco-friendly-house-paint-worth-the-extra-cost/\",\"image\":[\"https://mipainting.com.au/uploads/is-eco-friendly-house-paint-worth-the-extra-cost-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/is-eco-friendly-house-paint-worth-the-extra-cost/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"eco friendly paint\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/is-eco-friendly-house-paint-worth-the-extra-cost/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Is Eco-Friendly and Low-VOC Paint Worth It?\",\"item\":\"https://mipainting.com.au/is-eco-friendly-house-paint-worth-the-extra-cost/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/is-eco-friendly-house-paint-worth-the-extra-cost/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Is Low-VOC Paint as Durable?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Quality low-VOC paints from major brands perform as well as standard paints.\"}},{\"@type\":\"Question\",\"name\":\"Is Low-VOC Paint Safe for Nurseries?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It is the better choice. Still ventilate well and let it cure before use.\"}},{\"@type\":\"Question\",\"name\":\"Does Low-VOC Paint Smell?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Much less than standard paint, but there is still some smell while it dries.\"}},{\"@type\":\"Question\",\"name\":\"Are Eco Paints More Expensive?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sometimes slightly. Many mainstream ranges are already low-VOC.\"}}]}]}",
       "hash": "7163956fcf0fcdef",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -12971,7 +12983,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05b.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:59.466Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0266",
@@ -12982,7 +12997,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/is-garage-painting-a-good-investment-for-your-home/#webpage\",\"url\":\"https://mipainting.com.au/is-garage-painting-a-good-investment-for-your-home/\",\"name\":\"Garage Painting | Walls, Floors and Doors\",\"description\":\"Is Painting Your Garage Worth It? Covers walls and ceilings, garage floor coatings and garage doors. Advice from Sydney painters.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/is-garage-painting-a-good-investment-for-your-home/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/is-garage-painting-a-good-investment-for-your-home-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/is-garage-painting-a-good-investment-for-your-home/#article\",\"headline\":\"Is Painting Your Garage Worth It?\",\"description\":\"Is Painting Your Garage Worth It? Covers walls and ceilings, garage floor coatings and garage doors. Advice from Sydney painters.\",\"url\":\"https://mipainting.com.au/is-garage-painting-a-good-investment-for-your-home/\",\"image\":[\"https://mipainting.com.au/uploads/is-garage-painting-a-good-investment-for-your-home-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/is-garage-painting-a-good-investment-for-your-home/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"garage painting\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/is-garage-painting-a-good-investment-for-your-home/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Is Painting Your Garage Worth It?\",\"item\":\"https://mipainting.com.au/is-garage-painting-a-good-investment-for-your-home/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/is-garage-painting-a-good-investment-for-your-home/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Does Painting a Garage Add Value?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It makes the space more usable and the house more presentable, which buyers notice.\"}},{\"@type\":\"Question\",\"name\":\"What Paint Is Best for Garage Walls?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A sealer, then a washable interior or exterior paint depending on exposure.\"}},{\"@type\":\"Question\",\"name\":\"Can You Paint a Garage Floor?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, with floor paint or an epoxy system over well-prepared, dry concrete.\"}},{\"@type\":\"Question\",\"name\":\"Can a Steel Garage Door Be Repainted?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, with cleaning, a suitable primer and an exterior top coat.\"}}]}]}",
       "hash": "122c910a0ada65eb",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -13017,7 +13032,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05c.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:59.160Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0267",
@@ -13028,7 +13046,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/is-gyprocking-the-right-choice-for-your-new-walls/#webpage\",\"url\":\"https://mipainting.com.au/is-gyprocking-the-right-choice-for-your-new-walls/\",\"name\":\"Is Gyprock the Right Choice for Your New Walls?\",\"description\":\"Is Gyprock the Right Choice for New Walls? Covers gyprock vs alternatives, durability and finish and what a good installer does differently.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/is-gyprocking-the-right-choice-for-your-new-walls/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/is-gyprocking-the-right-choice-for-your-new-walls-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/is-gyprocking-the-right-choice-for-your-new-walls/#article\",\"headline\":\"Is Gyprock the Right Choice for New Walls?\",\"description\":\"Is Gyprock the Right Choice for New Walls? Covers gyprock vs alternatives, durability and finish and what a good installer does differently.\",\"url\":\"https://mipainting.com.au/is-gyprocking-the-right-choice-for-your-new-walls/\",\"image\":[\"https://mipainting.com.au/uploads/is-gyprocking-the-right-choice-for-your-new-walls-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/is-gyprocking-the-right-choice-for-your-new-walls/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"is gyprock good for walls\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/is-gyprocking-the-right-choice-for-your-new-walls/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Is Gyprock the Right Choice for New Walls?\",\"item\":\"https://mipainting.com.au/is-gyprocking-the-right-choice-for-your-new-walls/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/is-gyprocking-the-right-choice-for-your-new-walls/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Is Gyprock the Same as Plasterboard?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Gyprock is a brand name that many Australians use for any plasterboard. The products from different makers are similar.\"}},{\"@type\":\"Question\",\"name\":\"How Long Does Plasterboard Last?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Indefinitely if it stays dry and is not damaged. Leaks and impact are what shorten its life.\"}},{\"@type\":\"Question\",\"name\":\"Is Plasterboard Strong Enough to Hang Things on?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Light items, yes, with the right wall plugs. Heavy items such as TVs or shelves should be fixed into studs or noggins.\"}},{\"@type\":\"Question\",\"name\":\"Is Plasterboard Fireproof?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Standard board has some fire resistance. Fire-rated board is used where the building code requires it, such as between a garage and the house.\"}}]}]}",
       "hash": "aa802251edb99da8",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -13063,7 +13081,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05a.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:59.578Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0268",
@@ -13074,7 +13095,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/is-it-possible-to-paint-over-textured-or-popcorn-ceilings/#webpage\",\"url\":\"https://mipainting.com.au/is-it-possible-to-paint-over-textured-or-popcorn-ceilings/\",\"name\":\"Can You Paint Over a Popcorn or Textured Ceiling?\",\"description\":\"Can You Paint Over a Popcorn Ceiling? Covers asbestos check first, rolling vs spraying texture and removing vs painting over.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/is-it-possible-to-paint-over-textured-or-popcorn-ceilings/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/is-it-possible-to-paint-over-textured-or-popcorn-ceilings-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/is-it-possible-to-paint-over-textured-or-popcorn-ceilings/#article\",\"headline\":\"Can You Paint Over a Popcorn Ceiling?\",\"description\":\"Can You Paint Over a Popcorn Ceiling? Covers asbestos check first, rolling vs spraying texture and removing vs painting over.\",\"url\":\"https://mipainting.com.au/is-it-possible-to-paint-over-textured-or-popcorn-ceilings/\",\"image\":[\"https://mipainting.com.au/uploads/is-it-possible-to-paint-over-textured-or-popcorn-ceilings-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/is-it-possible-to-paint-over-textured-or-popcorn-ceilings/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"how to paint popcorn ceilings\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/is-it-possible-to-paint-over-textured-or-popcorn-ceilings/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Can You Paint Over a Popcorn Ceiling?\",\"item\":\"https://mipainting.com.au/is-it-possible-to-paint-over-textured-or-popcorn-ceilings/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/is-it-possible-to-paint-over-textured-or-popcorn-ceilings/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Do Popcorn Ceilings Contain Asbestos?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Some older ones did. Test before disturbing it.\"}},{\"@type\":\"Question\",\"name\":\"Can You Roll Paint on a Popcorn Ceiling?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, gently, with a thick-nap roller. Spraying is usually better.\"}},{\"@type\":\"Question\",\"name\":\"Is It Better to Remove a Popcorn Ceiling?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Only once it has tested clear. Removal is messy and needs skimming after.\"}},{\"@type\":\"Question\",\"name\":\"What Paint Do I Use on a Textured Ceiling?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A flat ceiling paint.\"}}]}]}",
       "hash": "5c55898dcc6ae12f",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -13109,7 +13130,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05b.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:13:00.107Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0269",
@@ -13120,7 +13144,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/is-spray-painting-walls-indoors-effective-than-brushing/#webpage\",\"url\":\"https://mipainting.com.au/is-spray-painting-walls-indoors-effective-than-brushing/\",\"name\":\"Spray Painting vs Rolling Interior Walls\",\"description\":\"Is Spray Painting Walls Better Than Brushing and Rolling? Covers finish quality, speed and masking and How much paint a sprayer uses vs a roller.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/is-spray-painting-walls-indoors-effective-than-brushing/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/is-spray-painting-walls-indoors-effective-than-brushing-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/is-spray-painting-walls-indoors-effective-than-brushing/#article\",\"headline\":\"Is Spray Painting Walls Better Than Brushing and Rolling?\",\"description\":\"Is Spray Painting Walls Better Than Brushing and Rolling? Covers finish quality, speed and masking and How much paint a sprayer uses vs a roller.\",\"url\":\"https://mipainting.com.au/is-spray-painting-walls-indoors-effective-than-brushing/\",\"image\":[\"https://mipainting.com.au/uploads/is-spray-painting-walls-indoors-effective-than-brushing-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/is-spray-painting-walls-indoors-effective-than-brushing/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"spray painting walls\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/is-spray-painting-walls-indoors-effective-than-brushing/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Is Spray Painting Walls Better Than Brushing and Rolling?\",\"item\":\"https://mipainting.com.au/is-spray-painting-walls-indoors-effective-than-brushing/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/is-spray-painting-walls-indoors-effective-than-brushing/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Is Spray Painting Walls Cheaper?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"On large empty areas, often yes, because it is faster. Masking adds time in furnished homes.\"}},{\"@type\":\"Question\",\"name\":\"Does Spray Painting Use More Paint?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, some is lost as overspray.\"}},{\"@type\":\"Question\",\"name\":\"Can You Spray Paint a Room with Furniture in It?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Only with extensive masking. Rolling is usually easier.\"}},{\"@type\":\"Question\",\"name\":\"Do Painters Spray Ceilings?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Often, especially textured or large ceilings.\"}}]}]}",
       "hash": "a106e92d719ca59d",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -13155,7 +13179,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05b.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:59.604Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0270",
@@ -13166,7 +13193,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/is-there-a-standard-timeline-for-the-bathroom-demolition-process/#webpage\",\"url\":\"https://mipainting.com.au/is-there-a-standard-timeline-for-the-bathroom-demolition-process/\",\"name\":\"Bathroom Demolition Timeline | What to Expect\",\"description\":\"How Long Does Bathroom Demolition Take? Covers typical timeline, what slows it down and preparing the house. Advice from Sydney painters.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/is-there-a-standard-timeline-for-the-bathroom-demolition-process/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/is-there-a-standard-timeline-for-the-bathroom-demolition-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/is-there-a-standard-timeline-for-the-bathroom-demolition-process/#article\",\"headline\":\"How Long Does Bathroom Demolition Take?\",\"description\":\"How Long Does Bathroom Demolition Take? Covers typical timeline, what slows it down and preparing the house. Advice from Sydney painters.\",\"url\":\"https://mipainting.com.au/is-there-a-standard-timeline-for-the-bathroom-demolition-process/\",\"image\":[\"https://mipainting.com.au/uploads/is-there-a-standard-timeline-for-the-bathroom-demolition-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/is-there-a-standard-timeline-for-the-bathroom-demolition-process/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"bathroom demolition timeline\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/is-there-a-standard-timeline-for-the-bathroom-demolition-process/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How Long Does Bathroom Demolition Take?\",\"item\":\"https://mipainting.com.au/is-there-a-standard-timeline-for-the-bathroom-demolition-process/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/is-there-a-standard-timeline-for-the-bathroom-demolition-process/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How Long Does It Take to Demolish a Bathroom?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually one to two days for the strip-out, plus any testing and asbestos work.\"}},{\"@type\":\"Question\",\"name\":\"Can I Use My Bathroom During Demolition?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Plan for another bathroom or alternative arrangements.\"}},{\"@type\":\"Question\",\"name\":\"Do I Need a Skip Bin?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually some form of waste removal. Ask what is included in the quote.\"}},{\"@type\":\"Question\",\"name\":\"Does Demolition Include Capping the Plumbing?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Plumbing work is done by a licensed plumber; check who arranges it.\"}}]}]}",
       "hash": "2941fa674ccb18fc",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -13201,7 +13228,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05c.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:59.743Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0271",
@@ -13212,7 +13242,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/is-varnish-or-polyurethane-the-right-finish-for-you/#webpage\",\"url\":\"https://mipainting.com.au/is-varnish-or-polyurethane-the-right-finish-for-you/\",\"name\":\"Varnish vs Polyurethane for Timber\",\"description\":\"Should You Use Varnish or Polyurethane? Covers indoor vs outdoor use, floors and furniture and will a clear coat seal cracks or stop warping.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/is-varnish-or-polyurethane-the-right-finish-for-you/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/is-varnish-or-polyurethane-the-right-finish-for-you-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/is-varnish-or-polyurethane-the-right-finish-for-you/#article\",\"headline\":\"Should You Use Varnish or Polyurethane?\",\"description\":\"Should You Use Varnish or Polyurethane? Covers indoor vs outdoor use, floors and furniture and will a clear coat seal cracks or stop warping.\",\"url\":\"https://mipainting.com.au/is-varnish-or-polyurethane-the-right-finish-for-you/\",\"image\":[\"https://mipainting.com.au/uploads/is-varnish-or-polyurethane-the-right-finish-for-you-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/is-varnish-or-polyurethane-the-right-finish-for-you/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"varnish vs polyurethane\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/is-varnish-or-polyurethane-the-right-finish-for-you/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Should You Use Varnish or Polyurethane?\",\"item\":\"https://mipainting.com.au/is-varnish-or-polyurethane-the-right-finish-for-you/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/is-varnish-or-polyurethane-the-right-finish-for-you/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Is Polyurethane Better Than Varnish?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Indoors, often yes for hardness. Outdoors, an exterior or marine varnish usually lasts better.\"}},{\"@type\":\"Question\",\"name\":\"Can Polyurethane Be Used Outside?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Only UV-rated exterior products. Standard polyurethane breaks down in sun.\"}},{\"@type\":\"Question\",\"name\":\"Does Polyurethane Yellow?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Oil-based polyurethane ambers over time; water-based stays clearer.\"}},{\"@type\":\"Question\",\"name\":\"Can I Use Varnish on a Timber Floor?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Floors usually get a floor-grade polyurethane applied by floor specialists.\"}}]}]}",
       "hash": "be42f1ff2011c522",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -13247,7 +13277,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05b.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:13:00.360Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0272",
@@ -13258,7 +13291,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/new-build-paint-issues-why-walls-show-marks-patches-or-flashing-and-how-to-avoid-it/#webpage\",\"url\":\"https://mipainting.com.au/new-build-paint-issues-why-walls-show-marks-patches-or-flashing-and-how-to-avoid-it/\",\"name\":\"New Build Paint Problems | Marks and Flashing\",\"description\":\"Marks, Patches and Flashing on New Build Walls. Covers builder-grade paint, flashing over set joints and when to repaint a new home.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/new-build-paint-issues-why-walls-show-marks-patches-or-flashing-and-how-to-avoid-it/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/new-build-paint-issues-why-walls-show-marks-patches-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/new-build-paint-issues-why-walls-show-marks-patches-or-flashing-and-how-to-avoid-it/#article\",\"headline\":\"Marks, Patches and Flashing on New Build Walls\",\"description\":\"Marks, Patches and Flashing on New Build Walls. Covers builder-grade paint, flashing over set joints and when to repaint a new home.\",\"url\":\"https://mipainting.com.au/new-build-paint-issues-why-walls-show-marks-patches-or-flashing-and-how-to-avoid-it/\",\"image\":[\"https://mipainting.com.au/uploads/new-build-paint-issues-why-walls-show-marks-patches-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/new-build-paint-issues-why-walls-show-marks-patches-or-flashing-and-how-to-avoid-it/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"new build paint problems\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/new-build-paint-issues-why-walls-show-marks-patches-or-flashing-and-how-to-avoid-it/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Marks, Patches and Flashing on New Build Walls\",\"item\":\"https://mipainting.com.au/new-build-paint-issues-why-walls-show-marks-patches-or-flashing-and-how-to-avoid-it/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/new-build-paint-issues-why-walls-show-marks-patches-or-flashing-and-how-to-avoid-it/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Why Can I See Lines on My New Walls?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually flashing over plasterboard joints that were not sealed evenly before painting.\"}},{\"@type\":\"Question\",\"name\":\"Is It Normal for New Walls to Mark Easily?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"With builder-grade flat paint, yes. A quality washable paint is much more durable.\"}},{\"@type\":\"Question\",\"name\":\"When Should I Repaint a New House?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Most owners wait until after the first year, once the house has settled and any defects are fixed.\"}},{\"@type\":\"Question\",\"name\":\"Can I Just Touch Up New Build Paint?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Touch-ups on thin builder paint rarely match. Repainting whole walls gives an even result.\"}}]}]}",
       "hash": "d5edd483c0095de9",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -13293,7 +13326,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05a.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:13:00.028Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0273",
@@ -13304,7 +13340,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/painting-a-room-step-by-step-a-professional-guide-for-sydney-homeowners/#webpage\",\"url\":\"https://mipainting.com.au/painting-a-room-step-by-step-a-professional-guide-for-sydney-homeowners/\",\"name\":\"How to Paint a Room Step by Step | A Pro Guide\",\"description\":\"How to Paint a Room, Step by Step. Covers tools and materials, cutting in and rolling and The order of work, from ceiling to walls to trims.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/painting-a-room-step-by-step-a-professional-guide-for-sydney-homeowners/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/painting-a-room-step-by-step-a-professional-guide-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/painting-a-room-step-by-step-a-professional-guide-for-sydney-homeowners/#article\",\"headline\":\"How to Paint a Room, Step by Step\",\"description\":\"How to Paint a Room, Step by Step. Covers tools and materials, cutting in and rolling and The order of work, from ceiling to walls to trims.\",\"url\":\"https://mipainting.com.au/painting-a-room-step-by-step-a-professional-guide-for-sydney-homeowners/\",\"image\":[\"https://mipainting.com.au/uploads/painting-a-room-step-by-step-a-professional-guide-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/painting-a-room-step-by-step-a-professional-guide-for-sydney-homeowners/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"how to paint a room\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/painting-a-room-step-by-step-a-professional-guide-for-sydney-homeowners/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How to Paint a Room, Step by Step\",\"item\":\"https://mipainting.com.au/painting-a-room-step-by-step-a-professional-guide-for-sydney-homeowners/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/painting-a-room-step-by-step-a-professional-guide-for-sydney-homeowners/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What Order Do You Paint a Room in?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Ceiling, then walls, then doors and trims.\"}},{\"@type\":\"Question\",\"name\":\"Do You Cut in Before or After Rolling?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Before, one section at a time, so the edges are still wet when you roll.\"}},{\"@type\":\"Question\",\"name\":\"How Long Should I Wait Between Coats?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Follow the recoat time on the tin, often two to four hours for water-based paint.\"}},{\"@type\":\"Question\",\"name\":\"Should I Paint Trims Before Walls?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Most painters do walls first, then trims, so the trim lines are crisp.\"}}]}]}",
       "hash": "dbe3b3208f73c769",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -13339,7 +13375,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05b.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:13:00.128Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0274",
@@ -13350,7 +13389,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/painting-vs-staining-a-timber-fence-sydney/#webpage\",\"url\":\"https://mipainting.com.au/painting-vs-staining-a-timber-fence-sydney/\",\"name\":\"Paint or Stain a Timber Fence?\",\"description\":\"Painting or Staining a Timber Fence? Covers look and lifespan, prep differences and cost over time. Advice from Sydney painters.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/painting-vs-staining-a-timber-fence-sydney/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/painting-vs-staining-a-timber-fence-sydney-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/painting-vs-staining-a-timber-fence-sydney/#article\",\"headline\":\"Painting or Staining a Timber Fence?\",\"description\":\"Painting or Staining a Timber Fence? Covers look and lifespan, prep differences and cost over time. Advice from Sydney painters.\",\"url\":\"https://mipainting.com.au/painting-vs-staining-a-timber-fence-sydney/\",\"image\":[\"https://mipainting.com.au/uploads/painting-vs-staining-a-timber-fence-sydney-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/painting-vs-staining-a-timber-fence-sydney/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"paint or stain fence\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/painting-vs-staining-a-timber-fence-sydney/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Painting or Staining a Timber Fence?\",\"item\":\"https://mipainting.com.au/painting-vs-staining-a-timber-fence-sydney/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/painting-vs-staining-a-timber-fence-sydney/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Is It Better to Paint or Stain a Fence?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Paint lasts longer and hides old timber; stain shows the grain and is easier to refresh.\"}},{\"@type\":\"Question\",\"name\":\"Can You Stain Over a Painted Fence?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Not without stripping the paint first.\"}},{\"@type\":\"Question\",\"name\":\"How Often Does Fence Stain Need Recoating?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"More often than paint, especially in full sun.\"}},{\"@type\":\"Question\",\"name\":\"Does a New Treated Pine Fence Need to Weather First?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Often, yes. Check the product label for the waiting time.\"}}]}]}",
       "hash": "addf84c607b4a05d",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -13385,7 +13424,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05c.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:13:00.273Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0275",
@@ -13396,7 +13438,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/plaster-vs-gyprock/#webpage\",\"url\":\"https://mipainting.com.au/plaster-vs-gyprock/\",\"name\":\"Plaster vs Gyprock | What Is the Difference?\",\"description\":\"What Is the Difference Between Plaster and Gyprock? Covers what is plaster, what is gyprock and Which repairs each one needs. Advice from Sydney painters.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/plaster-vs-gyprock/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/plaster-vs-gyprock-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/plaster-vs-gyprock/#article\",\"headline\":\"What Is the Difference Between Plaster and Gyprock?\",\"description\":\"What Is the Difference Between Plaster and Gyprock? Covers what is plaster, what is gyprock and Which repairs each one needs. Advice from Sydney painters.\",\"url\":\"https://mipainting.com.au/plaster-vs-gyprock/\",\"image\":[\"https://mipainting.com.au/uploads/plaster-vs-gyprock-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/plaster-vs-gyprock/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"what is gyprock\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/plaster-vs-gyprock/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"What Is the Difference Between Plaster and Gyprock?\",\"item\":\"https://mipainting.com.au/plaster-vs-gyprock/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/plaster-vs-gyprock/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How Do I Know If My Walls Are Plaster or Plasterboard?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Tap them. Plaster sounds solid; plasterboard sounds hollow between the studs. Homes built before the 1960s usually have plaster.\"}},{\"@type\":\"Question\",\"name\":\"Is Plaster Better Than Plasterboard?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Neither is better in every case. Plaster is harder and suits heritage homes; plasterboard is faster, flatter and easier to repair.\"}},{\"@type\":\"Question\",\"name\":\"Can You Put Plasterboard Over Old Plaster?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sometimes, if the old plaster is sound. Loose or sagging plaster should be removed or properly fixed first.\"}},{\"@type\":\"Question\",\"name\":\"Is Gyprock a Brand?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Gyprock is a brand of plasterboard, but most Australians use the name for any plasterboard.\"}}]}]}",
       "hash": "f4950c86061f2c91",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -13431,7 +13473,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05a.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:13:00.292Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0276",
@@ -13442,7 +13487,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/primer-vs-paint-which-is-necessary-for-painting-walls/#webpage\",\"url\":\"https://mipainting.com.au/primer-vs-paint-which-is-necessary-for-painting-walls/\",\"name\":\"Primer vs Paint | When You Need a Primer\",\"description\":\"Do You Need a Primer Before Painting Walls? Covers what primer does, when primer is essential and paint-and-primer in one.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/primer-vs-paint-which-is-necessary-for-painting-walls/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/primer-vs-paint-which-is-necessary-for-painting-walls-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/primer-vs-paint-which-is-necessary-for-painting-walls/#article\",\"headline\":\"Do You Need a Primer Before Painting Walls?\",\"description\":\"Do You Need a Primer Before Painting Walls? Covers what primer does, when primer is essential and paint-and-primer in one.\",\"url\":\"https://mipainting.com.au/primer-vs-paint-which-is-necessary-for-painting-walls/\",\"image\":[\"https://mipainting.com.au/uploads/primer-vs-paint-which-is-necessary-for-painting-walls-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/primer-vs-paint-which-is-necessary-for-painting-walls/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"primer vs paint\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/primer-vs-paint-which-is-necessary-for-painting-walls/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Do You Need a Primer Before Painting Walls?\",\"item\":\"https://mipainting.com.au/primer-vs-paint-which-is-necessary-for-painting-walls/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/primer-vs-paint-which-is-necessary-for-painting-walls/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Do I Need Primer on Painted Walls?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Not if the paint is sound, clean and a similar colour. Spot prime any patches.\"}},{\"@type\":\"Question\",\"name\":\"Can I Use Paint Instead of Primer on New Plasterboard?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Use a plasterboard sealer undercoat first.\"}},{\"@type\":\"Question\",\"name\":\"Does Paint and Primer in One Work?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Over sound painted walls, yes. Not over new plaster, stains or gloss.\"}},{\"@type\":\"Question\",\"name\":\"Should Primer Be Tinted?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Tinting primer towards the top coat helps with big colour changes.\"}}]}]}",
       "hash": "1f5f87215ec6154c",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -13477,7 +13522,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05b.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:13:00.458Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0277",
@@ -13488,7 +13536,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/render-weatherboard-or-brick-how-your-exterior-surface-affects-the-paint-job/#webpage\",\"url\":\"https://mipainting.com.au/render-weatherboard-or-brick-how-your-exterior-surface-affects-the-paint-job/\",\"name\":\"Render, Weatherboard or Brick | Painting Each Surface\",\"description\":\"How Render, Weatherboard or Brick Changes the Paint Job. Covers rendered walls, weatherboards and face brick.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/render-weatherboard-or-brick-how-your-exterior-surface-affects-the-paint-job/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/render-weatherboard-or-brick-how-your-exterior-surface-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/render-weatherboard-or-brick-how-your-exterior-surface-affects-the-paint-job/#article\",\"headline\":\"How Render, Weatherboard or Brick Changes the Paint Job\",\"description\":\"How Render, Weatherboard or Brick Changes the Paint Job. Covers rendered walls, weatherboards and face brick.\",\"url\":\"https://mipainting.com.au/render-weatherboard-or-brick-how-your-exterior-surface-affects-the-paint-job/\",\"image\":[\"https://mipainting.com.au/uploads/render-weatherboard-or-brick-how-your-exterior-surface-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/render-weatherboard-or-brick-how-your-exterior-surface-affects-the-paint-job/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"painting render vs weatherboard\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/render-weatherboard-or-brick-how-your-exterior-surface-affects-the-paint-job/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How Render, Weatherboard or Brick Changes the Paint Job\",\"item\":\"https://mipainting.com.au/render-weatherboard-or-brick-how-your-exterior-surface-affects-the-paint-job/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/render-weatherboard-or-brick-how-your-exterior-surface-affects-the-paint-job/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Is It Cheaper to Paint Render or Weatherboard?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Render is usually quicker. Weatherboard needs more preparation, so it often costs more.\"}},{\"@type\":\"Question\",\"name\":\"Should I Paint Face Brick?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It is a one-way decision. Once painted, brick needs repainting from then on.\"}},{\"@type\":\"Question\",\"name\":\"What Paint Is Best for Render?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A flexible exterior masonry paint over a suitable sealer.\"}},{\"@type\":\"Question\",\"name\":\"How Often Do Weatherboards Need Repainting?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"More often than render or brick, especially on the sunny and weather sides.\"}}]}]}",
       "hash": "6eb6fa66a49cc74f",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -13523,7 +13571,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05b.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:13:00.503Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0278",
@@ -13534,7 +13585,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/roof-and-house-pressure-washing-sydney/#webpage\",\"url\":\"https://mipainting.com.au/roof-and-house-pressure-washing-sydney/\",\"name\":\"Roof and House Washing in Sydney | Process and Cost\",\"description\":\"Roof and House Pressure Washing in Sydney Explained. Covers benefits of washing a house, soft wash vs pressure and typical costs.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/roof-and-house-pressure-washing-sydney/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/roof-and-house-pressure-washing-sydney-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/roof-and-house-pressure-washing-sydney/#article\",\"headline\":\"Roof and House Pressure Washing in Sydney Explained\",\"description\":\"Roof and House Pressure Washing in Sydney Explained. Covers benefits of washing a house, soft wash vs pressure and typical costs.\",\"url\":\"https://mipainting.com.au/roof-and-house-pressure-washing-sydney/\",\"image\":[\"https://mipainting.com.au/uploads/roof-and-house-pressure-washing-sydney-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/roof-and-house-pressure-washing-sydney/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"house washing cost\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/roof-and-house-pressure-washing-sydney/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Roof and House Pressure Washing in Sydney Explained\",\"item\":\"https://mipainting.com.au/roof-and-house-pressure-washing-sydney/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/roof-and-house-pressure-washing-sydney/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How Much Does House Washing Cost in Sydney?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Published Sydney guides put a single-storey house wash at about $400 to $700 and two-storey at about $700 to $1,200.\"}},{\"@type\":\"Question\",\"name\":\"Is Pressure Washing Bad for a House?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"High pressure can damage paint and render. Soft washing is safer for walls.\"}},{\"@type\":\"Question\",\"name\":\"Should I Wash My House Before Painting?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Painting over dirt, mould and salt shortens the life of the paint.\"}},{\"@type\":\"Question\",\"name\":\"How Often Should a House Be Washed?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Every year or two, especially near the coast.\"}}]}]}",
       "hash": "214de513977a9986",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -13569,7 +13620,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05c.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:13:00.639Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0279",
@@ -13580,7 +13634,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/rope-access-painting-efficient-solutions-for-commercial-buildings/#webpage\",\"url\":\"https://mipainting.com.au/rope-access-painting-efficient-solutions-for-commercial-buildings/\",\"name\":\"Rope Access Painting for Commercial Buildings\",\"description\":\"Rope Access Painting for Commercial Buildings. Covers when rope access beats scaffold, safety and certification and cost and timing.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/rope-access-painting-efficient-solutions-for-commercial-buildings/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/commercial-painting-bright-commercial-foyer-timber-batten-feature-fresh.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/rope-access-painting-efficient-solutions-for-commercial-buildings/#article\",\"headline\":\"Rope Access Painting for Commercial Buildings\",\"description\":\"Rope Access Painting for Commercial Buildings. Covers when rope access beats scaffold, safety and certification and cost and timing.\",\"url\":\"https://mipainting.com.au/rope-access-painting-efficient-solutions-for-commercial-buildings/\",\"image\":[\"https://mipainting.com.au/uploads/commercial-painting-bright-commercial-foyer-timber-batten-feature-fresh.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/rope-access-painting-efficient-solutions-for-commercial-buildings/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"rope access painting\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/rope-access-painting-efficient-solutions-for-commercial-buildings/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Rope Access Painting for Commercial Buildings\",\"item\":\"https://mipainting.com.au/rope-access-painting-efficient-solutions-for-commercial-buildings/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/rope-access-painting-efficient-solutions-for-commercial-buildings/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Is Rope Access Cheaper Than Scaffold?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Often on tall or narrow buildings, because there is no scaffold to erect.\"}},{\"@type\":\"Question\",\"name\":\"Is Rope Access Painting Safe?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"With certified technicians, inspected anchors and a rescue plan, it is a well-established method.\"}},{\"@type\":\"Question\",\"name\":\"Can Rope Access Be Used for Full Repaints?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, on suitable facades, though heavy preparation can be slower than from scaffold.\"}},{\"@type\":\"Question\",\"name\":\"What Certification Should Rope Access Painters Have?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Recognised rope access certification such as IRATA, plus site-specific safety documents.\"}}]}]}",
       "hash": "f1ecf1704d7ed81e",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -13615,7 +13669,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05c.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:13:01.118Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0280",
@@ -13626,7 +13683,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/sagging-ceiling-causes-and-dangers/#webpage\",\"url\":\"https://mipainting.com.au/sagging-ceiling-causes-and-dangers/\",\"name\":\"Sagging Ceiling | Causes, Dangers and What to Do\",\"description\":\"Sagging Ceiling Causes, Dangers and What to Do. Covers common causes, warning signs of collapse and what to do today.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/sagging-ceiling-causes-and-dangers/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/sagging-ceiling-causes-and-dangers-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/sagging-ceiling-causes-and-dangers/#article\",\"headline\":\"Sagging Ceiling Causes, Dangers and What to Do\",\"description\":\"Sagging Ceiling Causes, Dangers and What to Do. Covers common causes, warning signs of collapse and what to do today.\",\"url\":\"https://mipainting.com.au/sagging-ceiling-causes-and-dangers/\",\"image\":[\"https://mipainting.com.au/uploads/sagging-ceiling-causes-and-dangers-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/sagging-ceiling-causes-and-dangers/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"is a sagging ceiling dangerous\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/sagging-ceiling-causes-and-dangers/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Sagging Ceiling Causes, Dangers and What to Do\",\"item\":\"https://mipainting.com.au/sagging-ceiling-causes-and-dangers/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/sagging-ceiling-causes-and-dangers/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can a Sagging Ceiling Fall Without Warning?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It usually gives some warning, such as cracking, creaking or a growing bow, but it can come down suddenly. Treat any sag as urgent.\"}},{\"@type\":\"Question\",\"name\":\"Can a Sagging Ceiling Be Fixed Without Replacing It?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sometimes. If the sheets are sound and dry, they can be re-fixed. Water-damaged or broken sheets are replaced.\"}},{\"@type\":\"Question\",\"name\":\"Does Home Insurance Cover a Sagging Ceiling?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It depends on the cause and your policy. Sudden water damage is often covered; gradual wear usually is not. Check with your insurer.\"}},{\"@type\":\"Question\",\"name\":\"Is It Safe to Sleep Under a Sagging Ceiling?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Keep people out of the room until it has been checked and made safe.\"}}]}]}",
       "hash": "6cfd0f19e2bd44bb",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -13661,7 +13718,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05a.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:13:00.745Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0281",
