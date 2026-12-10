@@ -11772,7 +11772,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/how-much-do-painters-charge-per-hour/#webpage\",\"url\":\"https://mipainting.com.au/how-much-do-painters-charge-per-hour/\",\"name\":\"Painter Hourly Rates in Sydney | What to Expect\",\"description\":\"How Much Do Painters Charge per Hour in Sydney? Covers typical hourly and daily rates, hourly vs fixed-price quotes and what is included in the rate.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/how-much-do-painters-charge-per-hour/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/how-much-do-painters-charge-per-hour-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/how-much-do-painters-charge-per-hour/#article\",\"headline\":\"How Much Do Painters Charge per Hour in Sydney?\",\"description\":\"How Much Do Painters Charge per Hour in Sydney? Covers typical hourly and daily rates, hourly vs fixed-price quotes and what is included in the rate.\",\"url\":\"https://mipainting.com.au/how-much-do-painters-charge-per-hour/\",\"image\":[\"https://mipainting.com.au/uploads/how-much-do-painters-charge-per-hour-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/how-much-do-painters-charge-per-hour/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"how much do painters charge per hour\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/how-much-do-painters-charge-per-hour/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How Much Do Painters Charge per Hour in Sydney?\",\"item\":\"https://mipainting.com.au/how-much-do-painters-charge-per-hour/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/how-much-do-painters-charge-per-hour/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How Much Does a Painter Charge per Hour in Sydney?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Published guides put Sydney painters at about $40 to $110 an hour depending on the source and the painter. These are market figures, not a quote.\"}},{\"@type\":\"Question\",\"name\":\"What Is a Painter's Day Rate?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"One Sydney guide puts a day rate for one painter at about $350 to $650. Check whether paint and materials are included.\"}},{\"@type\":\"Question\",\"name\":\"Is It Cheaper to Pay a Painter by the Hour?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"For small jobs it can be. For larger jobs a fixed written quote protects you from overruns and is easier to compare.\"}},{\"@type\":\"Question\",\"name\":\"Do Painters Charge for Preparation?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Preparation is part of the job and often takes as long as the painting. A good quote lists it.\"}}]}]}",
       "hash": "09e6d45d3f3d21fc",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -11807,7 +11807,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05a.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:40.363Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0242",
@@ -11818,7 +11821,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/how-much-does-plastering-cost/#webpage\",\"url\":\"https://mipainting.com.au/how-much-does-plastering-cost/\",\"name\":\"How Much Does Plastering Cost in Sydney?\",\"description\":\"How Much Does Plastering Cost in Sydney? Covers small patch repairs, ceiling repair and replacement costs and new gyprock walls and ceilings.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/how-much-does-plastering-cost/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/how-much-does-plastering-cost-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/how-much-does-plastering-cost/#article\",\"headline\":\"How Much Does Plastering Cost in Sydney?\",\"description\":\"How Much Does Plastering Cost in Sydney? Covers small patch repairs, ceiling repair and replacement costs and new gyprock walls and ceilings.\",\"url\":\"https://mipainting.com.au/how-much-does-plastering-cost/\",\"image\":[\"https://mipainting.com.au/uploads/how-much-does-plastering-cost-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/how-much-does-plastering-cost/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"how much does plastering cost\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/how-much-does-plastering-cost/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How Much Does Plastering Cost in Sydney?\",\"item\":\"https://mipainting.com.au/how-much-does-plastering-cost/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/how-much-does-plastering-cost/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How Much Does It Cost to Fix a Hole in a Wall in Sydney?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"What's The Damage puts a small patch repair at about $92 to $320 per job in Sydney. It is a market guide, not a quote.\"}},{\"@type\":\"Question\",\"name\":\"How Much Does a Plasterer Charge per Hour in Sydney?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Published figures range from about $55 to $90 an hour (The Quote Yard, NSW) to $57 to $140 (What's The Damage, Sydney). Most plasterers prefer to quote per job.\"}},{\"@type\":\"Question\",\"name\":\"How Much Does It Cost to Replace a Ceiling?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Guides put a single-room ceiling replacement at roughly $920 to $5,500 depending on the source, size and what is behind the ceiling.\"}},{\"@type\":\"Question\",\"name\":\"Does a Plastering Quote Include Painting?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Often not. Check whether sealing and painting the repair is included, or book both trades together.\"}}]}]}",
       "hash": "f9e0ec102e5de6c9",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -11853,7 +11856,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05a.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:40.404Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0243",
@@ -11864,7 +11870,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/how-much-paint-do-i-need/#webpage\",\"url\":\"https://mipainting.com.au/how-much-paint-do-i-need/\",\"name\":\"How Much Paint Do I Need? Room and House Guide\",\"description\":\"How Much Paint Do I Need for a Room or House? Covers coverage per litre explained, quick room-by-room table and exterior walls and fences.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/how-much-paint-do-i-need/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/how-much-paint-do-i-need-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/how-much-paint-do-i-need/#article\",\"headline\":\"How Much Paint Do I Need for a Room or House?\",\"description\":\"How Much Paint Do I Need for a Room or House? Covers coverage per litre explained, quick room-by-room table and exterior walls and fences.\",\"url\":\"https://mipainting.com.au/how-much-paint-do-i-need/\",\"image\":[\"https://mipainting.com.au/uploads/how-much-paint-do-i-need-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/how-much-paint-do-i-need/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"how much paint do i need\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/how-much-paint-do-i-need/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How Much Paint Do I Need for a Room or House?\",\"item\":\"https://mipainting.com.au/how-much-paint-do-i-need/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/how-much-paint-do-i-need/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How Much Paint Do I Need for One Room?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A typical bedroom needs about 4 litres of wall paint for two coats, plus about 2 litres of ceiling paint and a litre of trim paint.\"}},{\"@type\":\"Question\",\"name\":\"How Much Does a Litre of Paint Cover?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually about 12 to 16 square metres per coat, depending on the product and the surface. Check the tin.\"}},{\"@type\":\"Question\",\"name\":\"Do I Need Two Coats of Paint?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Almost always. Two coats give even colour and the protection the paint is designed for.\"}},{\"@type\":\"Question\",\"name\":\"How Much Paint Do I Need for a Whole House Interior?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It depends on the floor plan and ceiling height. A three-bedroom house often takes 40 litres or more of wall and ceiling paint for two coats.\"}}]}]}",
       "hash": "5966486b934c61d0",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -11899,7 +11905,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05a.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:40.278Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0244",
@@ -11910,7 +11919,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/how-often-pressure-clean-driveway-sydney/#webpage\",\"url\":\"https://mipainting.com.au/how-often-pressure-clean-driveway-sydney/\",\"name\":\"How Often to Pressure Clean a Sydney Driveway\",\"description\":\"How Often Should You Pressure Clean a Driveway? Covers concrete and pavers, oil and tyre marks and sealing after cleaning.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/how-often-pressure-clean-driveway-sydney/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/how-often-pressure-clean-driveway-sydney-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/how-often-pressure-clean-driveway-sydney/#article\",\"headline\":\"How Often Should You Pressure Clean a Driveway?\",\"description\":\"How Often Should You Pressure Clean a Driveway? Covers concrete and pavers, oil and tyre marks and sealing after cleaning.\",\"url\":\"https://mipainting.com.au/how-often-pressure-clean-driveway-sydney/\",\"image\":[\"https://mipainting.com.au/uploads/how-often-pressure-clean-driveway-sydney-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/how-often-pressure-clean-driveway-sydney/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"how often to pressure clean driveway\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/how-often-pressure-clean-driveway-sydney/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How Often Should You Pressure Clean a Driveway?\",\"item\":\"https://mipainting.com.au/how-often-pressure-clean-driveway-sydney/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/how-often-pressure-clean-driveway-sydney/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How Often Should I Pressure Clean My Driveway?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Every one to two years for most; yearly for shaded, mouldy driveways.\"}},{\"@type\":\"Question\",\"name\":\"Can Pressure Cleaning Remove Oil Stains?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It helps, with a degreaser first. Old stains may only fade.\"}},{\"@type\":\"Question\",\"name\":\"Does Pressure Cleaning Damage Concrete?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Not at the right pressure and tip. Too much pressure can etch the surface.\"}},{\"@type\":\"Question\",\"name\":\"Should I Seal My Driveway After Cleaning?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It keeps it cleaner for longer and protects coloured concrete.\"}}]}]}",
       "hash": "99106d9191b1fa44",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -11945,7 +11954,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05c.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:40.856Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0245",
@@ -11956,7 +11968,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/how-often-should-you-repaint-your-home/#webpage\",\"url\":\"https://mipainting.com.au/how-often-should-you-repaint-your-home/\",\"name\":\"How Often Should You Repaint Your House?\",\"description\":\"How Often Should You Repaint Your Home? Covers repaint intervals by room and surface and signs the walls need more than a touch-up.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/how-often-should-you-repaint-your-home/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/how-often-should-you-repaint-your-home-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/how-often-should-you-repaint-your-home/#article\",\"headline\":\"How Often Should You Repaint Your Home?\",\"description\":\"How Often Should You Repaint Your Home? Covers repaint intervals by room and surface and signs the walls need more than a touch-up.\",\"url\":\"https://mipainting.com.au/how-often-should-you-repaint-your-home/\",\"image\":[\"https://mipainting.com.au/uploads/how-often-should-you-repaint-your-home-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/how-often-should-you-repaint-your-home/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"how often should you repaint your house\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/how-often-should-you-repaint-your-home/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How Often Should You Repaint Your Home?\",\"item\":\"https://mipainting.com.au/how-often-should-you-repaint-your-home/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/how-often-should-you-repaint-your-home/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How Often Should I Repaint Inside?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Every 3 to 10 years depending on the room and how it is used.\"}},{\"@type\":\"Question\",\"name\":\"How Often Should I Repaint My House Exterior?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Every 5 to 10 years depending on the surface and exposure.\"}},{\"@type\":\"Question\",\"name\":\"Should I Repaint Before Selling?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A fresh neutral repaint often helps a house present well.\"}},{\"@type\":\"Question\",\"name\":\"Can I Repaint Just One Room?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, but colours and sheens may not match older rooms exactly.\"}}]}]}",
       "hash": "26ac91225eecdc22",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -11991,7 +12003,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05c.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:40.427Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0246",
@@ -12002,7 +12017,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/how-to-choose-the-best-interior-paint-colours-for-your-home/#webpage\",\"url\":\"https://mipainting.com.au/how-to-choose-the-best-interior-paint-colours-for-your-home/\",\"name\":\"How to Choose Interior Paint Colours That Work\",\"description\":\"How to Choose Interior Paint Colours. Covers light, aspect and Sydney sun, colours for small rooms and greys, whites and warm neutrals.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/how-to-choose-the-best-interior-paint-colours-for-your-home/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/how-to-choose-the-best-interior-paint-colours-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/how-to-choose-the-best-interior-paint-colours-for-your-home/#article\",\"headline\":\"How to Choose Interior Paint Colours\",\"description\":\"How to Choose Interior Paint Colours. Covers light, aspect and Sydney sun, colours for small rooms and greys, whites and warm neutrals.\",\"url\":\"https://mipainting.com.au/how-to-choose-the-best-interior-paint-colours-for-your-home/\",\"image\":[\"https://mipainting.com.au/uploads/how-to-choose-the-best-interior-paint-colours-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/how-to-choose-the-best-interior-paint-colours-for-your-home/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"how to choose interior paint colours\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/how-to-choose-the-best-interior-paint-colours-for-your-home/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How to Choose Interior Paint Colours\",\"item\":\"https://mipainting.com.au/how-to-choose-the-best-interior-paint-colours-for-your-home/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/how-to-choose-the-best-interior-paint-colours-for-your-home/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What Colour Makes a Room Look Bigger?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Light colours with the same colour on walls and ceiling help a room feel larger.\"}},{\"@type\":\"Question\",\"name\":\"Why Does My Paint Look Different on the Wall?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Light, aspect and the surrounding colours change how a colour reads.\"}},{\"@type\":\"Question\",\"name\":\"Should Trims Be the Same Colour as Walls?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It is a modern look that suits small rooms; contrast trims suit period homes.\"}},{\"@type\":\"Question\",\"name\":\"How Many Samples Should I Test?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Two or three, painted large, in the actual room.\"}}]}]}",
       "hash": "d7c975f8c807e948",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -12037,7 +12052,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05c.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:40.377Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0247",
@@ -12048,7 +12066,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/how-to-choose-the-right-paint-finish-for-high-traffic-commercial-interiors/#webpage\",\"url\":\"https://mipainting.com.au/how-to-choose-the-right-paint-finish-for-high-traffic-commercial-interiors/\",\"name\":\"Paint Finishes for High-Traffic Commercial Spaces\",\"description\":\"Paint Finishes for High-Traffic Commercial Interiors. Covers washability ratings, finishes by space type and specialty coatings.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/how-to-choose-the-right-paint-finish-for-high-traffic-commercial-interiors/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/commercial-painting-commercial-kitchen-fresh-white-walls-ceiling.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/how-to-choose-the-right-paint-finish-for-high-traffic-commercial-interiors/#article\",\"headline\":\"Paint Finishes for High-Traffic Commercial Interiors\",\"description\":\"Paint Finishes for High-Traffic Commercial Interiors. Covers washability ratings, finishes by space type and specialty coatings.\",\"url\":\"https://mipainting.com.au/how-to-choose-the-right-paint-finish-for-high-traffic-commercial-interiors/\",\"image\":[\"https://mipainting.com.au/uploads/commercial-painting-commercial-kitchen-fresh-white-walls-ceiling.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/how-to-choose-the-right-paint-finish-for-high-traffic-commercial-interiors/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"commercial wall finishes\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/how-to-choose-the-right-paint-finish-for-high-traffic-commercial-interiors/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Paint Finishes for High-Traffic Commercial Interiors\",\"item\":\"https://mipainting.com.au/how-to-choose-the-right-paint-finish-for-high-traffic-commercial-interiors/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/how-to-choose-the-right-paint-finish-for-high-traffic-commercial-interiors/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What Paint Finish Is Best for Commercial Walls?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A washable low sheen or satin for most walls; semi-gloss in wet or high-wear areas.\"}},{\"@type\":\"Question\",\"name\":\"Is Gloss Paint More Durable?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It cleans well, but shows wall imperfections. Satin is a common compromise.\"}},{\"@type\":\"Question\",\"name\":\"What Is Scrub Resistance?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"How well paint stands up to repeated scrubbing without wearing through.\"}},{\"@type\":\"Question\",\"name\":\"Are There Paints That Resist Graffiti?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Anti-graffiti coatings make removal easier on exposed walls.\"}}]}]}",
       "hash": "026143c8fce5c68e",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -12083,7 +12101,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05c.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:40.632Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0248",
@@ -12094,7 +12115,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/how-to-clean-walls-to-remove-scuffs-and-stains/#webpage\",\"url\":\"https://mipainting.com.au/how-to-clean-walls-to-remove-scuffs-and-stains/\",\"name\":\"How to Clean Painted Walls and Remove Scuffs\",\"description\":\"How to Clean Walls and Remove Scuffs. Covers cleaning by paint sheen, stubborn marks and crayon and when cleaning will not fix it.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/how-to-clean-walls-to-remove-scuffs-and-stains/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/how-to-clean-walls-to-remove-scuffs-and-stains-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/how-to-clean-walls-to-remove-scuffs-and-stains/#article\",\"headline\":\"How to Clean Walls and Remove Scuffs\",\"description\":\"How to Clean Walls and Remove Scuffs. Covers cleaning by paint sheen, stubborn marks and crayon and when cleaning will not fix it.\",\"url\":\"https://mipainting.com.au/how-to-clean-walls-to-remove-scuffs-and-stains/\",\"image\":[\"https://mipainting.com.au/uploads/how-to-clean-walls-to-remove-scuffs-and-stains-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/how-to-clean-walls-to-remove-scuffs-and-stains/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"how to clean walls\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/how-to-clean-walls-to-remove-scuffs-and-stains/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How to Clean Walls and Remove Scuffs\",\"item\":\"https://mipainting.com.au/how-to-clean-walls-to-remove-scuffs-and-stains/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/how-to-clean-walls-to-remove-scuffs-and-stains/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What Is the Best Way to Clean Painted Walls?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Warm water with a little dishwashing liquid, a soft cloth, light pressure, then rinse.\"}},{\"@type\":\"Question\",\"name\":\"Can You Use Sugar Soap on Walls?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, diluted, on low sheen and higher. Test on flat paint first.\"}},{\"@type\":\"Question\",\"name\":\"Why Did Cleaning Leave a Shiny Patch?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Rubbing flat paint burnishes it. Touch up or repaint the wall.\"}},{\"@type\":\"Question\",\"name\":\"How Do I Get Crayon Off a Wall?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Warm soapy water or a baby wipe, then rinse. Test first.\"}}]}]}",
       "hash": "1f18b7a8f8b2df6e",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -12129,7 +12150,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05b.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:40.810Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0249",
@@ -12140,7 +12164,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/how-to-fix-a-hole-in-a-plaster-wall/#webpage\",\"url\":\"https://mipainting.com.au/how-to-fix-a-hole-in-a-plaster-wall/\",\"name\":\"How to Fix a Hole in a Plaster Wall\",\"description\":\"How to Fix a Hole in a Plaster Wall. Covers small holes and fixings, large holes and patches and sanding and painting the repair.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/how-to-fix-a-hole-in-a-plaster-wall/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/how-to-fix-a-hole-in-a-plaster-wall-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/how-to-fix-a-hole-in-a-plaster-wall/#article\",\"headline\":\"How to Fix a Hole in a Plaster Wall\",\"description\":\"How to Fix a Hole in a Plaster Wall. Covers small holes and fixings, large holes and patches and sanding and painting the repair.\",\"url\":\"https://mipainting.com.au/how-to-fix-a-hole-in-a-plaster-wall/\",\"image\":[\"https://mipainting.com.au/uploads/how-to-fix-a-hole-in-a-plaster-wall-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/how-to-fix-a-hole-in-a-plaster-wall/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"how to fix a hole in plaster wall\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/how-to-fix-a-hole-in-a-plaster-wall/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How to Fix a Hole in a Plaster Wall\",\"item\":\"https://mipainting.com.au/how-to-fix-a-hole-in-a-plaster-wall/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/how-to-fix-a-hole-in-a-plaster-wall/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What Filler Should I Use for Small Holes?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A lightweight interior filler works for nail and screw holes. For deeper holes, use a setting compound that does not shrink as much.\"}},{\"@type\":\"Question\",\"name\":\"Can I Use a Mesh Patch on a Ceiling?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, for small holes, but getting it flat overhead is hard. A ceiling patch needs very thin, wide coats to stay hidden.\"}},{\"@type\":\"Question\",\"name\":\"Why Can I Still See the Patch After Painting?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually it was not sanded flat or not sealed before painting. Sand it under a side light, prime it, and repaint the whole wall.\"}},{\"@type\":\"Question\",\"name\":\"How Big a Hole Can I Fix Myself?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Most people manage holes up to fist size with a patch kit. Bigger holes need a backing piece and a cut-in patch, which is more involved.\"}}]}]}",
       "hash": "c6254ee18e7e2f54",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -12175,7 +12199,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05a.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:40.850Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0250",
@@ -12186,7 +12213,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/how-to-fix-cornice-coming-away-from-the-ceiling-and-why-it-happens/#webpage\",\"url\":\"https://mipainting.com.au/how-to-fix-cornice-coming-away-from-the-ceiling-and-why-it-happens/\",\"name\":\"Cornice Coming Away From the Ceiling | Causes and Fix\",\"description\":\"How to Fix Cornice Coming Away From the Ceiling. Covers why cornices crack and drop, re-fixing cornice and when it signals a ceiling problem.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/how-to-fix-cornice-coming-away-from-the-ceiling-and-why-it-happens/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/how-to-fix-cornice-coming-away-from-the-ceiling-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/how-to-fix-cornice-coming-away-from-the-ceiling-and-why-it-happens/#article\",\"headline\":\"How to Fix Cornice Coming Away From the Ceiling\",\"description\":\"How to Fix Cornice Coming Away From the Ceiling. Covers why cornices crack and drop, re-fixing cornice and when it signals a ceiling problem.\",\"url\":\"https://mipainting.com.au/how-to-fix-cornice-coming-away-from-the-ceiling-and-why-it-happens/\",\"image\":[\"https://mipainting.com.au/uploads/how-to-fix-cornice-coming-away-from-the-ceiling-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/how-to-fix-cornice-coming-away-from-the-ceiling-and-why-it-happens/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"cornice coming away from ceiling\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/how-to-fix-cornice-coming-away-from-the-ceiling-and-why-it-happens/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How to Fix Cornice Coming Away From the Ceiling\",\"item\":\"https://mipainting.com.au/how-to-fix-cornice-coming-away-from-the-ceiling-and-why-it-happens/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/how-to-fix-cornice-coming-away-from-the-ceiling-and-why-it-happens/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Is a Gap Above My Cornice Dangerous?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A small, stable gap usually is not. A gap that is growing, or a cornice that has dropped along with a bowed ceiling, should be checked straight away.\"}},{\"@type\":\"Question\",\"name\":\"Can I Fill the Gap with Gap Filler?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A flexible gap sealant works for fine, seasonal gaps. A cornice that has come loose needs to be re-fixed first.\"}},{\"@type\":\"Question\",\"name\":\"Can You Match Old Cornice?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Many common profiles are still made. Older or decorative profiles may need a close match or a short run made to suit.\"}},{\"@type\":\"Question\",\"name\":\"Why Does the Gap Come Back Every Winter?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Often it is truss lift or seasonal movement. A flexible finish along the line handles that better than rigid filler.\"}}]}]}",
       "hash": "3d2f6927e75e8752",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -12221,7 +12248,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05a.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:40.835Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0251",
@@ -12232,7 +12262,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/how-to-fix-cracks-in-a-ceiling/#webpage\",\"url\":\"https://mipainting.com.au/how-to-fix-cracks-in-a-ceiling/\",\"name\":\"How to Fix Ceiling Cracks (and When Not To)\",\"description\":\"How to Fix Cracks in a Ceiling. Covers types of ceiling cracks, taping and setting a crack and cracks that signal bigger problems.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/how-to-fix-cracks-in-a-ceiling/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/how-to-fix-cracks-in-a-ceiling-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/how-to-fix-cracks-in-a-ceiling/#article\",\"headline\":\"How to Fix Cracks in a Ceiling\",\"description\":\"How to Fix Cracks in a Ceiling. Covers types of ceiling cracks, taping and setting a crack and cracks that signal bigger problems.\",\"url\":\"https://mipainting.com.au/how-to-fix-cracks-in-a-ceiling/\",\"image\":[\"https://mipainting.com.au/uploads/how-to-fix-cracks-in-a-ceiling-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/how-to-fix-cracks-in-a-ceiling/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"how to fix cracks in ceiling\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/how-to-fix-cracks-in-a-ceiling/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How to Fix Cracks in a Ceiling\",\"item\":\"https://mipainting.com.au/how-to-fix-cracks-in-a-ceiling/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/how-to-fix-cracks-in-a-ceiling/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Are Ceiling Cracks Normal?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Fine cracks along joints and cornices are common, especially in newer homes as they settle and in older homes as plaster ages.\"}},{\"@type\":\"Question\",\"name\":\"Can I Just Paint Over a Ceiling Crack?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It will usually reappear within months. Tape and set it first, then seal and paint.\"}},{\"@type\":\"Question\",\"name\":\"Why Does My Ceiling Crack Keep Coming Back?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually the crack was filled without tape, or the ceiling is still moving. Find the movement, re-fix loose sheets, then tape the crack.\"}},{\"@type\":\"Question\",\"name\":\"When Is a Ceiling Crack an Emergency?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"When there is a sag, bow, fresh water stain or falling plaster beside it. Keep people out of the room and get it checked the same day.\"}}]}]}",
       "hash": "a8f4043340d51098",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -12267,7 +12297,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05a.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:41.092Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0252",
@@ -12278,7 +12311,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/how-to-paint-a-ceiling-without-streaks-drips-or-roller-marks/#webpage\",\"url\":\"https://mipainting.com.au/how-to-paint-a-ceiling-without-streaks-drips-or-roller-marks/\",\"name\":\"How to Paint a Ceiling Without Streaks or Drips\",\"description\":\"How to Paint a Ceiling Without Streaks. Covers ceiling paint vs wall paint, cutting in at the cornice and rolling direction and wet edge.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/how-to-paint-a-ceiling-without-streaks-drips-or-roller-marks/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/how-to-paint-a-ceiling-without-streaks-drips-or-roller-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/how-to-paint-a-ceiling-without-streaks-drips-or-roller-marks/#article\",\"headline\":\"How to Paint a Ceiling Without Streaks\",\"description\":\"How to Paint a Ceiling Without Streaks. Covers ceiling paint vs wall paint, cutting in at the cornice and rolling direction and wet edge.\",\"url\":\"https://mipainting.com.au/how-to-paint-a-ceiling-without-streaks-drips-or-roller-marks/\",\"image\":[\"https://mipainting.com.au/uploads/how-to-paint-a-ceiling-without-streaks-drips-or-roller-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/how-to-paint-a-ceiling-without-streaks-drips-or-roller-marks/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"how to paint a ceiling\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/how-to-paint-a-ceiling-without-streaks-drips-or-roller-marks/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How to Paint a Ceiling Without Streaks\",\"item\":\"https://mipainting.com.au/how-to-paint-a-ceiling-without-streaks-drips-or-roller-marks/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/how-to-paint-a-ceiling-without-streaks-drips-or-roller-marks/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Why Does My Ceiling Look Streaky?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually the paint dried between passes, or wall paint was used instead of flat ceiling paint.\"}},{\"@type\":\"Question\",\"name\":\"Should I Roll a Ceiling in One Direction?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Lay off each section in the same direction for an even finish.\"}},{\"@type\":\"Question\",\"name\":\"How Many Coats Does a Ceiling Need?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Two, for an even colour and finish.\"}},{\"@type\":\"Question\",\"name\":\"Do I Paint the Ceiling or Walls First?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Ceiling first, then walls, then trims.\"}}]}]}",
       "hash": "ee0e1379e57057b0",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -12313,7 +12346,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05b.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:41.172Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0253",
@@ -12324,7 +12360,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/how-to-paint-a-colorbond-fence-so-the-finish-lasts/#webpage\",\"url\":\"https://mipainting.com.au/how-to-paint-a-colorbond-fence-so-the-finish-lasts/\",\"name\":\"How to Paint a Colorbond Fence So It Lasts\",\"description\":\"How to Paint a Colorbond Fence So the Finish Lasts. Covers can you paint Colorbond, cleaning and etch primers and brush, roller or spray.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/how-to-paint-a-colorbond-fence-so-the-finish-lasts/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/how-to-paint-a-colorbond-fence-so-the-finish-lasts-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/how-to-paint-a-colorbond-fence-so-the-finish-lasts/#article\",\"headline\":\"How to Paint a Colorbond Fence So the Finish Lasts\",\"description\":\"How to Paint a Colorbond Fence So the Finish Lasts. Covers can you paint Colorbond, cleaning and etch primers and brush, roller or spray.\",\"url\":\"https://mipainting.com.au/how-to-paint-a-colorbond-fence-so-the-finish-lasts/\",\"image\":[\"https://mipainting.com.au/uploads/how-to-paint-a-colorbond-fence-so-the-finish-lasts-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/how-to-paint-a-colorbond-fence-so-the-finish-lasts/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"how to paint a colorbond fence\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/how-to-paint-a-colorbond-fence-so-the-finish-lasts/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How to Paint a Colorbond Fence So the Finish Lasts\",\"item\":\"https://mipainting.com.au/how-to-paint-a-colorbond-fence-so-the-finish-lasts/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/how-to-paint-a-colorbond-fence-so-the-finish-lasts/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can You Paint Over Colorbond?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, with cleaning, a light scuff and a primer for pre-painted steel.\"}},{\"@type\":\"Question\",\"name\":\"What Paint Is Used on Colorbond Fences?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A suitable primer, then an exterior acrylic made for metal.\"}},{\"@type\":\"Question\",\"name\":\"Is It Better to Spray or Roll a Steel Fence?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Spraying gives a smoother, faster result.\"}},{\"@type\":\"Question\",\"name\":\"Does Painting a Colorbond Fence Void the Warranty?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It may. Check the warranty terms first.\"}}]}]}",
       "hash": "e4393a8a4d6ae2a8",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -12359,7 +12395,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05c.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:41.243Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0254",
@@ -12370,7 +12409,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/how-to-plaster-a-ceiling-complete-guide/#webpage\",\"url\":\"https://mipainting.com.au/how-to-plaster-a-ceiling-complete-guide/\",\"name\":\"How to Plaster a Ceiling | Complete Guide\",\"description\":\"How to Plaster a Ceiling, Step by Step. Covers tools and materials, setting joints and corners and finishing coats.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/how-to-plaster-a-ceiling-complete-guide/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/how-to-plaster-a-ceiling-complete-guide-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/how-to-plaster-a-ceiling-complete-guide/#article\",\"headline\":\"How to Plaster a Ceiling, Step by Step\",\"description\":\"How to Plaster a Ceiling, Step by Step. Covers tools and materials, setting joints and corners and finishing coats.\",\"url\":\"https://mipainting.com.au/how-to-plaster-a-ceiling-complete-guide/\",\"image\":[\"https://mipainting.com.au/uploads/how-to-plaster-a-ceiling-complete-guide-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/how-to-plaster-a-ceiling-complete-guide/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"how to plaster a ceiling\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/how-to-plaster-a-ceiling-complete-guide/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How to Plaster a Ceiling, Step by Step\",\"item\":\"https://mipainting.com.au/how-to-plaster-a-ceiling-complete-guide/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/how-to-plaster-a-ceiling-complete-guide/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How Long Does It Take to Plaster a Ceiling?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sheeting a room can take a day, but the jointing needs several coats with drying time in between, so the full job usually runs over a few days.\"}},{\"@type\":\"Question\",\"name\":\"Can One Person Sheet a Ceiling?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"With a hired plasterboard lifter, it is possible. Without one it is a two or three person job.\"}},{\"@type\":\"Question\",\"name\":\"Should I Use 10 Mm or 13 Mm Board on a Ceiling?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It depends on the framing spacing and the manufacturer's guide. Wider joist spacing usually needs thicker board or extra battens.\"}},{\"@type\":\"Question\",\"name\":\"Why Does My New Ceiling Show Lines?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The joints were not feathered wide enough, or the ceiling was not sealed before painting. A side light shows every ridge.\"}}]}]}",
       "hash": "123f67a4233dbc0e",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -12405,7 +12444,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05a.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:41.511Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0255",
@@ -12416,7 +12458,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/how-to-prepare-walls-for-painting-a-step-by-step-checklist-for-a-smoother-finish/#webpage\",\"url\":\"https://mipainting.com.au/how-to-prepare-walls-for-painting-a-step-by-step-checklist-for-a-smoother-finish/\",\"name\":\"How to Prepare Walls for Painting | Step by Step\",\"description\":\"How to Prepare Walls for Painting. Covers cleaning and degreasing, patching and sanding and priming bare and patched areas.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/how-to-prepare-walls-for-painting-a-step-by-step-checklist-for-a-smoother-finish/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/how-to-prepare-walls-for-painting-a-step-by-step-checklist-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/how-to-prepare-walls-for-painting-a-step-by-step-checklist-for-a-smoother-finish/#article\",\"headline\":\"How to Prepare Walls for Painting\",\"description\":\"How to Prepare Walls for Painting. Covers cleaning and degreasing, patching and sanding and priming bare and patched areas.\",\"url\":\"https://mipainting.com.au/how-to-prepare-walls-for-painting-a-step-by-step-checklist-for-a-smoother-finish/\",\"image\":[\"https://mipainting.com.au/uploads/how-to-prepare-walls-for-painting-a-step-by-step-checklist-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/how-to-prepare-walls-for-painting-a-step-by-step-checklist-for-a-smoother-finish/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"how to prepare walls for painting\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/how-to-prepare-walls-for-painting-a-step-by-step-checklist-for-a-smoother-finish/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How to Prepare Walls for Painting\",\"item\":\"https://mipainting.com.au/how-to-prepare-walls-for-painting-a-step-by-step-checklist-for-a-smoother-finish/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/how-to-prepare-walls-for-painting-a-step-by-step-checklist-for-a-smoother-finish/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Do I Need to Wash Walls Before Painting?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, especially in kitchens and high-touch areas. Paint will not stick to grease.\"}},{\"@type\":\"Question\",\"name\":\"Do I Need to Sand Walls Before Painting?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sand patches and any rough or glossy areas. Sound flat walls need only a light clean.\"}},{\"@type\":\"Question\",\"name\":\"Do I Need to Prime Patches?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Unprimed patches show through the paint.\"}},{\"@type\":\"Question\",\"name\":\"How Long Does Prep Take?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Often as long as the painting itself, sometimes longer.\"}}]}]}",
       "hash": "8265be08b6a79488",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -12451,7 +12493,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05b.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:41.244Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0256",
@@ -12462,7 +12507,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/how-to-prevent-gyprock-nails-or-screws-from-popping-out/#webpage\",\"url\":\"https://mipainting.com.au/how-to-prevent-gyprock-nails-or-screws-from-popping-out/\",\"name\":\"How to Stop Gyprock Nails and Screws Popping\",\"description\":\"How to Stop Gyprock Screws Popping. Covers why fixings pop, re-fixing and setting and preventing it in new work. Advice from Sydney painters.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/how-to-prevent-gyprock-nails-or-screws-from-popping-out/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/how-to-prevent-gyprock-nails-or-screws-from-popping-out-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/how-to-prevent-gyprock-nails-or-screws-from-popping-out/#article\",\"headline\":\"How to Stop Gyprock Screws Popping\",\"description\":\"How to Stop Gyprock Screws Popping. Covers why fixings pop, re-fixing and setting and preventing it in new work. Advice from Sydney painters.\",\"url\":\"https://mipainting.com.au/how-to-prevent-gyprock-nails-or-screws-from-popping-out/\",\"image\":[\"https://mipainting.com.au/uploads/how-to-prevent-gyprock-nails-or-screws-from-popping-out-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/how-to-prevent-gyprock-nails-or-screws-from-popping-out/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"gyprock screws popping\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/how-to-prevent-gyprock-nails-or-screws-from-popping-out/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How to Stop Gyprock Screws Popping\",\"item\":\"https://mipainting.com.au/how-to-prevent-gyprock-nails-or-screws-from-popping-out/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/how-to-prevent-gyprock-nails-or-screws-from-popping-out/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Are Popped Screws a Sign of a Structural Problem?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually not. Most are caused by timber shrinkage. A line of pops across a ceiling, with a sag, is different and should be checked.\"}},{\"@type\":\"Question\",\"name\":\"Can I Just Fill Over a Popped Screw?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It will pop again. The board needs re-fixing with a new screw first.\"}},{\"@type\":\"Question\",\"name\":\"Will Pops Keep Appearing in a New House?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"They usually settle down after the first year or two once the framing has dried out.\"}},{\"@type\":\"Question\",\"name\":\"Why Do Ceilings Pop More Than Walls?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Ceiling sheets hang from the framing, and roof timbers move more with heat and moisture, so ceiling fixings are under more strain.\"}}]}]}",
       "hash": "5d7f033c52412cc6",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -12497,7 +12542,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05a.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:41.645Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0257",
@@ -12508,7 +12556,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/how-to-put-a-gyprock-on-a-brick-wall/#webpage\",\"url\":\"https://mipainting.com.au/how-to-put-a-gyprock-on-a-brick-wall/\",\"name\":\"How to Put Gyprock on a Brick Wall\",\"description\":\"How to Put Gyprock on a Brick Wall. Covers glue daubs vs battens, damp brick first and finishing joints. Advice from Sydney painters.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/how-to-put-a-gyprock-on-a-brick-wall/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/how-to-put-a-gyprock-on-a-brick-wall-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/how-to-put-a-gyprock-on-a-brick-wall/#article\",\"headline\":\"How to Put Gyprock on a Brick Wall\",\"description\":\"How to Put Gyprock on a Brick Wall. Covers glue daubs vs battens, damp brick first and finishing joints. Advice from Sydney painters.\",\"url\":\"https://mipainting.com.au/how-to-put-a-gyprock-on-a-brick-wall/\",\"image\":[\"https://mipainting.com.au/uploads/how-to-put-a-gyprock-on-a-brick-wall-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/how-to-put-a-gyprock-on-a-brick-wall/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"gyprock over brick\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/how-to-put-a-gyprock-on-a-brick-wall/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How to Put Gyprock on a Brick Wall\",\"item\":\"https://mipainting.com.au/how-to-put-a-gyprock-on-a-brick-wall/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/how-to-put-a-gyprock-on-a-brick-wall/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can You Glue Gyprock Straight to Brick?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, if the brick is flat, sound and dry. Uneven walls need battens or packing.\"}},{\"@type\":\"Question\",\"name\":\"Should I Insulate Behind the Plasterboard?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"On cold external brick walls it can help. Use battens to create a cavity for the insulation.\"}},{\"@type\":\"Question\",\"name\":\"Do I Need to Seal the Brick First?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Dusty or crumbling brick should be brushed down and may need a primer so the adhesive bonds. Follow the adhesive maker's instructions.\"}},{\"@type\":\"Question\",\"name\":\"Can I Line a Brick Wall with Damp?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Not until the damp is fixed. Lining over it hides the problem and the board will fail.\"}}]}]}",
       "hash": "26fbe68bb656ce59",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -12543,7 +12591,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05a.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:41.471Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0258",
@@ -12554,7 +12605,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/how-to-remove-an-oil-based-wood-stain-from-a-fence/#webpage\",\"url\":\"https://mipainting.com.au/how-to-remove-an-oil-based-wood-stain-from-a-fence/\",\"name\":\"How to Remove Oil-Based Stain From a Timber Fence\",\"description\":\"How to Remove Oil-Based Stain From a Fence. Covers strippers and sanding, pressure washing limits and recoating after removal.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/how-to-remove-an-oil-based-wood-stain-from-a-fence/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/how-to-remove-an-oil-based-wood-stain-from-a-fence-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/how-to-remove-an-oil-based-wood-stain-from-a-fence/#article\",\"headline\":\"How to Remove Oil-Based Stain From a Fence\",\"description\":\"How to Remove Oil-Based Stain From a Fence. Covers strippers and sanding, pressure washing limits and recoating after removal.\",\"url\":\"https://mipainting.com.au/how-to-remove-an-oil-based-wood-stain-from-a-fence/\",\"image\":[\"https://mipainting.com.au/uploads/how-to-remove-an-oil-based-wood-stain-from-a-fence-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/how-to-remove-an-oil-based-wood-stain-from-a-fence/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"remove fence stain\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/how-to-remove-an-oil-based-wood-stain-from-a-fence/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How to Remove Oil-Based Stain From a Fence\",\"item\":\"https://mipainting.com.au/how-to-remove-an-oil-based-wood-stain-from-a-fence/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/how-to-remove-an-oil-based-wood-stain-from-a-fence/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can You Paint Over Oil-Based Fence Stain?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sometimes, if it is weathered and sound, after cleaning, sanding and an oil-based primer.\"}},{\"@type\":\"Question\",\"name\":\"Does Pressure Washing Remove Fence Stain?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Not on its own. Use a stripper, then rinse at low pressure.\"}},{\"@type\":\"Question\",\"name\":\"How Long Should a Fence Dry Before Staining?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Until it is completely dry, often a few sunny days after washing.\"}},{\"@type\":\"Question\",\"name\":\"Is It Easier to Paint or Re-Stain an Old Fence?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Painting covers more, but needs priming; re-staining needs more stripping.\"}}]}]}",
       "hash": "43e3a33ae2e85b0e",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -12589,7 +12640,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05c.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:41.861Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0259",
@@ -12600,7 +12654,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/how-to-remove-mould-from-a-bathroom-ceiling/#webpage\",\"url\":\"https://mipainting.com.au/how-to-remove-mould-from-a-bathroom-ceiling/\",\"name\":\"How to Remove Mould From a Bathroom Ceiling\",\"description\":\"How to Remove Mould From a Bathroom Ceiling. Covers cleaning mould safely, why painting over mould fails and anti-mould paints and ventilation.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/how-to-remove-mould-from-a-bathroom-ceiling/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/how-to-remove-mould-from-a-bathroom-ceiling-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/how-to-remove-mould-from-a-bathroom-ceiling/#article\",\"headline\":\"How to Remove Mould From a Bathroom Ceiling\",\"description\":\"How to Remove Mould From a Bathroom Ceiling. Covers cleaning mould safely, why painting over mould fails and anti-mould paints and ventilation.\",\"url\":\"https://mipainting.com.au/how-to-remove-mould-from-a-bathroom-ceiling/\",\"image\":[\"https://mipainting.com.au/uploads/how-to-remove-mould-from-a-bathroom-ceiling-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/how-to-remove-mould-from-a-bathroom-ceiling/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"how to remove mould from bathroom ceiling\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/how-to-remove-mould-from-a-bathroom-ceiling/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How to Remove Mould From a Bathroom Ceiling\",\"item\":\"https://mipainting.com.au/how-to-remove-mould-from-a-bathroom-ceiling/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/how-to-remove-mould-from-a-bathroom-ceiling/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What Kills Mould on a Bathroom Ceiling?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Diluted white vinegar or detergent removes most surface mould. NSW Health suggests a diluted bleach solution for mould that will not shift.\"}},{\"@type\":\"Question\",\"name\":\"Can I Paint Over Mould?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Clean it off and let the surface dry first, or the mould grows back through the paint.\"}},{\"@type\":\"Question\",\"name\":\"Does Anti-Mould Paint Work?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It slows regrowth on the paint surface, but ventilation is what stops mould coming back.\"}},{\"@type\":\"Question\",\"name\":\"Why Does My Bathroom Ceiling Keep Going Mouldy?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually condensation with poor ventilation. An exhaust fan vented outside and run after showers is the main fix.\"}}]}]}",
       "hash": "c18c93ecf91d761e",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -12635,7 +12689,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05a.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:41.690Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0260",
@@ -12646,7 +12703,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/how-to-remove-paint-from-brick/#webpage\",\"url\":\"https://mipainting.com.au/how-to-remove-paint-from-brick/\",\"name\":\"How to Remove Paint From Brick (Safely)\",\"description\":\"How to Remove Paint From Brick. Covers chemical strippers vs pressure, lead paint caution and repainting vs stripping.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/how-to-remove-paint-from-brick/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/how-to-remove-paint-from-brick-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/how-to-remove-paint-from-brick/#article\",\"headline\":\"How to Remove Paint From Brick\",\"description\":\"How to Remove Paint From Brick. Covers chemical strippers vs pressure, lead paint caution and repainting vs stripping.\",\"url\":\"https://mipainting.com.au/how-to-remove-paint-from-brick/\",\"image\":[\"https://mipainting.com.au/uploads/how-to-remove-paint-from-brick-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/how-to-remove-paint-from-brick/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"how to remove paint from brick\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/how-to-remove-paint-from-brick/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How to Remove Paint From Brick\",\"item\":\"https://mipainting.com.au/how-to-remove-paint-from-brick/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/how-to-remove-paint-from-brick/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can You Pressure Wash Paint Off Brick?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Only on hard, sound brick, at low pressure, usually after a stripper. High pressure damages brick.\"}},{\"@type\":\"Question\",\"name\":\"What Is the Best Paint Stripper for Brick?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A stripper made for masonry, often a paste or poultice. Test it on a small area first.\"}},{\"@type\":\"Question\",\"name\":\"Is Old Paint on Brick Dangerous?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Paint from before 1970 may contain lead. Test it before disturbing it.\"}},{\"@type\":\"Question\",\"name\":\"Is It Better to Repaint Painted Brick?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Often, yes, if the paint is sound. Stripping is slow and can damage the brick.\"}}]}]}",
       "hash": "e3e0083fbc977133",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -12681,7 +12738,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05b.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:41.695Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0261",
