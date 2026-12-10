@@ -1,0 +1,407 @@
+{
+  "batches": [
+    {
+      "batchId": "csg-mxhaptlo-e2q9",
+      "at": "2026-12-10T08:29:13.116Z",
+      "count": 99,
+      "changes": [
+        {
+          "path": "/",
+          "newRecordId": "SCHEMA-MIP-0001"
+        },
+        {
+          "path": "/aluminium-window-spray-painting",
+          "newRecordId": "SCHEMA-MIP-0002"
+        },
+        {
+          "path": "/apartment-painting",
+          "newRecordId": "SCHEMA-MIP-0003"
+        },
+        {
+          "path": "/bathroom-demolition",
+          "newRecordId": "SCHEMA-MIP-0004"
+        },
+        {
+          "path": "/bathroom-painting",
+          "newRecordId": "SCHEMA-MIP-0005"
+        },
+        {
+          "path": "/ceiling-repairs",
+          "newRecordId": "SCHEMA-MIP-0006"
+        },
+        {
+          "path": "/commercial-painting",
+          "newRecordId": "SCHEMA-MIP-0007"
+        },
+        {
+          "path": "/cornice-installation-repairs",
+          "newRecordId": "SCHEMA-MIP-0008"
+        },
+        {
+          "path": "/decoration",
+          "newRecordId": "SCHEMA-MIP-0009"
+        },
+        {
+          "path": "/exterior-painting",
+          "newRecordId": "SCHEMA-MIP-0010"
+        },
+        {
+          "path": "/fence-painting",
+          "newRecordId": "SCHEMA-MIP-0011"
+        },
+        {
+          "path": "/garage-door-painting",
+          "newRecordId": "SCHEMA-MIP-0012"
+        },
+        {
+          "path": "/gyprock",
+          "newRecordId": "SCHEMA-MIP-0013"
+        },
+        {
+          "path": "/interior-painting",
+          "newRecordId": "SCHEMA-MIP-0014"
+        },
+        {
+          "path": "/internal-demolition",
+          "newRecordId": "SCHEMA-MIP-0015"
+        },
+        {
+          "path": "/kitchen-cabinet-painting",
+          "newRecordId": "SCHEMA-MIP-0016"
+        },
+        {
+          "path": "/kitchen-demolition",
+          "newRecordId": "SCHEMA-MIP-0017"
+        },
+        {
+          "path": "/office-painting",
+          "newRecordId": "SCHEMA-MIP-0018"
+        },
+        {
+          "path": "/painter-and-plasterer",
+          "newRecordId": "SCHEMA-MIP-0019"
+        },
+        {
+          "path": "/plaster-repairs",
+          "newRecordId": "SCHEMA-MIP-0020"
+        },
+        {
+          "path": "/plastering-sydney",
+          "newRecordId": "SCHEMA-MIP-0021"
+        },
+        {
+          "path": "/pressure-cleaning",
+          "newRecordId": "SCHEMA-MIP-0022"
+        },
+        {
+          "path": "/residential-painting",
+          "newRecordId": "SCHEMA-MIP-0023"
+        },
+        {
+          "path": "/roof-painting",
+          "newRecordId": "SCHEMA-MIP-0024"
+        },
+        {
+          "path": "/sagging-ceiling-repairs",
+          "newRecordId": "SCHEMA-MIP-0025"
+        },
+        {
+          "path": "/shed-demolition",
+          "newRecordId": "SCHEMA-MIP-0026"
+        },
+        {
+          "path": "/spray-painting",
+          "newRecordId": "SCHEMA-MIP-0027"
+        },
+        {
+          "path": "/strata-painting",
+          "newRecordId": "SCHEMA-MIP-0028"
+        },
+        {
+          "path": "/timber-varnish",
+          "newRecordId": "SCHEMA-MIP-0029"
+        },
+        {
+          "path": "/wallpaper-installation",
+          "newRecordId": "SCHEMA-MIP-0030"
+        },
+        {
+          "path": "/water-damaged-ceiling-repairs",
+          "newRecordId": "SCHEMA-MIP-0031"
+        },
+        {
+          "path": "/areas-we-serve",
+          "newRecordId": "SCHEMA-MIP-0032"
+        },
+        {
+          "path": "/painter-auburn",
+          "newRecordId": "SCHEMA-MIP-0033"
+        },
+        {
+          "path": "/painter-bayside",
+          "newRecordId": "SCHEMA-MIP-0034"
+        },
+        {
+          "path": "/painter-blacktown",
+          "newRecordId": "SCHEMA-MIP-0035"
+        },
+        {
+          "path": "/painter-blue-mountains",
+          "newRecordId": "SCHEMA-MIP-0036"
+        },
+        {
+          "path": "/painter-campbelltown",
+          "newRecordId": "SCHEMA-MIP-0037"
+        },
+        {
+          "path": "/painter-canterbury-bankstown",
+          "newRecordId": "SCHEMA-MIP-0038"
+        },
+        {
+          "path": "/painter-central-coast",
+          "newRecordId": "SCHEMA-MIP-0039"
+        },
+        {
+          "path": "/painter-eastern-suburbs",
+          "newRecordId": "SCHEMA-MIP-0040"
+        },
+        {
+          "path": "/painter-fairfield",
+          "newRecordId": "SCHEMA-MIP-0041"
+        },
+        {
+          "path": "/painter-hawkesbury",
+          "newRecordId": "SCHEMA-MIP-0042"
+        },
+        {
+          "path": "/painter-hornsby",
+          "newRecordId": "SCHEMA-MIP-0043"
+        },
+        {
+          "path": "/painter-hurstville",
+          "newRecordId": "SCHEMA-MIP-0044"
+        },
+        {
+          "path": "/painter-inner-west",
+          "newRecordId": "SCHEMA-MIP-0045"
+        },
+        {
+          "path": "/painter-liverpool",
+          "newRecordId": "SCHEMA-MIP-0046"
+        },
+        {
+          "path": "/painter-newcastle",
+          "newRecordId": "SCHEMA-MIP-0047"
+        },
+        {
+          "path": "/painter-north-shore",
+          "newRecordId": "SCHEMA-MIP-0048"
+        },
+        {
+          "path": "/painter-northern-beaches",
+          "newRecordId": "SCHEMA-MIP-0049"
+        },
+        {
+          "path": "/painter-parramatta",
+          "newRecordId": "SCHEMA-MIP-0050"
+        },
+        {
+          "path": "/painter-penrith",
+          "newRecordId": "SCHEMA-MIP-0051"
+        },
+        {
+          "path": "/painter-ryde",
+          "newRecordId": "SCHEMA-MIP-0052"
+        },
+        {
+          "path": "/painter-sutherland-shire",
+          "newRecordId": "SCHEMA-MIP-0053"
+        },
+        {
+          "path": "/painter-the-hills-shire",
+          "newRecordId": "SCHEMA-MIP-0054"
+        },
+        {
+          "path": "/plastering-central-coast",
+          "newRecordId": "SCHEMA-MIP-0055"
+        },
+        {
+          "path": "/plastering-newcastle",
+          "newRecordId": "SCHEMA-MIP-0056"
+        },
+        {
+          "path": "/painter-alexandria",
+          "newRecordId": "SCHEMA-MIP-0057"
+        },
+        {
+          "path": "/painter-arncliffe",
+          "newRecordId": "SCHEMA-MIP-0058"
+        },
+        {
+          "path": "/painter-ashfield",
+          "newRecordId": "SCHEMA-MIP-0059"
+        },
+        {
+          "path": "/painter-avoca-beach",
+          "newRecordId": "SCHEMA-MIP-0060"
+        },
+        {
+          "path": "/painter-balgowlah",
+          "newRecordId": "SCHEMA-MIP-0061"
+        },
+        {
+          "path": "/painter-balmain",
+          "newRecordId": "SCHEMA-MIP-0062"
+        },
+        {
+          "path": "/painter-baulkham-hills",
+          "newRecordId": "SCHEMA-MIP-0063"
+        },
+        {
+          "path": "/painter-beecroft",
+          "newRecordId": "SCHEMA-MIP-0064"
+        },
+        {
+          "path": "/painter-bexley",
+          "newRecordId": "SCHEMA-MIP-0065"
+        },
+        {
+          "path": "/painter-bligh-park",
+          "newRecordId": "SCHEMA-MIP-0066"
+        },
+        {
+          "path": "/painter-bondi",
+          "newRecordId": "SCHEMA-MIP-0067"
+        },
+        {
+          "path": "/painter-botany",
+          "newRecordId": "SCHEMA-MIP-0068"
+        },
+        {
+          "path": "/painter-cabramatta",
+          "newRecordId": "SCHEMA-MIP-0069"
+        },
+        {
+          "path": "/painter-campsie",
+          "newRecordId": "SCHEMA-MIP-0070"
+        },
+        {
+          "path": "/painter-caringbah",
+          "newRecordId": "SCHEMA-MIP-0071"
+        },
+        {
+          "path": "/painter-carlingford",
+          "newRecordId": "SCHEMA-MIP-0072"
+        },
+        {
+          "path": "/painter-castle-hill",
+          "newRecordId": "SCHEMA-MIP-0073"
+        },
+        {
+          "path": "/painter-chatswood",
+          "newRecordId": "SCHEMA-MIP-0074"
+        },
+        {
+          "path": "/painter-chippendale",
+          "newRecordId": "SCHEMA-MIP-0075"
+        },
+        {
+          "path": "/painter-cremorne",
+          "newRecordId": "SCHEMA-MIP-0076"
+        },
+        {
+          "path": "/painter-cronulla",
+          "newRecordId": "SCHEMA-MIP-0077"
+        },
+        {
+          "path": "/painter-dee-why",
+          "newRecordId": "SCHEMA-MIP-0078"
+        },
+        {
+          "path": "/painter-drummoyne",
+          "newRecordId": "SCHEMA-MIP-0079"
+        },
+        {
+          "path": "/painter-epping",
+          "newRecordId": "SCHEMA-MIP-0080"
+        },
+        {
+          "path": "/painter-forestville",
+          "newRecordId": "SCHEMA-MIP-0081"
+        },
+        {
+          "path": "/painter-forresters-beach",
+          "newRecordId": "SCHEMA-MIP-0082"
+        },
+        {
+          "path": "/painter-frenchs-forest",
+          "newRecordId": "SCHEMA-MIP-0083"
+        },
+        {
+          "path": "/painter-gladesville",
+          "newRecordId": "SCHEMA-MIP-0084"
+        },
+        {
+          "path": "/painter-glenmore-park",
+          "newRecordId": "SCHEMA-MIP-0085"
+        },
+        {
+          "path": "/painter-gosford",
+          "newRecordId": "SCHEMA-MIP-0086"
+        },
+        {
+          "path": "/painter-granville",
+          "newRecordId": "SCHEMA-MIP-0087"
+        },
+        {
+          "path": "/painter-greenacre",
+          "newRecordId": "SCHEMA-MIP-0088"
+        },
+        {
+          "path": "/painter-gregory-hills",
+          "newRecordId": "SCHEMA-MIP-0089"
+        },
+        {
+          "path": "/painter-greystanes",
+          "newRecordId": "SCHEMA-MIP-0090"
+        },
+        {
+          "path": "/painter-gwandalan",
+          "newRecordId": "SCHEMA-MIP-0091"
+        },
+        {
+          "path": "/painter-harrington-park",
+          "newRecordId": "SCHEMA-MIP-0092"
+        },
+        {
+          "path": "/painter-ingleburn",
+          "newRecordId": "SCHEMA-MIP-0093"
+        },
+        {
+          "path": "/painter-kellyville",
+          "newRecordId": "SCHEMA-MIP-0094"
+        },
+        {
+          "path": "/painter-killara",
+          "newRecordId": "SCHEMA-MIP-0095"
+        },
+        {
+          "path": "/painter-killcare",
+          "newRecordId": "SCHEMA-MIP-0096"
+        },
+        {
+          "path": "/painter-kings-langley",
+          "newRecordId": "SCHEMA-MIP-0097"
+        },
+        {
+          "path": "/painter-kingsgrove",
+          "newRecordId": "SCHEMA-MIP-0098"
+        },
+        {
+          "path": "/painter-leichhardt",
+          "newRecordId": "SCHEMA-MIP-0099"
+        }
+      ]
+    }
+  ]
+}
