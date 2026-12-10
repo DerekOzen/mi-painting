@@ -1,6 +1,413 @@
 {
   "batches": [
     {
+      "batchId": "csg-mxharazm-kf5w",
+      "at": "2026-12-10T08:30:22.306Z",
+      "count": 100,
+      "changes": [
+        {
+          "path": "/painter-lidcombe",
+          "newRecordId": "SCHEMA-MIP-0100"
+        },
+        {
+          "path": "/painter-lindfield",
+          "newRecordId": "SCHEMA-MIP-0101"
+        },
+        {
+          "path": "/painter-macquarie-park",
+          "newRecordId": "SCHEMA-MIP-0102"
+        },
+        {
+          "path": "/painter-manly",
+          "newRecordId": "SCHEMA-MIP-0103"
+        },
+        {
+          "path": "/painter-maroubra",
+          "newRecordId": "SCHEMA-MIP-0104"
+        },
+        {
+          "path": "/painter-marrickville",
+          "newRecordId": "SCHEMA-MIP-0105"
+        },
+        {
+          "path": "/painter-marsden-park",
+          "newRecordId": "SCHEMA-MIP-0106"
+        },
+        {
+          "path": "/painter-mascot",
+          "newRecordId": "SCHEMA-MIP-0107"
+        },
+        {
+          "path": "/painter-menai",
+          "newRecordId": "SCHEMA-MIP-0108"
+        },
+        {
+          "path": "/painter-mona-vale",
+          "newRecordId": "SCHEMA-MIP-0109"
+        },
+        {
+          "path": "/painter-moorebank",
+          "newRecordId": "SCHEMA-MIP-0110"
+        },
+        {
+          "path": "/painter-mosman",
+          "newRecordId": "SCHEMA-MIP-0111"
+        },
+        {
+          "path": "/painter-mount-druitt",
+          "newRecordId": "SCHEMA-MIP-0112"
+        },
+        {
+          "path": "/painter-narellan",
+          "newRecordId": "SCHEMA-MIP-0113"
+        },
+        {
+          "path": "/painter-newtown",
+          "newRecordId": "SCHEMA-MIP-0114"
+        },
+        {
+          "path": "/painter-oran-park",
+          "newRecordId": "SCHEMA-MIP-0115"
+        },
+        {
+          "path": "/painter-padstow",
+          "newRecordId": "SCHEMA-MIP-0116"
+        },
+        {
+          "path": "/painter-panania",
+          "newRecordId": "SCHEMA-MIP-0117"
+        },
+        {
+          "path": "/painter-prestons",
+          "newRecordId": "SCHEMA-MIP-0118"
+        },
+        {
+          "path": "/painter-prospect",
+          "newRecordId": "SCHEMA-MIP-0119"
+        },
+        {
+          "path": "/painter-revesby",
+          "newRecordId": "SCHEMA-MIP-0120"
+        },
+        {
+          "path": "/painter-richmond",
+          "newRecordId": "SCHEMA-MIP-0121"
+        },
+        {
+          "path": "/painter-rockdale",
+          "newRecordId": "SCHEMA-MIP-0122"
+        },
+        {
+          "path": "/painter-rouse-hill",
+          "newRecordId": "SCHEMA-MIP-0123"
+        },
+        {
+          "path": "/painter-schofields",
+          "newRecordId": "SCHEMA-MIP-0124"
+        },
+        {
+          "path": "/painter-seaforth",
+          "newRecordId": "SCHEMA-MIP-0125"
+        },
+        {
+          "path": "/painter-silverwater",
+          "newRecordId": "SCHEMA-MIP-0126"
+        },
+        {
+          "path": "/painter-st-clair",
+          "newRecordId": "SCHEMA-MIP-0127"
+        },
+        {
+          "path": "/painter-st-ives",
+          "newRecordId": "SCHEMA-MIP-0128"
+        },
+        {
+          "path": "/painter-stanhope-gardens",
+          "newRecordId": "SCHEMA-MIP-0129"
+        },
+        {
+          "path": "/painter-surry-hills",
+          "newRecordId": "SCHEMA-MIP-0130"
+        },
+        {
+          "path": "/painter-sutherland",
+          "newRecordId": "SCHEMA-MIP-0131"
+        },
+        {
+          "path": "/painter-terrigal",
+          "newRecordId": "SCHEMA-MIP-0132"
+        },
+        {
+          "path": "/painter-toongabbie",
+          "newRecordId": "SCHEMA-MIP-0133"
+        },
+        {
+          "path": "/painter-turramurra",
+          "newRecordId": "SCHEMA-MIP-0134"
+        },
+        {
+          "path": "/painter-wahroonga",
+          "newRecordId": "SCHEMA-MIP-0135"
+        },
+        {
+          "path": "/painter-wamberal",
+          "newRecordId": "SCHEMA-MIP-0136"
+        },
+        {
+          "path": "/painter-warnervale",
+          "newRecordId": "SCHEMA-MIP-0137"
+        },
+        {
+          "path": "/painter-westmead",
+          "newRecordId": "SCHEMA-MIP-0138"
+        },
+        {
+          "path": "/painter-wetherill-park",
+          "newRecordId": "SCHEMA-MIP-0139"
+        },
+        {
+          "path": "/painter-windsor",
+          "newRecordId": "SCHEMA-MIP-0140"
+        },
+        {
+          "path": "/painter-wyong",
+          "newRecordId": "SCHEMA-MIP-0141"
+        },
+        {
+          "path": "/plastering-avalon-beach",
+          "newRecordId": "SCHEMA-MIP-0142"
+        },
+        {
+          "path": "/plastering-bangor",
+          "newRecordId": "SCHEMA-MIP-0143"
+        },
+        {
+          "path": "/plastering-bankstown",
+          "newRecordId": "SCHEMA-MIP-0144"
+        },
+        {
+          "path": "/plastering-baulkham-hills",
+          "newRecordId": "SCHEMA-MIP-0145"
+        },
+        {
+          "path": "/plastering-berowra",
+          "newRecordId": "SCHEMA-MIP-0146"
+        },
+        {
+          "path": "/plastering-bexley",
+          "newRecordId": "SCHEMA-MIP-0147"
+        },
+        {
+          "path": "/plastering-blacktown",
+          "newRecordId": "SCHEMA-MIP-0148"
+        },
+        {
+          "path": "/plastering-bligh-park",
+          "newRecordId": "SCHEMA-MIP-0149"
+        },
+        {
+          "path": "/plastering-bondi-beach",
+          "newRecordId": "SCHEMA-MIP-0150"
+        },
+        {
+          "path": "/plastering-bondi",
+          "newRecordId": "SCHEMA-MIP-0151"
+        },
+        {
+          "path": "/plastering-brookvale",
+          "newRecordId": "SCHEMA-MIP-0152"
+        },
+        {
+          "path": "/plastering-cabramatta",
+          "newRecordId": "SCHEMA-MIP-0153"
+        },
+        {
+          "path": "/plastering-campbelltown",
+          "newRecordId": "SCHEMA-MIP-0154"
+        },
+        {
+          "path": "/plastering-campsie",
+          "newRecordId": "SCHEMA-MIP-0155"
+        },
+        {
+          "path": "/plastering-caringbah",
+          "newRecordId": "SCHEMA-MIP-0156"
+        },
+        {
+          "path": "/plastering-carlingford",
+          "newRecordId": "SCHEMA-MIP-0157"
+        },
+        {
+          "path": "/plastering-castle-hill",
+          "newRecordId": "SCHEMA-MIP-0158"
+        },
+        {
+          "path": "/plastering-chatswood",
+          "newRecordId": "SCHEMA-MIP-0159"
+        },
+        {
+          "path": "/plastering-cherrybrook",
+          "newRecordId": "SCHEMA-MIP-0160"
+        },
+        {
+          "path": "/plastering-cronulla",
+          "newRecordId": "SCHEMA-MIP-0161"
+        },
+        {
+          "path": "/plastering-emu-plains",
+          "newRecordId": "SCHEMA-MIP-0162"
+        },
+        {
+          "path": "/plastering-epping",
+          "newRecordId": "SCHEMA-MIP-0163"
+        },
+        {
+          "path": "/plastering-fairfield",
+          "newRecordId": "SCHEMA-MIP-0164"
+        },
+        {
+          "path": "/plastering-fletcher",
+          "newRecordId": "SCHEMA-MIP-0165"
+        },
+        {
+          "path": "/plastering-frenchs-forest",
+          "newRecordId": "SCHEMA-MIP-0166"
+        },
+        {
+          "path": "/plastering-gladesville",
+          "newRecordId": "SCHEMA-MIP-0167"
+        },
+        {
+          "path": "/plastering-glenbrook",
+          "newRecordId": "SCHEMA-MIP-0168"
+        },
+        {
+          "path": "/plastering-gosford",
+          "newRecordId": "SCHEMA-MIP-0169"
+        },
+        {
+          "path": "/plastering-greystanes",
+          "newRecordId": "SCHEMA-MIP-0170"
+        },
+        {
+          "path": "/plastering-heathcote",
+          "newRecordId": "SCHEMA-MIP-0171"
+        },
+        {
+          "path": "/plastering-hornsby-heights",
+          "newRecordId": "SCHEMA-MIP-0172"
+        },
+        {
+          "path": "/plastering-hornsby",
+          "newRecordId": "SCHEMA-MIP-0173"
+        },
+        {
+          "path": "/plastering-hurstville",
+          "newRecordId": "SCHEMA-MIP-0174"
+        },
+        {
+          "path": "/plastering-ingleburn",
+          "newRecordId": "SCHEMA-MIP-0175"
+        },
+        {
+          "path": "/plastering-kellyville",
+          "newRecordId": "SCHEMA-MIP-0176"
+        },
+        {
+          "path": "/plastering-kings-langley",
+          "newRecordId": "SCHEMA-MIP-0177"
+        },
+        {
+          "path": "/plastering-lake-munmorah",
+          "newRecordId": "SCHEMA-MIP-0178"
+        },
+        {
+          "path": "/plastering-leichhardt",
+          "newRecordId": "SCHEMA-MIP-0179"
+        },
+        {
+          "path": "/plastering-liverpool",
+          "newRecordId": "SCHEMA-MIP-0180"
+        },
+        {
+          "path": "/plastering-manly",
+          "newRecordId": "SCHEMA-MIP-0181"
+        },
+        {
+          "path": "/plastering-maroubra",
+          "newRecordId": "SCHEMA-MIP-0182"
+        },
+        {
+          "path": "/plastering-marrickville",
+          "newRecordId": "SCHEMA-MIP-0183"
+        },
+        {
+          "path": "/plastering-mascot",
+          "newRecordId": "SCHEMA-MIP-0184"
+        },
+        {
+          "path": "/plastering-merrylands",
+          "newRecordId": "SCHEMA-MIP-0185"
+        },
+        {
+          "path": "/plastering-miranda",
+          "newRecordId": "SCHEMA-MIP-0186"
+        },
+        {
+          "path": "/plastering-mona-vale",
+          "newRecordId": "SCHEMA-MIP-0187"
+        },
+        {
+          "path": "/plastering-mortdale",
+          "newRecordId": "SCHEMA-MIP-0188"
+        },
+        {
+          "path": "/plastering-mosman",
+          "newRecordId": "SCHEMA-MIP-0189"
+        },
+        {
+          "path": "/plastering-mount-annan",
+          "newRecordId": "SCHEMA-MIP-0190"
+        },
+        {
+          "path": "/plastering-mount-druitt",
+          "newRecordId": "SCHEMA-MIP-0191"
+        },
+        {
+          "path": "/plastering-narellan-vale",
+          "newRecordId": "SCHEMA-MIP-0192"
+        },
+        {
+          "path": "/plastering-neutral-bay",
+          "newRecordId": "SCHEMA-MIP-0193"
+        },
+        {
+          "path": "/plastering-north-parramatta",
+          "newRecordId": "SCHEMA-MIP-0194"
+        },
+        {
+          "path": "/plastering-north-ryde",
+          "newRecordId": "SCHEMA-MIP-0195"
+        },
+        {
+          "path": "/plastering-oatley",
+          "newRecordId": "SCHEMA-MIP-0196"
+        },
+        {
+          "path": "/plastering-parramatta",
+          "newRecordId": "SCHEMA-MIP-0197"
+        },
+        {
+          "path": "/plastering-pennant-hills",
+          "newRecordId": "SCHEMA-MIP-0198"
+        },
+        {
+          "path": "/plastering-penrith",
+          "newRecordId": "SCHEMA-MIP-0199"
+        }
+      ]
+    },
+    {
       "batchId": "csg-mxhaptlo-e2q9",
       "at": "2026-12-10T08:29:13.116Z",
       "count": 99,
