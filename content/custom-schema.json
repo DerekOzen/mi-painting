@@ -14712,7 +14712,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/which-techniques-help-paint-adhere-better-to-exterior-surfaces/#webpage\",\"url\":\"https://mipainting.com.au/which-techniques-help-paint-adhere-better-to-exterior-surfaces/\",\"name\":\"Paint Adhesion on Exterior Surfaces\",\"description\":\"How to Get Paint to Stick to Exterior Surfaces. Covers surface prep by material, primers that bond and testing concrete for moisture first.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/which-techniques-help-paint-adhere-better-to-exterior-surfaces/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/which-techniques-help-paint-adhere-better-to-exterior-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/which-techniques-help-paint-adhere-better-to-exterior-surfaces/#article\",\"headline\":\"How to Get Paint to Stick to Exterior Surfaces\",\"description\":\"How to Get Paint to Stick to Exterior Surfaces. Covers surface prep by material, primers that bond and testing concrete for moisture first.\",\"url\":\"https://mipainting.com.au/which-techniques-help-paint-adhere-better-to-exterior-surfaces/\",\"image\":[\"https://mipainting.com.au/uploads/which-techniques-help-paint-adhere-better-to-exterior-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/which-techniques-help-paint-adhere-better-to-exterior-surfaces/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"paint adhesion\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/which-techniques-help-paint-adhere-better-to-exterior-surfaces/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How to Get Paint to Stick to Exterior Surfaces\",\"item\":\"https://mipainting.com.au/which-techniques-help-paint-adhere-better-to-exterior-surfaces/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/which-techniques-help-paint-adhere-better-to-exterior-surfaces/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Why Does Exterior Paint Not Stick?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually dirt, chalky old paint, a missing primer, or moisture behind the surface.\"}},{\"@type\":\"Question\",\"name\":\"How Do I Test If Old Exterior Paint Is Chalky?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Rub it with your hand or a dark cloth. A white residue means it needs washing and sealing.\"}},{\"@type\":\"Question\",\"name\":\"Do I Need Primer on Previously Painted Surfaces?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Only on bare patches, repairs and glossy areas, if the old paint is sound.\"}},{\"@type\":\"Question\",\"name\":\"Can I Paint Damp Concrete?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Moisture coming through concrete causes blistering. Fix the source and let it dry.\"}}]}]}",
       "hash": "dc1a69986057ebe0",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -14747,7 +14747,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05a.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:13:52.536Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0302",
@@ -14758,7 +14761,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/whitewash-vs-limewash-vs-german-smear-know-the-differences/#webpage\",\"url\":\"https://mipainting.com.au/whitewash-vs-limewash-vs-german-smear-know-the-differences/\",\"name\":\"Whitewash vs Limewash vs German Smear\",\"description\":\"Whitewash vs Limewash vs German Smear. Covers how each finish is made, where each suits and maintenance and durability.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/whitewash-vs-limewash-vs-german-smear-know-the-differences/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/whitewash-vs-limewash-vs-german-smear-know-the-differences-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/whitewash-vs-limewash-vs-german-smear-know-the-differences/#article\",\"headline\":\"Whitewash vs Limewash vs German Smear\",\"description\":\"Whitewash vs Limewash vs German Smear. Covers how each finish is made, where each suits and maintenance and durability.\",\"url\":\"https://mipainting.com.au/whitewash-vs-limewash-vs-german-smear-know-the-differences/\",\"image\":[\"https://mipainting.com.au/uploads/whitewash-vs-limewash-vs-german-smear-know-the-differences-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/whitewash-vs-limewash-vs-german-smear-know-the-differences/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"limewash vs whitewash\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/whitewash-vs-limewash-vs-german-smear-know-the-differences/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Whitewash vs Limewash vs German Smear\",\"item\":\"https://mipainting.com.au/whitewash-vs-limewash-vs-german-smear-know-the-differences/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/whitewash-vs-limewash-vs-german-smear-know-the-differences/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Is Limewash the Same as Whitewash?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Limewash is lime-based; whitewash is diluted paint.\"}},{\"@type\":\"Question\",\"name\":\"Can Limewash Go on Painted Brick?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Not well. Limewash needs bare, porous masonry to bond.\"}},{\"@type\":\"Question\",\"name\":\"Is German Smear Permanent?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Close to it. It is mortar, so it is very hard to remove.\"}},{\"@type\":\"Question\",\"name\":\"How Long Does Limewash Last?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It weathers over several years and can be refreshed.\"}}]}]}",
       "hash": "7bc8cede730dca69",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -14793,7 +14796,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05b.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:13:52.188Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0303",
@@ -14804,7 +14810,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/why-do-gyprock-cracks-keep-coming-back-7-underlying-causes-sydney-homeowners-should-check-first/#webpage\",\"url\":\"https://mipainting.com.au/why-do-gyprock-cracks-keep-coming-back-7-underlying-causes-sydney-homeowners-should-check-first/\",\"name\":\"Why Gyprock Cracks Keep Coming Back | 7 Causes\",\"description\":\"Why Do Gyprock Cracks Keep Coming Back? Covers movement and settlement, poor jointing and ventilation and moisture.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/why-do-gyprock-cracks-keep-coming-back-7-underlying-causes-sydney-homeowners-should-check-first/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/why-do-gyprock-cracks-keep-coming-back-7-underlying-causes-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/why-do-gyprock-cracks-keep-coming-back-7-underlying-causes-sydney-homeowners-should-check-first/#article\",\"headline\":\"Why Do Gyprock Cracks Keep Coming Back?\",\"description\":\"Why Do Gyprock Cracks Keep Coming Back? Covers movement and settlement, poor jointing and ventilation and moisture.\",\"url\":\"https://mipainting.com.au/why-do-gyprock-cracks-keep-coming-back-7-underlying-causes-sydney-homeowners-should-check-first/\",\"image\":[\"https://mipainting.com.au/uploads/why-do-gyprock-cracks-keep-coming-back-7-underlying-causes-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/why-do-gyprock-cracks-keep-coming-back-7-underlying-causes-sydney-homeowners-should-check-first/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"cracks in wall corners\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/why-do-gyprock-cracks-keep-coming-back-7-underlying-causes-sydney-homeowners-should-check-first/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Why Do Gyprock Cracks Keep Coming Back?\",\"item\":\"https://mipainting.com.au/why-do-gyprock-cracks-keep-coming-back-7-underlying-causes-sydney-homeowners-should-check-first/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/why-do-gyprock-cracks-keep-coming-back-7-underlying-causes-sydney-homeowners-should-check-first/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Why Does the Crack in My Wall Corner Keep Coming Back?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The corner is moving, or it was never taped. Re-tape it, and use a flexible finish if it moves with the seasons.\"}},{\"@type\":\"Question\",\"name\":\"Should I Use Caulk in Wall Corners?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A paintable flexible sealant works well in internal corners that move slightly. It is not a substitute for tape on flat joints.\"}},{\"@type\":\"Question\",\"name\":\"Are Recurring Cracks a Structural Problem?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually not, but cracks that grow, run diagonally from openings or come with sticking doors should be checked.\"}},{\"@type\":\"Question\",\"name\":\"Does Humidity Cause Plaster Cracks?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Repeated wetting and drying in poorly ventilated rooms stresses joints and can cause cracking over time.\"}}]}]}",
       "hash": "a4f30490490ca5e7",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -14839,7 +14845,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05a.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:13:52.018Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0304",
@@ -14850,7 +14859,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/why-does-your-paint-smell-bad-after-application/#webpage\",\"url\":\"https://mipainting.com.au/why-does-your-paint-smell-bad-after-application/\",\"name\":\"Why Does My Paint Smell Bad After Painting?\",\"description\":\"Why Does New Paint Smell Bad? Covers normal curing smells, off smells from old paint and ventilation and low-odour paints.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/why-does-your-paint-smell-bad-after-application/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/why-does-your-paint-smell-bad-after-application-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/why-does-your-paint-smell-bad-after-application/#article\",\"headline\":\"Why Does New Paint Smell Bad?\",\"description\":\"Why Does New Paint Smell Bad? Covers normal curing smells, off smells from old paint and ventilation and low-odour paints.\",\"url\":\"https://mipainting.com.au/why-does-your-paint-smell-bad-after-application/\",\"image\":[\"https://mipainting.com.au/uploads/why-does-your-paint-smell-bad-after-application-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/why-does-your-paint-smell-bad-after-application/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"paint smell after painting\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/why-does-your-paint-smell-bad-after-application/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Why Does New Paint Smell Bad?\",\"item\":\"https://mipainting.com.au/why-does-your-paint-smell-bad-after-application/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/why-does-your-paint-smell-bad-after-application/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How Long Does New Paint Smell Last?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually a day or two for water-based paint, longer for oil-based enamels, with good ventilation.\"}},{\"@type\":\"Question\",\"name\":\"Is It Safe to Sleep in a Freshly Painted Room?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It is best to wait until the smell has faded, especially for children and anyone with asthma.\"}},{\"@type\":\"Question\",\"name\":\"Why Does My Paint Smell Like Rotten Eggs?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The paint has probably gone off in the tin. Do not use it.\"}},{\"@type\":\"Question\",\"name\":\"Do Low-VOC Paints Smell?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Much less than standard paints, but there is still some smell while they dry.\"}}]}]}",
       "hash": "ac42fc266b9d8173",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -14885,7 +14894,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05a.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:13:51.969Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0305",
@@ -14896,7 +14908,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"CollectionPage\",\"@id\":\"https://mipainting.com.au/blogs/#webpage\",\"url\":\"https://mipainting.com.au/blogs/\",\"name\":\"Painting & Plastering Guides | Mi Painting Blog\",\"description\":\"Practical guides from Sydney painters and plasterers on costs, colours, paint problems, plaster and ceiling repairs, timber care and strata repaints.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/blogs/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/commercial-painting-childcare-entry-freshly-painted-walls-posts.webp\"}},{\"@type\":\"ItemList\",\"@id\":\"https://mipainting.com.au/blogs/#guides\",\"name\":\"Painting and plastering guides\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"url\":\"https://mipainting.com.au/cost-to-paint-a-house-in-sydney/\"},{\"@type\":\"ListItem\",\"position\":2,\"url\":\"https://mipainting.com.au/how-much-do-painters-charge-per-hour/\"},{\"@type\":\"ListItem\",\"position\":3,\"url\":\"https://mipainting.com.au/how-much-paint-do-i-need/\"},{\"@type\":\"ListItem\",\"position\":4,\"url\":\"https://mipainting.com.au/how-much-does-plastering-cost/\"},{\"@type\":\"ListItem\",\"position\":5,\"url\":\"https://mipainting.com.au/how-often-should-you-repaint-your-home/\"},{\"@type\":\"ListItem\",\"position\":6,\"url\":\"https://mipainting.com.au/how-long-does-exterior-paint-last-in-sydney/\"},{\"@type\":\"ListItem\",\"position\":7,\"url\":\"https://mipainting.com.au/does-weather-affect-the-best-time-to-paint-house-interior/\"},{\"@type\":\"ListItem\",\"position\":8,\"url\":\"https://mipainting.com.au/what-should-you-look-for-in-a-house-painter/\"},{\"@type\":\"ListItem\",\"position\":9,\"url\":\"https://mipainting.com.au/the-sydney-interior-painting-checklist-what-to-do-before-painters-arrive-so-you-get-a-better-finish/\"},{\"@type\":\"ListItem\",\"position\":10,\"url\":\"https://mipainting.com.au/how-to-prepare-walls-for-painting-a-step-by-step-checklist-for-a-smoother-finish/\"},{\"@type\":\"ListItem\",\"position\":11,\"url\":\"https://mipainting.com.au/painting-a-room-step-by-step-a-professional-guide-for-sydney-homeowners/\"},{\"@type\":\"ListItem\",\"position\":12,\"url\":\"https://mipainting.com.au/how-to-paint-a-ceiling-without-streaks-drips-or-roller-marks/\"},{\"@type\":\"ListItem\",\"position\":13,\"url\":\"https://mipainting.com.au/how-to-clean-walls-to-remove-scuffs-and-stains/\"},{\"@type\":\"ListItem\",\"position\":14,\"url\":\"https://mipainting.com.au/how-to-choose-the-best-interior-paint-colours-for-your-home/\"},{\"@type\":\"ListItem\",\"position\":15,\"url\":\"https://mipainting.com.au/what-house-colour-scheme-ideas-enhance-your-exterior/\"},{\"@type\":\"ListItem\",\"position\":16,\"url\":\"https://mipainting.com.au/is-dark-exterior-paint-a-good-choice-for-sydney-homes-pros-cons-heat-considerations/\"},{\"@type\":\"ListItem\",\"position\":17,\"url\":\"https://mipainting.com.au/the-ultimate-guide-to-feature-wall-ideas-indoor-outdoor/\"},{\"@type\":\"ListItem\",\"position\":18,\"url\":\"https://mipainting.com.au/the-definitive-guide-to-textured-paint-the-different-types/\"},{\"@type\":\"ListItem\",\"position\":19,\"url\":\"https://mipainting.com.au/whitewash-vs-limewash-vs-german-smear-know-the-differences/\"},{\"@type\":\"ListItem\",\"position\":20,\"url\":\"https://mipainting.com.au/is-it-possible-to-paint-over-textured-or-popcorn-ceilings/\"},{\"@type\":\"ListItem\",\"position\":21,\"url\":\"https://mipainting.com.au/what-causes-paint-to-not-stick-to-a-wall/\"},{\"@type\":\"ListItem\",\"position\":22,\"url\":\"https://mipainting.com.au/which-techniques-help-paint-adhere-better-to-exterior-surfaces/\"},{\"@type\":\"ListItem\",\"position\":23,\"url\":\"https://mipainting.com.au/what-causes-paint-cracking-on-interior-walls/\"},{\"@type\":\"ListItem\",\"position\":24,\"url\":\"https://mipainting.com.au/how-to-stop-a-houses-exterior-paint-from-peeling/\"},{\"@type\":\"ListItem\",\"position\":25,\"url\":\"https://mipainting.com.au/what-should-you-do-if-your-interior-paint-has-an-uneven-sheen/\"},{\"@type\":\"ListItem\",\"position\":26,\"url\":\"https://mipainting.com.au/how-do-you-paint-without-leaving-brush-marks/\"},{\"@type\":\"ListItem\",\"position\":27,\"url\":\"https://mipainting.com.au/new-build-paint-issues-why-walls-show-marks-patches-or-flashing-and-how-to-avoid-it/\"},{\"@type\":\"ListItem\",\"position\":28,\"url\":\"https://mipainting.com.au/why-does-your-paint-smell-bad-after-application/\"},{\"@type\":\"ListItem\",\"position\":29,\"url\":\"https://mipainting.com.au/can-you-safely-paint-over-rust-stains/\"},{\"@type\":\"ListItem\",\"position\":30,\"url\":\"https://mipainting.com.au/how-to-remove-mould-from-a-bathroom-ceiling/\"},{\"@type\":\"ListItem\",\"position\":31,\"url\":\"https://mipainting.com.au/common-diy-exterior-painting-mistakes-that-cost-homeowners-more-in-the-long-run/\"},{\"@type\":\"ListItem\",\"position\":32,\"url\":\"https://mipainting.com.au/what-is-the-best-interior-paint-in-sydney-australia/\"},{\"@type\":\"ListItem\",\"position\":33,\"url\":\"https://mipainting.com.au/can-you-use-exterior-paint-inside/\"},{\"@type\":\"ListItem\",\"position\":34,\"url\":\"https://mipainting.com.au/primer-vs-paint-which-is-necessary-for-painting-walls/\"},{\"@type\":\"ListItem\",\"position\":35,\"url\":\"https://mipainting.com.au/how-long-does-primer-take-to-dry/\"},{\"@type\":\"ListItem\",\"position\":36,\"url\":\"https://mipainting.com.au/is-eco-friendly-house-paint-worth-the-extra-cost/\"},{\"@type\":\"ListItem\",\"position\":37,\"url\":\"https://mipainting.com.au/when-to-opt-for-elastomeric-paint-for-home-exteriors/\"},{\"@type\":\"ListItem\",\"position\":38,\"url\":\"https://mipainting.com.au/can-you-paint-over-gloss-paint-without-sanding-it-first/\"},{\"@type\":\"ListItem\",\"position\":39,\"url\":\"https://mipainting.com.au/how-to-safely-store-leftover-paint-from-interior-projects/\"},{\"@type\":\"ListItem\",\"position\":40,\"url\":\"https://mipainting.com.au/what-is-the-best-way-to-paint-interior-brick-walls-at-home/\"},{\"@type\":\"ListItem\",\"position\":41,\"url\":\"https://mipainting.com.au/render-weatherboard-or-brick-how-your-exterior-surface-affects-the-paint-job/\"},{\"@type\":\"ListItem\",\"position\":42,\"url\":\"https://mipainting.com.au/how-to-repair-cracks-in-render/\"},{\"@type\":\"ListItem\",\"position\":43,\"url\":\"https://mipainting.com.au/when-was-lead-paint-banned-in-australia/\"},{\"@type\":\"ListItem\",\"position\":44,\"url\":\"https://mipainting.com.au/can-you-paint-over-wallpaper/\"},{\"@type\":\"ListItem\",\"position\":45,\"url\":\"https://mipainting.com.au/how-to-remove-paint-from-brick/\"},{\"@type\":\"ListItem\",\"position\":46,\"url\":\"https://mipainting.com.au/can-you-paint-tiles/\"},{\"@type\":\"ListItem\",\"position\":47,\"url\":\"https://mipainting.com.au/can-you-paint-aluminium-window-frames/\"},{\"@type\":\"ListItem\",\"position\":48,\"url\":\"https://mipainting.com.au/is-spray-painting-walls-indoors-effective-than-brushing/\"},{\"@type\":\"ListItem\",\"position\":49,\"url\":\"https://mipainting.com.au/can-you-make-a-painted-door-look-spray-finished-with-a-brush-spray-paint-finishes/\"},{\"@type\":\"ListItem\",\"position\":50,\"url\":\"https://mipainting.com.au/how-do-you-prep-kitchen-cabinets-for-painting-so-the-finish-doesnt-peel/\"},{\"@type\":\"ListItem\",\"position\":51,\"url\":\"https://mipainting.com.au/what-does-polyurethane-do-to-wood-high-gloss-polyurethane-wood-finish/\"},{\"@type\":\"ListItem\",\"position\":52,\"url\":\"https://mipainting.com.au/is-varnish-or-polyurethane-the-right-finish-for-you/\"},{\"@type\":\"ListItem\",\"position\":53,\"url\":\"https://mipainting.com.au/exterior-timber-varnish-how-often/\"},{\"@type\":\"ListItem\",\"position\":54,\"url\":\"https://mipainting.com.au/how-long-does-decking-oil-take-to-dry/\"},{\"@type\":\"ListItem\",\"position\":55,\"url\":\"https://mipainting.com.au/how-to-paint-a-colorbond-fence-so-the-finish-lasts/\"},{\"@type\":\"ListItem\",\"position\":56,\"url\":\"https://mipainting.com.au/painting-vs-staining-a-timber-fence-sydney/\"},{\"@type\":\"ListItem\",\"position\":57,\"url\":\"https://mipainting.com.au/how-do-you-choose-fence-painting-colours-for-australian-weather/\"},{\"@type\":\"ListItem\",\"position\":58,\"url\":\"https://mipainting.com.au/how-to-remove-an-oil-based-wood-stain-from-a-fence/\"},{\"@type\":\"ListItem\",\"position\":59,\"url\":\"https://mipainting.com.au/the-difference-between-commercial-and-residential-painting/\"},{\"@type\":\"ListItem\",\"position\":60,\"url\":\"https://mipainting.com.au/how-to-choose-the-right-paint-finish-for-high-traffic-commercial-interiors/\"},{\"@type\":\"ListItem\",\"position\":61,\"url\":\"https://mipainting.com.au/does-commercial-building-paint-affect-brand-perception/\"},{\"@type\":\"ListItem\",\"position\":62,\"url\":\"https://mipainting.com.au/how-long-does-a-commercial-repaint-take/\"},{\"@type\":\"ListItem\",\"position\":63,\"url\":\"https://mipainting.com.au/rope-access-painting-efficient-solutions-for-commercial-buildings/\"},{\"@type\":\"ListItem\",\"position\":64,\"url\":\"https://mipainting.com.au/choosing-a-strata-painting-contractor-sydney/\"},{\"@type\":\"ListItem\",\"position\":65,\"url\":\"https://mipainting.com.au/strata-repaint-cycle-nsw/\"},{\"@type\":\"ListItem\",\"position\":66,\"url\":\"https://mipainting.com.au/what-does-a-painter-and-decorator-do/\"},{\"@type\":\"ListItem\",\"position\":67,\"url\":\"https://mipainting.com.au/is-garage-painting-a-good-investment-for-your-home/\"},{\"@type\":\"ListItem\",\"position\":68,\"url\":\"https://mipainting.com.au/roof-and-house-pressure-washing-sydney/\"},{\"@type\":\"ListItem\",\"position\":69,\"url\":\"https://mipainting.com.au/what-makes-roof-pressure-cleaning-so-effective/\"},{\"@type\":\"ListItem\",\"position\":70,\"url\":\"https://mipainting.com.au/how-often-pressure-clean-driveway-sydney/\"},{\"@type\":\"ListItem\",\"position\":71,\"url\":\"https://mipainting.com.au/should-you-power-wash-paver-patio/\"},{\"@type\":\"ListItem\",\"position\":72,\"url\":\"https://mipainting.com.au/how-to-plaster-a-ceiling-complete-guide/\"},{\"@type\":\"ListItem\",\"position\":73,\"url\":\"https://mipainting.com.au/what-is-the-best-method-for-plastering-internal-walls/\"},{\"@type\":\"ListItem\",\"position\":74,\"url\":\"https://mipainting.com.au/how-does-brick-wall-plastering-protect-your-home/\"},{\"@type\":\"ListItem\",\"position\":75,\"url\":\"https://mipainting.com.au/how-to-put-a-gyprock-on-a-brick-wall/\"},{\"@type\":\"ListItem\",\"position\":76,\"url\":\"https://mipainting.com.au/is-gyprocking-the-right-choice-for-your-new-walls/\"},{\"@type\":\"ListItem\",\"position\":77,\"url\":\"https://mipainting.com.au/plaster-vs-gyprock/\"},{\"@type\":\"ListItem\",\"position\":78,\"url\":\"https://mipainting.com.au/why-do-gyprock-cracks-keep-coming-back-7-underlying-causes-sydney-homeowners-should-check-first/\"},{\"@type\":\"ListItem\",\"position\":79,\"url\":\"https://mipainting.com.au/hairline-vs-structural-cracks-how-to-tell-what-your-sydney-home-is-showing/\"},{\"@type\":\"ListItem\",\"position\":80,\"url\":\"https://mipainting.com.au/diy-patching-mistakes-that-create-bigger-plaster-problems-and-how-to-fix-them/\"},{\"@type\":\"ListItem\",\"position\":81,\"url\":\"https://mipainting.com.au/how-to-fix-a-hole-in-a-plaster-wall/\"},{\"@type\":\"ListItem\",\"position\":82,\"url\":\"https://mipainting.com.au/how-to-fix-cracks-in-a-ceiling/\"},{\"@type\":\"ListItem\",\"position\":83,\"url\":\"https://mipainting.com.au/sagging-ceiling-causes-and-dangers/\"},{\"@type\":\"ListItem\",\"position\":84,\"url\":\"https://mipainting.com.au/water-damaged-ceiling-what-to-do/\"},{\"@type\":\"ListItem\",\"position\":85,\"url\":\"https://mipainting.com.au/how-to-prevent-gyprock-nails-or-screws-from-popping-out/\"},{\"@type\":\"ListItem\",\"position\":86,\"url\":\"https://mipainting.com.au/can-waterproof-gyprock-be-used-in-all-areas-of-a-home/\"},{\"@type\":\"ListItem\",\"position\":87,\"url\":\"https://mipainting.com.au/gyprock-drying-time-before-painting/\"},{\"@type\":\"ListItem\",\"position\":88,\"url\":\"https://mipainting.com.au/how-to-fix-cornice-coming-away-from-the-ceiling-and-why-it-happens/\"},{\"@type\":\"ListItem\",\"position\":89,\"url\":\"https://mipainting.com.au/is-there-a-standard-timeline-for-the-bathroom-demolition-process/\"},{\"@type\":\"ListItem\",\"position\":90,\"url\":\"https://mipainting.com.au/can-asbestos-be-an-issue-during-bathroom-demolition/\"}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/blogs/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Guides\",\"item\":\"https://mipainting.com.au/blogs/\"}]}]}",
       "hash": "be7d8ba4f273a680",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -14931,7 +14943,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-02.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:13:51.926Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0306",
@@ -14942,7 +14957,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"AboutPage\",\"@id\":\"https://mipainting.com.au/about/#webpage\",\"url\":\"https://mipainting.com.au/about/\",\"name\":\"About Mi Painting & Maintenance | Sydney Painters\",\"description\":\"Meet the licensed team behind Mi Painting and Maintenance: Sydney painters and plasterers working across Sydney, the Central Coast and Newcastle.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/about/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/painting-team-two-team-members-freshly-painted-commercial-room.webp\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/about/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"About Us\",\"item\":\"https://mipainting.com.au/about/\"}]}]}",
       "hash": "3814838c2939f7a9",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -14977,7 +14992,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-02.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:13:52.024Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0307",
@@ -14988,7 +15006,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"ContactPage\",\"@id\":\"https://mipainting.com.au/contact/#webpage\",\"url\":\"https://mipainting.com.au/contact/\",\"name\":\"Contact Mi Painting & Maintenance | Free Quote\",\"description\":\"Call 0423 842 125 or send your job details for a free on-site quote on painting, plastering or ceiling repairs anywhere we work in NSW.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/contact/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/interior-painting-living-room-fresh-grey-walls-tiled-floor.webp\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/contact/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Contact\",\"item\":\"https://mipainting.com.au/contact/\"}]}]}",
       "hash": "2ddb963a1f091c17",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -15023,7 +15041,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-02.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:13:52.382Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0308",
@@ -15034,7 +15055,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"CollectionPage\",\"@id\":\"https://mipainting.com.au/gallery/#webpage\",\"url\":\"https://mipainting.com.au/gallery/\",\"name\":\"Our Projects | Painting & Plastering Work | Mi Painting\",\"description\":\"Real painting, plastering and ceiling repair jobs we have completed across Sydney and NSW, with the suburb, the problem and how we fixed it.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/gallery/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/interior-painting-living-area-grey-walls-white-cornice-repaint.webp\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/gallery/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Recent Projects\",\"item\":\"https://mipainting.com.au/gallery/\"}]}]}",
       "hash": "f76dd5728012d9e3",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -15069,7 +15090,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-02.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:13:52.374Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0309",
@@ -15080,7 +15104,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/privacy-policy/#webpage\",\"url\":\"https://mipainting.com.au/privacy-policy/\",\"name\":\"Privacy Policy | Mi Painting & Maintenance\",\"description\":\"How Mi Painting and Maintenance collects, uses and protects the personal information you share with us through this website and our quote forms.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/privacy-policy/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/mi-painting-logo.webp\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/privacy-policy/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Privacy Policy\",\"item\":\"https://mipainting.com.au/privacy-policy/\"}]}]}",
       "hash": "dab8ee83e6ae9178",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -15115,7 +15139,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-02.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:13:52.425Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0310",
@@ -15126,7 +15153,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/terms-and-conditions/#webpage\",\"url\":\"https://mipainting.com.au/terms-and-conditions/\",\"name\":\"Terms and Conditions | Mi Painting & Maintenance\",\"description\":\"The terms that apply when you use the Mi Painting and Maintenance website, request a quote or engage us for painting or plastering work.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/terms-and-conditions/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/mi-painting-logo.webp\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/terms-and-conditions/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Terms and Conditions\",\"item\":\"https://mipainting.com.au/terms-and-conditions/\"}]}]}",
       "hash": "0cc50d250b646db6",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -15161,7 +15188,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-02.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:13:52.454Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     }
   ]
 }
