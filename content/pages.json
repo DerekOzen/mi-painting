@@ -67,7 +67,7 @@
   },
   {
     "id": "pg-6",
-    "path": "/thank-you-page",
+    "path": "/thank-you",
     "type": "page",
     "title": "Thanks, We Have Your Details | Mi Painting",
     "seoTitle": "Thanks, We Have Your Details | Mi Painting",
@@ -78,8 +78,8 @@
     "status": "published",
     "createdAt": "2026-12-09T08:31:28.370Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T08:32:24.149Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-10T22:21:58.372Z",
+    "updatedBy": "joshua"
   },
   {
     "id": "pg-7",
