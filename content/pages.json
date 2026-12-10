@@ -78,8 +78,9 @@
     "status": "published",
     "createdAt": "2026-12-09T08:31:28.370Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-10T22:21:58.372Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-10T22:22:38.939Z",
+    "updatedBy": "joshua",
+    "noindex": true
   },
   {
     "id": "pg-7",
