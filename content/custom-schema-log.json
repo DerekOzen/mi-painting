@@ -1,6 +1,457 @@
 {
   "batches": [
     {
+      "batchId": "csg-mxhasg78-zkvf",
+      "at": "2026-12-10T08:31:15.716Z",
+      "count": 111,
+      "changes": [
+        {
+          "path": "/plastering-revesby",
+          "newRecordId": "SCHEMA-MIP-0200"
+        },
+        {
+          "path": "/plastering-richmond",
+          "newRecordId": "SCHEMA-MIP-0201"
+        },
+        {
+          "path": "/plastering-riverstone",
+          "newRecordId": "SCHEMA-MIP-0202"
+        },
+        {
+          "path": "/plastering-rockdale",
+          "newRecordId": "SCHEMA-MIP-0203"
+        },
+        {
+          "path": "/plastering-rooty-hill",
+          "newRecordId": "SCHEMA-MIP-0204"
+        },
+        {
+          "path": "/plastering-rouse-hill",
+          "newRecordId": "SCHEMA-MIP-0205"
+        },
+        {
+          "path": "/plastering-seven-hills",
+          "newRecordId": "SCHEMA-MIP-0206"
+        },
+        {
+          "path": "/plastering-springwood",
+          "newRecordId": "SCHEMA-MIP-0207"
+        },
+        {
+          "path": "/plastering-st-clair",
+          "newRecordId": "SCHEMA-MIP-0208"
+        },
+        {
+          "path": "/plastering-st-ives",
+          "newRecordId": "SCHEMA-MIP-0209"
+        },
+        {
+          "path": "/plastering-st-marys",
+          "newRecordId": "SCHEMA-MIP-0210"
+        },
+        {
+          "path": "/plastering-sutherland",
+          "newRecordId": "SCHEMA-MIP-0211"
+        },
+        {
+          "path": "/plastering-thornleigh",
+          "newRecordId": "SCHEMA-MIP-0212"
+        },
+        {
+          "path": "/plastering-west-ryde",
+          "newRecordId": "SCHEMA-MIP-0213"
+        },
+        {
+          "path": "/plastering-windsor",
+          "newRecordId": "SCHEMA-MIP-0214"
+        },
+        {
+          "path": "/can-asbestos-be-an-issue-during-bathroom-demolition",
+          "newRecordId": "SCHEMA-MIP-0215"
+        },
+        {
+          "path": "/can-waterproof-gyprock-be-used-in-all-areas-of-a-home",
+          "newRecordId": "SCHEMA-MIP-0216"
+        },
+        {
+          "path": "/can-you-make-a-painted-door-look-spray-finished-with-a-brush-spray-paint-finishes",
+          "newRecordId": "SCHEMA-MIP-0217"
+        },
+        {
+          "path": "/can-you-paint-aluminium-window-frames",
+          "newRecordId": "SCHEMA-MIP-0218"
+        },
+        {
+          "path": "/can-you-paint-over-gloss-paint-without-sanding-it-first",
+          "newRecordId": "SCHEMA-MIP-0219"
+        },
+        {
+          "path": "/can-you-paint-over-wallpaper",
+          "newRecordId": "SCHEMA-MIP-0220"
+        },
+        {
+          "path": "/can-you-paint-tiles",
+          "newRecordId": "SCHEMA-MIP-0221"
+        },
+        {
+          "path": "/can-you-safely-paint-over-rust-stains",
+          "newRecordId": "SCHEMA-MIP-0222"
+        },
+        {
+          "path": "/can-you-use-exterior-paint-inside",
+          "newRecordId": "SCHEMA-MIP-0223"
+        },
+        {
+          "path": "/choosing-a-strata-painting-contractor-sydney",
+          "newRecordId": "SCHEMA-MIP-0224"
+        },
+        {
+          "path": "/common-diy-exterior-painting-mistakes-that-cost-homeowners-more-in-the-long-run",
+          "newRecordId": "SCHEMA-MIP-0225"
+        },
+        {
+          "path": "/cost-to-paint-a-house-in-sydney",
+          "newRecordId": "SCHEMA-MIP-0226"
+        },
+        {
+          "path": "/diy-patching-mistakes-that-create-bigger-plaster-problems-and-how-to-fix-them",
+          "newRecordId": "SCHEMA-MIP-0227"
+        },
+        {
+          "path": "/does-commercial-building-paint-affect-brand-perception",
+          "newRecordId": "SCHEMA-MIP-0228"
+        },
+        {
+          "path": "/does-weather-affect-the-best-time-to-paint-house-interior",
+          "newRecordId": "SCHEMA-MIP-0229"
+        },
+        {
+          "path": "/exterior-timber-varnish-how-often",
+          "newRecordId": "SCHEMA-MIP-0230"
+        },
+        {
+          "path": "/gyprock-drying-time-before-painting",
+          "newRecordId": "SCHEMA-MIP-0231"
+        },
+        {
+          "path": "/hairline-vs-structural-cracks-how-to-tell-what-your-sydney-home-is-showing",
+          "newRecordId": "SCHEMA-MIP-0232"
+        },
+        {
+          "path": "/how-do-you-choose-fence-painting-colours-for-australian-weather",
+          "newRecordId": "SCHEMA-MIP-0233"
+        },
+        {
+          "path": "/how-do-you-paint-without-leaving-brush-marks",
+          "newRecordId": "SCHEMA-MIP-0234"
+        },
+        {
+          "path": "/how-do-you-prep-kitchen-cabinets-for-painting-so-the-finish-doesnt-peel",
+          "newRecordId": "SCHEMA-MIP-0235"
+        },
+        {
+          "path": "/how-does-brick-wall-plastering-protect-your-home",
+          "newRecordId": "SCHEMA-MIP-0236"
+        },
+        {
+          "path": "/how-long-does-a-commercial-repaint-take",
+          "newRecordId": "SCHEMA-MIP-0237"
+        },
+        {
+          "path": "/how-long-does-decking-oil-take-to-dry",
+          "newRecordId": "SCHEMA-MIP-0238"
+        },
+        {
+          "path": "/how-long-does-exterior-paint-last-in-sydney",
+          "newRecordId": "SCHEMA-MIP-0239"
+        },
+        {
+          "path": "/how-long-does-primer-take-to-dry",
+          "newRecordId": "SCHEMA-MIP-0240"
+        },
+        {
+          "path": "/how-much-do-painters-charge-per-hour",
+          "newRecordId": "SCHEMA-MIP-0241"
+        },
+        {
+          "path": "/how-much-does-plastering-cost",
+          "newRecordId": "SCHEMA-MIP-0242"
+        },
+        {
+          "path": "/how-much-paint-do-i-need",
+          "newRecordId": "SCHEMA-MIP-0243"
+        },
+        {
+          "path": "/how-often-pressure-clean-driveway-sydney",
+          "newRecordId": "SCHEMA-MIP-0244"
+        },
+        {
+          "path": "/how-often-should-you-repaint-your-home",
+          "newRecordId": "SCHEMA-MIP-0245"
+        },
+        {
+          "path": "/how-to-choose-the-best-interior-paint-colours-for-your-home",
+          "newRecordId": "SCHEMA-MIP-0246"
+        },
+        {
+          "path": "/how-to-choose-the-right-paint-finish-for-high-traffic-commercial-interiors",
+          "newRecordId": "SCHEMA-MIP-0247"
+        },
+        {
+          "path": "/how-to-clean-walls-to-remove-scuffs-and-stains",
+          "newRecordId": "SCHEMA-MIP-0248"
+        },
+        {
+          "path": "/how-to-fix-a-hole-in-a-plaster-wall",
+          "newRecordId": "SCHEMA-MIP-0249"
+        },
+        {
+          "path": "/how-to-fix-cornice-coming-away-from-the-ceiling-and-why-it-happens",
+          "newRecordId": "SCHEMA-MIP-0250"
+        },
+        {
+          "path": "/how-to-fix-cracks-in-a-ceiling",
+          "newRecordId": "SCHEMA-MIP-0251"
+        },
+        {
+          "path": "/how-to-paint-a-ceiling-without-streaks-drips-or-roller-marks",
+          "newRecordId": "SCHEMA-MIP-0252"
+        },
+        {
+          "path": "/how-to-paint-a-colorbond-fence-so-the-finish-lasts",
+          "newRecordId": "SCHEMA-MIP-0253"
+        },
+        {
+          "path": "/how-to-plaster-a-ceiling-complete-guide",
+          "newRecordId": "SCHEMA-MIP-0254"
+        },
+        {
+          "path": "/how-to-prepare-walls-for-painting-a-step-by-step-checklist-for-a-smoother-finish",
+          "newRecordId": "SCHEMA-MIP-0255"
+        },
+        {
+          "path": "/how-to-prevent-gyprock-nails-or-screws-from-popping-out",
+          "newRecordId": "SCHEMA-MIP-0256"
+        },
+        {
+          "path": "/how-to-put-a-gyprock-on-a-brick-wall",
+          "newRecordId": "SCHEMA-MIP-0257"
+        },
+        {
+          "path": "/how-to-remove-an-oil-based-wood-stain-from-a-fence",
+          "newRecordId": "SCHEMA-MIP-0258"
+        },
+        {
+          "path": "/how-to-remove-mould-from-a-bathroom-ceiling",
+          "newRecordId": "SCHEMA-MIP-0259"
+        },
+        {
+          "path": "/how-to-remove-paint-from-brick",
+          "newRecordId": "SCHEMA-MIP-0260"
+        },
+        {
+          "path": "/how-to-repair-cracks-in-render",
+          "newRecordId": "SCHEMA-MIP-0261"
+        },
+        {
+          "path": "/how-to-safely-store-leftover-paint-from-interior-projects",
+          "newRecordId": "SCHEMA-MIP-0262"
+        },
+        {
+          "path": "/how-to-stop-a-houses-exterior-paint-from-peeling",
+          "newRecordId": "SCHEMA-MIP-0263"
+        },
+        {
+          "path": "/is-dark-exterior-paint-a-good-choice-for-sydney-homes-pros-cons-heat-considerations",
+          "newRecordId": "SCHEMA-MIP-0264"
+        },
+        {
+          "path": "/is-eco-friendly-house-paint-worth-the-extra-cost",
+          "newRecordId": "SCHEMA-MIP-0265"
+        },
+        {
+          "path": "/is-garage-painting-a-good-investment-for-your-home",
+          "newRecordId": "SCHEMA-MIP-0266"
+        },
+        {
+          "path": "/is-gyprocking-the-right-choice-for-your-new-walls",
+          "newRecordId": "SCHEMA-MIP-0267"
+        },
+        {
+          "path": "/is-it-possible-to-paint-over-textured-or-popcorn-ceilings",
+          "newRecordId": "SCHEMA-MIP-0268"
+        },
+        {
+          "path": "/is-spray-painting-walls-indoors-effective-than-brushing",
+          "newRecordId": "SCHEMA-MIP-0269"
+        },
+        {
+          "path": "/is-there-a-standard-timeline-for-the-bathroom-demolition-process",
+          "newRecordId": "SCHEMA-MIP-0270"
+        },
+        {
+          "path": "/is-varnish-or-polyurethane-the-right-finish-for-you",
+          "newRecordId": "SCHEMA-MIP-0271"
+        },
+        {
+          "path": "/new-build-paint-issues-why-walls-show-marks-patches-or-flashing-and-how-to-avoid-it",
+          "newRecordId": "SCHEMA-MIP-0272"
+        },
+        {
+          "path": "/painting-a-room-step-by-step-a-professional-guide-for-sydney-homeowners",
+          "newRecordId": "SCHEMA-MIP-0273"
+        },
+        {
+          "path": "/painting-vs-staining-a-timber-fence-sydney",
+          "newRecordId": "SCHEMA-MIP-0274"
+        },
+        {
+          "path": "/plaster-vs-gyprock",
+          "newRecordId": "SCHEMA-MIP-0275"
+        },
+        {
+          "path": "/primer-vs-paint-which-is-necessary-for-painting-walls",
+          "newRecordId": "SCHEMA-MIP-0276"
+        },
+        {
+          "path": "/render-weatherboard-or-brick-how-your-exterior-surface-affects-the-paint-job",
+          "newRecordId": "SCHEMA-MIP-0277"
+        },
+        {
+          "path": "/roof-and-house-pressure-washing-sydney",
+          "newRecordId": "SCHEMA-MIP-0278"
+        },
+        {
+          "path": "/rope-access-painting-efficient-solutions-for-commercial-buildings",
+          "newRecordId": "SCHEMA-MIP-0279"
+        },
+        {
+          "path": "/sagging-ceiling-causes-and-dangers",
+          "newRecordId": "SCHEMA-MIP-0280"
+        },
+        {
+          "path": "/should-you-power-wash-paver-patio",
+          "newRecordId": "SCHEMA-MIP-0281"
+        },
+        {
+          "path": "/strata-repaint-cycle-nsw",
+          "newRecordId": "SCHEMA-MIP-0282"
+        },
+        {
+          "path": "/the-definitive-guide-to-textured-paint-the-different-types",
+          "newRecordId": "SCHEMA-MIP-0283"
+        },
+        {
+          "path": "/the-difference-between-commercial-and-residential-painting",
+          "newRecordId": "SCHEMA-MIP-0284"
+        },
+        {
+          "path": "/the-sydney-interior-painting-checklist-what-to-do-before-painters-arrive-so-you-get-a-better-finish",
+          "newRecordId": "SCHEMA-MIP-0285"
+        },
+        {
+          "path": "/the-ultimate-guide-to-feature-wall-ideas-indoor-outdoor",
+          "newRecordId": "SCHEMA-MIP-0286"
+        },
+        {
+          "path": "/water-damaged-ceiling-what-to-do",
+          "newRecordId": "SCHEMA-MIP-0287"
+        },
+        {
+          "path": "/what-causes-paint-cracking-on-interior-walls",
+          "newRecordId": "SCHEMA-MIP-0288"
+        },
+        {
+          "path": "/what-causes-paint-to-not-stick-to-a-wall",
+          "newRecordId": "SCHEMA-MIP-0289"
+        },
+        {
+          "path": "/what-does-a-painter-and-decorator-do",
+          "newRecordId": "SCHEMA-MIP-0290"
+        },
+        {
+          "path": "/what-does-polyurethane-do-to-wood-high-gloss-polyurethane-wood-finish",
+          "newRecordId": "SCHEMA-MIP-0291"
+        },
+        {
+          "path": "/what-house-colour-scheme-ideas-enhance-your-exterior",
+          "newRecordId": "SCHEMA-MIP-0292"
+        },
+        {
+          "path": "/what-is-the-best-interior-paint-in-sydney-australia",
+          "newRecordId": "SCHEMA-MIP-0293"
+        },
+        {
+          "path": "/what-is-the-best-method-for-plastering-internal-walls",
+          "newRecordId": "SCHEMA-MIP-0294"
+        },
+        {
+          "path": "/what-is-the-best-way-to-paint-interior-brick-walls-at-home",
+          "newRecordId": "SCHEMA-MIP-0295"
+        },
+        {
+          "path": "/what-makes-roof-pressure-cleaning-so-effective",
+          "newRecordId": "SCHEMA-MIP-0296"
+        },
+        {
+          "path": "/what-should-you-do-if-your-interior-paint-has-an-uneven-sheen",
+          "newRecordId": "SCHEMA-MIP-0297"
+        },
+        {
+          "path": "/what-should-you-look-for-in-a-house-painter",
+          "newRecordId": "SCHEMA-MIP-0298"
+        },
+        {
+          "path": "/when-to-opt-for-elastomeric-paint-for-home-exteriors",
+          "newRecordId": "SCHEMA-MIP-0299"
+        },
+        {
+          "path": "/when-was-lead-paint-banned-in-australia",
+          "newRecordId": "SCHEMA-MIP-0300"
+        },
+        {
+          "path": "/which-techniques-help-paint-adhere-better-to-exterior-surfaces",
+          "newRecordId": "SCHEMA-MIP-0301"
+        },
+        {
+          "path": "/whitewash-vs-limewash-vs-german-smear-know-the-differences",
+          "newRecordId": "SCHEMA-MIP-0302"
+        },
+        {
+          "path": "/why-do-gyprock-cracks-keep-coming-back-7-underlying-causes-sydney-homeowners-should-check-first",
+          "newRecordId": "SCHEMA-MIP-0303"
+        },
+        {
+          "path": "/why-does-your-paint-smell-bad-after-application",
+          "newRecordId": "SCHEMA-MIP-0304"
+        },
+        {
+          "path": "/blogs",
+          "newRecordId": "SCHEMA-MIP-0305"
+        },
+        {
+          "path": "/about",
+          "newRecordId": "SCHEMA-MIP-0306"
+        },
+        {
+          "path": "/contact",
+          "newRecordId": "SCHEMA-MIP-0307"
+        },
+        {
+          "path": "/gallery",
+          "newRecordId": "SCHEMA-MIP-0308"
+        },
+        {
+          "path": "/privacy-policy",
+          "newRecordId": "SCHEMA-MIP-0309"
+        },
+        {
+          "path": "/terms-and-conditions",
+          "newRecordId": "SCHEMA-MIP-0310"
+        }
+      ]
+    },
+    {
       "batchId": "csg-mxharazm-kf5w",
       "at": "2026-12-10T08:30:22.306Z",
       "count": 100,
