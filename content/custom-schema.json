@@ -9812,7 +9812,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/plastering-richmond/#webpage\",\"url\":\"https://mipainting.com.au/plastering-richmond/\",\"name\":\"Plasterer Richmond | Older Homes & Extensions\",\"description\":\"Plasterers in Richmond: hawkesbury cottages and older plaster and plaster for extensions near the RAAF base. Homes here are mostly homes across Richmond.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/plastering-richmond/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/plastering-richmond-hero.webp\"}},{\"@type\":\"Service\",\"@id\":\"https://mipainting.com.au/plastering-richmond/#service\",\"name\":\"Plasterers in Richmond\",\"serviceType\":[\"Plastering\",\"Ceiling repair\",\"Plaster repair\",\"Gyprock installation\"],\"provider\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"areaServed\":{\"@type\":\"Place\",\"name\":\"Richmond, NSW\"},\"url\":\"https://mipainting.com.au/plastering-richmond/\",\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/plastering-richmond/#webpage\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/plastering-richmond/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Plastering Sydney\",\"item\":\"https://mipainting.com.au/plastering-sydney/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Richmond\",\"item\":\"https://mipainting.com.au/plastering-richmond/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/plastering-richmond/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Do You Service My Suburb in Richmond?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. We do plastering and ceiling repairs in Richmond and the suburbs around it, including Hobartville, Clarendon, Londonderry, Bligh Park, Windsor. If yours is not listed, call and ask.\"}},{\"@type\":\"Question\",\"name\":\"How Much Does a Plaster Repair Cost in Richmond?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Small patches cost far less than re-sheeting a ceiling. We inspect the damage in Richmond first, then quote in writing for free.\"}},{\"@type\":\"Question\",\"name\":\"How Soon Can You Start in Richmond?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Most Richmond plaster jobs start soon after the quote. A ceiling that is bowing or dropping is booked as a priority.\"}},{\"@type\":\"Question\",\"name\":\"Are You Licensed and Insured?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Our plastering work in Richmond is covered by NSW licences 244708C and 495198C, and we carry public liability insurance.\"}},{\"@type\":\"Question\",\"name\":\"Can You Repair Old Plaster in Richmond Cottages?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. We repair to suit the original and check older materials first.\"}},{\"@type\":\"Question\",\"name\":\"Why Do Ceilings Sag in Richmond Homes?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually age, a past leak, or adhesive and fixings letting go. We find the cause in your Richmond home before we repair it.\"}}]}]}",
       "hash": "38df4bc016c34006",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -9847,7 +9847,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-03c.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:01.503Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0202",
@@ -9858,7 +9861,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/plastering-riverstone/#webpage\",\"url\":\"https://mipainting.com.au/plastering-riverstone/\",\"name\":\"Plasterer Riverstone | New Estates & Older Homes\",\"description\":\"Plasterers in Riverstone: plaster for new estate homes and extensions and repairs in older Riverstone homes. Free on-site quote.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/plastering-riverstone/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/plastering-riverstone-hero.webp\"}},{\"@type\":\"Service\",\"@id\":\"https://mipainting.com.au/plastering-riverstone/#service\",\"name\":\"Plasterers in Riverstone\",\"serviceType\":[\"Plastering\",\"Ceiling repair\",\"Plaster repair\",\"Gyprock installation\"],\"provider\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"areaServed\":{\"@type\":\"Place\",\"name\":\"Riverstone, NSW\"},\"url\":\"https://mipainting.com.au/plastering-riverstone/\",\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/plastering-riverstone/#webpage\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/plastering-riverstone/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Plastering Sydney\",\"item\":\"https://mipainting.com.au/plastering-sydney/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Riverstone\",\"item\":\"https://mipainting.com.au/plastering-riverstone/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/plastering-riverstone/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Do You Service My Suburb in Riverstone?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. We do plastering and ceiling repairs in Riverstone and the suburbs around it, including Schofields, Vineyard, Colebee, The Ponds, Rouse Hill. If yours is not listed, call and ask.\"}},{\"@type\":\"Question\",\"name\":\"How Much Does a Plaster Repair Cost in Riverstone?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A plaster repair in Riverstone is priced on the size and cause of the damage, whether it is a wall or a ceiling, and whether you want it painted. The on-site quote is free.\"}},{\"@type\":\"Question\",\"name\":\"How Soon Can You Start in Riverstone?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"We come out to Riverstone to look at the damage, then confirm a start date. Anything unsafe, like a dropping ceiling, comes first.\"}},{\"@type\":\"Question\",\"name\":\"Are You Licensed and Insured?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. The plasterers we send to Riverstone work under NSW licences 244708C and 495198C, with public liability cover.\"}},{\"@type\":\"Question\",\"name\":\"Do You Work on New Estate Homes in Riverstone?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. We fix settlement cracks and plaster extensions.\"}},{\"@type\":\"Question\",\"name\":\"Do You Clean Up After Plaster Work in Riverstone?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Plaster dust is contained as far as possible, and we clean up your Riverstone home at the end of each day.\"}}]}]}",
       "hash": "711ffe71a87a070d",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -9893,7 +9896,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-03c.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:01.652Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0203",
@@ -9904,7 +9910,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/plastering-rockdale/#webpage\",\"url\":\"https://mipainting.com.au/plastering-rockdale/\",\"name\":\"Plasterer Rockdale | Period Plaster & Unit Repairs\",\"description\":\"Plasterers in Rockdale: ornate ceilings in interwar homes and plaster repairs in apartments. Licensed, insured and local. Free on-site quote.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/plastering-rockdale/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/plastering-rockdale-hero.webp\"}},{\"@type\":\"Service\",\"@id\":\"https://mipainting.com.au/plastering-rockdale/#service\",\"name\":\"Plasterers in Rockdale\",\"serviceType\":[\"Plastering\",\"Ceiling repair\",\"Plaster repair\",\"Gyprock installation\"],\"provider\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"areaServed\":{\"@type\":\"Place\",\"name\":\"Rockdale, NSW\"},\"url\":\"https://mipainting.com.au/plastering-rockdale/\",\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/plastering-rockdale/#webpage\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/plastering-rockdale/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Plastering Sydney\",\"item\":\"https://mipainting.com.au/plastering-sydney/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Rockdale\",\"item\":\"https://mipainting.com.au/plastering-rockdale/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/plastering-rockdale/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Do You Service My Suburb in Rockdale?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. We do plastering and ceiling repairs in Rockdale and the suburbs around it, including Banksia, Kogarah, Bexley, Brighton Le Sands, Arncliffe. If yours is not listed, call and ask.\"}},{\"@type\":\"Question\",\"name\":\"How Much Does a Plaster Repair Cost in Rockdale?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Your Rockdale quote depends on the damage, access and whether painting is included. We inspect before we price it.\"}},{\"@type\":\"Question\",\"name\":\"How Soon Can You Start in Rockdale?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sagging ceilings in Rockdale are treated as a priority. Other repairs are booked after a free on-site quote, with the start date in writing.\"}},{\"@type\":\"Question\",\"name\":\"Are You Licensed and Insured?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Mi Painting and Maintenance holds NSW licences 244708C and 495198C and is insured for plastering work in Rockdale.\"}},{\"@type\":\"Question\",\"name\":\"Can You Match Ornate Cornices in Rockdale?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Where a matching or close profile is available, yes.\"}},{\"@type\":\"Question\",\"name\":\"Do You Match Cornices in Rockdale?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Where a matching or close profile is available, yes. We confirm the match for your Rockdale home at the quote.\"}}]}]}",
       "hash": "6c640844841e7d51",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -9939,7 +9945,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-03c.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:01.659Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0204",
@@ -9950,7 +9959,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/plastering-rooty-hill/#webpage\",\"url\":\"https://mipainting.com.au/plastering-rooty-hill/\",\"name\":\"Plasterer Rooty Hill | Cornices & Granny Flats\",\"description\":\"Plasterers in Rooty Hill: cornice gaps in Rooty Hill brick homes and gyprock for granny flats. Homes here are mostly 1970s and 1980s family homes.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/plastering-rooty-hill/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/plastering-rooty-hill-hero.webp\"}},{\"@type\":\"Service\",\"@id\":\"https://mipainting.com.au/plastering-rooty-hill/#service\",\"name\":\"Plasterers in Rooty Hill\",\"serviceType\":[\"Plastering\",\"Ceiling repair\",\"Plaster repair\",\"Gyprock installation\"],\"provider\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"areaServed\":{\"@type\":\"Place\",\"name\":\"Rooty Hill, NSW\"},\"url\":\"https://mipainting.com.au/plastering-rooty-hill/\",\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/plastering-rooty-hill/#webpage\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/plastering-rooty-hill/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Plastering Sydney\",\"item\":\"https://mipainting.com.au/plastering-sydney/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Rooty Hill\",\"item\":\"https://mipainting.com.au/plastering-rooty-hill/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/plastering-rooty-hill/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Do You Service My Suburb in Rooty Hill?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. We do plastering and ceiling repairs in Rooty Hill and the suburbs around it, including Bungarribee, Minchinbury, Plumpton, Mount Druitt, Doonside. If yours is not listed, call and ask.\"}},{\"@type\":\"Question\",\"name\":\"How Much Does a Plaster Repair Cost in Rooty Hill?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Your Rooty Hill quote depends on the damage, access and whether painting is included. We inspect before we price it.\"}},{\"@type\":\"Question\",\"name\":\"How Soon Can You Start in Rooty Hill?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sagging ceilings in Rooty Hill are treated as a priority. Other repairs are booked after a free on-site quote, with the start date in writing.\"}},{\"@type\":\"Question\",\"name\":\"Are You Licensed and Insured?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Mi Painting and Maintenance holds NSW licences 244708C and 495198C and is insured for plastering work in Rooty Hill.\"}},{\"@type\":\"Question\",\"name\":\"Do You Plaster Granny Flats in Rooty Hill?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. We fix and set walls and ceilings ready for paint.\"}},{\"@type\":\"Question\",\"name\":\"Do You Match Cornices in Rooty Hill?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Where a matching or close profile is available, yes. We confirm the match for your Rooty Hill home at the quote.\"}}]}]}",
       "hash": "e00adbc826ad14a0",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -9985,7 +9994,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-03c.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:01.523Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0205",
@@ -9996,7 +10008,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/plastering-rouse-hill/#webpage\",\"url\":\"https://mipainting.com.au/plastering-rouse-hill/\",\"name\":\"Plasterer Rouse Hill | Estate Homes & Media Rooms\",\"description\":\"Plasterers in Rouse Hill: cracks in estate homes and plaster for media rooms and extensions. Licensed, insured and local. Free on-site quote.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/plastering-rouse-hill/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/plastering-rouse-hill-hero.webp\"}},{\"@type\":\"Service\",\"@id\":\"https://mipainting.com.au/plastering-rouse-hill/#service\",\"name\":\"Plasterers in Rouse Hill\",\"serviceType\":[\"Plastering\",\"Ceiling repair\",\"Plaster repair\",\"Gyprock installation\"],\"provider\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"areaServed\":{\"@type\":\"Place\",\"name\":\"Rouse Hill, NSW\"},\"url\":\"https://mipainting.com.au/plastering-rouse-hill/\",\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/plastering-rouse-hill/#webpage\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/plastering-rouse-hill/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Plastering Sydney\",\"item\":\"https://mipainting.com.au/plastering-sydney/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Rouse Hill\",\"item\":\"https://mipainting.com.au/plastering-rouse-hill/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/plastering-rouse-hill/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Do You Service My Suburb in Rouse Hill?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. We do plastering and ceiling repairs in Rouse Hill and the suburbs around it, including Kellyville Ridge, The Ponds, Beaumont Hills, Stanhope Gardens, Kellyville. If yours is not listed, call and ask.\"}},{\"@type\":\"Question\",\"name\":\"How Much Does a Plaster Repair Cost in Rouse Hill?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A plaster repair in Rouse Hill is priced on the size and cause of the damage, whether it is a wall or a ceiling, and whether you want it painted. The on-site quote is free.\"}},{\"@type\":\"Question\",\"name\":\"How Soon Can You Start in Rouse Hill?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"We come out to Rouse Hill to look at the damage, then confirm a start date. Anything unsafe, like a dropping ceiling, comes first.\"}},{\"@type\":\"Question\",\"name\":\"Are You Licensed and Insured?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. The plasterers we send to Rouse Hill work under NSW licences 244708C and 495198C, with public liability cover.\"}},{\"@type\":\"Question\",\"name\":\"Can You Build a Media Room Wall in Rouse Hill?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. We fix and set plasterboard, including acoustic board.\"}},{\"@type\":\"Question\",\"name\":\"Do You Clean Up After Plaster Work in Rouse Hill?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Plaster dust is contained as far as possible, and we clean up your Rouse Hill home at the end of each day.\"}}]}]}",
       "hash": "e0dfbd365776b52a",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -10031,7 +10043,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-03c.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:01.485Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0206",
@@ -10042,7 +10057,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/plastering-seven-hills/#webpage\",\"url\":\"https://mipainting.com.au/plastering-seven-hills/\",\"name\":\"Plasterer Seven Hills | 1960s Ceilings & Cornices\",\"description\":\"Plasterers in Seven Hills: sagging plasterboard in 1960s homes and replacing cove cornice with a modern profile. Free on-site quote.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/plastering-seven-hills/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/ceiling-repair-retail-ceiling-opened-up-scissor-lift-below.webp\"}},{\"@type\":\"Service\",\"@id\":\"https://mipainting.com.au/plastering-seven-hills/#service\",\"name\":\"Plasterers in Seven Hills\",\"serviceType\":[\"Plastering\",\"Ceiling repair\",\"Plaster repair\",\"Gyprock installation\"],\"provider\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"areaServed\":{\"@type\":\"Place\",\"name\":\"Seven Hills, NSW\"},\"url\":\"https://mipainting.com.au/plastering-seven-hills/\",\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/plastering-seven-hills/#webpage\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/plastering-seven-hills/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Plastering Sydney\",\"item\":\"https://mipainting.com.au/plastering-sydney/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Seven Hills\",\"item\":\"https://mipainting.com.au/plastering-seven-hills/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/plastering-seven-hills/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Do You Service My Suburb in Seven Hills?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. We do plastering and ceiling repairs in Seven Hills and the suburbs around it, including Lalor Park, Toongabbie, Prospect, Blacktown, Girraween. If yours is not listed, call and ask.\"}},{\"@type\":\"Question\",\"name\":\"How Much Does a Plaster Repair Cost in Seven Hills?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A plaster repair in Seven Hills is priced on the size and cause of the damage, whether it is a wall or a ceiling, and whether you want it painted. The on-site quote is free.\"}},{\"@type\":\"Question\",\"name\":\"How Soon Can You Start in Seven Hills?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"We come out to Seven Hills to look at the damage, then confirm a start date. Anything unsafe, like a dropping ceiling, comes first.\"}},{\"@type\":\"Question\",\"name\":\"Are You Licensed and Insured?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. The plasterers we send to Seven Hills work under NSW licences 244708C and 495198C, with public liability cover.\"}},{\"@type\":\"Question\",\"name\":\"Can You Change My Cornice to a Modern Style?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. We remove the old cornice and fit and set a new profile.\"}},{\"@type\":\"Question\",\"name\":\"Do You Clean Up After Plaster Work in Seven Hills?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Plaster dust is contained as far as possible, and we clean up your Seven Hills home at the end of each day.\"}}]}]}",
       "hash": "7a7f9f460f42ca40",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -10077,7 +10092,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-03c.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:01.534Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0207",
@@ -10088,7 +10106,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/plastering-springwood/#webpage\",\"url\":\"https://mipainting.com.au/plastering-springwood/\",\"name\":\"Plasterer Springwood | Mountain Homes & Condensation\",\"description\":\"Plasterers in Springwood: ceiling repairs in mountain homes and damp and condensation in cold months. Free on-site quote.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/plastering-springwood/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/plastering-springwood-hero.webp\"}},{\"@type\":\"Service\",\"@id\":\"https://mipainting.com.au/plastering-springwood/#service\",\"name\":\"Plasterers in Springwood\",\"serviceType\":[\"Plastering\",\"Ceiling repair\",\"Plaster repair\",\"Gyprock installation\"],\"provider\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"areaServed\":{\"@type\":\"Place\",\"name\":\"Springwood, NSW\"},\"url\":\"https://mipainting.com.au/plastering-springwood/\",\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/plastering-springwood/#webpage\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/plastering-springwood/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Plastering Sydney\",\"item\":\"https://mipainting.com.au/plastering-sydney/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Springwood\",\"item\":\"https://mipainting.com.au/plastering-springwood/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/plastering-springwood/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Do You Service My Suburb in Springwood?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. We do plastering and ceiling repairs in Springwood and the suburbs around it, including Faulconbridge, Valley Heights, Sun Valley, Warrimoo, Yellow Rock. If yours is not listed, call and ask.\"}},{\"@type\":\"Question\",\"name\":\"How Much Does a Plaster Repair Cost in Springwood?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Small patches cost far less than re-sheeting a ceiling. We inspect the damage in Springwood first, then quote in writing for free.\"}},{\"@type\":\"Question\",\"name\":\"How Soon Can You Start in Springwood?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Most Springwood plaster jobs start soon after the quote. A ceiling that is bowing or dropping is booked as a priority.\"}},{\"@type\":\"Question\",\"name\":\"Are You Licensed and Insured?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Our plastering work in Springwood is covered by NSW licences 244708C and 495198C, and we carry public liability insurance.\"}},{\"@type\":\"Question\",\"name\":\"Can Condensation Damage Ceilings?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, over time. Fixing ventilation helps; then we repair and seal the plaster.\"}},{\"@type\":\"Question\",\"name\":\"Why Do Ceilings Sag in Springwood Homes?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually age, a past leak, or adhesive and fixings letting go. We find the cause in your Springwood home before we repair it.\"}}]}]}",
       "hash": "37b4f7d8751c9dfd",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -10123,7 +10141,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-03c.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:01.871Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0208",
@@ -10134,7 +10155,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/plastering-st-clair/#webpage\",\"url\":\"https://mipainting.com.au/plastering-st-clair/\",\"name\":\"Plasterer St Clair | 1980s Homes & Cornices\",\"description\":\"Plasterers in St Clair: cornice and ceiling repairs in 1980s homes and patching and sanding before a repaint. Homes here are mostly 1980s brick family homes.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/plastering-st-clair/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/plastering-st-clair-hero.webp\"}},{\"@type\":\"Service\",\"@id\":\"https://mipainting.com.au/plastering-st-clair/#service\",\"name\":\"Plasterers in St Clair\",\"serviceType\":[\"Plastering\",\"Ceiling repair\",\"Plaster repair\",\"Gyprock installation\"],\"provider\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"areaServed\":{\"@type\":\"Place\",\"name\":\"St Clair, NSW\"},\"url\":\"https://mipainting.com.au/plastering-st-clair/\",\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/plastering-st-clair/#webpage\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/plastering-st-clair/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Plastering Sydney\",\"item\":\"https://mipainting.com.au/plastering-sydney/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"St Clair\",\"item\":\"https://mipainting.com.au/plastering-st-clair/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/plastering-st-clair/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Do You Service My Suburb in St Clair?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. We do plastering and ceiling repairs in St Clair and the suburbs around it, including Colyton, Erskine Park, Oxley Park, St Marys, Claremont Meadows. If yours is not listed, call and ask.\"}},{\"@type\":\"Question\",\"name\":\"How Much Does a Plaster Repair Cost in St Clair?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It depends on how much plaster is damaged, why, and how high it is. We look at it in St Clair and give you a free written quote.\"}},{\"@type\":\"Question\",\"name\":\"How Soon Can You Start in St Clair?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Call us with what you can see in St Clair. Urgent ceilings are booked first; other jobs get a written start date after the quote.\"}},{\"@type\":\"Question\",\"name\":\"Are You Licensed and Insured?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. We are licensed in NSW (244708C and 495198C) and insured for every plaster job in St Clair.\"}},{\"@type\":\"Question\",\"name\":\"Can You Patch Before Painting in St Clair?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Our plasterers patch and our painters repaint in one booking.\"}},{\"@type\":\"Question\",\"name\":\"Can You Paint After the Plaster Repair in St Clair?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. We are painters as well as plasterers, so the same crew can paint the repaired wall or ceiling in St Clair, or the whole room.\"}}]}]}",
       "hash": "938fb1e6b3d71dd9",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -10169,7 +10190,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-03c.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:02.381Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0209",
@@ -10180,7 +10204,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/plastering-st-ives/#webpage\",\"url\":\"https://mipainting.com.au/plastering-st-ives/\",\"name\":\"Plasterer St Ives | Family Homes & Renovations\",\"description\":\"Plasterers in St Ives: ceilings in large St Ives family homes and plaster for renovations and extensions. Homes here are mostly homes across St Ives.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/plastering-st-ives/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/plastering-st-ives-hero.webp\"}},{\"@type\":\"Service\",\"@id\":\"https://mipainting.com.au/plastering-st-ives/#service\",\"name\":\"Plasterers in St Ives\",\"serviceType\":[\"Plastering\",\"Ceiling repair\",\"Plaster repair\",\"Gyprock installation\"],\"provider\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"areaServed\":{\"@type\":\"Place\",\"name\":\"St Ives, NSW\"},\"url\":\"https://mipainting.com.au/plastering-st-ives/\",\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/plastering-st-ives/#webpage\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/plastering-st-ives/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Plastering Sydney\",\"item\":\"https://mipainting.com.au/plastering-sydney/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"St Ives\",\"item\":\"https://mipainting.com.au/plastering-st-ives/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/plastering-st-ives/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Do You Service My Suburb in St Ives?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. We do plastering and ceiling repairs in St Ives and the suburbs around it, including St Ives Chase, Davidson, Pymble, Gordon, Turramurra. If yours is not listed, call and ask.\"}},{\"@type\":\"Question\",\"name\":\"How Much Does a Plaster Repair Cost in St Ives?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It depends on how much plaster is damaged, why, and how high it is. We look at it in St Ives and give you a free written quote.\"}},{\"@type\":\"Question\",\"name\":\"How Soon Can You Start in St Ives?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Call us with what you can see in St Ives. Urgent ceilings are booked first; other jobs get a written start date after the quote.\"}},{\"@type\":\"Question\",\"name\":\"Are You Licensed and Insured?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. We are licensed in NSW (244708C and 495198C) and insured for every plaster job in St Ives.\"}},{\"@type\":\"Question\",\"name\":\"Do You Plaster Renovations in St Ives?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. We fix and set new walls and ceilings and repair the old.\"}},{\"@type\":\"Question\",\"name\":\"Can You Paint After the Plaster Repair in St Ives?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. We are painters as well as plasterers, so the same crew can paint the repaired wall or ceiling in St Ives, or the whole room.\"}}]}]}",
       "hash": "714634612d5e2a84",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -10215,7 +10239,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-03c.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:01.914Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0210",
@@ -10226,7 +10253,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/plastering-st-marys/#webpage\",\"url\":\"https://mipainting.com.au/plastering-st-marys/\",\"name\":\"Plasterer St Marys | Fibro-Era Ceilings & Duplexes\",\"description\":\"Plasterers in St Marys: Checking fibro-era homes for asbestos first and granny flats, duplexes and new gyprock. Free on-site quote.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/plastering-st-marys/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/plastering-st-marys-hero.webp\"}},{\"@type\":\"Service\",\"@id\":\"https://mipainting.com.au/plastering-st-marys/#service\",\"name\":\"Plasterers in St Marys\",\"serviceType\":[\"Plastering\",\"Ceiling repair\",\"Plaster repair\",\"Gyprock installation\"],\"provider\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"areaServed\":{\"@type\":\"Place\",\"name\":\"St Marys, NSW\"},\"url\":\"https://mipainting.com.au/plastering-st-marys/\",\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/plastering-st-marys/#webpage\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/plastering-st-marys/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Plastering Sydney\",\"item\":\"https://mipainting.com.au/plastering-sydney/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"St Marys\",\"item\":\"https://mipainting.com.au/plastering-st-marys/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/plastering-st-marys/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Do You Service My Suburb in St Marys?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. We do plastering and ceiling repairs in St Marys and the suburbs around it, including Oxley Park, Claremont Meadows, North St Marys, Colyton, Werrington. If yours is not listed, call and ask.\"}},{\"@type\":\"Question\",\"name\":\"How Much Does a Plaster Repair Cost in St Marys?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It depends on how much plaster is damaged, why, and how high it is. We look at it in St Marys and give you a free written quote.\"}},{\"@type\":\"Question\",\"name\":\"How Soon Can You Start in St Marys?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Call us with what you can see in St Marys. Urgent ceilings are booked first; other jobs get a written start date after the quote.\"}},{\"@type\":\"Question\",\"name\":\"Are You Licensed and Insured?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. We are licensed in NSW (244708C and 495198C) and insured for every plaster job in St Marys.\"}},{\"@type\":\"Question\",\"name\":\"Do You Test for Asbestos Before Plaster Work?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"We have suspect materials tested first; any asbestos is removed by a licensed removalist.\"}},{\"@type\":\"Question\",\"name\":\"Can You Paint After the Plaster Repair in St Marys?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. We are painters as well as plasterers, so the same crew can paint the repaired wall or ceiling in St Marys, or the whole room.\"}}]}]}",
       "hash": "0cfbdada68f3b4eb",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -10261,7 +10288,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-03c.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:01.931Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0211",
@@ -10272,7 +10302,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/plastering-sutherland/#webpage\",\"url\":\"https://mipainting.com.au/plastering-sutherland/\",\"name\":\"Plasterer Sutherland | Shire Homes & Renovations\",\"description\":\"Plasterers in Sutherland: ceiling repairs in Shire homes and units and plaster for renovations near the town centre. Free on-site quote.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/plastering-sutherland/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/plastering-small-office-plaster-set-walls-ceiling-opening.webp\"}},{\"@type\":\"Service\",\"@id\":\"https://mipainting.com.au/plastering-sutherland/#service\",\"name\":\"Plasterers in Sutherland\",\"serviceType\":[\"Plastering\",\"Ceiling repair\",\"Plaster repair\",\"Gyprock installation\"],\"provider\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"areaServed\":{\"@type\":\"Place\",\"name\":\"Sutherland, NSW\"},\"url\":\"https://mipainting.com.au/plastering-sutherland/\",\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/plastering-sutherland/#webpage\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/plastering-sutherland/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Plastering Sydney\",\"item\":\"https://mipainting.com.au/plastering-sydney/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Sutherland\",\"item\":\"https://mipainting.com.au/plastering-sutherland/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/plastering-sutherland/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Do You Service My Suburb in Sutherland?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. We do plastering and ceiling repairs in Sutherland and the suburbs around it, including Kirrawee, Jannali, Woronora, Loftus, Bonnet Bay. If yours is not listed, call and ask.\"}},{\"@type\":\"Question\",\"name\":\"How Much Does a Plaster Repair Cost in Sutherland?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Your Sutherland quote depends on the damage, access and whether painting is included. We inspect before we price it.\"}},{\"@type\":\"Question\",\"name\":\"How Soon Can You Start in Sutherland?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sagging ceilings in Sutherland are treated as a priority. Other repairs are booked after a free on-site quote, with the start date in writing.\"}},{\"@type\":\"Question\",\"name\":\"Are You Licensed and Insured?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Mi Painting and Maintenance holds NSW licences 244708C and 495198C and is insured for plastering work in Sutherland.\"}},{\"@type\":\"Question\",\"name\":\"Do You Repair Unit Ceilings in Sutherland?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. We work with owners and strata.\"}},{\"@type\":\"Question\",\"name\":\"Do You Match Cornices in Sutherland?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Where a matching or close profile is available, yes. We confirm the match for your Sutherland home at the quote.\"}}]}]}",
       "hash": "953270d9bea7db47",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -10307,7 +10337,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-03c.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:02.255Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0212",
@@ -10318,7 +10351,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/plastering-thornleigh/#webpage\",\"url\":\"https://mipainting.com.au/plastering-thornleigh/\",\"name\":\"Plasterer Thornleigh | Post-War Homes & Damp Walls\",\"description\":\"Plasterers in Thornleigh: ceilings in post-war homes near the railway and mould and damp on bush-facing walls. Free on-site quote.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/plastering-thornleigh/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/plastering-thornleigh-hero.webp\"}},{\"@type\":\"Service\",\"@id\":\"https://mipainting.com.au/plastering-thornleigh/#service\",\"name\":\"Plasterers in Thornleigh\",\"serviceType\":[\"Plastering\",\"Ceiling repair\",\"Plaster repair\",\"Gyprock installation\"],\"provider\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"areaServed\":{\"@type\":\"Place\",\"name\":\"Thornleigh, NSW\"},\"url\":\"https://mipainting.com.au/plastering-thornleigh/\",\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/plastering-thornleigh/#webpage\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/plastering-thornleigh/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Plastering Sydney\",\"item\":\"https://mipainting.com.au/plastering-sydney/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Thornleigh\",\"item\":\"https://mipainting.com.au/plastering-thornleigh/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/plastering-thornleigh/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Do You Service My Suburb in Thornleigh?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. We do plastering and ceiling repairs in Thornleigh and the suburbs around it, including Normanhurst, Westleigh, Pennant Hills, Wahroonga, Hornsby. If yours is not listed, call and ask.\"}},{\"@type\":\"Question\",\"name\":\"How Much Does a Plaster Repair Cost in Thornleigh?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A plaster repair in Thornleigh is priced on the size and cause of the damage, whether it is a wall or a ceiling, and whether you want it painted. The on-site quote is free.\"}},{\"@type\":\"Question\",\"name\":\"How Soon Can You Start in Thornleigh?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"We come out to Thornleigh to look at the damage, then confirm a start date. Anything unsafe, like a dropping ceiling, comes first.\"}},{\"@type\":\"Question\",\"name\":\"Are You Licensed and Insured?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. The plasterers we send to Thornleigh work under NSW licences 244708C and 495198C, with public liability cover.\"}},{\"@type\":\"Question\",\"name\":\"Can You Fix Mouldy Plaster in Thornleigh?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, once the damp source is addressed. We treat, repair and seal it.\"}},{\"@type\":\"Question\",\"name\":\"Do You Clean Up After Plaster Work in Thornleigh?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Plaster dust is contained as far as possible, and we clean up your Thornleigh home at the end of each day.\"}}]}]}",
       "hash": "3426982f90e6ea4f",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -10353,7 +10386,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-03c.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:02.098Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0213",
@@ -10364,7 +10400,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/plastering-west-ryde/#webpage\",\"url\":\"https://mipainting.com.au/plastering-west-ryde/\",\"name\":\"Plasterer West Ryde | Cornices, Units & Duplexes\",\"description\":\"Plasterers in West Ryde: post-war West Ryde homes with sagging ceilings and townhouse and apartment patch repairs by the station. Free on-site quote.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/plastering-west-ryde/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/plastering-west-ryde-hero.webp\"}},{\"@type\":\"Service\",\"@id\":\"https://mipainting.com.au/plastering-west-ryde/#service\",\"name\":\"Plasterers in West Ryde\",\"serviceType\":[\"Plastering\",\"Ceiling repair\",\"Plaster repair\",\"Gyprock installation\"],\"provider\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"areaServed\":{\"@type\":\"Place\",\"name\":\"West Ryde, NSW\"},\"url\":\"https://mipainting.com.au/plastering-west-ryde/\",\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/plastering-west-ryde/#webpage\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/plastering-west-ryde/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Plastering Sydney\",\"item\":\"https://mipainting.com.au/plastering-sydney/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"West Ryde\",\"item\":\"https://mipainting.com.au/plastering-west-ryde/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/plastering-west-ryde/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Do You Service My Suburb in West Ryde?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. We do plastering and ceiling repairs in West Ryde and the suburbs around it, including Denistone, Meadowbank, Melrose Park, Denistone East, Eastwood. If yours is not listed, call and ask.\"}},{\"@type\":\"Question\",\"name\":\"How Much Does a Plaster Repair Cost in West Ryde?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A plaster repair in West Ryde is priced on the size and cause of the damage, whether it is a wall or a ceiling, and whether you want it painted. The on-site quote is free.\"}},{\"@type\":\"Question\",\"name\":\"How Soon Can You Start in West Ryde?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"We come out to West Ryde to look at the damage, then confirm a start date. Anything unsafe, like a dropping ceiling, comes first.\"}},{\"@type\":\"Question\",\"name\":\"Are You Licensed and Insured?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. The plasterers we send to West Ryde work under NSW licences 244708C and 495198C, with public liability cover.\"}},{\"@type\":\"Question\",\"name\":\"Can You Fix a Sagging Ceiling in West Ryde?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. We make it safe first, then re-fix or replace the sheets.\"}},{\"@type\":\"Question\",\"name\":\"Do You Clean Up After Plaster Work in West Ryde?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Plaster dust is contained as far as possible, and we clean up your West Ryde home at the end of each day.\"}}]}]}",
       "hash": "1140c41da39ffbac",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -10399,7 +10435,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-03c.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:02.914Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0214",
@@ -10410,7 +10449,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/plastering-windsor/#webpage\",\"url\":\"https://mipainting.com.au/plastering-windsor/\",\"name\":\"Plasterer Windsor | Heritage Homes & Flood Damage\",\"description\":\"Plasterers in Windsor: plaster in heritage homes around Windsor and water-damaged ceilings after Hawkesbury floods. Homes here are mostly homes across Windsor.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/plastering-windsor/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/plastering-windsor-hero.webp\"}},{\"@type\":\"Service\",\"@id\":\"https://mipainting.com.au/plastering-windsor/#service\",\"name\":\"Plasterers in Windsor\",\"serviceType\":[\"Plastering\",\"Ceiling repair\",\"Plaster repair\",\"Gyprock installation\"],\"provider\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"areaServed\":{\"@type\":\"Place\",\"name\":\"Windsor, NSW\"},\"url\":\"https://mipainting.com.au/plastering-windsor/\",\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/plastering-windsor/#webpage\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/plastering-windsor/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Plastering Sydney\",\"item\":\"https://mipainting.com.au/plastering-sydney/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Windsor\",\"item\":\"https://mipainting.com.au/plastering-windsor/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/plastering-windsor/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Do You Service My Suburb in Windsor?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. We do plastering and ceiling repairs in Windsor and the suburbs around it, including Mulgrave, Mcgraths Hill, Clarendon, Bligh Park, Vineyard. If yours is not listed, call and ask.\"}},{\"@type\":\"Question\",\"name\":\"How Much Does a Plaster Repair Cost in Windsor?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Small patches cost far less than re-sheeting a ceiling. We inspect the damage in Windsor first, then quote in writing for free.\"}},{\"@type\":\"Question\",\"name\":\"How Soon Can You Start in Windsor?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Most Windsor plaster jobs start soon after the quote. A ceiling that is bowing or dropping is booked as a priority.\"}},{\"@type\":\"Question\",\"name\":\"Are You Licensed and Insured?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Our plastering work in Windsor is covered by NSW licences 244708C and 495198C, and we carry public liability insurance.\"}},{\"@type\":\"Question\",\"name\":\"Can You Repair Ceilings After a Flood in Windsor?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, once the structure is dry. We replace damaged plaster and seal it ready for paint.\"}},{\"@type\":\"Question\",\"name\":\"Why Do Ceilings Sag in Windsor Homes?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually age, a past leak, or adhesive and fixings letting go. We find the cause in your Windsor home before we repair it.\"}}]}]}",
       "hash": "49358563a7b4c2a8",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -10445,7 +10484,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-03c.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:02.429Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0215",
@@ -10456,7 +10498,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/can-asbestos-be-an-issue-during-bathroom-demolition/#webpage\",\"url\":\"https://mipainting.com.au/can-asbestos-be-an-issue-during-bathroom-demolition/\",\"name\":\"Asbestos in Bathroom Demolition | What to Know\",\"description\":\"Asbestos in Bathroom Demolition: what you need to know. Covers where asbestos hides in bathrooms, testing before demolition and licensed removal rules in NSW.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/can-asbestos-be-an-issue-during-bathroom-demolition/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/can-asbestos-be-an-issue-during-bathroom-demolition-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/can-asbestos-be-an-issue-during-bathroom-demolition/#article\",\"headline\":\"What to Know About Asbestos in Bathroom Demolition\",\"description\":\"Asbestos in Bathroom Demolition: what you need to know. Covers where asbestos hides in bathrooms, testing before demolition and licensed removal rules in NSW.\",\"url\":\"https://mipainting.com.au/can-asbestos-be-an-issue-during-bathroom-demolition/\",\"image\":[\"https://mipainting.com.au/uploads/can-asbestos-be-an-issue-during-bathroom-demolition-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/can-asbestos-be-an-issue-during-bathroom-demolition/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"asbestos bathroom demolition\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/can-asbestos-be-an-issue-during-bathroom-demolition/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"What to Know About Asbestos in Bathroom Demolition\",\"item\":\"https://mipainting.com.au/can-asbestos-be-an-issue-during-bathroom-demolition/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/can-asbestos-be-an-issue-during-bathroom-demolition/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How Do I Know If My Bathroom Has Asbestos?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Have suspect materials tested by a licensed assessor or accredited laboratory. Homes built before about 1990 are most at risk.\"}},{\"@type\":\"Question\",\"name\":\"Can I Remove Asbestos Myself in NSW?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Homeowners can legally remove less than 10 mÂ² of non-friable asbestos, but SafeWork NSW recommends a licensed professional.\"}},{\"@type\":\"Question\",\"name\":\"Is Asbestos Behind Tiles Dangerous?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It is low risk while intact. Breaking, drilling or demolishing it releases fibres.\"}},{\"@type\":\"Question\",\"name\":\"Who Removes Friable Asbestos?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Only a Class A licensed removalist.\"}}]}]}",
       "hash": "f018abdfd0e5af59",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -10491,7 +10533,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05c.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:02.415Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0216",
@@ -10502,7 +10547,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/can-waterproof-gyprock-be-used-in-all-areas-of-a-home/#webpage\",\"url\":\"https://mipainting.com.au/can-waterproof-gyprock-be-used-in-all-areas-of-a-home/\",\"name\":\"Waterproof Gyprock | Where It Can and Cannot Go\",\"description\":\"Can Waterproof Gyprock Be Used Everywhere? Covers wet area boards explained, where it is required and limits of water-resistant board.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/can-waterproof-gyprock-be-used-in-all-areas-of-a-home/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/roof-painting-corrugated-metal-roof-sheet-painted-steel-rail.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/can-waterproof-gyprock-be-used-in-all-areas-of-a-home/#article\",\"headline\":\"Can Waterproof Gyprock Be Used Everywhere?\",\"description\":\"Can Waterproof Gyprock Be Used Everywhere? Covers wet area boards explained, where it is required and limits of water-resistant board.\",\"url\":\"https://mipainting.com.au/can-waterproof-gyprock-be-used-in-all-areas-of-a-home/\",\"image\":[\"https://mipainting.com.au/uploads/roof-painting-corrugated-metal-roof-sheet-painted-steel-rail.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/can-waterproof-gyprock-be-used-in-all-areas-of-a-home/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"waterproof gyprock\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/can-waterproof-gyprock-be-used-in-all-areas-of-a-home/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Can Waterproof Gyprock Be Used Everywhere?\",\"item\":\"https://mipainting.com.au/can-waterproof-gyprock-be-used-in-all-areas-of-a-home/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/can-waterproof-gyprock-be-used-in-all-areas-of-a-home/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Is Green or Blue Plasterboard Waterproof?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. The coloured facing marks a water-resistant board. It resists moisture but still needs a waterproofing membrane wherever water reaches it directly, such as inside a shower.\"}},{\"@type\":\"Question\",\"name\":\"Can I Tile Straight Onto Wet Area Board?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Outside the shower and away from direct water, tiles can usually go onto wet area board with the right adhesive. Inside the shower the board must be waterproofed first.\"}},{\"@type\":\"Question\",\"name\":\"Should I Use Wet Area Board on a Bathroom Ceiling?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It is a sensible choice for a steamy bathroom ceiling, especially with a poor exhaust fan. Pair it with a mould-resistant ceiling paint and good ventilation.\"}},{\"@type\":\"Question\",\"name\":\"Is Wet Area Board Much More Expensive?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It costs more per sheet than standard board, which is why it is usually limited to wet rooms rather than used through the whole house.\"}}]}]}",
       "hash": "6776e04710e52074",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -10537,7 +10582,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05a.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:02.533Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0217",
@@ -10548,7 +10596,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/can-you-make-a-painted-door-look-spray-finished-with-a-brush-spray-paint-finishes/#webpage\",\"url\":\"https://mipainting.com.au/can-you-make-a-painted-door-look-spray-finished-with-a-brush-spray-paint-finishes/\",\"name\":\"Can a Brushed Door Look Spray Finished?\",\"description\":\"Can a Brushed Door Look Spray Finished? Covers brush and paint choice, laying off technique and steel and timber doors.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/can-you-make-a-painted-door-look-spray-finished-with-a-brush-spray-paint-finishes/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/can-you-make-a-painted-door-look-spray-finished-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/can-you-make-a-painted-door-look-spray-finished-with-a-brush-spray-paint-finishes/#article\",\"headline\":\"Can a Brushed Door Look Spray Finished?\",\"description\":\"Can a Brushed Door Look Spray Finished? Covers brush and paint choice, laying off technique and steel and timber doors.\",\"url\":\"https://mipainting.com.au/can-you-make-a-painted-door-look-spray-finished-with-a-brush-spray-paint-finishes/\",\"image\":[\"https://mipainting.com.au/uploads/can-you-make-a-painted-door-look-spray-finished-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/can-you-make-a-painted-door-look-spray-finished-with-a-brush-spray-paint-finishes/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"painting a door\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/can-you-make-a-painted-door-look-spray-finished-with-a-brush-spray-paint-finishes/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Can a Brushed Door Look Spray Finished?\",\"item\":\"https://mipainting.com.au/can-you-make-a-painted-door-look-spray-finished-with-a-brush-spray-paint-finishes/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/can-you-make-a-painted-door-look-spray-finished-with-a-brush-spray-paint-finishes/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Should I Paint a Door on or Off Its Hinges?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Off, laid flat, gives the smoothest finish.\"}},{\"@type\":\"Question\",\"name\":\"What Paint Gives the Smoothest Finish on Doors?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A self-levelling water-based enamel in satin or semi-gloss.\"}},{\"@type\":\"Question\",\"name\":\"How Many Coats Does a Door Need?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually a primer where needed and two top coats.\"}},{\"@type\":\"Question\",\"name\":\"Is Spraying Doors Better Than Brushing?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"For a flawless finish, yes, especially in gloss.\"}}]}]}",
       "hash": "c58f87faaa8fc908",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -10583,7 +10631,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05b.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:02.904Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0218",
@@ -10594,7 +10645,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/can-you-paint-aluminium-window-frames/#webpage\",\"url\":\"https://mipainting.com.au/can-you-paint-aluminium-window-frames/\",\"name\":\"Can You Paint Aluminium Window Frames?\",\"description\":\"Can You Paint Aluminium Window Frames? Covers etch primers, spray vs brush and durability expectations. Advice from Sydney painters.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/can-you-paint-aluminium-window-frames/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/can-you-paint-aluminium-window-frames-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/can-you-paint-aluminium-window-frames/#article\",\"headline\":\"Can You Paint Aluminium Window Frames?\",\"description\":\"Can You Paint Aluminium Window Frames? Covers etch primers, spray vs brush and durability expectations. Advice from Sydney painters.\",\"url\":\"https://mipainting.com.au/can-you-paint-aluminium-window-frames/\",\"image\":[\"https://mipainting.com.au/uploads/can-you-paint-aluminium-window-frames-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/can-you-paint-aluminium-window-frames/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"can you paint aluminium window frames\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/can-you-paint-aluminium-window-frames/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Can You Paint Aluminium Window Frames?\",\"item\":\"https://mipainting.com.au/can-you-paint-aluminium-window-frames/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/can-you-paint-aluminium-window-frames/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can You Paint Aluminium Windows a Different Colour?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. With the right preparation and primer, aluminium frames can be resprayed in a new colour.\"}},{\"@type\":\"Question\",\"name\":\"How Long Does Painted Aluminium Last?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Years, if it is well prepared and looked after, though not as long as a factory powder coat.\"}},{\"@type\":\"Question\",\"name\":\"Can You Paint Anodised Aluminium?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, with thorough cleaning, scuffing and an etch or adhesion primer.\"}},{\"@type\":\"Question\",\"name\":\"Do the Windows Need to Be Removed?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Frames are usually masked and sprayed in place.\"}}]}]}",
       "hash": "b9fc928d9a64b018",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -10629,7 +10680,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05b.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:02.780Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0219",
@@ -10640,7 +10694,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/can-you-paint-over-gloss-paint-without-sanding-it-first/#webpage\",\"url\":\"https://mipainting.com.au/can-you-paint-over-gloss-paint-without-sanding-it-first/\",\"name\":\"Painting Over Gloss Paint Without Sanding\",\"description\":\"Can You Paint Over Gloss Without Sanding? Covers bonding primers, oil vs water-based gloss and thinning gloss paint.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/can-you-paint-over-gloss-paint-without-sanding-it-first/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/can-you-paint-over-gloss-paint-without-sanding-it-first-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/can-you-paint-over-gloss-paint-without-sanding-it-first/#article\",\"headline\":\"Can You Paint Over Gloss Without Sanding?\",\"description\":\"Can You Paint Over Gloss Without Sanding? Covers bonding primers, oil vs water-based gloss and thinning gloss paint.\",\"url\":\"https://mipainting.com.au/can-you-paint-over-gloss-paint-without-sanding-it-first/\",\"image\":[\"https://mipainting.com.au/uploads/can-you-paint-over-gloss-paint-without-sanding-it-first-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/can-you-paint-over-gloss-paint-without-sanding-it-first/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"paint over gloss paint\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/can-you-paint-over-gloss-paint-without-sanding-it-first/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Can You Paint Over Gloss Without Sanding?\",\"item\":\"https://mipainting.com.au/can-you-paint-over-gloss-paint-without-sanding-it-first/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/can-you-paint-over-gloss-paint-without-sanding-it-first/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can I Paint Over Gloss Without Primer?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Only with the same type of paint over a well-cleaned, scuffed surface. A bonding primer is the safer choice.\"}},{\"@type\":\"Question\",\"name\":\"Why Is My Paint Peeling Off Old Gloss?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually water-based paint over oil-based gloss without a bonding primer.\"}},{\"@type\":\"Question\",\"name\":\"How Do I Tell If Paint Is Oil-Based?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Rub it with methylated spirits on a cotton bud. Water-based paint softens; oil-based does not.\"}},{\"@type\":\"Question\",\"name\":\"Is a Light Sand Still Needed with a Bonding Primer?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It is not always required, but a light scuff gives the primer a better grip.\"}}]}]}",
       "hash": "dbd041483fdbee87",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -10675,7 +10729,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05b.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:02.788Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0220",
@@ -10686,7 +10743,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/can-you-paint-over-wallpaper/#webpage\",\"url\":\"https://mipainting.com.au/can-you-paint-over-wallpaper/\",\"name\":\"Can You Paint Over Wallpaper or Remove It First?\",\"description\":\"Can You Paint Over Wallpaper? Covers when painting over works, why removal is usually better and removing wallpaper cleanly.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/can-you-paint-over-wallpaper/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/can-you-paint-over-wallpaper-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/can-you-paint-over-wallpaper/#article\",\"headline\":\"Can You Paint Over Wallpaper?\",\"description\":\"Can You Paint Over Wallpaper? Covers when painting over works, why removal is usually better and removing wallpaper cleanly.\",\"url\":\"https://mipainting.com.au/can-you-paint-over-wallpaper/\",\"image\":[\"https://mipainting.com.au/uploads/can-you-paint-over-wallpaper-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/can-you-paint-over-wallpaper/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"can you paint over wallpaper\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/can-you-paint-over-wallpaper/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Can You Paint Over Wallpaper?\",\"item\":\"https://mipainting.com.au/can-you-paint-over-wallpaper/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/can-you-paint-over-wallpaper/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Will Paint Stick to Wallpaper?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It can if the paper is sound and primed with an oil or shellac-based primer, but seams often show through.\"}},{\"@type\":\"Question\",\"name\":\"Can You Paint Over Vinyl Wallpaper?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Not reliably. Peel the vinyl face off first.\"}},{\"@type\":\"Question\",\"name\":\"Is It Hard to Remove Painted Wallpaper?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Paint seals the paper, so it needs scoring and longer soaking or steaming.\"}},{\"@type\":\"Question\",\"name\":\"Do Walls Need Repair After Removing Wallpaper?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Often. Expect some patching, sanding and sealing before paint.\"}}]}]}",
       "hash": "9b3e7f018ba7a1b1",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -10721,7 +10778,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05b.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:02.804Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0221",
