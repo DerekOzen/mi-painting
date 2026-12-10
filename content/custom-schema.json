@@ -10792,7 +10792,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/can-you-paint-tiles/#webpage\",\"url\":\"https://mipainting.com.au/can-you-paint-tiles/\",\"name\":\"Can You Paint Tiles? Bathroom and Kitchen Guide\",\"description\":\"Can You Paint Tiles? Covers wall vs floor tiles, prep and primers and how long painted tiles last. Advice from Sydney painters.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/can-you-paint-tiles/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/can-you-paint-tiles-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/can-you-paint-tiles/#article\",\"headline\":\"Can You Paint Tiles?\",\"description\":\"Can You Paint Tiles? Covers wall vs floor tiles, prep and primers and how long painted tiles last. Advice from Sydney painters.\",\"url\":\"https://mipainting.com.au/can-you-paint-tiles/\",\"image\":[\"https://mipainting.com.au/uploads/can-you-paint-tiles-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/can-you-paint-tiles/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"can you paint tiles\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/can-you-paint-tiles/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Can You Paint Tiles?\",\"item\":\"https://mipainting.com.au/can-you-paint-tiles/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/can-you-paint-tiles/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can You Paint Bathroom Tiles?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Wall tiles outside the shower, yes, with a tile primer. Not inside the shower.\"}},{\"@type\":\"Question\",\"name\":\"Can You Paint Floor Tiles?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It is not recommended. Foot traffic wears the paint quickly.\"}},{\"@type\":\"Question\",\"name\":\"Do You Need Special Paint for Tiles?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"You need a tile or bonding primer, then a durable top coat that suits it.\"}},{\"@type\":\"Question\",\"name\":\"How Long Do Painted Tiles Last?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A few years in low-wear areas, if the tiles were cleaned and primed properly.\"}}]}]}",
       "hash": "bf9e3534a6e42a09",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -10827,7 +10827,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05b.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:20.981Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0222",
@@ -10838,7 +10841,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/can-you-safely-paint-over-rust-stains/#webpage\",\"url\":\"https://mipainting.com.au/can-you-safely-paint-over-rust-stains/\",\"name\":\"Can You Paint Over Rust? Stains and Metal\",\"description\":\"Can You Paint Over Rust Stains? Covers rust stains vs active rust, converters and primers and when metal needs replacing.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/can-you-safely-paint-over-rust-stains/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/can-you-safely-paint-over-rust-stains-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/can-you-safely-paint-over-rust-stains/#article\",\"headline\":\"Can You Paint Over Rust Stains?\",\"description\":\"Can You Paint Over Rust Stains? Covers rust stains vs active rust, converters and primers and when metal needs replacing.\",\"url\":\"https://mipainting.com.au/can-you-safely-paint-over-rust-stains/\",\"image\":[\"https://mipainting.com.au/uploads/can-you-safely-paint-over-rust-stains-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/can-you-safely-paint-over-rust-stains/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"paint over rust\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/can-you-safely-paint-over-rust-stains/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Can You Paint Over Rust Stains?\",\"item\":\"https://mipainting.com.au/can-you-safely-paint-over-rust-stains/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/can-you-safely-paint-over-rust-stains/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can I Paint Straight Over Rust?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Not over loose rust. Remove the flaking rust, treat what is left with a converter or primer, then paint.\"}},{\"@type\":\"Question\",\"name\":\"What Stops Rust Stains Bleeding Through Paint?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A stain-blocking primer applied after cleaning. Ordinary paint lets the stain come back.\"}},{\"@type\":\"Question\",\"name\":\"Does Rust Converter Replace Primer?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Some converters are designed to be painted directly; others need a primer. Follow the product label.\"}},{\"@type\":\"Question\",\"name\":\"Why Does Rust Come Back After Painting?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually the loose rust was not removed, the metal was not primed, or water is still reaching the steel.\"}}]}]}",
       "hash": "9726251821e09010",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -10873,7 +10876,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05a.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:21.352Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0223",
@@ -10884,7 +10890,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/can-you-use-exterior-paint-inside/#webpage\",\"url\":\"https://mipainting.com.au/can-you-use-exterior-paint-inside/\",\"name\":\"Can You Use Exterior Paint Inside the House?\",\"description\":\"Can You Use Exterior Paint Inside? Covers why it is not recommended, odour and VOCs and the exceptions. Advice from Sydney painters.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/can-you-use-exterior-paint-inside/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/can-you-use-exterior-paint-inside-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/can-you-use-exterior-paint-inside/#article\",\"headline\":\"Can You Use Exterior Paint Inside?\",\"description\":\"Can You Use Exterior Paint Inside? Covers why it is not recommended, odour and VOCs and the exceptions. Advice from Sydney painters.\",\"url\":\"https://mipainting.com.au/can-you-use-exterior-paint-inside/\",\"image\":[\"https://mipainting.com.au/uploads/can-you-use-exterior-paint-inside-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/can-you-use-exterior-paint-inside/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"can you use exterior paint inside\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/can-you-use-exterior-paint-inside/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Can You Use Exterior Paint Inside?\",\"item\":\"https://mipainting.com.au/can-you-use-exterior-paint-inside/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/can-you-use-exterior-paint-inside/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Is Exterior Paint Toxic Indoors?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Not necessarily, but some exterior paints release more VOCs and odour, so they are not recommended for living spaces.\"}},{\"@type\":\"Question\",\"name\":\"Can I Use Exterior Paint in a Bathroom?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Use a wet-room interior paint instead. It is made for humidity indoors.\"}},{\"@type\":\"Question\",\"name\":\"Can I Use Interior Paint Outside?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. It will chalk, fade and fail in the weather.\"}},{\"@type\":\"Question\",\"name\":\"Is Exterior Paint More Durable?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Outdoors, yes. Indoors, a quality washable interior paint is the more durable choice.\"}}]}]}",
       "hash": "8ee2603aa7809519",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -10919,7 +10925,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05b.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:21.041Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0224",
@@ -10930,7 +10939,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/choosing-a-strata-painting-contractor-sydney/#webpage\",\"url\":\"https://mipainting.com.au/choosing-a-strata-painting-contractor-sydney/\",\"name\":\"How to Choose a Strata Painting Contractor\",\"description\":\"What to Look for in a Strata Painting Contractor. Covers insurance and compliance, comparing scopes and managing residents.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/choosing-a-strata-painting-contractor-sydney/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/commercial-painting-office-charcoal-white-painted-walls-new-carpet.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/choosing-a-strata-painting-contractor-sydney/#article\",\"headline\":\"What to Look for in a Strata Painting Contractor\",\"description\":\"What to Look for in a Strata Painting Contractor. Covers insurance and compliance, comparing scopes and managing residents.\",\"url\":\"https://mipainting.com.au/choosing-a-strata-painting-contractor-sydney/\",\"image\":[\"https://mipainting.com.au/uploads/commercial-painting-office-charcoal-white-painted-walls-new-carpet.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/choosing-a-strata-painting-contractor-sydney/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"strata painting contractor\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/choosing-a-strata-painting-contractor-sydney/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"What to Look for in a Strata Painting Contractor\",\"item\":\"https://mipainting.com.au/choosing-a-strata-painting-contractor-sydney/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/choosing-a-strata-painting-contractor-sydney/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What Should a Strata Painting Quote Include?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Areas, surfaces, preparation, coats, paint system, access method, program and how repairs are handled.\"}},{\"@type\":\"Question\",\"name\":\"Who Approves a Strata Repaint?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually the owners corporation at a general meeting, depending on the cost and the by-laws.\"}},{\"@type\":\"Question\",\"name\":\"Do Strata Painters Need Insurance?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Ask for public liability and workers compensation certificates.\"}},{\"@type\":\"Question\",\"name\":\"How Long Does a Strata Repaint Take?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It depends on the building and access. Small blocks can take a few weeks; large sites much longer.\"}}]}]}",
       "hash": "46c964deb24d2e49",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -10965,7 +10974,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05c.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:20.994Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0225",
@@ -10976,7 +10988,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/common-diy-exterior-painting-mistakes-that-cost-homeowners-more-in-the-long-run/#webpage\",\"url\":\"https://mipainting.com.au/common-diy-exterior-painting-mistakes-that-cost-homeowners-more-in-the-long-run/\",\"name\":\"DIY Exterior Painting Mistakes That Cost More\",\"description\":\"Common DIY Exterior Painting Mistakes. Covers skipping wash and prep, wrong weather, wrong paint and working at height safely.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/common-diy-exterior-painting-mistakes-that-cost-homeowners-more-in-the-long-run/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/common-diy-exterior-painting-mistakes-that-cost-homeowners-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/common-diy-exterior-painting-mistakes-that-cost-homeowners-more-in-the-long-run/#article\",\"headline\":\"Common DIY Exterior Painting Mistakes\",\"description\":\"Common DIY Exterior Painting Mistakes. Covers skipping wash and prep, wrong weather, wrong paint and working at height safely.\",\"url\":\"https://mipainting.com.au/common-diy-exterior-painting-mistakes-that-cost-homeowners-more-in-the-long-run/\",\"image\":[\"https://mipainting.com.au/uploads/common-diy-exterior-painting-mistakes-that-cost-homeowners-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/common-diy-exterior-painting-mistakes-that-cost-homeowners-more-in-the-long-run/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"diy exterior painting mistakes\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/common-diy-exterior-painting-mistakes-that-cost-homeowners-more-in-the-long-run/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Common DIY Exterior Painting Mistakes\",\"item\":\"https://mipainting.com.au/common-diy-exterior-painting-mistakes-that-cost-homeowners-more-in-the-long-run/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/common-diy-exterior-painting-mistakes-that-cost-homeowners-more-in-the-long-run/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What Is the Biggest DIY Exterior Painting Mistake?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Skipping preparation. Washing, scraping, sanding and priming decide how long the paint lasts.\"}},{\"@type\":\"Question\",\"name\":\"Can I Paint the Outside of My House in Summer?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, but avoid direct midday sun and very hot days. Follow the shade and check the tin for temperature limits.\"}},{\"@type\":\"Question\",\"name\":\"How Long After Rain Can I Paint Outside?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Wait until the surface is completely dry, which may be a day or more for timber and masonry after heavy rain.\"}},{\"@type\":\"Question\",\"name\":\"Do I Need to Prime Before Painting Outside?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Bare timber, metal, new render and patched areas need primer. Sound, clean paint in good condition may not.\"}}]}]}",
       "hash": "1cc81a668047879b",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -11011,7 +11023,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05a.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:21.325Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0226",
@@ -11022,7 +11037,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/cost-to-paint-a-house-in-sydney/#webpage\",\"url\":\"https://mipainting.com.au/cost-to-paint-a-house-in-sydney/\",\"name\":\"Cost to Paint a House in Sydney (2026 Guide)\",\"description\":\"How much it costs to paint a house in Sydney: typical price ranges by job and house size, per square metre rates, and what pushes a quote up.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/cost-to-paint-a-house-in-sydney/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/interior-painting-painters-work-kitchen-living-area.webp\"}},{\"@type\":\"BlogPosting\",\"@id\":\"https://mipainting.com.au/cost-to-paint-a-house-in-sydney/#article\",\"headline\":\"How Much Does It Cost to Paint a House in Sydney?\",\"description\":\"How much it costs to paint a house in Sydney: typical price ranges by job and house size, per square metre rates, and what pushes a quote up.\",\"url\":\"https://mipainting.com.au/cost-to-paint-a-house-in-sydney/\",\"image\":[\"https://mipainting.com.au/uploads/interior-painting-painters-work-kitchen-living-area.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/cost-to-paint-a-house-in-sydney/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"House painting costs in Sydney\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/cost-to-paint-a-house-in-sydney/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Blog\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Cost to Paint a House in Sydney\",\"item\":\"https://mipainting.com.au/cost-to-paint-a-house-in-sydney/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/cost-to-paint-a-house-in-sydney/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How Much Does It Cost to Paint the Inside of a 3-Bedroom House in Sydney?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"What's The Damage's December 2026 Sydney guide puts a full interior repaint of a three-bedroom house at $4,000 to $9,500, with $6,500 typical, including GST. Where your job lands depends on ceiling height, how much trim and how many doors are included, and how much repair work the walls need first.\"}},{\"@type\":\"Question\",\"name\":\"How Much Does It Cost to Paint the Outside of a House in Sydney?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The same guide lists $4,000 to $10,000 for a single-storey exterior and $7,500 to $18,000 for a two-storey home. Timber and weatherboard homes sit toward the top of those ranges because of the extra scraping, sanding and priming.\"}},{\"@type\":\"Question\",\"name\":\"How Much Do Painters Charge per Square Metre in Sydney?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Published Sydney figures are about $20 to $40 per square metre for interior walls and ceilings and $25 to $60 for exterior walls. The square metres are the surface being painted, not the floor area of the house.\"}},{\"@type\":\"Question\",\"name\":\"Is It Cheaper to Paint the Inside or the Outside of a House?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Per square metre, interior work usually costs less. Exterior painting needs more preparation, depends on the weather, and often needs ladders or scaffolding to reach the second storey.\"}},{\"@type\":\"Question\",\"name\":\"Do You Give Free Quotes for House Painting?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Mi Painting & Maintenance gives free on-site quotes across Sydney. We look at the walls, ceilings and trim, then give you a written quote that lists the surfaces, the preparation and the paint.\"}}]}]}",
       "hash": "23b8f13c32d732c1",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -11057,7 +11072,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-01.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:21.159Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0227",
@@ -11068,7 +11086,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/diy-patching-mistakes-that-create-bigger-plaster-problems-and-how-to-fix-them/#webpage\",\"url\":\"https://mipainting.com.au/diy-patching-mistakes-that-create-bigger-plaster-problems-and-how-to-fix-them/\",\"name\":\"DIY Plaster Patching Mistakes and How to Fix Them\",\"description\":\"DIY Plaster Patching Mistakes (and How to Fix Them). Covers why patches crack or sink, can DIY match a pro finish and fixing a failed patch.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/diy-patching-mistakes-that-create-bigger-plaster-problems-and-how-to-fix-them/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/diy-patching-mistakes-that-create-bigger-plaster-problems-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/diy-patching-mistakes-that-create-bigger-plaster-problems-and-how-to-fix-them/#article\",\"headline\":\"DIY Plaster Patching Mistakes and How to Fix Them\",\"description\":\"DIY Plaster Patching Mistakes (and How to Fix Them). Covers why patches crack or sink, can DIY match a pro finish and fixing a failed patch.\",\"url\":\"https://mipainting.com.au/diy-patching-mistakes-that-create-bigger-plaster-problems-and-how-to-fix-them/\",\"image\":[\"https://mipainting.com.au/uploads/diy-patching-mistakes-that-create-bigger-plaster-problems-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/diy-patching-mistakes-that-create-bigger-plaster-problems-and-how-to-fix-them/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"diy plaster patching\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/diy-patching-mistakes-that-create-bigger-plaster-problems-and-how-to-fix-them/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"DIY Plaster Patching Mistakes and How to Fix Them\",\"item\":\"https://mipainting.com.au/diy-patching-mistakes-that-create-bigger-plaster-problems-and-how-to-fix-them/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/diy-patching-mistakes-that-create-bigger-plaster-problems-and-how-to-fix-them/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Why Does My Patch Show Through the Paint?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Either the patch is raised or sunken, or it was not sealed. Filler absorbs paint differently from the wall around it, so an unsealed patch looks duller or shinier than the rest.\"}},{\"@type\":\"Question\",\"name\":\"Can I Patch Over an Old Patch?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Only if the old patch is sound. If it is cracked, loose or sinking, cut it back first or the new coat will fail with it.\"}},{\"@type\":\"Question\",\"name\":\"How Long Should Filler Dry Before Painting?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It depends on the product and the thickness. Check the bag or tub, and test by touch: the compound should be evenly light in colour and hard right through.\"}},{\"@type\":\"Question\",\"name\":\"Is a Patch Kit Enough for a Large Hole?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Self-adhesive mesh patches work for small holes. For holes bigger than a fist, a backing piece and an off-cut of plasterboard give a stronger repair.\"}}]}]}",
       "hash": "0a9a8c91893f8055",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -11103,7 +11121,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05a.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:21.494Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0228",
@@ -11114,7 +11135,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/does-commercial-building-paint-affect-brand-perception/#webpage\",\"url\":\"https://mipainting.com.au/does-commercial-building-paint-affect-brand-perception/\",\"name\":\"How Paint Affects Commercial and Retail Spaces\",\"description\":\"How Paint Colour Shapes a Commercial Brand. Covers colour and brand perception, retail and customer response and when to repaint a lobby.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/does-commercial-building-paint-affect-brand-perception/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/commercial-painting-painter-ladders-commercial-room-under-plastic-protection.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/does-commercial-building-paint-affect-brand-perception/#article\",\"headline\":\"How Paint Colour Shapes a Commercial Brand\",\"description\":\"How Paint Colour Shapes a Commercial Brand. Covers colour and brand perception, retail and customer response and when to repaint a lobby.\",\"url\":\"https://mipainting.com.au/does-commercial-building-paint-affect-brand-perception/\",\"image\":[\"https://mipainting.com.au/uploads/commercial-painting-painter-ladders-commercial-room-under-plastic-protection.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/does-commercial-building-paint-affect-brand-perception/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"commercial building paint\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/does-commercial-building-paint-affect-brand-perception/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How Paint Colour Shapes a Commercial Brand\",\"item\":\"https://mipainting.com.au/does-commercial-building-paint-affect-brand-perception/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/does-commercial-building-paint-affect-brand-perception/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can Paint Be Matched to Brand Colours?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Colours can be matched to brand references and checked with samples on site.\"}},{\"@type\":\"Question\",\"name\":\"How Often Should a Shopfront Be Repainted?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"When it looks tired or no longer matches the brand; high-traffic areas need it more often.\"}},{\"@type\":\"Question\",\"name\":\"Does Exterior Colour Affect Customers?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It shapes first impressions and recognition before anyone walks in.\"}},{\"@type\":\"Question\",\"name\":\"Can You Repaint Without Closing the Business?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually, with after-hours or staged work.\"}}]}]}",
       "hash": "5d38ebca3dc90271",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -11149,7 +11170,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05c.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:21.453Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0229",
@@ -11160,7 +11184,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/does-weather-affect-the-best-time-to-paint-house-interior/#webpage\",\"url\":\"https://mipainting.com.au/does-weather-affect-the-best-time-to-paint-house-interior/\",\"name\":\"Best Time of Year to Paint Your House Interior\",\"description\":\"When Is the Best Time to Paint Inside Your House? Covers temperature and humidity limits, painting in winter and drying and recoat times.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/does-weather-affect-the-best-time-to-paint-house-interior/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/does-weather-affect-the-best-time-to-paint-house-interior-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/does-weather-affect-the-best-time-to-paint-house-interior/#article\",\"headline\":\"When Is the Best Time to Paint Inside Your House?\",\"description\":\"When Is the Best Time to Paint Inside Your House? Covers temperature and humidity limits, painting in winter and drying and recoat times.\",\"url\":\"https://mipainting.com.au/does-weather-affect-the-best-time-to-paint-house-interior/\",\"image\":[\"https://mipainting.com.au/uploads/does-weather-affect-the-best-time-to-paint-house-interior-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/does-weather-affect-the-best-time-to-paint-house-interior/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"best time to paint house interior\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/does-weather-affect-the-best-time-to-paint-house-interior/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"When Is the Best Time to Paint Inside Your House?\",\"item\":\"https://mipainting.com.au/does-weather-affect-the-best-time-to-paint-house-interior/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/does-weather-affect-the-best-time-to-paint-house-interior/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can You Paint Inside in Winter?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, if rooms are kept above the minimum temperature on the tin.\"}},{\"@type\":\"Question\",\"name\":\"Is It Bad to Paint When It Is Humid?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It slows drying. Allow longer between coats and ventilate.\"}},{\"@type\":\"Question\",\"name\":\"What Is the Best Month to Paint Inside?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Mild months in spring and autumn are easiest.\"}},{\"@type\":\"Question\",\"name\":\"How Long Does Interior Paint Take to Dry?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Touch dry in an hour or two; recoat as the tin says, longer in cold or humid weather.\"}}]}]}",
       "hash": "ec72cec2d9b1f5c2",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -11195,7 +11219,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05c.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:21.510Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0230",
@@ -11206,7 +11233,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/exterior-timber-varnish-how-often/#webpage\",\"url\":\"https://mipainting.com.au/exterior-timber-varnish-how-often/\",\"name\":\"How Often to Re-Varnish Exterior Timber\",\"description\":\"How Often Does Exterior Timber Need Re-Varnishing? Covers signs it is due, intervals by exposure and maintenance coats.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/exterior-timber-varnish-how-often/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/exterior-timber-varnish-how-often-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/exterior-timber-varnish-how-often/#article\",\"headline\":\"How Often Does Exterior Timber Need Re-Varnishing?\",\"description\":\"How Often Does Exterior Timber Need Re-Varnishing? Covers signs it is due, intervals by exposure and maintenance coats.\",\"url\":\"https://mipainting.com.au/exterior-timber-varnish-how-often/\",\"image\":[\"https://mipainting.com.au/uploads/exterior-timber-varnish-how-often-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/exterior-timber-varnish-how-often/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"how often to varnish exterior timber\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/exterior-timber-varnish-how-often/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How Often Does Exterior Timber Need Re-Varnishing?\",\"item\":\"https://mipainting.com.au/exterior-timber-varnish-how-often/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/exterior-timber-varnish-how-often/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How Long Does Exterior Varnish Last?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"In full sun, often one to three years before it needs a maintenance coat.\"}},{\"@type\":\"Question\",\"name\":\"Can I Put New Varnish Over Old Varnish?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, if the old finish is sound. Clean and lightly sand first.\"}},{\"@type\":\"Question\",\"name\":\"Is Oil or Varnish Better for Outdoor Timber?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Oils are easier to maintain; film finishes look glossier but need stripping when they fail.\"}},{\"@type\":\"Question\",\"name\":\"Why Does Varnish Peel Outdoors?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"UV breaks down the film, and moisture gets under it.\"}}]}]}",
       "hash": "4ab7f3a647edfb45",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -11241,7 +11268,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05b.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:21.641Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0231",
@@ -11252,7 +11282,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/gyprock-drying-time-before-painting/#webpage\",\"url\":\"https://mipainting.com.au/gyprock-drying-time-before-painting/\",\"name\":\"Gyprock Drying Time Before Painting\",\"description\":\"How Long Does Gyprock Take to Dry Before Painting? Covers base and top coat drying, sealer undercoats and weather effects.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/gyprock-drying-time-before-painting/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/gyprock-drying-time-before-painting-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/gyprock-drying-time-before-painting/#article\",\"headline\":\"How Long Does Gyprock Take to Dry Before Painting?\",\"description\":\"How Long Does Gyprock Take to Dry Before Painting? Covers base and top coat drying, sealer undercoats and weather effects.\",\"url\":\"https://mipainting.com.au/gyprock-drying-time-before-painting/\",\"image\":[\"https://mipainting.com.au/uploads/gyprock-drying-time-before-painting-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/gyprock-drying-time-before-painting/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"how long before painting new gyprock\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/gyprock-drying-time-before-painting/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How Long Does Gyprock Take to Dry Before Painting?\",\"item\":\"https://mipainting.com.au/gyprock-drying-time-before-painting/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/gyprock-drying-time-before-painting/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can I Paint Gyprock the Same Day?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Only if every coat of compound is fully dry, which is rare on the same day. Painting over damp compound causes cracking, bubbling and shrinkage that shows through.\"}},{\"@type\":\"Question\",\"name\":\"Do I Need to Seal New Plasterboard?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. A plasterboard sealer undercoat stops the joints flashing through the paint and helps the top coats stick.\"}},{\"@type\":\"Question\",\"name\":\"How Do I Know the Compound Is Dry?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It turns an even pale colour all over and feels room temperature, not cool, to the touch. Thick areas such as corners are the last to dry.\"}},{\"@type\":\"Question\",\"name\":\"Does Wet Area Board Dry Differently?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The board does not need drying, but the joints dry at the same rate as any compound. In a bathroom, keep the exhaust fan running and the door open while it dries.\"}}]}]}",
       "hash": "0f775ec8af2c8db9",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -11287,7 +11317,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05a.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:21.788Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0232",
@@ -11298,7 +11331,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/hairline-vs-structural-cracks-how-to-tell-what-your-sydney-home-is-showing/#webpage\",\"url\":\"https://mipainting.com.au/hairline-vs-structural-cracks-how-to-tell-what-your-sydney-home-is-showing/\",\"name\":\"Hairline vs Structural Cracks in Walls\",\"description\":\"How to Tell Hairline Cracks From Structural Cracks. Covers crack width and direction, when to call an engineer and repair options.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/hairline-vs-structural-cracks-how-to-tell-what-your-sydney-home-is-showing/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/hairline-vs-structural-cracks-how-to-tell-what-your-sydney-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/hairline-vs-structural-cracks-how-to-tell-what-your-sydney-home-is-showing/#article\",\"headline\":\"How to Tell Hairline Cracks From Structural Cracks\",\"description\":\"How to Tell Hairline Cracks From Structural Cracks. Covers crack width and direction, when to call an engineer and repair options.\",\"url\":\"https://mipainting.com.au/hairline-vs-structural-cracks-how-to-tell-what-your-sydney-home-is-showing/\",\"image\":[\"https://mipainting.com.au/uploads/hairline-vs-structural-cracks-how-to-tell-what-your-sydney-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/hairline-vs-structural-cracks-how-to-tell-what-your-sydney-home-is-showing/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"hairline vs structural cracks\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/hairline-vs-structural-cracks-how-to-tell-what-your-sydney-home-is-showing/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How to Tell Hairline Cracks From Structural Cracks\",\"item\":\"https://mipainting.com.au/hairline-vs-structural-cracks-how-to-tell-what-your-sydney-home-is-showing/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/hairline-vs-structural-cracks-how-to-tell-what-your-sydney-home-is-showing/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Are Hairline Cracks in New Homes Normal?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. New homes settle and timber frames dry out in the first year or two, which often shows up as fine cracks at joints and cornices.\"}},{\"@type\":\"Question\",\"name\":\"Can I Just Paint Over a Hairline Crack?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Paint alone usually lets it reappear. Filling it with a flexible filler, sealing and then painting lasts much longer.\"}},{\"@type\":\"Question\",\"name\":\"Why Do Cracks Open in Summer and Close in Winter?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Reactive clay soils, common across much of Sydney, shrink in dry weather and swell when wet, so walls move with the seasons.\"}},{\"@type\":\"Question\",\"name\":\"Who Do I Call for a Structural Crack?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A structural engineer. They can say whether it is movement in the footings or something else, and what repair is needed before patching.\"}}]}]}",
       "hash": "7b0261c85d31629f",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -11333,7 +11366,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05a.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:21.802Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0233",
@@ -11344,7 +11380,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/how-do-you-choose-fence-painting-colours-for-australian-weather/#webpage\",\"url\":\"https://mipainting.com.au/how-do-you-choose-fence-painting-colours-for-australian-weather/\",\"name\":\"Choosing Fence Paint Colours for Australian Weather\",\"description\":\"Fence Colours That Suit Australian Weather. Covers colours that hide dirt and fade, matching house and garden and seasonal colour ideas.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/how-do-you-choose-fence-painting-colours-for-australian-weather/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/how-do-you-choose-fence-painting-colours-for-australian-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/how-do-you-choose-fence-painting-colours-for-australian-weather/#article\",\"headline\":\"Fence Colours That Suit Australian Weather\",\"description\":\"Fence Colours That Suit Australian Weather. Covers colours that hide dirt and fade, matching house and garden and seasonal colour ideas.\",\"url\":\"https://mipainting.com.au/how-do-you-choose-fence-painting-colours-for-australian-weather/\",\"image\":[\"https://mipainting.com.au/uploads/how-do-you-choose-fence-painting-colours-for-australian-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/how-do-you-choose-fence-painting-colours-for-australian-weather/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"fence paint colours\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/how-do-you-choose-fence-painting-colours-for-australian-weather/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Fence Colours That Suit Australian Weather\",\"item\":\"https://mipainting.com.au/how-do-you-choose-fence-painting-colours-for-australian-weather/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/how-do-you-choose-fence-painting-colours-for-australian-weather/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What Fence Colour Hides Dirt Best?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Mid to dark tones such as charcoal, deep grey and green.\"}},{\"@type\":\"Question\",\"name\":\"Does a Dark Fence Make a Yard Look Smaller?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually the opposite: dark fences recede and make gardens stand out.\"}},{\"@type\":\"Question\",\"name\":\"Should the Fence Match the House?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Tie it to the trim or roof colour for a coordinated look.\"}},{\"@type\":\"Question\",\"name\":\"Is White a Good Fence Colour?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It looks crisp but shows dirt and mould quickly.\"}}]}]}",
       "hash": "f630abdc4900f74e",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -11379,7 +11415,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05c.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:22.447Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0234",
@@ -11390,7 +11429,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/how-do-you-paint-without-leaving-brush-marks/#webpage\",\"url\":\"https://mipainting.com.au/how-do-you-paint-without-leaving-brush-marks/\",\"name\":\"How to Paint Without Brush Marks or Drips\",\"description\":\"How to Paint Without Brush Marks or Drips. Covers brush, roller and paint choice, fixing drips and runs and avoiding bleed at edges.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/how-do-you-paint-without-leaving-brush-marks/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/how-do-you-paint-without-leaving-brush-marks-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/how-do-you-paint-without-leaving-brush-marks/#article\",\"headline\":\"How to Paint Without Brush Marks or Drips\",\"description\":\"How to Paint Without Brush Marks or Drips. Covers brush, roller and paint choice, fixing drips and runs and avoiding bleed at edges.\",\"url\":\"https://mipainting.com.au/how-do-you-paint-without-leaving-brush-marks/\",\"image\":[\"https://mipainting.com.au/uploads/how-do-you-paint-without-leaving-brush-marks-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/how-do-you-paint-without-leaving-brush-marks/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"paint without brush marks\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/how-do-you-paint-without-leaving-brush-marks/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How to Paint Without Brush Marks or Drips\",\"item\":\"https://mipainting.com.au/how-do-you-paint-without-leaving-brush-marks/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/how-do-you-paint-without-leaving-brush-marks/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Why Does My Paint Show Brush Marks?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually the paint was overworked as it dried, the brush was poor quality, or the paint was too thick.\"}},{\"@type\":\"Question\",\"name\":\"Should I Use a Brush or a Roller on Walls?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A roller for walls and ceilings, a brush for cutting in and trim. Rollers give a more even finish on large areas.\"}},{\"@type\":\"Question\",\"name\":\"How Do I Fix a Drip Once the Paint Is Dry?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Cut it off with a sharp blade, sand flush, wipe clean and touch up.\"}},{\"@type\":\"Question\",\"name\":\"How Do I Stop Paint Bleeding Under Tape?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Press the tape down firmly and seal its edge with a thin coat of the base colour before applying the new colour.\"}}]}]}",
       "hash": "0ee3a164a805159a",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -11425,7 +11464,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05a.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:21.962Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0235",
@@ -11436,7 +11478,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/how-do-you-prep-kitchen-cabinets-for-painting-so-the-finish-doesnt-peel/#webpage\",\"url\":\"https://mipainting.com.au/how-do-you-prep-kitchen-cabinets-for-painting-so-the-finish-doesnt-peel/\",\"name\":\"How to Prep Kitchen Cabinets So Paint Does Not Peel\",\"description\":\"How to Prep Kitchen Cabinets for Painting. Covers degreasing and sanding, primers for laminate and timber and spray tips that prevent runs.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/how-do-you-prep-kitchen-cabinets-for-painting-so-the-finish-doesnt-peel/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/how-do-you-prep-kitchen-cabinets-for-painting-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/how-do-you-prep-kitchen-cabinets-for-painting-so-the-finish-doesnt-peel/#article\",\"headline\":\"How to Prep Kitchen Cabinets for Painting\",\"description\":\"How to Prep Kitchen Cabinets for Painting. Covers degreasing and sanding, primers for laminate and timber and spray tips that prevent runs.\",\"url\":\"https://mipainting.com.au/how-do-you-prep-kitchen-cabinets-for-painting-so-the-finish-doesnt-peel/\",\"image\":[\"https://mipainting.com.au/uploads/how-do-you-prep-kitchen-cabinets-for-painting-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/how-do-you-prep-kitchen-cabinets-for-painting-so-the-finish-doesnt-peel/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"how to paint kitchen cabinets\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/how-do-you-prep-kitchen-cabinets-for-painting-so-the-finish-doesnt-peel/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How to Prep Kitchen Cabinets for Painting\",\"item\":\"https://mipainting.com.au/how-do-you-prep-kitchen-cabinets-for-painting-so-the-finish-doesnt-peel/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/how-do-you-prep-kitchen-cabinets-for-painting-so-the-finish-doesnt-peel/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can You Paint Laminate Kitchen Cabinets?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, with thorough cleaning, sanding and a bonding primer.\"}},{\"@type\":\"Question\",\"name\":\"Why Is My Cabinet Paint Peeling?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually grease left on the surface or the wrong primer.\"}},{\"@type\":\"Question\",\"name\":\"Is Spraying Cabinets Better Than Brushing?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Spraying gives a smoother, more factory-like finish.\"}},{\"@type\":\"Question\",\"name\":\"How Long Do Painted Cabinets Last?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Many years with proper prep, a quality enamel and gentle cleaning.\"}}]}]}",
       "hash": "f87e81b6506fa20a",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -11471,7 +11513,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05b.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:21.944Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0236",
@@ -11482,7 +11527,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/how-does-brick-wall-plastering-protect-your-home/#webpage\",\"url\":\"https://mipainting.com.au/how-does-brick-wall-plastering-protect-your-home/\",\"name\":\"Brick Wall Plastering | Benefits and Methods\",\"description\":\"How Brick Wall Plastering Protects Your Home. Covers plastering vs rendering brick, moisture and insulation and gyprock over brick.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/how-does-brick-wall-plastering-protect-your-home/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/how-does-brick-wall-plastering-protect-your-home-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/how-does-brick-wall-plastering-protect-your-home/#article\",\"headline\":\"How Brick Wall Plastering Protects Your Home\",\"description\":\"How Brick Wall Plastering Protects Your Home. Covers plastering vs rendering brick, moisture and insulation and gyprock over brick.\",\"url\":\"https://mipainting.com.au/how-does-brick-wall-plastering-protect-your-home/\",\"image\":[\"https://mipainting.com.au/uploads/how-does-brick-wall-plastering-protect-your-home-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/how-does-brick-wall-plastering-protect-your-home/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"brick wall plastering\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/how-does-brick-wall-plastering-protect-your-home/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How Brick Wall Plastering Protects Your Home\",\"item\":\"https://mipainting.com.au/how-does-brick-wall-plastering-protect-your-home/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/how-does-brick-wall-plastering-protect-your-home/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Is Plastering Brick Better Than Lining It?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Solid plaster suits heritage interiors and small repairs. Lining with plasterboard is quicker, flatter and allows insulation, so it is the usual choice in renovations.\"}},{\"@type\":\"Question\",\"name\":\"Can You Plaster an External Brick Wall?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Outside walls are rendered, not plastered. Gypsum plaster breaks down when it gets wet.\"}},{\"@type\":\"Question\",\"name\":\"Will Plastering Stop Rising Damp?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Damp needs to be fixed at the source, such as drainage or a damp-proof course. Plaster over a wet wall will fail.\"}},{\"@type\":\"Question\",\"name\":\"Can You Paint Bare Internal Brick Instead?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Clean, sealed brick can be painted directly, which keeps the texture. Plastering or lining gives a smooth wall instead.\"}}]}]}",
       "hash": "24baeefc03be2bab",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -11517,7 +11562,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05a.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:22.083Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0237",
@@ -11528,7 +11576,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/how-long-does-a-commercial-repaint-take/#webpage\",\"url\":\"https://mipainting.com.au/how-long-does-a-commercial-repaint-take/\",\"name\":\"How Long Does a Commercial Repaint Take?\",\"description\":\"How Long Does a Commercial or Office Repaint Take? Covers typical timeframes, scheduling around staff and staging large sites.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/how-long-does-a-commercial-repaint-take/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/commercial-painting-fitting-rooms-fresh-white-walls-curtains.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/how-long-does-a-commercial-repaint-take/#article\",\"headline\":\"How Long Does a Commercial or Office Repaint Take?\",\"description\":\"How Long Does a Commercial or Office Repaint Take? Covers typical timeframes, scheduling around staff and staging large sites.\",\"url\":\"https://mipainting.com.au/how-long-does-a-commercial-repaint-take/\",\"image\":[\"https://mipainting.com.au/uploads/commercial-painting-fitting-rooms-fresh-white-walls-curtains.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/how-long-does-a-commercial-repaint-take/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"how long does a commercial repaint take\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/how-long-does-a-commercial-repaint-take/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How Long Does a Commercial or Office Repaint Take?\",\"item\":\"https://mipainting.com.au/how-long-does-a-commercial-repaint-take/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/how-long-does-a-commercial-repaint-take/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can an Office Be Painted Over a Weekend?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Small offices often can. Larger spaces are staged over several nights or weekends.\"}},{\"@type\":\"Question\",\"name\":\"Do Commercial Painters Work After Hours?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Most do, to avoid disrupting staff and customers.\"}},{\"@type\":\"Question\",\"name\":\"What Slows a Commercial Repaint Down?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Repairs, access, weather on exteriors and limited working hours.\"}},{\"@type\":\"Question\",\"name\":\"Can Staff Work While Painting Happens?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"In staged jobs, yes, with low-odour paints and areas sectioned off.\"}}]}]}",
       "hash": "a4ac12c17d3eb416",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -11563,7 +11611,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05c.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:22.187Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0238",
@@ -11574,7 +11625,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/how-long-does-decking-oil-take-to-dry/#webpage\",\"url\":\"https://mipainting.com.au/how-long-does-decking-oil-take-to-dry/\",\"name\":\"How Long Does Decking Oil Take to Dry in Sydney?\",\"description\":\"How Long Does Decking Oil Take to Dry? Covers drying vs curing, weather effects and when you can walk on it. Advice from Sydney painters.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/how-long-does-decking-oil-take-to-dry/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/how-long-does-decking-oil-take-to-dry-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/how-long-does-decking-oil-take-to-dry/#article\",\"headline\":\"How Long Does Decking Oil Take to Dry?\",\"description\":\"How Long Does Decking Oil Take to Dry? Covers drying vs curing, weather effects and when you can walk on it. Advice from Sydney painters.\",\"url\":\"https://mipainting.com.au/how-long-does-decking-oil-take-to-dry/\",\"image\":[\"https://mipainting.com.au/uploads/how-long-does-decking-oil-take-to-dry-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/how-long-does-decking-oil-take-to-dry/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"how long does decking oil take to dry\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/how-long-does-decking-oil-take-to-dry/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How Long Does Decking Oil Take to Dry?\",\"item\":\"https://mipainting.com.au/how-long-does-decking-oil-take-to-dry/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/how-long-does-decking-oil-take-to-dry/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can It Rain After Oiling a Deck?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Not on a fresh coat. Allow at least the drying time on the label first.\"}},{\"@type\":\"Question\",\"name\":\"Why Is My Decking Oil Still Sticky?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually too much oil was applied, or it was too cool or humid. Wipe off excess.\"}},{\"@type\":\"Question\",\"name\":\"How Many Coats of Decking Oil?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually two, following the label.\"}},{\"@type\":\"Question\",\"name\":\"When Can I Put Furniture Back?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"After the oil has cured, often one to several days.\"}}]}]}",
       "hash": "f6c2091dbb2e0c6d",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -11609,7 +11660,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05b.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:22.296Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0239",
@@ -11620,7 +11674,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/how-long-does-exterior-paint-last-in-sydney/#webpage\",\"url\":\"https://mipainting.com.au/how-long-does-exterior-paint-last-in-sydney/\",\"name\":\"How Long Does Exterior Paint Last in Sydney?\",\"description\":\"How Long Does Exterior Paint Last in Sydney? Covers lifespan by surface and paint type, salt, sun and humidity and why paint fades unevenly.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/how-long-does-exterior-paint-last-in-sydney/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/how-long-does-exterior-paint-last-in-sydney-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/how-long-does-exterior-paint-last-in-sydney/#article\",\"headline\":\"How Long Does Exterior Paint Last in Sydney?\",\"description\":\"How Long Does Exterior Paint Last in Sydney? Covers lifespan by surface and paint type, salt, sun and humidity and why paint fades unevenly.\",\"url\":\"https://mipainting.com.au/how-long-does-exterior-paint-last-in-sydney/\",\"image\":[\"https://mipainting.com.au/uploads/how-long-does-exterior-paint-last-in-sydney-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/how-long-does-exterior-paint-last-in-sydney/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"how long does exterior paint last\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/how-long-does-exterior-paint-last-in-sydney/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How Long Does Exterior Paint Last in Sydney?\",\"item\":\"https://mipainting.com.au/how-long-does-exterior-paint-last-in-sydney/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/how-long-does-exterior-paint-last-in-sydney/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How Long Should Exterior Paint Last?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"About 7 to 10 years on render and masonry, 5 to 7 on timber, with good preparation.\"}},{\"@type\":\"Question\",\"name\":\"Why Is the Paint on One Side of My House Fading Faster?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"North and west sides get more sun and fade first.\"}},{\"@type\":\"Question\",\"name\":\"Does Coastal Air Shorten Paint Life?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Salt breaks down paint and corrodes metal faster.\"}},{\"@type\":\"Question\",\"name\":\"Does Washing a House Make Paint Last Longer?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Removing salt and grime slows breakdown.\"}}]}]}",
       "hash": "d2bbec2db954f51c",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -11655,7 +11709,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05c.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:22.570Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0240",
@@ -11666,7 +11723,7 @@
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://mipainting.com.au/#organization\",\"@type\":\"HomeAndConstructionBusiness\",\"name\":\"Mi Painting & Maintenance\"},{\"@type\":\"WebPage\",\"@id\":\"https://mipainting.com.au/how-long-does-primer-take-to-dry/#webpage\",\"url\":\"https://mipainting.com.au/how-long-does-primer-take-to-dry/\",\"name\":\"How Long Does Primer Take to Dry Before Painting?\",\"description\":\"How Long Does Primer Take to Dry? Covers drying vs recoat times, weather effects and signs it is ready. Advice from Sydney painters.\",\"inLanguage\":\"en-AU\",\"isPartOf\":{\"@id\":\"https://mipainting.com.au/#website\"},\"about\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"breadcrumb\":{\"@id\":\"https://mipainting.com.au/how-long-does-primer-take-to-dry/#breadcrumb\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://mipainting.com.au/uploads/how-long-does-primer-take-to-dry-featured.webp\"}},{\"@type\":\"Article\",\"@id\":\"https://mipainting.com.au/how-long-does-primer-take-to-dry/#article\",\"headline\":\"How Long Does Primer Take to Dry?\",\"description\":\"How Long Does Primer Take to Dry? Covers drying vs recoat times, weather effects and signs it is ready. Advice from Sydney painters.\",\"url\":\"https://mipainting.com.au/how-long-does-primer-take-to-dry/\",\"image\":[\"https://mipainting.com.au/uploads/how-long-does-primer-take-to-dry-featured.webp\"],\"dateModified\":\"2026-12-09\",\"inLanguage\":\"en-AU\",\"author\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"publisher\":{\"@id\":\"https://mipainting.com.au/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://mipainting.com.au/how-long-does-primer-take-to-dry/#webpage\"},\"about\":{\"@type\":\"Thing\",\"name\":\"how long does primer take to dry\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://mipainting.com.au/how-long-does-primer-take-to-dry/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://mipainting.com.au/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Painting and Plastering Guides\",\"item\":\"https://mipainting.com.au/blogs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How Long Does Primer Take to Dry?\",\"item\":\"https://mipainting.com.au/how-long-does-primer-take-to-dry/\"}]},{\"@type\":\"FAQPage\",\"@id\":\"https://mipainting.com.au/how-long-does-primer-take-to-dry/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can I Paint Over Primer the Same Day?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"With most water-based primers, yes, once the recoat time on the label has passed.\"}},{\"@type\":\"Question\",\"name\":\"What Happens If I Paint Over Primer Too Soon?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The top coat can lift, wrinkle or dry unevenly.\"}},{\"@type\":\"Question\",\"name\":\"Does Primer Need to Be Sanded?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Not usually, but a light sand removes any nibs for a smoother top coat.\"}},{\"@type\":\"Question\",\"name\":\"How Long Should Oil-Based Primer Dry?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually overnight. Check the label.\"}}]}]}",
       "hash": "59d36ee1f4b8b1d3",
       "suppress": true,
-      "suppressionStatus": "NOT_TESTED",
+      "suppressionStatus": "PASS",
       "issueSeverity": "",
       "issueCode": "",
       "schemaVersion": "1.1",
@@ -11701,7 +11758,10 @@
         "issue_reason": "",
         "source_references": "mi-painting-batch-05b.zip",
         "schema_version": "1.1"
-      }
+      },
+      "verifiedAt": "2026-12-10T22:12:22.495Z",
+      "verifyInfo": "1 total · 1 ours · 0 stray",
+      "verifyReason": ""
     },
     {
       "recordId": "SCHEMA-MIP-0241",
