@@ -1416,8 +1416,10 @@
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:00.429Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T08:49:07.302Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-11T00:39:00.936Z",
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/commercial-painting-painted-blockwork-corridor-grey-doors.webp",
+    "featuredImageAlt": "Painted blockwork corridor with grey doors"
   },
   {
     "id": "pg-103",
