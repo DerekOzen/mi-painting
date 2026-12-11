@@ -86,9 +86,11 @@
     "status": "published",
     "createdAt": "2026-12-09T08:31:28.370Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-10T22:22:38.939Z",
+    "updatedAt": "2026-12-11T01:43:41.846Z",
     "updatedBy": "joshua",
-    "noindex": true
+    "noindex": true,
+    "featuredImage": "/uploads/why-does-your-paint-smell-bad-after-application-inline.webp",
+    "featuredImageAlt": "Thanks, We Have Your Details"
   },
   {
     "id": "pg-7",
