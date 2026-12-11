@@ -951,8 +951,10 @@
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:37:11.363Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T08:37:34.117Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-11T00:44:50.906Z",
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/interior-painting-room-fresh-white-walls-white-door-timber.webp",
+    "featuredImageAlt": "Room with fresh white walls and white door, timber floor"
   },
   {
     "id": "pg-57",
