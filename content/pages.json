@@ -623,8 +623,10 @@
     "status": "published",
     "createdAt": "2026-12-09T08:34:09.783Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T08:35:40.125Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-11T01:33:21.929Z",
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/door-painting-painter-preparing-large-roller-shutter-between-red.webp",
+    "featuredImageAlt": "Painter preparing a large roller shutter between red walls"
   },
   {
     "id": "pg-37",
