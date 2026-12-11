@@ -5086,8 +5086,10 @@
     "status": "published",
     "createdAt": "2026-12-09T09:29:03.145Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T09:29:23.012Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-11T00:58:21.000Z",
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/primer-vs-paint-which-is-necessary-for-painting-walls-featured.webp",
+    "featuredImageAlt": "A bare plasterboard room being primed, one wall primed white and one still bare, roller on the floor"
   },
   {
     "id": "pg-298",
