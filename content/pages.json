@@ -1515,8 +1515,10 @@
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:00.429Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T08:49:07.302Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-11T00:39:51.036Z",
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/feature-wall-wave-plaster-feature-wall-lit-behind-close.webp",
+    "featuredImageAlt": "Wave plaster feature wall lit from behind, close view"
   },
   {
     "id": "pg-108",
