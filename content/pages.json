@@ -3782,8 +3782,10 @@
     "status": "published",
     "createdAt": "2026-12-09T08:59:54.704Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T09:02:25.691Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-11T00:28:15.247Z",
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/can-you-safely-paint-over-rust-stains-featured.webp",
+    "featuredImageAlt": "An exterior rendered wall with orange rust stains running down from an old metal bracket, early morning light"
   },
   {
     "id": "pg-247",
