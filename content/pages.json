@@ -2489,8 +2489,10 @@
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:12.814Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T08:49:07.302Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-11T00:48:06.632Z",
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/door-painting-white-panel-door-grey-walls-masking-floor.webp",
+    "featuredImageAlt": "White panel door and grey walls with masking at the floor"
   },
   {
     "id": "pg-158",
