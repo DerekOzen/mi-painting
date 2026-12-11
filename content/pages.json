@@ -3865,8 +3865,10 @@
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:53:45.580Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T08:55:15.572Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-11T00:47:53.810Z",
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/commercial-painting-white-rendered-commercial-wall-beside-drive-through.webp",
+    "featuredImageAlt": "White rendered commercial wall beside a drive-through lane"
   },
   {
     "id": "pg-238",
