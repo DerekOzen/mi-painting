@@ -1751,8 +1751,10 @@
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:06.501Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T08:49:07.302Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-11T00:42:24.777Z",
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/exterior-painting-two-storey-house-freshly-coated-driveway-line.webp",
+    "featuredImageAlt": "Two-storey house with freshly coated driveway and line markings"
   },
   {
     "id": "pg-120",
