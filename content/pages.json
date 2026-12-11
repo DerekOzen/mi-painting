@@ -2643,8 +2643,10 @@
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:45.119Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T08:52:14.062Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-11T00:49:43.875Z",
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/plastering-bexley-local-project.webp",
+    "featuredImageAlt": "Plastering job completed in Bexley"
   },
   {
     "id": "pg-166",
