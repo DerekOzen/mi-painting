@@ -4708,8 +4708,10 @@
     "status": "published",
     "createdAt": "2026-12-09T09:00:00.381Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T09:02:25.691Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-11T01:35:31.601Z",
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/why-does-your-paint-smell-bad-after-application-featured.webp",
+    "featuredImageAlt": "A freshly painted room with windows wide open and a fan running to clear paint fumes"
   },
   {
     "id": "pg-275",
