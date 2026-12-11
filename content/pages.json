@@ -1768,8 +1768,10 @@
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:06.501Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T08:49:07.302Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-11T00:42:18.022Z",
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/feature-wall-wave-feature-wall-reflected-polished-tiles.webp",
+    "featuredImageAlt": "Wave feature wall reflected in polished tiles"
   },
   {
     "id": "pg-121",
