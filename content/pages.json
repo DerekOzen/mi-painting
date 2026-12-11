@@ -1159,8 +1159,10 @@
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:00.429Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T08:49:07.302Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-11T00:36:48.084Z",
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/interior-painting-room-cornice-fresh-cream-walls-ceiling-fan.webp",
+    "featuredImageAlt": "Room with cornice and fresh cream walls, ceiling fan"
   },
   {
     "id": "pg-90",
