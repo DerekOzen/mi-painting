@@ -856,8 +856,10 @@
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:37:11.363Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T08:37:34.117Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-11T00:41:18.632Z",
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/interior-painting-bright-room-fresh-white-walls-windows.webp",
+    "featuredImageAlt": "Bright room with fresh white walls and windows"
   },
   {
     "id": "pg-52",
