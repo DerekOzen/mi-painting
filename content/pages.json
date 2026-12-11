@@ -405,8 +405,10 @@
     "status": "published",
     "createdAt": "2026-12-09T08:34:03.104Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T08:35:40.125Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-11T00:34:22.344Z",
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/internal-demolition-hero.webp",
+    "featuredImageAlt": "An interior strip-out under way in a Sydney home with the old kitchen cabinets removed, bare stud walls and a clean swept floor, site protected with floor covers"
   },
   {
     "id": "pg-25",
