@@ -28,9 +28,11 @@
     "status": "published",
     "createdAt": "2026-12-09T08:31:28.370Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T08:31:56.247Z",
-    "updatedBy": "derek",
-    "isHome": true
+    "updatedAt": "2026-12-11T00:26:36.011Z",
+    "updatedBy": "joshua",
+    "isHome": true,
+    "featuredImage": "/uploads/interior-painting-painter-kneeling-paint-green-panel-door-hand.webp",
+    "featuredImageAlt": "Mi Painting and Maintenance house painter kneeling to brush a green panel door by hand, one of our licensed house painters in Sydney"
   },
   {
     "id": "pg-4",
