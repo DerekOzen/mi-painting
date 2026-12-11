@@ -1494,8 +1494,10 @@
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:00.429Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T08:49:07.302Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-11T00:39:36.035Z",
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/exterior-painting-narrow-side-path-beside-white-weatherboard-wall.webp",
+    "featuredImageAlt": "Narrow side path beside a white weatherboard wall"
   },
   {
     "id": "pg-107",
