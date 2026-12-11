@@ -4672,8 +4672,10 @@
     "status": "published",
     "createdAt": "2026-12-09T09:00:00.381Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T09:02:25.691Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-11T01:34:51.530Z",
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/what-should-you-do-if-your-interior-paint-has-an-uneven-featured.webp",
+    "featuredImageAlt": "An interior wall with patchy sheen visible in raking light, some areas shinier than others"
   },
   {
     "id": "pg-273",
