@@ -1065,8 +1065,10 @@
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:37:11.363Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T08:37:34.117Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-11T00:47:26.956Z",
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/interior-painting-room-fresh-walls-black-door-frame-floor.webp",
+    "featuredImageAlt": "Room with fresh walls and black door frame, floor protected"
   },
   {
     "id": "pg-63",
