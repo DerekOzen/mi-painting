@@ -241,8 +241,10 @@
     "status": "published",
     "createdAt": "2026-12-09T08:34:03.104Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T08:34:44.735Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-11T00:28:57.082Z",
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/interior-painting-living-room-fresh-grey-walls-tiled-floor.webp",
+    "featuredImageAlt": "Living room with fresh grey walls and tiled floor"
   },
   {
     "id": "pg-16",
