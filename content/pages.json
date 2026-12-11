@@ -387,8 +387,10 @@
     "status": "published",
     "createdAt": "2026-12-09T08:34:03.104Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T08:35:40.125Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-11T00:34:15.498Z",
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/interior-painting-open-plan-living-room-dark-herringbone-floors.webp",
+    "featuredImageAlt": "Open plan living room with dark herringbone floors and fresh walls"
   },
   {
     "id": "pg-24",
