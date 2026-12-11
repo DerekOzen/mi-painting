@@ -693,8 +693,10 @@
     "status": "published",
     "createdAt": "2026-12-09T08:34:09.783Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T08:35:40.125Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-11T01:33:53.179Z",
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/interior-painting-living-room-repaint-timber-floors-black-fireplace.webp",
+    "featuredImageAlt": "Living room after repaint with timber floors and black fireplace"
   },
   {
     "id": "pg-41",
