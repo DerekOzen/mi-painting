@@ -187,8 +187,10 @@
     "status": "published",
     "createdAt": "2026-12-09T08:34:03.104Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T08:35:54.035Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-11T00:27:22.025Z",
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/commercial-painting-childcare-entry-freshly-painted-walls-posts.webp",
+    "featuredImageAlt": "Childcare entry with freshly painted walls and posts"
   },
   {
     "id": "pg-13",
