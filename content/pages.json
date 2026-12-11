@@ -742,8 +742,10 @@
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:37:11.363Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T08:37:34.117Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-11T00:37:18.624Z",
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/interior-painting-living-room-mustard-yellow-feature-wall.webp",
+    "featuredImageAlt": "Living room with mustard yellow feature wall after painting"
   },
   {
     "id": "pg-46",
