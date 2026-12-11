@@ -2295,8 +2295,10 @@
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:12.814Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T08:49:07.302Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-11T00:46:25.804Z",
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/commercial-painting-office-corridor-fresh-walls-dark-carpet.webp",
+    "featuredImageAlt": "Office corridor with fresh walls and dark carpet"
   },
   {
     "id": "pg-148",
