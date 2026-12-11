@@ -5775,5 +5775,53 @@
     "updatedAt": "2026-12-11T01:21:40.027Z",
     "updatedBy": "gabriel",
     "isHome": false
+  },
+  {
+    "id": "pg-335",
+    "path": "/water-damaged-ceiling",
+    "type": "post",
+    "title": "Water Damaged Ceiling: Signs, Causes and How It Is Fixed",
+    "seoTitle": "Map of our service areas. Sydney is our main service area, followed by the Central Coast and Newcastle.",
+    "seoDescription": "",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-11T01:50:10.388Z",
+    "createdBy": "gabriel",
+    "updatedAt": "2026-12-11T01:50:10.388Z",
+    "updatedBy": "gabriel"
+  },
+  {
+    "id": "pg-336",
+    "path": "/oil-based-vs-water-based-paint",
+    "type": "post",
+    "title": "Oil-Based vs Water-Based Paint: Key Differences Explained",
+    "seoTitle": "Map of our service areas. Sydney is our main service area, followed by the Central Coast and Newcastle.",
+    "seoDescription": "",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-11T01:50:10.388Z",
+    "createdBy": "gabriel",
+    "updatedAt": "2026-12-11T01:50:10.388Z",
+    "updatedBy": "gabriel"
+  },
+  {
+    "id": "pg-337",
+    "path": "/low-sheen-vs-matt-paint",
+    "type": "post",
+    "title": "Low Sheen vs Matt Paint: Which Finish Suits Each Room?",
+    "seoTitle": "Map of our service areas. Sydney is our main service area, followed by the Central Coast and Newcastle.",
+    "seoDescription": "",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-11T01:50:10.388Z",
+    "createdBy": "gabriel",
+    "updatedAt": "2026-12-11T01:50:10.388Z",
+    "updatedBy": "gabriel"
   }
 ]
