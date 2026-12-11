@@ -5360,8 +5360,10 @@
     "status": "published",
     "createdAt": "2026-12-09T09:30:46.570Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T09:45:01.204Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-11T00:48:42.466Z",
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/painting-vs-staining-a-timber-fence-sydney-featured.webp",
+    "featuredImageAlt": "A timber paling fence with half the panels painted and half stained, backyard garden, sunny day"
   },
   {
     "id": "pg-323",
