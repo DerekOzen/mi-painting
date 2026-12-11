@@ -115,8 +115,10 @@
     "status": "published",
     "createdAt": "2026-12-09T08:34:03.104Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T08:35:40.125Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-11T00:26:50.373Z",
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/door-painting-office-door-black-painted-frame-repaint.webp",
+    "featuredImageAlt": "Office door with black painted frame after repaint"
   },
   {
     "id": "pg-9",
