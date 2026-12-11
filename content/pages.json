@@ -2255,8 +2255,10 @@
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:12.814Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T08:49:07.302Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-11T00:46:05.026Z",
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/interior-painting-long-hallway-fresh-pale-walls-dark-floor.webp",
+    "featuredImageAlt": "Long hallway with fresh pale walls and dark floor"
   },
   {
     "id": "pg-146",
