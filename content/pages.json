@@ -641,8 +641,10 @@
     "status": "published",
     "createdAt": "2026-12-09T08:34:09.783Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T08:35:40.125Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-11T01:33:28.493Z",
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/strata-painting-apartment-building-corridor-fresh-paint-wall-sconces.webp",
+    "featuredImageAlt": "Apartment building corridor with fresh paint and wall sconces"
   },
   {
     "id": "pg-38",
