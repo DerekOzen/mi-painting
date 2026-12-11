@@ -297,8 +297,10 @@
     "status": "published",
     "createdAt": "2026-12-09T08:34:03.104Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T08:35:40.125Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-11T00:29:45.125Z",
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/exterior-painting-two-storey-home-resurfaced-driveway-front-view.webp",
+    "featuredImageAlt": "Two-storey home with resurfaced driveway, front view"
   },
   {
     "id": "pg-19",
