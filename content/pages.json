@@ -1199,8 +1199,10 @@
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:00.429Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T08:49:07.302Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-11T00:37:11.253Z",
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/staircase-painting-stair-landing-hallway-two-storey-home.webp",
+    "featuredImageAlt": "Stair landing and hallway in a two-storey home"
   },
   {
     "id": "pg-92",
