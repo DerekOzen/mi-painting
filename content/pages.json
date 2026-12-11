@@ -5708,5 +5708,21 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-09T09:45:01.204Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-334",
+    "path": "/water-damaged-ceiling",
+    "type": "post",
+    "title": "Water Damaged Ceiling: Signs, Causes and How It Is Fixed",
+    "seoTitle": "Water Damaged Ceiling: Signs, Causes and How It Is Fixed",
+    "seoDescription": "Stains, bubbling paint or a sagging ceiling after a leak? Learn what each sign means, what causes it and when a water damaged ceiling can be patched.",
+    "layout": "mockup",
+    "headerPartId": null,
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-11T01:21:13.424Z",
+    "createdBy": "gabriel",
+    "updatedAt": "2026-12-11T01:21:13.424Z",
+    "updatedBy": "gabriel"
   }
 ]
