@@ -1905,8 +1905,10 @@
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:06.501Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T08:49:07.302Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-11T00:43:20.622Z",
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/exterior-painting-weatherboard-verandah-side-timber-posts.webp",
+    "featuredImageAlt": "Weatherboard verandah side with timber posts"
   },
   {
     "id": "pg-128",
