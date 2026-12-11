@@ -1454,8 +1454,10 @@
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:00.429Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T08:49:07.302Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-11T00:39:15.465Z",
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/interior-painting-room-fresh-walls-dark-timber-door-flooring.webp",
+    "featuredImageAlt": "Room with fresh walls and dark timber door before flooring"
   },
   {
     "id": "pg-105",
