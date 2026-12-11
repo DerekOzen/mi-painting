@@ -459,8 +459,10 @@
     "status": "published",
     "createdAt": "2026-12-09T08:34:03.104Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T08:35:40.125Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-11T00:35:41.835Z",
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/commercial-painting-freshly-painted-commercial-facade-behind-landscaped-gardens.webp",
+    "featuredImageAlt": "Freshly painted commercial facade behind landscaped gardens"
   },
   {
     "id": "pg-28",
