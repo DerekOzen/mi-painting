@@ -818,8 +818,10 @@
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:37:11.363Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T08:37:34.117Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-11T00:39:29.522Z",
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/interior-painting-room-corner-blue-feature-wall-white-cornice.webp",
+    "featuredImageAlt": "Room corner with blue feature wall and white cornice"
   },
   {
     "id": "pg-50",
