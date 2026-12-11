@@ -315,8 +315,10 @@
     "status": "published",
     "createdAt": "2026-12-09T08:34:03.104Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T08:35:40.125Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-11T00:29:57.706Z",
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/exterior-painting-new-two-storey-home-brick-cream-cladding.webp",
+    "featuredImageAlt": "New two-storey home with brick and cream cladding, black garage door"
   },
   {
     "id": "pg-20",
