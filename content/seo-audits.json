@@ -1,0 +1,100 @@
+{
+  "pg-5": {
+    "pageId": "pg-5",
+    "path": "/plastering-sydney",
+    "score": 66,
+    "summary": "A solid, deep service page with a table, schema and contextual links, but it carries unverified claims (free quote, open 7 days until 9pm, 40+ years), a likely cannibalisation overlap with several sibling pages, and a generic H3 and CTA structure.",
+    "suggestedTitle": "Plastering Sydney | Licensed Plasterers | Mi Painting",
+    "suggestedMeta": "Licensed Sydney plasterers for plaster repairs, ceilings, gyprock and cornices. Every job sanded paint-ready, with painting in the same booking. Get a quote.",
+    "schemaRecommendation": "Keep the HomeAndConstructionBusiness, Service, BreadcrumbList and FAQPage set, add areaServed for Sydney, and confirm FAQPage mirrors the visible Plastering Questions verbatim. Do not include openingHours unless the client confirms trading days and hours. Check that the schema aggregateRating (if any) matches the real GBP count of 156.",
+    "findings": [
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The page says 'Open 7 days, until 9pm', an after-hours and trading-days claim, which is on the banned list unless confirmed.",
+        "fix": "Verify trading days and hours with the client before publishing; remove the badge if not confirmed, and keep any openingHours out of schema until verified.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "'Free Plastering Quote', 'Free On-Site Quote' and the H3 'Free Plastering Quote' repeat a free-quote and free-inspection claim that may be banned.",
+        "fix": "Confirm with the client that quotes and inspections are genuinely free; otherwise reword to 'Get a Plastering Quote' in the headings, buttons and schema.",
+        "rule": "M21"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "high",
+        "issue": "This page's H2 sections (Plaster Repairs, Ceiling Repairs, Gyprock, Cornices, Plastering and Painting) overlap the primary terms of /plaster-repairs, /ceiling-repairs, /gyprock, /cornice-installation-repairs and /painter-and-plasterer, and the page links out to them.",
+        "fix": "Keep this page as the plastering hub owning 'plastering Sydney', trim each H2 to a short summary, and use exact-match anchors to the dedicated pages so only this page targets the head term.",
+        "rule": "M12"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The title carries 'Licensed Plasterers' and the page body targets many sub-terms. The sibling /plastering-penrith and /painter-and-plasterer titles share the plasterer/plastering term.",
+        "fix": "Keep 'Plastering Sydney' as this page's unique head term and keep sub-service words such as ceiling, gyprock and cornice out of the title.",
+        "rule": "M7"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "The hero card H3s (Free Plastering Quote, Sagging Ceilings, Water-Damaged Ceilings, Cracks That Keep Coming Back) sit before the first real H2 section and are styled as cards, which muddies the outline. The suburb H3s are a bare list of 10 names with no content.",
+        "fix": "Move the symptom cards into a proper H2 'Signs You Need a Plasterer' with an answer-first lead, and demote the card labels to non-heading elements.",
+        "rule": "M10"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "Several sections open with narrative rather than a direct 40-60 word answer, e.g. 'Ceilings are less forgiving than walls' and the cost section, which gives no figures or ranges.",
+        "fix": "Open each H2 with a self-contained 40-60 word answer; for the cost section, give an approved price range or state 'guide only, not a quote' per the fact register.",
+        "rule": "M15"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Internal links like 'plaster repairs' and 'what plastering costs' appear woven in, but the suburb block and the Central Coast and Newcastle line behave like a link strip, and the CTAs are repeated generic buttons.",
+        "fix": "Keep body-prose anchors with the exact KET anchor text, confirm the suburb links are visibly styled and sit inside the container, and link to the cost-to-paint guide only if it is the KET target.",
+        "rule": "M11"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "'40+ yrs in the trade' and '5.0 from 156 Google reviews' are asserted with no named person, source link or dated proof on the page.",
+        "fix": "Verify both with the client and the GBP, add a named owner or lead plasterer byline with credentials, and show the licence numbers with a verification link.",
+        "rule": "M16"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description is around 140 characters and ends on a generic phrase; it does not mention painting-in-one-booking or a CTA.",
+        "fix": "Use the suggested meta of up to 160 characters with a clear call to action and the differentiator.",
+        "rule": "M7"
+      },
+      {
+        "category": "schema",
+        "severity": "low",
+        "issue": "Four schema types are present, but there is no confirmation that FAQPage matches the visible 'Plastering Questions' or that the Service schema is page-specific rather than inherited.",
+        "fix": "Regenerate FAQPage from the visible Q&A, give Service its own name, description and areaServed, and make sure the schema description does not reuse another page's text.",
+        "rule": "M24"
+      },
+      {
+        "category": "technical",
+        "severity": "low",
+        "issue": "There are 5 images, and the excerpt gives no evidence of explicit width/height or lazy loading, which affects layout shift.",
+        "fix": "Add width and height to every image, lazy-load those below the fold, and use /uploads/ lowercase hyphenated file names.",
+        "rule": "M17"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "The breadcrumb uses a chevron and the page mixes repeated CTAs; no em or en dashes were seen in the excerpt but the full 1,682 words were not visible.",
+        "fix": "Scan the full copy, headings, meta and schema for em or en dashes and replace them with hyphens or commas.",
+        "rule": "M26"
+      }
+    ],
+    "auditedAt": "2026-12-12T02:39:40.595Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
+  }
+}
