@@ -1,0 +1,14 @@
+[
+  {
+    "id": "js-mxn6535b-ceuu1",
+    "name": "Location page hero H1 size fix",
+    "enabled": true,
+    "type": "inline",
+    "code": "/* MI Painting - location page hero H1 sizing (all /painter-*, /plastering-* and /areas-we-serve/ pages).\n   Smaller base size for the hero H1, then shrinks any heading that is still wider than its\n   column so it can never run under the map. The heading stays a real H1. */\n(function () {\n  var STYLE_ID = 'mi-loc-h1-fit-css';\n  if (!document.getElementById(STYLE_ID)) {\n    var css = document.createElement('style');\n    css.id = STYLE_ID;\n    css.textContent =\n      '@media (min-width:641px){' +\n      '.mi-loc .lc-hero .lc-copy{min-width:0}' +\n      '.mi-loc .lc-hero h1{font-size:clamp(34px,3.7vw,56px)!important;max-width:100%}' +\n      '}';\n    (document.head || document.documentElement).appendChild(css);\n  }\n\n  var MIN = 36; // px, smallest the desktop H1 may shrink to; below this the second line wraps instead\n\n  function fit() {\n    var heads = document.querySelectorAll('.mi-loc .lc-hero h1');\n    for (var i = 0; i < heads.length; i++) {\n      var h = heads[i];\n      var l2 = h.querySelector('.lc-l2');\n      h.style.removeProperty('font-size');\n      if (l2) { l2.style.removeProperty('white-space'); l2.style.removeProperty('text-wrap'); }\n      if (window.innerWidth <= 640) continue; // mobile layout already wraps\n      var size = parseFloat(getComputedStyle(h).fontSize);\n      var guard = 0;\n      while (h.scrollWidth > h.clientWidth + 1 && size > MIN && guard++ < 60) {\n        size -= 1;\n        h.style.setProperty('font-size', size + 'px', 'important');\n      }\n      if (h.scrollWidth > h.clientWidth + 1 && l2) {\n        l2.style.setProperty('white-space', 'normal', 'important');\n        l2.style.setProperty('text-wrap', 'balance');\n        // a single long word can still be too wide once wrapped, keep shrinking if so\n        while (h.scrollWidth > h.clientWidth + 1 && size > 24 && guard++ < 90) {\n          size -= 1;\n          h.style.setProperty('font-size', size + 'px', 'important');\n        }\n      }\n    }\n  }\n\n  var t;\n  function queue() { clearTimeout(t); t = setTimeout(fit, 60); }\n\n  if (document.readyState === 'loading') {\n    document.addEventListener('DOMContentLoaded', fit);\n  } else {\n    fit();\n  }\n  window.addEventListener('load', fit);\n  window.addEventListener('resize', queue);\n  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);\n})();\n",
+    "placement": "header",
+    "scope": "all",
+    "pages": [],
+    "autoInject": true,
+    "updatedAt": "2026-12-14T11:08:06.231Z"
+  }
+]
