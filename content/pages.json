@@ -5841,10 +5841,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-14T00:41:13.162Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-14T00:41:13.162Z",
-    "updatedBy": "gabriel"
+    "updatedAt": "2026-12-14T00:48:35.005Z",
+    "updatedBy": "gabriel",
+    "featuredImage": "/uploads/commercial-painting-childcare-entry-freshly-painted-walls-posts.webp",
+    "featuredImageAlt": "Childcare entry with freshly painted walls and posts"
   }
 ]
