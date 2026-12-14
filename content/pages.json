@@ -5830,5 +5830,21 @@
     "updatedBy": "gabriel",
     "featuredImage": "/uploads/low-sheen-vs-matt-paint-which-finish-sui-28d11e25.jpg",
     "featuredImageAlt": "Low sheen vs matt paint finishes on interior walls in a modern living room."
+  },
+  {
+    "id": "pg-338",
+    "path": "/blogs",
+    "type": "post",
+    "title": "Painting & Plastering Guides | Mi Painting Blog",
+    "seoTitle": "Painting & Plastering Guides | Mi Painting Blog",
+    "seoDescription": "Practical guides from Sydney painters and plasterers on costs, colours, paint problems, plaster and ceiling repairs, timber care and strata repaints.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-14T00:41:13.162Z",
+    "createdBy": "gabriel",
+    "updatedAt": "2026-12-14T00:41:13.162Z",
+    "updatedBy": "gabriel"
   }
 ]
