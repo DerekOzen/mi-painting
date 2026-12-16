@@ -5938,8 +5938,9 @@
     "status": "published",
     "createdAt": "2026-12-16T07:38:47.324Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T07:39:04.564Z",
+    "updatedAt": "2026-12-16T07:39:59.765Z",
     "updatedBy": "derek",
-    "category": "Google Ads LP"
+    "category": "Google Ads LP",
+    "noindex": true
   }
 ]
