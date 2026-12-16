@@ -5898,10 +5898,11 @@
     "layout": "mockup",
     "headerPartId": null,
     "footerPartId": null,
-    "status": "draft",
-    "updatedAt": "2026-12-16T07:32:14.036Z",
+    "status": "published",
+    "updatedAt": "2026-12-16T07:32:28.725Z",
     "updatedBy": "derek",
     "createdAt": "2026-12-16T07:32:14.036Z",
-    "createdBy": "derek"
+    "createdBy": "derek",
+    "noindex": true
   }
 ]
