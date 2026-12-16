@@ -5887,5 +5887,21 @@
     "createdAt": "2026-12-16T07:29:20.370Z",
     "createdBy": "derek",
     "noindex": true
+  },
+  {
+    "id": "pg-340",
+    "path": "/mi-painting-lp",
+    "type": "page",
+    "title": "Mi Painting LP",
+    "seoTitle": "Painters Sydney | Licensed, Free On-Site Quote | Mi Painting",
+    "seoDescription": "Licensed Sydney house painters for interiors, exteriors, roofs and strata. 5.0 from 156 Google reviews, 40+ years, insured. Free quote, same-day callback.",
+    "layout": "mockup",
+    "headerPartId": null,
+    "footerPartId": null,
+    "status": "draft",
+    "updatedAt": "2026-12-16T07:32:14.036Z",
+    "updatedBy": "derek",
+    "createdAt": "2026-12-16T07:32:14.036Z",
+    "createdBy": "derek"
   }
 ]
