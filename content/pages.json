@@ -5917,12 +5917,13 @@
     "layout": "mockup",
     "headerPartId": "header-4",
     "footerPartId": "footer-4",
-    "status": "draft",
+    "status": "published",
     "category": "Google Ads LP",
     "createdAt": "2026-12-16T07:48:58.747Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T07:48:58.747Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-16T07:49:46.180Z",
+    "updatedBy": "derek",
+    "noindex": true
   },
   {
     "id": "pg-342",
