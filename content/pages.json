@@ -5906,5 +5906,22 @@
     "createdBy": "derek",
     "noindex": true,
     "isHome": false
+  },
+  {
+    "id": "pg-341",
+    "path": "/plastering-lp",
+    "type": "google-ads-lp",
+    "title": "Plasterers Sydney | Licensed, Free On-Site Quote | Mi Painting",
+    "seoTitle": "Plasterers Sydney | Licensed, Free On-Site Quote | Mi Painting",
+    "seoDescription": "Licensed Sydney plasterers for walls, ceilings, gyprock and cornices. 5.0 from 156 Google reviews, 40+ years, insured. Free quote, same-day callback.",
+    "layout": "mockup",
+    "headerPartId": "header-2",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "category": "Google Ads LP",
+    "createdAt": "2026-12-16T07:38:09.299Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-16T07:38:09.299Z",
+    "updatedBy": "derek"
   }
 ]
