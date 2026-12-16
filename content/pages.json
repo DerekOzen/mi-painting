@@ -5917,11 +5917,11 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "category": "Google Ads LP",
     "createdAt": "2026-12-16T07:38:09.299Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T07:38:09.299Z",
+    "updatedAt": "2026-12-16T07:39:24.760Z",
     "updatedBy": "derek"
   },
   {
