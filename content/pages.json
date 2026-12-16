@@ -5935,11 +5935,12 @@
     "layout": "mockup",
     "headerPartId": "header-5",
     "footerPartId": "footer-5",
-    "status": "draft",
+    "status": "published",
     "category": "Google Ads LP",
     "createdAt": "2026-12-16T07:49:28.590Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T07:49:28.590Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-16T07:49:53.883Z",
+    "updatedBy": "derek",
+    "noindex": true
   }
 ]
