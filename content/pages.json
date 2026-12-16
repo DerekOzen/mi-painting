@@ -5881,10 +5881,11 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
-    "updatedAt": "2026-12-16T07:28:08.915Z",
+    "status": "deleted",
+    "updatedAt": "2026-12-16T07:28:45.118Z",
     "updatedBy": "derek",
     "createdAt": "2026-12-16T07:28:08.915Z",
-    "createdBy": "derek"
+    "createdBy": "derek",
+    "isHome": false
   }
 ]
