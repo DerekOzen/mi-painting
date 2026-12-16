@@ -5870,5 +5870,21 @@
     "updatedBy": "gabriel",
     "featuredImage": "/uploads/commercial-painting-childcare-entry-freshly-painted-walls-posts.webp",
     "featuredImageAlt": "Childcare entry with freshly painted walls and posts"
+  },
+  {
+    "id": "pg-339",
+    "path": "/plastering-lp",
+    "type": "page",
+    "title": "Plastering LP",
+    "seoTitle": "Plasterers Sydney | Licensed, Free On-Site Quote | Mi Painting",
+    "seoDescription": "Licensed Sydney plasterers for walls, ceilings, gyprock and cornices. 5.0 from 156 Google reviews, 40+ years, insured. Free quote, same-day callback.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "updatedAt": "2026-12-16T07:28:08.915Z",
+    "updatedBy": "derek",
+    "createdAt": "2026-12-16T07:28:08.915Z",
+    "createdBy": "derek"
   }
 ]
