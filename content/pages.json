@@ -5881,12 +5881,13 @@
     "layout": "mockup",
     "headerPartId": null,
     "footerPartId": null,
-    "status": "published",
-    "updatedAt": "2026-12-16T07:29:37.068Z",
+    "status": "deleted",
+    "updatedAt": "2026-12-16T07:37:26.478Z",
     "updatedBy": "derek",
     "createdAt": "2026-12-16T07:29:20.370Z",
     "createdBy": "derek",
-    "noindex": true
+    "noindex": true,
+    "isHome": false
   },
   {
     "id": "pg-340",
@@ -5898,11 +5899,12 @@
     "layout": "mockup",
     "headerPartId": null,
     "footerPartId": null,
-    "status": "published",
-    "updatedAt": "2026-12-16T07:32:28.725Z",
+    "status": "deleted",
+    "updatedAt": "2026-12-16T07:37:26.478Z",
     "updatedBy": "derek",
     "createdAt": "2026-12-16T07:32:14.036Z",
     "createdBy": "derek",
-    "noindex": true
+    "noindex": true,
+    "isHome": false
   }
 ]
