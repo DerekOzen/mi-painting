@@ -5921,8 +5921,9 @@
     "category": "Google Ads LP",
     "createdAt": "2026-12-16T07:38:09.299Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T07:39:24.760Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-16T07:39:41.315Z",
+    "updatedBy": "derek",
+    "noindex": true
   },
   {
     "id": "pg-342",
