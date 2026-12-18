@@ -160,13 +160,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T08:34:03.104Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:29:57.706Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:44:49.337Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/exterior-painting-new-two-storey-home-brick-cream-cladding.webp",
-    "featuredImageAlt": "New two-storey home with brick and cream cladding, black garage door"
+    "featuredImageAlt": "New two-storey home with brick and cream cladding, black garage door",
+    "isHome": false
   },
   {
     "id": "pg-21",
