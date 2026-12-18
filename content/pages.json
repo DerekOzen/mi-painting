@@ -5959,11 +5959,12 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T01:23:58.347Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:23:58.347Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T01:25:14.406Z",
+    "updatedBy": "derek",
+    "category": "Services"
   },
   {
     "id": "pg-335",
