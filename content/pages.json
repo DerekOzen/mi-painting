@@ -6039,7 +6039,7 @@
   },
   {
     "id": "pg-449",
-    "path": "/strata-painting-2",
+    "path": "/strata-painting",
     "type": "industry",
     "title": "Strata Painting Sydney | Strata & Body Corporate",
     "seoTitle": "Strata Painting Sydney | Strata & Body Corporate",
@@ -6047,10 +6047,11 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T01:23:58.347Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:23:58.347Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T01:28:37.118Z",
+    "updatedBy": "derek",
+    "category": "Services"
   }
 ]
