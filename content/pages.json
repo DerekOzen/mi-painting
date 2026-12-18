@@ -5935,7 +5935,7 @@
   },
   {
     "id": "pg-332",
-    "path": "/apartment-painting-2",
+    "path": "/apartment-painting",
     "type": "industry",
     "title": "Apartment Painters Sydney | Unit & Rental Painting",
     "seoTitle": "Apartment Painters Sydney | Unit & Rental Painting",
@@ -5943,10 +5943,10 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T01:23:58.347Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:23:58.347Z",
+    "updatedAt": "2026-12-18T01:24:33.690Z",
     "updatedBy": "derek"
   },
   {
