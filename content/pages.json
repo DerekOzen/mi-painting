@@ -13312,7 +13312,7 @@
   },
   {
     "id": "pg-1048",
-    "path": "/plaster-repairs-2",
+    "path": "/plaster-repairs",
     "type": "service",
     "title": "Plaster Repairs Sydney | Wall Holes, Cracks & Patching",
     "seoTitle": "Plaster Repairs Sydney | Wall Holes, Cracks & Patching",
@@ -13320,10 +13320,10 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T01:38:50.872Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:38:50.872Z",
+    "updatedAt": "2026-12-18T01:54:40.336Z",
     "updatedBy": "derek"
   },
   {
