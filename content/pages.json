@@ -13197,7 +13197,7 @@
   },
   {
     "id": "pg-1041",
-    "path": "/interior-painting-2",
+    "path": "/interior-painting",
     "type": "service",
     "title": "Interior Painters Sydney | Walls, Ceilings & Trims",
     "seoTitle": "Interior Painters Sydney | Walls, Ceilings & Trims",
@@ -13205,10 +13205,10 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T01:38:50.872Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:38:50.872Z",
+    "updatedAt": "2026-12-18T01:52:05.579Z",
     "updatedBy": "derek"
   },
   {
