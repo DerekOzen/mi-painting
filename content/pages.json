@@ -1604,5 +1604,37 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:10:30.895Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-101",
+    "path": "/commercial-painting",
+    "type": "service",
+    "title": "Commercial Painters Sydney | Building & Industrial",
+    "seoTitle": "Commercial Painters Sydney | Building & Industrial",
+    "seoDescription": "Commercial painters in Sydney for offices, retail, factories, schools and healthcare sites. After-hours scheduling and full site documentation.",
+    "layout": "mockup",
+    "headerPartId": "header-6",
+    "footerPartId": "footer-6",
+    "status": "draft",
+    "createdAt": "2026-12-18T09:10:51.896Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-18T09:10:51.896Z",
+    "updatedBy": "derek"
+  },
+  {
+    "id": "pg-102",
+    "path": "/strata-painting",
+    "type": "service",
+    "title": "Strata Painting Sydney | Strata & Body Corporate",
+    "seoTitle": "Strata Painting Sydney | Strata & Body Corporate",
+    "seoDescription": "Strata painters for Sydney apartment blocks and townhouse complexes. Clear scopes your committee can compare, resident notices and tidy staged work.",
+    "layout": "mockup",
+    "headerPartId": "header-6",
+    "footerPartId": "footer-6",
+    "status": "draft",
+    "createdAt": "2026-12-18T09:10:51.896Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-18T09:10:51.896Z",
+    "updatedBy": "derek"
   }
 ]
