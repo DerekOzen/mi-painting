@@ -45,12 +45,12 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-18T01:13:23.718Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:20:32.688Z",
+    "updatedAt": "2026-12-18T09:16:41.753Z",
     "updatedBy": "derek",
-    "isHome": true
+    "isHome": false
   },
   {
     "id": "pg-4",
