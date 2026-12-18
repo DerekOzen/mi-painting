@@ -20,7 +20,7 @@
     "fonts": [
       "https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,600..900&family=Figtree:wght@400;500;600;700&display=swap"
     ],
-    "updatedAt": "2026-12-15T04:40:03.636Z",
+    "updatedAt": "2026-12-18T09:06:13.319Z",
     "layout": {
       "enabled": false,
       "rows": [
@@ -37,7 +37,8 @@
       ],
       "accent": "#0f766e",
       "maxWidth": 1200
-    }
+    },
+    "deleted": true
   },
   {
     "id": "header-2",
@@ -60,7 +61,8 @@
     "fonts": [
       "https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,600..900&family=Figtree:wght@400;500;600;700&display=swap"
     ],
-    "updatedAt": "2026-12-16T07:38:06.228Z"
+    "updatedAt": "2026-12-18T09:06:13.319Z",
+    "deleted": true
   },
   {
     "id": "header-3",
@@ -83,7 +85,8 @@
     "fonts": [
       "https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,600..900&family=Figtree:wght@400;500;600;700&display=swap"
     ],
-    "updatedAt": "2026-12-16T07:38:43.828Z"
+    "updatedAt": "2026-12-18T09:06:13.319Z",
+    "deleted": true
   },
   {
     "id": "header-4",
@@ -150,7 +153,8 @@
     "fonts": [
       "https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,600..900&family=Figtree:wght@400;500;600;700&display=swap"
     ],
-    "updatedAt": "2026-12-18T00:31:27.063Z"
+    "updatedAt": "2026-12-18T09:06:13.319Z",
+    "deleted": true
   },
   {
     "id": "header-7",
