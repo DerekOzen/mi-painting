@@ -13244,7 +13244,7 @@
   },
   {
     "id": "pg-1044",
-    "path": "/kitchen-demolition-2",
+    "path": "/kitchen-demolition",
     "type": "service",
     "title": "Kitchen Demolition Sydney | Kitchen Strip Outs",
     "seoTitle": "Kitchen Demolition Sydney | Kitchen Strip Outs",
@@ -13252,10 +13252,10 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T01:38:50.872Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:38:50.872Z",
+    "updatedAt": "2026-12-18T01:51:04.318Z",
     "updatedBy": "derek"
   },
   {
