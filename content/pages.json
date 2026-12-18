@@ -389,13 +389,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T08:34:09.783Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T01:33:14.816Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:59:50.100Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/ceiling-repair-fire-rated-ceiling-sheets-joints-set-ducting.webp",
-    "featuredImageAlt": "Fire-rated ceiling sheets with joints set and ducting"
+    "featuredImageAlt": "Fire-rated ceiling sheets with joints set and ducting",
+    "isHome": false
   },
   {
     "id": "pg-36",
