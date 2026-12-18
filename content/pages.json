@@ -13127,7 +13127,7 @@
   },
   {
     "id": "pg-1037",
-    "path": "/fence-painting-2",
+    "path": "/fence-painting",
     "type": "service",
     "title": "Fence Painting Sydney | Colorbond & Timber Fences",
     "seoTitle": "Fence Painting Sydney | Colorbond & Timber Fences",
@@ -13135,10 +13135,10 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T01:38:50.872Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:38:50.872Z",
+    "updatedAt": "2026-12-18T01:45:02.246Z",
     "updatedBy": "derek"
   },
   {
