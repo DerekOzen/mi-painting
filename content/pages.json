@@ -13295,7 +13295,7 @@
   },
   {
     "id": "pg-1047",
-    "path": "/plastering-sydney-2",
+    "path": "/plastering-sydney",
     "type": "service",
     "title": "Plastering Sydney | Licensed Plasterers | Mi Painting",
     "seoTitle": "Plastering Sydney | Licensed Plasterers | Mi Painting",
@@ -13303,10 +13303,10 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T01:38:50.872Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:38:50.872Z",
+    "updatedAt": "2026-12-18T01:54:02.075Z",
     "updatedBy": "derek"
   },
   {
