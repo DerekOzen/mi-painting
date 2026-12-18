@@ -4198,7 +4198,7 @@
   },
   {
     "id": "pg-345",
-    "path": "/about-2",
+    "path": "/about",
     "type": "page",
     "title": "About Mi Painting & Maintenance | Sydney Painters",
     "seoTitle": "About Mi Painting & Maintenance | Sydney Painters",
@@ -4206,10 +4206,10 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T01:13:23.718Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:13:23.718Z",
+    "updatedAt": "2026-12-18T01:19:17.579Z",
     "updatedBy": "derek"
   },
   {
