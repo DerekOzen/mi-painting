@@ -122,13 +122,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T08:34:03.104Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:29:19.383Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:43:35.724Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/feature-wall-dining-room-curved-plaster-feature-wall-led.webp",
-    "featuredImageAlt": "Dining room with a curved plaster feature wall and LED lighting after painting"
+    "featuredImageAlt": "Dining room with a curved plaster feature wall and LED lighting after painting",
+    "isHome": false
   },
   {
     "id": "pg-18",
