@@ -9,14 +9,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:31:28.370Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:56:17.174Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-penrith-local-project.webp",
-    "featuredImageAlt": "Plastering job in or near Penrith"
+    "featuredImageAlt": "Plastering job in or near Penrith",
+    "isHome": false
   },
   {
     "id": "pg-5",
@@ -478,14 +479,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:45.119Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:49:05.328Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/ceiling-repair-suspended-ceiling-bulkhead-above-supermarket-aisle.webp",
-    "featuredImageAlt": "Suspended ceiling bulkhead above a supermarket aisle"
+    "featuredImageAlt": "Suspended ceiling bulkhead above a supermarket aisle",
+    "isHome": false
   },
   {
     "id": "pg-161",
@@ -497,14 +499,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:45.119Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:49:13.593Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-bangor-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Bangor"
+    "featuredImageAlt": "Plastering job completed in Bangor",
+    "isHome": false
   },
   {
     "id": "pg-162",
@@ -516,14 +519,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:45.119Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:49:21.599Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-wall-plasterboard-joints-set-around-blue-window.webp",
-    "featuredImageAlt": "Wall with plasterboard joints set around a blue window frame"
+    "featuredImageAlt": "Wall with plasterboard joints set around a blue window frame",
+    "isHome": false
   },
   {
     "id": "pg-163",
@@ -535,14 +539,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:45.119Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:49:28.793Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/ceiling-repair-hallway-ceiling-sheets-removed.webp",
-    "featuredImageAlt": "Hallway with ceiling sheets removed"
+    "featuredImageAlt": "Hallway with ceiling sheets removed",
+    "isHome": false
   },
   {
     "id": "pg-164",
@@ -554,14 +559,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:45.119Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:49:36.495Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-berowra-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Berowra"
+    "featuredImageAlt": "Plastering job completed in Berowra",
+    "isHome": false
   },
   {
     "id": "pg-165",
@@ -573,14 +579,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:45.119Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:49:43.875Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-bexley-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Bexley"
+    "featuredImageAlt": "Plastering job completed in Bexley",
+    "isHome": false
   },
   {
     "id": "pg-166",
@@ -592,14 +599,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:45.119Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:49:51.266Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-corridor-new-plasterboard-walls-being-set.webp",
-    "featuredImageAlt": "Corridor with new plasterboard walls being set"
+    "featuredImageAlt": "Corridor with new plasterboard walls being set",
+    "isHome": false
   },
   {
     "id": "pg-167",
@@ -611,14 +619,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:45.119Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:49:58.440Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-corridor-new-plasterboard-green-door.webp",
-    "featuredImageAlt": "Corridor with new plasterboard and green door"
+    "featuredImageAlt": "Corridor with new plasterboard and green door",
+    "isHome": false
   },
   {
     "id": "pg-168",
@@ -630,14 +639,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:45.119Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:50:04.867Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-bondi-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Bondi"
+    "featuredImageAlt": "Plastering job completed in Bondi",
+    "isHome": false
   },
   {
     "id": "pg-169",
@@ -649,14 +659,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:45.119Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:50:12.062Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-bondi-beach-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Bondi Beach"
+    "featuredImageAlt": "Plastering job completed in Bondi Beach",
+    "isHome": false
   },
   {
     "id": "pg-170",
@@ -668,14 +679,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:45.119Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:50:19.202Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-brookvale-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Brookvale"
+    "featuredImageAlt": "Plastering job completed in Brookvale",
+    "isHome": false
   },
   {
     "id": "pg-171",
@@ -687,14 +699,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:45.119Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:50:26.553Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-small-room-new-plasterboard-window-setting.webp",
-    "featuredImageAlt": "Small room with new plasterboard and window before setting"
+    "featuredImageAlt": "Small room with new plasterboard and window before setting",
+    "isHome": false
   },
   {
     "id": "pg-172",
@@ -706,14 +719,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:45.119Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:50:34.189Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-narrow-corridor-new-plasterboard-walls-joints-unset.webp",
-    "featuredImageAlt": "Narrow corridor with new plasterboard walls, joints unset"
+    "featuredImageAlt": "Narrow corridor with new plasterboard walls, joints unset",
+    "isHome": false
   },
   {
     "id": "pg-173",
@@ -725,14 +739,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:45.119Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:50:42.208Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/ceiling-repair-raked-ceiling-framing-steel-battens-insulation.webp",
-    "featuredImageAlt": "Raked ceiling framing with steel battens and insulation"
+    "featuredImageAlt": "Raked ceiling framing with steel battens and insulation",
+    "isHome": false
   },
   {
     "id": "pg-174",
@@ -744,14 +759,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:45.119Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:50:48.258Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-room-ceiling-walls-set-floor-protected.webp",
-    "featuredImageAlt": "Room with ceiling and walls set before painting, floor protected"
+    "featuredImageAlt": "Room with ceiling and walls set before painting, floor protected",
+    "isHome": false
   },
   {
     "id": "pg-175",
@@ -763,14 +779,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:45.119Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:50:56.696Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-carlingford-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Carlingford"
+    "featuredImageAlt": "Plastering job completed in Carlingford",
+    "isHome": false
   },
   {
     "id": "pg-176",
@@ -782,14 +799,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:45.119Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:51:06.251Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-bathroom-entry-set-plasterboard-walls.webp",
-    "featuredImageAlt": "Bathroom entry with set plasterboard walls"
+    "featuredImageAlt": "Bathroom entry with set plasterboard walls",
+    "isHome": false
   },
   {
     "id": "pg-177",
@@ -801,14 +819,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:45.119Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:51:23.956Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/ceiling-repair-renovation-roof-framing-exposed-materials-stored.webp",
-    "featuredImageAlt": "Renovation with roof framing exposed and materials stored"
+    "featuredImageAlt": "Renovation with roof framing exposed and materials stored",
+    "isHome": false
   },
   {
     "id": "pg-178",
@@ -820,14 +839,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:45.119Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:51:31.249Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-cherrybrook-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Cherrybrook"
+    "featuredImageAlt": "Plastering job completed in Cherrybrook",
+    "isHome": false
   },
   {
     "id": "pg-179",
@@ -839,14 +859,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:45.119Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:51:37.693Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/ceiling-repair-ceiling-stripped-battens-old-insulation-piled-up.webp",
-    "featuredImageAlt": "Ceiling stripped to battens with old insulation piled up"
+    "featuredImageAlt": "Ceiling stripped to battens with old insulation piled up",
+    "isHome": false
   },
   {
     "id": "pg-180",
@@ -858,14 +879,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:45.119Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:51:44.159Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-emu-plains-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Emu Plains"
+    "featuredImageAlt": "Plastering job completed in Emu Plains",
+    "isHome": false
   },
   {
     "id": "pg-181",
@@ -877,14 +899,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:45.119Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:51:50.701Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-epping-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Epping"
+    "featuredImageAlt": "Plastering job completed in Epping",
+    "isHome": false
   },
   {
     "id": "pg-182",
@@ -896,14 +919,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:45.119Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:51:57.841Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-fairfield-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Fairfield"
+    "featuredImageAlt": "Plastering job completed in Fairfield",
+    "isHome": false
   },
   {
     "id": "pg-183",
@@ -915,14 +939,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:45.119Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:52:11.595Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-frenchs-forest-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Frenchs Forest"
+    "featuredImageAlt": "Plastering job completed in Frenchs Forest",
+    "isHome": false
   },
   {
     "id": "pg-184",
@@ -934,14 +959,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:45.119Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:52:18.821Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-gladesville-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Gladesville"
+    "featuredImageAlt": "Plastering job completed in Gladesville",
+    "isHome": false
   },
   {
     "id": "pg-185",
@@ -953,14 +979,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:51.640Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:52:25.393Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-glenbrook-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Glenbrook"
+    "featuredImageAlt": "Plastering job completed in Glenbrook",
+    "isHome": false
   },
   {
     "id": "pg-186",
@@ -972,14 +999,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:51.640Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:52:39.424Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-greystanes-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Greystanes"
+    "featuredImageAlt": "Plastering job completed in Greystanes",
+    "isHome": false
   },
   {
     "id": "pg-187",
@@ -991,14 +1019,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:51.640Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:52:46.097Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-heathcote-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Heathcote"
+    "featuredImageAlt": "Plastering job completed in Heathcote",
+    "isHome": false
   },
   {
     "id": "pg-188",
@@ -1010,14 +1039,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:51.640Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:52:52.816Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-dark-room-new-plasterboard-window.webp",
-    "featuredImageAlt": "Dark room with new plasterboard and window"
+    "featuredImageAlt": "Dark room with new plasterboard and window",
+    "isHome": false
   },
   {
     "id": "pg-189",
@@ -1029,14 +1059,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:51.640Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:53:01.530Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-steel-stud-framing-insulation-board-ready-plasterboard.webp",
-    "featuredImageAlt": "Steel stud framing with insulation board ready for plasterboard"
+    "featuredImageAlt": "Steel stud framing with insulation board ready for plasterboard",
+    "isHome": false
   },
   {
     "id": "pg-190",
@@ -1048,14 +1079,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:51.640Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:53:08.877Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/ceiling-repair-suspended-ceiling-grid-exposed-cabling-sheeting.webp",
-    "featuredImageAlt": "Suspended ceiling grid with exposed cabling before sheeting"
+    "featuredImageAlt": "Suspended ceiling grid with exposed cabling before sheeting",
+    "isHome": false
   },
   {
     "id": "pg-191",
@@ -1067,14 +1099,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:51.640Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:53:16.053Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-ingleburn-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Ingleburn"
+    "featuredImageAlt": "Plastering job completed in Ingleburn",
+    "isHome": false
   },
   {
     "id": "pg-192",
@@ -1086,14 +1119,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:51.640Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:53:23.119Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/ceiling-repair-ceiling-patch-around-removed-fitting-near-skylight.webp",
-    "featuredImageAlt": "Ceiling patch around a removed fitting near a skylight"
+    "featuredImageAlt": "Ceiling patch around a removed fitting near a skylight",
+    "isHome": false
   },
   {
     "id": "pg-193",
@@ -1105,14 +1139,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:51.640Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:53:30.137Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-kings-langley-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Kings Langley"
+    "featuredImageAlt": "Plastering job completed in Kings Langley",
+    "isHome": false
   },
   {
     "id": "pg-194",
@@ -1124,14 +1159,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:51.640Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:53:44.620Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-leichhardt-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Leichhardt"
+    "featuredImageAlt": "Plastering job completed in Leichhardt",
+    "isHome": false
   },
   {
     "id": "pg-195",
@@ -1143,14 +1179,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:51.640Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:53:51.423Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-plasterboard-ceiling-angle-joints-are-set.webp",
-    "featuredImageAlt": "Plasterboard ceiling angle before joints are set"
+    "featuredImageAlt": "Plasterboard ceiling angle before joints are set",
+    "isHome": false
   },
   {
     "id": "pg-196",
@@ -1162,14 +1199,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:51.640Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:53:58.369Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-manly-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Manly"
+    "featuredImageAlt": "Plastering job completed in Manly",
+    "isHome": false
   },
   {
     "id": "pg-197",
@@ -1181,14 +1219,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:51.640Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:54:06.556Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-maroubra-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Maroubra"
+    "featuredImageAlt": "Plastering job completed in Maroubra",
+    "isHome": false
   },
   {
     "id": "pg-198",
@@ -1200,14 +1239,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:51.640Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:54:12.898Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-extension-framed-steel-studs-insulation.webp",
-    "featuredImageAlt": "Extension framed in steel studs with insulation"
+    "featuredImageAlt": "Extension framed in steel studs with insulation",
+    "isHome": false
   },
   {
     "id": "pg-199",
@@ -1219,14 +1259,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:51.640Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:54:19.470Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-mascot-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Mascot"
+    "featuredImageAlt": "Plastering job completed in Mascot",
+    "isHome": false
   },
   {
     "id": "pg-200",
@@ -1238,14 +1279,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:51.640Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:54:27.386Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-merrylands-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Merrylands"
+    "featuredImageAlt": "Plastering job completed in Merrylands",
+    "isHome": false
   },
   {
     "id": "pg-201",
@@ -1257,14 +1299,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:51.640Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:54:34.201Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-miranda-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Miranda"
+    "featuredImageAlt": "Plastering job completed in Miranda",
+    "isHome": false
   },
   {
     "id": "pg-202",
@@ -1276,14 +1319,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:51.640Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:54:40.467Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-mona-vale-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Mona Vale"
+    "featuredImageAlt": "Plastering job completed in Mona Vale",
+    "isHome": false
   },
   {
     "id": "pg-203",
@@ -1295,14 +1339,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:51.640Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:54:46.459Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-mortdale-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Mortdale"
+    "featuredImageAlt": "Plastering job completed in Mortdale",
+    "isHome": false
   },
   {
     "id": "pg-204",
@@ -1314,14 +1359,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:51.640Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:54:53.976Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-mosman-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Mosman"
+    "featuredImageAlt": "Plastering job completed in Mosman",
+    "isHome": false
   },
   {
     "id": "pg-205",
@@ -1333,14 +1379,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:51.640Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:55:01.899Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-mount-annan-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Mount Annan"
+    "featuredImageAlt": "Plastering job completed in Mount Annan",
+    "isHome": false
   },
   {
     "id": "pg-206",
@@ -1352,14 +1399,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:51.640Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:55:09.709Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-mount-druitt-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Mount Druitt"
+    "featuredImageAlt": "Plastering job completed in Mount Druitt",
+    "isHome": false
   },
   {
     "id": "pg-207",
@@ -1371,14 +1419,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:51.640Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:55:19.411Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-narellan-vale-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Narellan Vale"
+    "featuredImageAlt": "Plastering job completed in Narellan Vale",
+    "isHome": false
   },
   {
     "id": "pg-208",
@@ -1390,14 +1439,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:51.640Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:55:26.346Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-neutral-bay-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Neutral Bay"
+    "featuredImageAlt": "Plastering job completed in Neutral Bay",
+    "isHome": false
   },
   {
     "id": "pg-209",
@@ -1409,14 +1459,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:51.640Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:55:39.386Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-north-parramatta-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in North Parramatta"
+    "featuredImageAlt": "Plastering job completed in North Parramatta",
+    "isHome": false
   },
   {
     "id": "pg-210",
@@ -1428,14 +1479,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:57.065Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:55:47.177Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-north-ryde-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in North Ryde"
+    "featuredImageAlt": "Plastering job completed in North Ryde",
+    "isHome": false
   },
   {
     "id": "pg-211",
@@ -1447,14 +1499,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:57.065Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:55:53.761Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-oatley-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Oatley"
+    "featuredImageAlt": "Plastering job completed in Oatley",
+    "isHome": false
   },
   {
     "id": "pg-212",
@@ -1466,14 +1519,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:57.065Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:56:01.932Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/ceiling-repair-kitchen-ceiling-removed-rafters-renovation.webp",
-    "featuredImageAlt": "Kitchen with ceiling removed to the rafters during renovation"
+    "featuredImageAlt": "Kitchen with ceiling removed to the rafters during renovation",
+    "isHome": false
   },
   {
     "id": "pg-213",
@@ -1485,14 +1539,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:57.065Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:56:08.005Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-pennant-hills-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Pennant Hills"
+    "featuredImageAlt": "Plastering job completed in Pennant Hills",
+    "isHome": false
   },
   {
     "id": "pg-214",
@@ -1504,14 +1559,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:57.065Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:56:24.139Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-revesby-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Revesby"
+    "featuredImageAlt": "Plastering job completed in Revesby",
+    "isHome": false
   },
   {
     "id": "pg-215",
@@ -1523,14 +1579,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:57.065Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:56:30.674Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-richmond-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Richmond"
+    "featuredImageAlt": "Plastering job completed in Richmond",
+    "isHome": false
   },
   {
     "id": "pg-216",
@@ -1542,14 +1599,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:57.065Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:56:37.156Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-riverstone-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Riverstone"
+    "featuredImageAlt": "Plastering job completed in Riverstone",
+    "isHome": false
   },
   {
     "id": "pg-217",
@@ -1561,14 +1619,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:57.065Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:56:43.607Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-rockdale-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Rockdale"
+    "featuredImageAlt": "Plastering job completed in Rockdale",
+    "isHome": false
   },
   {
     "id": "pg-218",
@@ -1580,14 +1639,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:57.065Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:56:49.634Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-rooty-hill-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Rooty Hill"
+    "featuredImageAlt": "Plastering job completed in Rooty Hill",
+    "isHome": false
   },
   {
     "id": "pg-219",
@@ -1599,14 +1659,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:57.065Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:56:55.985Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-rouse-hill-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Rouse Hill"
+    "featuredImageAlt": "Plastering job completed in Rouse Hill",
+    "isHome": false
   },
   {
     "id": "pg-220",
@@ -1618,14 +1679,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:57.065Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:57:02.975Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/ceiling-repair-retail-ceiling-opened-up-scissor-lift-below.webp",
-    "featuredImageAlt": "Retail ceiling opened up with scissor lift below"
+    "featuredImageAlt": "Retail ceiling opened up with scissor lift below",
+    "isHome": false
   },
   {
     "id": "pg-221",
@@ -1637,14 +1699,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:57.065Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:57:10.267Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-springwood-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Springwood"
+    "featuredImageAlt": "Plastering job completed in Springwood",
+    "isHome": false
   },
   {
     "id": "pg-222",
@@ -1656,14 +1719,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:57.065Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:57:17.588Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-st-clair-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in St Clair"
+    "featuredImageAlt": "Plastering job completed in St Clair",
+    "isHome": false
   },
   {
     "id": "pg-223",
@@ -1675,14 +1739,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:57.065Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:57:26.870Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-st-ives-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in St Ives"
+    "featuredImageAlt": "Plastering job completed in St Ives",
+    "isHome": false
   },
   {
     "id": "pg-224",
@@ -1694,14 +1759,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:57.065Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:57:33.103Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-st-marys-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in St Marys"
+    "featuredImageAlt": "Plastering job completed in St Marys",
+    "isHome": false
   },
   {
     "id": "pg-225",
@@ -1713,14 +1779,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:57.065Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:57:40.431Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-small-office-plaster-set-walls-ceiling-opening.webp",
-    "featuredImageAlt": "Small office with plaster set walls and ceiling opening"
+    "featuredImageAlt": "Small office with plaster set walls and ceiling opening",
+    "isHome": false
   },
   {
     "id": "pg-226",
@@ -1732,14 +1799,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:57.065Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:57:55.202Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-thornleigh-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Thornleigh"
+    "featuredImageAlt": "Plastering job completed in Thornleigh",
+    "isHome": false
   },
   {
     "id": "pg-227",
@@ -1751,14 +1819,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:57.065Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:58:02.301Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-west-ryde-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in West Ryde"
+    "featuredImageAlt": "Plastering job completed in West Ryde",
+    "isHome": false
   },
   {
     "id": "pg-228",
@@ -1770,14 +1839,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:51:57.065Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:58:08.882Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-windsor-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Windsor"
+    "featuredImageAlt": "Plastering job completed in Windsor",
+    "isHome": false
   },
   {
     "id": "pg-240",
@@ -1789,14 +1859,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:53:45.580Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:51:16.524Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-narrow-room-set-plasterboard-around-tall-window.webp",
-    "featuredImageAlt": "Narrow room with set plasterboard around a tall window"
+    "featuredImageAlt": "Narrow room with set plasterboard around a tall window",
+    "isHome": false
   },
   {
     "id": "pg-241",
@@ -1808,14 +1879,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:53:45.580Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:52:05.125Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-fletcher-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Fletcher"
+    "featuredImageAlt": "Plastering job completed in Fletcher",
+    "isHome": false
   },
   {
     "id": "pg-242",
@@ -1827,14 +1899,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:53:45.580Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:52:32.762Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-gosford-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Gosford"
+    "featuredImageAlt": "Plastering job completed in Gosford",
+    "isHome": false
   },
   {
     "id": "pg-243",
@@ -1846,14 +1919,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:53:45.580Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:53:37.687Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-lake-munmorah-local-project.webp",
-    "featuredImageAlt": "Plastering job completed in Lake Munmorah"
+    "featuredImageAlt": "Plastering job completed in Lake Munmorah",
+    "isHome": false
   },
   {
     "id": "pg-244",
@@ -1865,14 +1939,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-09T08:53:45.580Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:55:33.006Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:36:07.161Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-new-ceiling-timber-look-lining-plaster-walls.webp",
-    "featuredImageAlt": "New ceiling with timber-look lining and plaster walls"
+    "featuredImageAlt": "New ceiling with timber-look lining and plaster walls",
+    "isHome": false
   },
   {
     "id": "pg-341",
