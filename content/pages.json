@@ -465,13 +465,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T08:34:09.783Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T01:34:00.315Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T02:03:08.420Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-raked-ceiling-set-around-french-doors-timber.webp",
-    "featuredImageAlt": "Raked ceiling set around French doors with timber collar ties"
+    "featuredImageAlt": "Raked ceiling set around French doors with timber collar ties",
+    "isHome": false
   },
   {
     "id": "pg-341",
