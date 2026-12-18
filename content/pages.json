@@ -13512,7 +13512,7 @@
   },
   {
     "id": "pg-1060",
-    "path": "/water-damaged-ceiling-repairs-2",
+    "path": "/water-damaged-ceiling-repairs",
     "type": "service",
     "title": "Water Damaged Ceiling Repair Sydney | Mi Painting",
     "seoTitle": "Water Damaged Ceiling Repair Sydney | Mi Painting",
@@ -13520,10 +13520,10 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T01:38:57.300Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:38:57.300Z",
+    "updatedAt": "2026-12-18T02:03:21.501Z",
     "updatedBy": "derek"
   }
 ]
