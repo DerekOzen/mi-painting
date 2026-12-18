@@ -103,13 +103,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T08:34:03.104Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:29:04.395Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:42:59.220Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-plasterboard-walls-joints-screws-set.webp",
-    "featuredImageAlt": "Plasterboard walls with joints and screws set"
+    "featuredImageAlt": "Plasterboard walls with joints and screws set",
+    "isHome": false
   },
   {
     "id": "pg-17",
