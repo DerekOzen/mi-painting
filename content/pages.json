@@ -4328,8 +4328,9 @@
     "status": "published",
     "createdAt": "2026-12-18T01:13:23.718Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:22:49.169Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T01:22:58.595Z",
+    "updatedBy": "derek",
+    "noindex": true
   },
   {
     "id": "pg-334",
