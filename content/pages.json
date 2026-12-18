@@ -13495,7 +13495,7 @@
   },
   {
     "id": "pg-1059",
-    "path": "/wallpaper-installation-2",
+    "path": "/wallpaper-installation",
     "type": "service",
     "title": "Wallpapering Sydney | Wallpaper Installers",
     "seoTitle": "Wallpapering Sydney | Wallpaper Installers",
@@ -13503,10 +13503,10 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T01:38:57.300Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:38:57.300Z",
+    "updatedAt": "2026-12-18T02:02:40.619Z",
     "updatedBy": "derek"
   },
   {
