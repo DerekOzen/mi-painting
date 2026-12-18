@@ -209,12 +209,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Locations",
     "createdAt": "2026-12-18T01:30:17.185Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:06.056Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:06:47.359Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-328",
