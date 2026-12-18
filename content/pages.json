@@ -13379,7 +13379,7 @@
   },
   {
     "id": "pg-1052",
-    "path": "/sagging-ceiling-repairs-2",
+    "path": "/sagging-ceiling-repairs",
     "type": "service",
     "title": "Sagging Ceiling Repair Sydney | Fast Assessment",
     "seoTitle": "Sagging Ceiling Repair Sydney | Fast Assessment",
@@ -13387,10 +13387,10 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T01:38:57.300Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:38:57.300Z",
+    "updatedAt": "2026-12-18T01:59:25.484Z",
     "updatedBy": "derek"
   },
   {
