@@ -1,5 +1,4164 @@
 [
  {
+  "id": "run-mxtjj370",
+  "at": "2026-12-18T22:09:09.881Z",
+  "author": "derek",
+  "changes": [
+   {
+    "id": "pg-341",
+    "title": "Plasterers Sydney | Licensed, Free On-Site Quote | Mi Painting",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-large-room-set-ceiling-walls-ready-paint.webp",
+     "alt": "Large room with set ceiling and walls ready for paint"
+    }
+   },
+   {
+    "id": "pg-68",
+    "title": "Primer vs Paint | When You Need a Primer",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/primer-vs-paint-which-is-necessary-for-painting-walls-featured.webp",
+     "alt": "A primed white wall meets bare plasterboard with visible joints."
+    }
+   },
+   {
+    "id": "pg-69",
+    "title": "Render, Weatherboard or Brick | Painting Each Surface",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/render-weatherboard-or-brick-how-your-exterior-surface-featured.webp",
+     "alt": "Neighbouring rendered, weatherboard and brick homes along a sunny street."
+    }
+   },
+   {
+    "id": "pg-70",
+    "title": "Roof and House Washing in Sydney | Process and Cost",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/roof-and-house-pressure-washing-sydney-featured.webp",
+     "alt": "A partly cleaned terracotta roof with dark lichen on the remaining tiles."
+    }
+   },
+   {
+    "id": "pg-71",
+    "title": "Rope Access Painting for Commercial Buildings",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/commercial-painting-bright-commercial-foyer-timber-batten-feature-fresh.webp",
+     "alt": "Bright commercial foyer with timber batten feature and fresh walls"
+    }
+   },
+   {
+    "id": "pg-72",
+    "title": "Sagging Ceiling | Causes, Dangers and What to Do",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/sagging-ceiling-causes-and-dangers-featured.webp",
+     "alt": "A plaster ceiling bows down in the centre of an empty living room."
+    }
+   },
+   {
+    "id": "pg-73",
+    "title": "Should You Power Wash Pavers?",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/should-you-power-wash-paver-patio-featured.webp",
+     "alt": "A partly washed paver patio with garden chairs moved onto the lawn."
+    }
+   },
+   {
+    "id": "pg-74",
+    "title": "Strata Repaint Cycles in NSW",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/strata-repaint-cycle-nsw-photo.webp",
+     "alt": "Scaffolding and balconies at different stages of repainting on an apartment building."
+    }
+   },
+   {
+    "id": "pg-75",
+    "title": "Textured Paint Finishes | Types and Techniques",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/the-definitive-guide-to-textured-paint-the-different-types-featured.webp",
+     "alt": "Textured paint samples in different finishes on a single display board."
+    }
+   },
+   {
+    "id": "pg-76",
+    "title": "Commercial vs Residential Painting",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/commercial-painting-commercial-space-grey-epoxy-look-floor-fresh.webp",
+     "alt": "Commercial space with grey epoxy-look floor and fresh white walls"
+    }
+   },
+   {
+    "id": "pg-77",
+    "title": "Checklist | What to Do Before the Painters Arrive",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/the-sydney-interior-painting-checklist-what-to-do-before-featured.webp",
+     "alt": "Covered furniture in the centre of a living room with pictures removed."
+    }
+   },
+   {
+    "id": "pg-78",
+    "title": "Feature Wall Ideas | Indoor and Outdoor",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/the-ultimate-guide-to-feature-wall-ideas-indoor-outdoor-featured.webp",
+     "alt": "A green feature wall behind a sofa and a terracotta courtyard wall beyond the window."
+    }
+   },
+   {
+    "id": "pg-79",
+    "title": "Water-Damaged Ceiling | What to Do Next",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/water-damaged-ceiling-what-to-do-featured.webp",
+     "alt": "A brown water stain spreads across a bedroom ceiling from one corner."
+    }
+   },
+   {
+    "id": "pg-80",
+    "title": "Why Paint Cracks on Interior Walls (and the Fix)",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/what-causes-paint-cracking-on-interior-walls-featured.webp",
+     "alt": "Fine intersecting cracks in interior paint beside a window."
+    }
+   },
+   {
+    "id": "pg-81",
+    "title": "What Causes Paint to Dry Rough? Causes and Fixes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/what-causes-paint-to-dry-with-a-rough-texture-photo.webp",
+     "alt": "Small grains and raised specks in dried wall paint."
+    }
+   },
+   {
+    "id": "pg-82",
+    "title": "Paint Not Sticking to the Wall | Causes and Fixes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/what-causes-paint-to-not-stick-to-a-wall-featured.webp",
+     "alt": "A sheet of fresh paint peels away from an older glossy wall finish."
+    }
+   },
+   {
+    "id": "pg-83",
+    "title": "What Does a Painter and Decorator Do?",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/what-does-a-painter-and-decorator-do-featured.webp",
+     "alt": "Painted walls, patterned wallpaper and white timber trim in a living room."
+    }
+   },
+   {
+    "id": "pg-84",
+    "title": "What Does Polyurethane Do to Wood?",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/what-does-polyurethane-do-to-wood-high-gloss-polyurethane-featured.webp",
+     "alt": "A clear polyurethane finish reflects daylight across timber floorboards."
+    }
+   },
+   {
+    "id": "pg-85",
+    "title": "What Happens If You Never Repaint Your Interior?",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/what-happens-if-you-dont-paint-your-interior-house-photo.webp",
+     "alt": "Faded wall paint, a picture outline and scuff marks above the skirting."
+    }
+   },
+   {
+    "id": "pg-86",
+    "title": "Exterior House Colour Schemes and Trends",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/what-house-colour-scheme-ideas-enhance-your-exterior-featured.webp",
+     "alt": "A bungalow with warm white walls, charcoal trim and a red front door."
+    }
+   },
+   {
+    "id": "pg-87",
+    "title": "Best Interior Paint for Sydney Homes | How to Choose",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/what-is-the-best-interior-paint-in-sydney-australia-featured.webp",
+     "alt": "Freshly painted low-sheen walls in a sunlit living room."
+    }
+   },
+   {
+    "id": "pg-88",
+    "title": "How Internal Walls Are Plastered",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/what-is-the-best-method-for-plastering-internal-walls-featured.webp",
+     "alt": "A smooth plaster coat on interior walls above trestles and work lights."
+    }
+   },
+   {
+    "id": "pg-89",
+    "title": "How to Paint Interior Brick Walls",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/what-is-the-best-way-to-paint-interior-brick-walls-at-home-featured.webp",
+     "alt": "A white painted brick feature wall in a modern living room."
+    }
+   },
+   {
+    "id": "pg-90",
+    "title": "What Makes Concrete Pressure Cleaning So Effective?",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/what-makes-concrete-pressure-cleaning-so-effective-photo.webp",
+     "alt": "A rotary surface cleaner leaves a wide clean track on a concrete driveway."
+    }
+   },
+   {
+    "id": "pg-91",
+    "title": "Roof Pressure Cleaning for Tile and Metal Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/what-makes-roof-pressure-cleaning-so-effective-featured.webp",
+     "alt": "Clean concrete roof tiles and ridge caps against a blue sky."
+    }
+   },
+   {
+    "id": "pg-92",
+    "title": "Uneven Paint Sheen, Spots and Streaks | How to Fix",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/what-should-you-do-if-your-interior-paint-has-an-uneven-featured.webp",
+     "alt": "Shiny and dull areas on a grey wall seen in side light."
+    }
+   },
+   {
+    "id": "pg-93",
+    "title": "How to Choose a House Painter in Sydney",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/what-should-you-look-for-in-a-house-painter-featured.webp",
+     "alt": "Masked windows, floor protection and neatly arranged painting tools in a living room."
+    }
+   },
+   {
+    "id": "pg-94",
+    "title": "Elastomeric Paint | Pros, Cons and When to Use It",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/when-to-opt-for-elastomeric-paint-for-home-exteriors-featured.webp",
+     "alt": "A roller coats fine cracks in exterior render with a thick paint membrane."
+    }
+   },
+   {
+    "id": "pg-95",
+    "title": "When Was Lead Paint Banned in Australia?",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/when-was-lead-paint-banned-in-australia-featured.webp",
+     "alt": "Layers of peeling paint on a sash window of a weatherboard cottage."
+    }
+   },
+   {
+    "id": "pg-96",
+    "title": "Paint Adhesion on Exterior Surfaces",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/which-techniques-help-paint-adhere-better-to-exterior-featured.webp",
+     "alt": "Scraped weatherboards with spot primer and a ladder ready for painting."
+    }
+   },
+   {
+    "id": "pg-97",
+    "title": "Whitewash vs Limewash vs German Smear",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/whitewash-vs-limewash-vs-german-smear-know-the-differences-featured.webp",
+     "alt": "Three brick samples with whitewash, limewash and German smear finishes."
+    }
+   },
+   {
+    "id": "pg-98",
+    "title": "Why School Painting Is Worth the Investment | Guide",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/why-are-school-painting-services-worth-the-investment-photo.webp",
+     "alt": "Blue and yellow classroom walls above neatly arranged desks and chairs."
+    }
+   },
+   {
+    "id": "pg-99",
+    "title": "Why Does My Paint Smell Bad After Painting?",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/why-does-your-paint-smell-bad-after-application-featured.webp",
+     "alt": "Open windows and a running floor fan in a freshly painted room."
+    }
+   },
+   {
+    "id": "pg-100",
+    "title": "Why Gyprock Cracks Keep Coming Back | 7 Causes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/why-do-gyprock-cracks-keep-coming-back-7-underlying-causes-featured.webp",
+     "alt": "A crack follows an old repair along a plasterboard joint."
+    }
+   },
+   {
+    "id": "pg-102",
+    "title": "Strata Painting Sydney | Strata & Body Corporate",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/strata-painting-apartment-building-corridor-fresh-paint-wall-sconces.webp",
+     "alt": "Apartment building corridor with fresh paint and wall sconces"
+    }
+   },
+   {
+    "id": "pg-104",
+    "title": "Pressure Cleaning Allambie Heights | Driveways & Walls",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-allambie-heights-job.webp",
+     "alt": "A driveway beside a sandstone retaining wall with a clear line between clean and unwashed concrete"
+    }
+   },
+   {
+    "id": "pg-105",
+    "title": "Pressure Cleaning Auburn | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-auburn-job.webp",
+     "alt": "Half-cleaned concrete driveway between two red brick gateposts with a lighter strip where the grime has washed away"
+    }
+   },
+   {
+    "id": "pg-106",
+    "title": "Pressure Cleaning Bankstown | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-bankstown-job.webp",
+     "alt": "Clean and dirty sections of the same concrete driveway in front of a white panel garage door"
+    }
+   },
+   {
+    "id": "pg-107",
+    "title": "Pressure Cleaning Baulkham Hills | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-baulkham-hills-job.webp",
+     "alt": "A fresh pressure-cleaning pass across half a concrete driveway along a garden bed of clipped lilly pillies"
+    }
+   },
+   {
+    "id": "pg-108",
+    "title": "Pressure Cleaning Beecroft | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-beecroft-job.webp",
+     "alt": "Wet concrete driveway under a tall gum tree with one side washed clean and the other still stained"
+    }
+   },
+   {
+    "id": "pg-109",
+    "title": "Pressure Cleaning Belfield | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-belfield-job.webp",
+     "alt": "The edge of a pressure-cleaned section on a concrete driveway beside a low brick garden wall"
+    }
+   },
+   {
+    "id": "pg-110",
+    "title": "Pressure Cleaning Birchgrove | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-birchgrove-job.webp",
+     "alt": "A driveway at a timber garage door with a clear line between clean and unwashed concrete"
+    }
+   },
+   {
+    "id": "pg-111",
+    "title": "Pressure Cleaning Blacktown | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-blacktown-job.webp",
+     "alt": "Half-cleaned concrete driveway beside a steel carport with a lighter strip where the grime has washed away"
+    }
+   },
+   {
+    "id": "pg-112",
+    "title": "Pressure Cleaning Blaxland | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-blaxland-job.webp",
+     "alt": "Clean and dirty sections of the same concrete driveway along a bush rock border"
+    }
+   },
+   {
+    "id": "pg-113",
+    "title": "Pressure Cleaning Bondi | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-bondi-job.webp",
+     "alt": "A fresh pressure-cleaning pass across half a concrete driveway between white rendered walls"
+    }
+   },
+   {
+    "id": "pg-114",
+    "title": "Pressure Cleaning Bradbury | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-bradbury-job.webp",
+     "alt": "Wet concrete driveway along a grassy verge with one side washed clean and the other still stained"
+    }
+   },
+   {
+    "id": "pg-115",
+    "title": "Pressure Cleaning Bronte | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-bronte-job.webp",
+     "alt": "The edge of a pressure-cleaned section on a concrete driveway beside a curved garden wall"
+    }
+   },
+   {
+    "id": "pg-116",
+    "title": "Pressure Cleaning Cabramatta | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-cabramatta-job.webp",
+     "alt": "A driveway by a metal sliding gate with a clear line between clean and unwashed concrete"
+    }
+   },
+   {
+    "id": "pg-117",
+    "title": "Pressure Cleaning Campbelltown | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-campbelltown-job.webp",
+     "alt": "Half-cleaned concrete driveway in front of twin roller doors with a lighter strip where the grime has washed away"
+    }
+   },
+   {
+    "id": "pg-118",
+    "title": "Pressure Cleaning Campsie | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-campsie-job.webp",
+     "alt": "Clean and dirty sections of the same concrete driveway along a side fence"
+    }
+   },
+   {
+    "id": "pg-119",
+    "title": "Pressure Cleaning Carss Park | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-carss-park-job.webp",
+     "alt": "A fresh pressure-cleaning pass across half a concrete driveway beside a stone planter"
+    }
+   },
+   {
+    "id": "pg-120",
+    "title": "Pressure Cleaning Chipping Norton | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-chipping-norton-job.webp",
+     "alt": "Wet concrete driveway by a brick-edged lawn with one side washed clean and the other still stained"
+    }
+   },
+   {
+    "id": "pg-121",
+    "title": "Pressure Cleaning Coogee | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-coogee-job.webp",
+     "alt": "The edge of a pressure-cleaned section on a concrete driveway along a white picket fence"
+    }
+   },
+   {
+    "id": "pg-122",
+    "title": "Pressure Cleaning Double Bay | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-double-bay-job.webp",
+     "alt": "A driveway beside a clipped box hedge with a clear line between clean and unwashed concrete"
+    }
+   },
+   {
+    "id": "pg-123",
+    "title": "Pressure Cleaning East Ryde | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-east-ryde-job.webp",
+     "alt": "Half-cleaned concrete driveway along a low sleeper wall with a lighter strip where the grime has washed away"
+    }
+   },
+   {
+    "id": "pg-124",
+    "title": "Pressure Cleaning Emu Plains | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-emu-plains-job.webp",
+     "alt": "Clean and dirty sections of the same concrete driveway near a corrugated steel shed"
+    }
+   },
+   {
+    "id": "pg-125",
+    "title": "Pressure Cleaning Fairfield | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-fairfield-job.webp",
+     "alt": "A fresh pressure-cleaning pass across half a concrete driveway by a cream metal fence"
+    }
+   },
+   {
+    "id": "pg-126",
+    "title": "Pressure Cleaning Frenchs Forest | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-frenchs-forest-job.webp",
+     "alt": "Wet concrete driveway under overhanging gum branches with one side washed clean and the other still stained"
+    }
+   },
+   {
+    "id": "pg-127",
+    "title": "Pressure Cleaning Glebe | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-glebe-job.webp",
+     "alt": "The edge of a pressure-cleaned section on a concrete driveway at a green roller door"
+    }
+   },
+   {
+    "id": "pg-128",
+    "title": "Pressure Cleaning Greystanes | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-greystanes-job.webp",
+     "alt": "A driveway between brick retaining walls with a clear line between clean and unwashed concrete"
+    }
+   },
+   {
+    "id": "pg-129",
+    "title": "Pressure Cleaning Homebush | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-homebush-job.webp",
+     "alt": "Half-cleaned concrete driveway beside a tiled front verandah with a lighter strip where the grime has washed away"
+    }
+   },
+   {
+    "id": "pg-130",
+    "title": "Pressure Cleaning Hornsby | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-hornsby-job.webp",
+     "alt": "Clean and dirty sections of the same concrete driveway along a fern-lined bank"
+    }
+   },
+   {
+    "id": "pg-131",
+    "title": "Pressure Cleaning Hurstville | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-hurstville-job.webp",
+     "alt": "A fresh pressure-cleaning pass across half a concrete driveway in front of a dark garage"
+    }
+   },
+   {
+    "id": "pg-132",
+    "title": "Pressure Cleaning Ingleburn | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-ingleburn-job.webp",
+     "alt": "Wet concrete driveway beside a gravel garden bed with one side washed clean and the other still stained"
+    }
+   },
+   {
+    "id": "pg-133",
+    "title": "Pressure Cleaning Jannali | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-jannali-job.webp",
+     "alt": "The edge of a pressure-cleaned section on a concrete driveway around a rock garden"
+    }
+   },
+   {
+    "id": "pg-134",
+    "title": "Pressure Cleaning Kellyville | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-kellyville-job.webp",
+     "alt": "A driveway at a double garage with a clear line between clean and unwashed concrete"
+    }
+   },
+   {
+    "id": "pg-135",
+    "title": "Pressure Cleaning Killarney Heights | Driveways & Walls",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-killarney-heights-job.webp",
+     "alt": "Half-cleaned concrete driveway beside broad stone steps with a lighter strip where the grime has washed away"
+    }
+   },
+   {
+    "id": "pg-136",
+    "title": "Pressure Cleaning Kingsgrove | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-kingsgrove-job.webp",
+     "alt": "Clean and dirty sections of the same concrete driveway along a brick bungalow"
+    }
+   },
+   {
+    "id": "pg-137",
+    "title": "Pressure Cleaning Kirrawee | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-kirrawee-job.webp",
+     "alt": "A fresh pressure-cleaning pass across half a concrete driveway by a timber paling fence"
+    }
+   },
+   {
+    "id": "pg-138",
+    "title": "Pressure Cleaning Lakemba | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-lakemba-job.webp",
+     "alt": "Wet concrete driveway beside a green side gate with one side washed clean and the other still stained"
+    }
+   },
+   {
+    "id": "pg-139",
+    "title": "Pressure Cleaning Lane Cove West | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-lane-cove-west-job.webp",
+     "alt": "The edge of a pressure-cleaned section on a concrete driveway under a jacaranda tree"
+    }
+   },
+   {
+    "id": "pg-140",
+    "title": "Pressure Cleaning Liverpool | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-liverpool-job.webp",
+     "alt": "A driveway beside a black slat fence with a clear line between clean and unwashed concrete"
+    }
+   },
+   {
+    "id": "pg-141",
+    "title": "Pressure Cleaning Manly | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-manly-job.webp",
+     "alt": "Half-cleaned concrete driveway by a blue timber gate with a lighter strip where the grime has washed away"
+    }
+   },
+   {
+    "id": "pg-142",
+    "title": "Pressure Cleaning Maroubra | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-maroubra-job.webp",
+     "alt": "Clean and dirty sections of the same concrete driveway next to a brick garage"
+    }
+   },
+   {
+    "id": "pg-143",
+    "title": "Pressure Cleaning Mascot | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-mascot-job.webp",
+     "alt": "A fresh pressure-cleaning pass across half a concrete driveway along a rendered boundary wall"
+    }
+   },
+   {
+    "id": "pg-144",
+    "title": "Pressure Cleaning Merrylands | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-merrylands-job.webp",
+     "alt": "Wet concrete driveway beside a raised flower bed with one side washed clean and the other still stained"
+    }
+   },
+   {
+    "id": "pg-145",
+    "title": "Pressure Cleaning Minto | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-minto-job.webp",
+     "alt": "The edge of a pressure-cleaned section on a concrete driveway by a timber carport post"
+    }
+   },
+   {
+    "id": "pg-146",
+    "title": "Pressure Cleaning Mount Colah | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-mount-colah-job.webp",
+     "alt": "A driveway beside a gum tree trunk with a clear line between clean and unwashed concrete"
+    }
+   },
+   {
+    "id": "pg-147",
+    "title": "Pressure Cleaning Newington | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-newington-job.webp",
+     "alt": "Half-cleaned concrete driveway between two planting strips with a lighter strip where the grime has washed away"
+    }
+   },
+   {
+    "id": "pg-148",
+    "title": "Pressure Cleaning Newport | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-newport-job.webp",
+     "alt": "Clean and dirty sections of the same concrete driveway along a timber retaining wall"
+    }
+   },
+   {
+    "id": "pg-149",
+    "title": "Pressure Cleaning North Sydney | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-north-sydney-job.webp",
+     "alt": "A fresh pressure-cleaning pass across half a concrete driveway beside an old brick terrace"
+    }
+   },
+   {
+    "id": "pg-150",
+    "title": "Pressure Cleaning Northwood | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-northwood-job.webp",
+     "alt": "Wet concrete driveway below a sandstone bank with one side washed clean and the other still stained"
+    }
+   },
+   {
+    "id": "pg-151",
+    "title": "Pressure Cleaning Panania | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-panania-job.webp",
+     "alt": "The edge of a pressure-cleaned section on a concrete driveway along a low white fence"
+    }
+   },
+   {
+    "id": "pg-152",
+    "title": "Pressure Cleaning Parramatta | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-parramatta-job.webp",
+     "alt": "A driveway by a brick gate pier with a clear line between clean and unwashed concrete"
+    }
+   },
+   {
+    "id": "pg-153",
+    "title": "Pressure Cleaning Pemulwuy | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-pemulwuy-job.webp",
+     "alt": "Half-cleaned concrete driveway by a tiered garden bed with a lighter strip where the grime has washed away"
+    }
+   },
+   {
+    "id": "pg-154",
+    "title": "Pressure Cleaning Redfern | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-redfern-job.webp",
+     "alt": "Clean and dirty sections of the same concrete driveway at a brick archway"
+    }
+   },
+   {
+    "id": "pg-155",
+    "title": "Pressure Cleaning Regents Park | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-regents-park-job.webp",
+     "alt": "A fresh pressure-cleaning pass across half a concrete driveway beside a corrugated metal fence"
+    }
+   },
+   {
+    "id": "pg-156",
+    "title": "Pressure Cleaning Rose Bay | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-rose-bay-job.webp",
+     "alt": "Wet concrete driveway along a tall hedge with one side washed clean and the other still stained"
+    }
+   },
+   {
+    "id": "pg-157",
+    "title": "Pressure Cleaning Sans Souci | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-sans-souci-job.webp",
+     "alt": "The edge of a pressure-cleaned section on a concrete driveway near a white slat gate"
+    }
+   },
+   {
+    "id": "pg-158",
+    "title": "Pressure Cleaning Springwood | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-springwood-job.webp",
+     "alt": "A driveway beside a bed of native shrubs with a clear line between clean and unwashed concrete"
+    }
+   },
+   {
+    "id": "pg-159",
+    "title": "Pressure Cleaning Stanhope Gardens | Driveways & Walls",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-stanhope-gardens-job.webp",
+     "alt": "A fresh pressure-cleaning pass across half a concrete driveway along a lawn strip"
+    }
+   },
+   {
+    "id": "pg-160",
+    "title": "Pressure Cleaning St Leonards | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-st-leonards-job.webp",
+     "alt": "Half-cleaned concrete driveway beside a masonry garage wall with a lighter strip where the grime has washed away"
+    }
+   },
+   {
+    "id": "pg-161",
+    "title": "Pressure Cleaning St Marys | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-st-marys-job.webp",
+     "alt": "Clean and dirty sections of the same concrete driveway by a wire side gate"
+    }
+   },
+   {
+    "id": "pg-162",
+    "title": "Pressure Cleaning Summer Hill | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-summer-hill-job.webp",
+     "alt": "Wet concrete driveway beside a patterned brick path with one side washed clean and the other still stained"
+    }
+   },
+   {
+    "id": "pg-163",
+    "title": "Pressure Cleaning Telopea | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-telopea-job.webp",
+     "alt": "The edge of a pressure-cleaned section on a concrete driveway beside a terraced front garden"
+    }
+   },
+   {
+    "id": "pg-164",
+    "title": "Pressure Cleaning Toongabbie | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-toongabbie-job.webp",
+     "alt": "A driveway beside a garden tap with a clear line between clean and unwashed concrete"
+    }
+   },
+   {
+    "id": "pg-165",
+    "title": "Pressure Cleaning Ultimo | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-ultimo-job.webp",
+     "alt": "Half-cleaned concrete driveway outside a laneway garage with a lighter strip where the grime has washed away"
+    }
+   },
+   {
+    "id": "pg-166",
+    "title": "Pressure Cleaning Villawood | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-villawood-job.webp",
+     "alt": "Clean and dirty sections of the same concrete driveway beside a steel roller gate"
+    }
+   },
+   {
+    "id": "pg-167",
+    "title": "Pressure Cleaning Willoughby | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-willoughby-job.webp",
+     "alt": "A fresh pressure-cleaning pass across half a concrete driveway along a cottage garden"
+    }
+   },
+   {
+    "id": "pg-168",
+    "title": "Pressure Cleaning Zetland | Driveways, Walls & Roofs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-zetland-job.webp",
+     "alt": "Wet concrete driveway at a recessed garage entrance with one side washed clean and the other still stained"
+    }
+   },
+   {
+    "id": "pg-492",
+    "title": "Plasterer Beecroft | Damp Ceilings & Repairs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-beecroft-job.webp",
+     "alt": "Repaired ceiling and stepped cornice above duck-egg blue walls in the music room"
+    }
+   },
+   {
+    "id": "pg-493",
+    "title": "Plasterer Bella Vista | Set Joints, Cracks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-bella-vista-job.webp",
+     "alt": "Repaired ceiling and shallow scalloped cornice above sand walls in the study"
+    }
+   },
+   {
+    "id": "pg-494",
+    "title": "Plasterer Belmore | Ceilings, Cornices & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-belmore-job.webp",
+     "alt": "Repaired ceiling and small cove cornice above warm white walls in the breakfast room"
+    }
+   },
+   {
+    "id": "pg-495",
+    "title": "Plasterer Belrose | Damp Ceilings & Repairs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-belrose-job.webp",
+     "alt": "Repaired ceiling and simple concave cornice above muted eucalyptus walls in the lounge"
+    }
+   },
+   {
+    "id": "pg-496",
+    "title": "Plasterer Beresfield | Offices, Ceilings & Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-beresfield-job.webp",
+     "alt": "Repaired ceiling and double-line cornice above pale clay walls in the guest bedroom"
+    }
+   },
+   {
+    "id": "pg-497",
+    "title": "Plasterer Berkeley Vale | Ceilings, Cornices & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-berkeley-vale-job.webp",
+     "alt": "Repaired ceiling and wide cove cornice above sand walls in the front bedroom"
+    }
+   },
+   {
+    "id": "pg-498",
+    "title": "Plasterer Berowra | Bushland Home Repairs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-commercial-space-plasterboard-joints-being-set.webp",
+     "alt": "Commercial space with plasterboard joints being set"
+    }
+   },
+   {
+    "id": "pg-499",
+    "title": "Plasterer Berowra Heights | Damp Ceilings & Repairs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-berowra-heights-job.webp",
+     "alt": "Repaired ceiling and stepped cornice above pale putty walls in the dining area"
+    }
+   },
+   {
+    "id": "pg-500",
+    "title": "Plasterer Beverly Hills | Ceilings, Cornices & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-beverly-hills-job.webp",
+     "alt": "Repaired ceiling and swept cove cornice above linen walls in the sitting room"
+    }
+   },
+   {
+    "id": "pg-501",
+    "title": "Plasterer Bexley | Ornate Ceilings & Cornices",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-raked-plasterboard-wall-ceiling-junction-setting.webp",
+     "alt": "Raked plasterboard wall and ceiling junction before setting"
+    }
+   },
+   {
+    "id": "pg-502",
+    "title": "Plasterer Bilgola Beach | Ceilings, Leaks & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-bilgola-beach-job.webp",
+     "alt": "Repaired ceiling and rounded cove cornice above duck-egg blue walls in the upper lounge"
+    }
+   },
+   {
+    "id": "pg-503",
+    "title": "Plasterer Birchgrove | Old Plaster & Cornices",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-birchgrove-job.webp",
+     "alt": "Repaired ceiling and small cove cornice above off-white walls in the back sitting room"
+    }
+   },
+   {
+    "id": "pg-504",
+    "title": "Plasterer Blacktown | Ceilings, Granny Flats & Extensions",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-corridor-new-plasterboard-walls-being-set.webp",
+     "alt": "Corridor with new plasterboard walls being set"
+    }
+   },
+   {
+    "id": "pg-505",
+    "title": "Plasterer Blakehurst | Ceilings, Leaks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-blakehurst-job.webp",
+     "alt": "Repaired ceiling and narrow moulded cornice above ivory walls in the family dining room"
+    }
+   },
+   {
+    "id": "pg-506",
+    "title": "Plasterer Blaxland | Damp Ceilings & Repairs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-blaxland-job.webp",
+     "alt": "Repaired ceiling and simple concave cornice above warm white walls in the reading room"
+    }
+   },
+   {
+    "id": "pg-507",
+    "title": "Plasterer Bligh Park | Water-Damaged & Sagging Ceilings",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-corridor-new-plasterboard-green-door.webp",
+     "alt": "Corridor with new plasterboard and green door"
+    }
+   },
+   {
+    "id": "pg-508",
+    "title": "Plasterer Bondi | Art Deco Ceilings & Coastal Units",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/commercial-painting-commercial-interior-black-ceiling-plaster-set-walls.webp",
+     "alt": "Commercial interior with black ceiling and plaster set walls"
+    }
+   },
+   {
+    "id": "pg-509",
+    "title": "Plasterer Bondi Beach | Ceilings Near the Beach",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-room-corner-plasterboard-joints-set-sanded.webp",
+     "alt": "Room corner with plasterboard joints set and sanded"
+    }
+   },
+   {
+    "id": "pg-510",
+    "title": "Plasterer Bonnet Bay | Ceilings, Leaks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-bonnet-bay-job.webp",
+     "alt": "Repaired ceiling and low-relief cornice above light taupe walls in the meals area"
+    }
+   },
+   {
+    "id": "pg-511",
+    "title": "Plasterer Bradbury | Ceilings, Cracks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-bradbury-job.webp",
+     "alt": "Repaired ceiling and narrow moulded cornice above ivory walls in the main bedroom"
+    }
+   },
+   {
+    "id": "pg-512",
+    "title": "Plasterer Brighton Le Sands | Ceilings, Leaks & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-brighton-le-sands-job.webp",
+     "alt": "Repaired ceiling and slim two-step cornice above warm white walls in the living area"
+    }
+   },
+   {
+    "id": "pg-513",
+    "title": "Plasterer Brookvale | Homes, Showrooms & Offices",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-fireplace-boxed-plasterboard-set.webp",
+     "alt": "Fireplace boxed in with plasterboard and set"
+    }
+   },
+   {
+    "id": "pg-514",
+    "title": "Plasterer Buff Point | Ceilings, Cornices & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-buff-point-job.webp",
+     "alt": "Repaired ceiling and simple concave cornice above stone walls in the sunroom"
+    }
+   },
+   {
+    "id": "pg-515",
+    "title": "Plasterer Burwood | Old Plaster & Cornices",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-burwood-job.webp",
+     "alt": "Repaired ceiling and double-line cornice above stone walls in the reception room"
+    }
+   },
+   {
+    "id": "pg-516",
+    "title": "Plasterer Cabarita | Ceilings, Leaks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-cabarita-job.webp",
+     "alt": "Repaired ceiling and plain plaster cornice above stone walls in the dining space"
+    }
+   },
+   {
+    "id": "pg-517",
+    "title": "Plasterer Cabramatta | Unit Ceilings & Shop Fit-Outs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-small-room-new-plasterboard-window-setting.webp",
+     "alt": "Small room with new plasterboard and window before setting"
+    }
+   },
+   {
+    "id": "pg-518",
+    "title": "Plasterer Campbelltown | Ceilings, Extensions & Estate Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-narrow-corridor-new-plasterboard-walls-joints-unset.webp",
+     "alt": "Narrow corridor with new plasterboard walls, joints unset"
+    }
+   },
+   {
+    "id": "pg-519",
+    "title": "Plasterer Campsie | Flats, Ceilings & Interwar Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-ceiling-walls-set-access-openings-fit-out.webp",
+     "alt": "Ceiling and walls set with access openings in a fit-out"
+    }
+   },
+   {
+    "id": "pg-520",
+    "title": "Plasterer Canley Heights | Ceilings, Cracks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-canley-heights-job.webp",
+     "alt": "Repaired ceiling and double-line cornice above ivory walls in the family kitchen"
+    }
+   },
+   {
+    "id": "pg-521",
+    "title": "Plasterer Canterbury | Ceilings, Cornices & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-canterbury-job.webp",
+     "alt": "Repaired ceiling and rounded cove cornice above warm white walls in the lounge room"
+    }
+   },
+   {
+    "id": "pg-522",
+    "title": "Plasterer Caringbah | Ceilings & Waterfront Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-worker-setting-plasterboard-commercial-fit-out.webp",
+     "alt": "Worker setting plasterboard in a commercial fit-out"
+    }
+   },
+   {
+    "id": "pg-523",
+    "title": "Plasterer Carlingford | Townhouse & Extension Plastering",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-open-commercial-floor-new-ceiling-set-city.webp",
+     "alt": "Open commercial floor with new ceiling set, city windows behind"
+    }
+   },
+   {
+    "id": "pg-524",
+    "title": "Plasterer Castlecrag | Damp Ceilings & Repairs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-castlecrag-job.webp",
+     "alt": "Repaired ceiling and beaded cornice above stone walls in the library"
+    }
+   },
+   {
+    "id": "pg-525",
+    "title": "Plasterer Castle Hill | Two-Storey Ceilings & Voids",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-bathroom-entry-set-plasterboard-walls.webp",
+     "alt": "Bathroom entry with set plasterboard walls"
+    }
+   },
+   {
+    "id": "pg-526",
+    "title": "Plasterer Central Coast | Ceiling & Plaster Repairs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-narrow-room-set-plasterboard-around-tall-window.webp",
+     "alt": "Narrow room with set plasterboard around a tall window"
+    }
+   },
+   {
+    "id": "pg-527",
+    "title": "Plasterer Chatswood | Apartments & Bungalow Ceilings",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/ceiling-repair-renovation-roof-framing-exposed-materials-stored.webp",
+     "alt": "Renovation with roof framing exposed and materials stored"
+    }
+   },
+   {
+    "id": "pg-528",
+    "title": "Plasterer Cherrybrook | Cornices & Settlement Cracks",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-open-commercial-floor-new-ceiling-set-sun.webp",
+     "alt": "Open commercial floor with new ceiling set and sun across the slab"
+    }
+   },
+   {
+    "id": "pg-529",
+    "title": "Plasterer Chester Hill | Ceilings, Sheeting & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-chester-hill-job.webp",
+     "alt": "Repaired ceiling and narrow moulded cornice above warm white walls in the spare room"
+    }
+   },
+   {
+    "id": "pg-530",
+    "title": "Plasterer Chippendale | Old Plaster & Cornices",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-chippendale-job.webp",
+     "alt": "Repaired ceiling and low-relief cornice above light taupe walls in the rear kitchen"
+    }
+   },
+   {
+    "id": "pg-531",
+    "title": "Plasterer Chipping Norton | Ceilings, Leaks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-chipping-norton-job.webp",
+     "alt": "Repaired ceiling and wide cove cornice above muted eucalyptus walls in the dining room"
+    }
+   },
+   {
+    "id": "pg-532",
+    "title": "Plasterer Clovelly | Ceilings, Leaks & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-clovelly-job.webp",
+     "alt": "Repaired ceiling and beaded cornice above muted eucalyptus walls in the front bedroom"
+    }
+   },
+   {
+    "id": "pg-533",
+    "title": "Plasterer Collaroy | Ceilings, Leaks & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-collaroy-job.webp",
+     "alt": "Repaired ceiling and simple concave cornice above stone walls in the open living area"
+    }
+   },
+   {
+    "id": "pg-534",
+    "title": "Plasterer Concord | Old Plaster & Cornices",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-concord-job.webp",
+     "alt": "Repaired ceiling and wide cove cornice above soft blue-grey walls in the front hall"
+    }
+   },
+   {
+    "id": "pg-535",
+    "title": "Plasterer Coogee | Ceilings, Leaks & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-coogee-job.webp",
+     "alt": "Repaired ceiling and small cove cornice above pale clay walls in the dining nook"
+    }
+   },
+   {
+    "id": "pg-536",
+    "title": "Plasterer Cremorne | Ceilings, Leaks & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-cremorne-job.webp",
+     "alt": "Repaired ceiling and shallow scalloped cornice above off-white walls in the lounge"
+    }
+   },
+   {
+    "id": "pg-537",
+    "title": "Plasterer Cronulla | Beachside Units & Damp Ceilings",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-room-walls-set-vacuum-floor-plaster-work.webp",
+     "alt": "Room with walls set and a vacuum on the floor during plaster work"
+    }
+   },
+   {
+    "id": "pg-538",
+    "title": "Plasterer Crows Nest | Units, Leaks & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-crows-nest-job.webp",
+     "alt": "Repaired ceiling and three-step cornice above pale putty walls in the front room"
+    }
+   },
+   {
+    "id": "pg-539",
+    "title": "Plasterer Croydon Park | Ceilings, Cornices & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-croydon-park-job.webp",
+     "alt": "Repaired ceiling and three-step cornice above mist grey walls in the breakfast area"
+    }
+   },
+   {
+    "id": "pg-540",
+    "title": "Plasterer Currans Hill | Ceilings, Cracks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-currans-hill-job.webp",
+     "alt": "Repaired ceiling and beaded cornice above mist grey walls in the media room"
+    }
+   },
+   {
+    "id": "pg-541",
+    "title": "Plasterer Darlinghurst | Old Plaster & Cornices",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-darlinghurst-job.webp",
+     "alt": "Repaired ceiling and shallow scalloped cornice above chalk white walls in the upper bedroom"
+    }
+   },
+   {
+    "id": "pg-542",
+    "title": "Plasterer Davistown | Ceilings, Leaks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-davistown-job.webp",
+     "alt": "Repaired ceiling and double-line cornice above pale sage walls in the back living room"
+    }
+   },
+   {
+    "id": "pg-543",
+    "title": "Plasterer Dee Why | Ceilings, Leaks & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-dee-why-job.webp",
+     "alt": "Repaired ceiling and plain plaster cornice above chalk white walls in the entry room"
+    }
+   },
+   {
+    "id": "pg-544",
+    "title": "Plasterer Dolls Point | Ceilings, Leaks & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-dolls-point-job.webp",
+     "alt": "Repaired ceiling and slim two-step cornice above duck-egg blue walls in the lounge"
+    }
+   },
+   {
+    "id": "pg-545",
+    "title": "Plasterer Doonside | Ceilings, Cracks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-doonside-job.webp",
+     "alt": "Repaired ceiling and three-step cornice above warm white walls in the stair landing"
+    }
+   },
+   {
+    "id": "pg-546",
+    "title": "Plasterer Double Bay | Units, Leaks & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-double-bay-job.webp",
+     "alt": "Repaired ceiling and swept cove cornice above muted eucalyptus walls in the formal dining room"
+    }
+   },
+   {
+    "id": "pg-547",
+    "title": "Plasterer Doyalson | Ceilings, Cornices & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-doyalson-job.webp",
+     "alt": "Repaired ceiling and simple concave cornice above pale clay walls in the country kitchen"
+    }
+   },
+   {
+    "id": "pg-548",
+    "title": "Plasterer Dundas | Ceilings, Cornices & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-dundas-job.webp",
+     "alt": "Repaired ceiling and double-line cornice above sand walls in the entry"
+    }
+   },
+   {
+    "id": "pg-549",
+    "title": "Plasterer Dundas Valley | Ceilings, Sheeting & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-dundas-valley-job.webp",
+     "alt": "Repaired ceiling and narrow moulded cornice above sand walls in the children’s room"
+    }
+   },
+   {
+    "id": "pg-550",
+    "title": "Plasterer Eagle Vale | Ceilings, Cracks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-eagle-vale-job.webp",
+     "alt": "Repaired ceiling and slim two-step cornice above pale clay walls in the casual dining room"
+    }
+   },
+   {
+    "id": "pg-551",
+    "title": "Plasterer Earlwood | Ceilings, Cornices & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-earlwood-job.webp",
+     "alt": "Repaired ceiling and swept cove cornice above ivory walls in the formal lounge"
+    }
+   },
+   {
+    "id": "pg-552",
+    "title": "Plasterer Eastwood | Ceilings, Cornices & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-eastwood-job.webp",
+     "alt": "Repaired ceiling and low-relief cornice above sand walls in the spare bedroom"
+    }
+   },
+   {
+    "id": "pg-553",
+    "title": "Plasterer Elderslie | Ceilings, Cracks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-elderslie-job.webp",
+     "alt": "Repaired ceiling and rounded cove cornice above sand walls in the galley kitchen"
+    }
+   },
+   {
+    "id": "pg-554",
+    "title": "Plasterer Emu Plains | Ceilings & Cornice Cracks",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/ceiling-repair-raked-ceiling-framing-insulation-plasterboard.webp",
+     "alt": "Raked ceiling framing with insulation before plasterboard"
+    }
+   },
+   {
+    "id": "pg-555",
+    "title": "Plasterer Engadine | Damp Ceilings & Repairs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-engadine-job.webp",
+     "alt": "Repaired ceiling and low-relief cornice above sand walls in the rumpus room"
+    }
+   },
+   {
+    "id": "pg-556",
+    "title": "Plasterer Epping | Strata Towers & Older Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-attic-room-raked-plasterboard-ceiling-window.webp",
+     "alt": "Attic room with raked plasterboard ceiling and window"
+    }
+   },
+   {
+    "id": "pg-557",
+    "title": "Plasterer Erskine Park | Ceilings, Cracks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-erskine-park-job.webp",
+     "alt": "Repaired ceiling and wide cove cornice above off-white walls in the main bedroom"
+    }
+   },
+   {
+    "id": "pg-558",
+    "title": "Plasterer Ettalong Beach | Ceilings, Leaks & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-ettalong-beach-job.webp",
+     "alt": "Repaired ceiling and three-step cornice above pale putty walls in the dining porch"
+    }
+   },
+   {
+    "id": "pg-559",
+    "title": "Plasterer Fairfield | Duplex Gyprock & Older Ceilings",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-room-walls-ceiling-sheeted-set.webp",
+     "alt": "Room with walls and ceiling sheeted and set"
+    }
+   },
+   {
+    "id": "pg-560",
+    "title": "Plasterer Five Dock | Ceilings, Cornices & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-five-dock-job.webp",
+     "alt": "Repaired ceiling and three-step cornice above muted eucalyptus walls in the living room"
+    }
+   },
+   {
+    "id": "pg-561",
+    "title": "Plasterer Fletcher | Cornices in Newer Estate Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-new-raked-plasterboard-ceiling-exposed-timber-beams.webp",
+     "alt": "New raked plasterboard ceiling with exposed timber beams"
+    }
+   },
+   {
+    "id": "pg-562",
+    "title": "Plasterer Forest Lodge | Old Plaster & Cornices",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-forest-lodge-job.webp",
+     "alt": "Repaired ceiling and simple concave cornice above muted eucalyptus walls in the study"
+    }
+   },
+   {
+    "id": "pg-563",
+    "title": "Plasterer Frenchs Forest | Re-Sheeting & Renovations",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/commercial-painting-commercial-space-under-drop-sheets-ceiling-services.webp",
+     "alt": "Commercial space under drop sheets with ceiling services exposed"
+    }
+   },
+   {
+    "id": "pg-564",
+    "title": "Plasterer Freshwater | Ceilings, Leaks & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-freshwater-job.webp",
+     "alt": "Repaired ceiling and three-step cornice above ivory walls in the rear lounge"
+    }
+   },
+   {
+    "id": "pg-565",
+    "title": "Plasterer Gladesville | Period Ceilings & Cornices",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/commercial-painting-commercial-fit-out-plaster-walls-set-materials.webp",
+     "alt": "Commercial fit-out with plaster walls set and materials stacked"
+    }
+   },
+   {
+    "id": "pg-566",
+    "title": "Plasterer Glebe | Old Plaster & Cornices",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-glebe-job.webp",
+     "alt": "Repaired ceiling and rounded cove cornice above linen walls in the drawing room"
+    }
+   },
+   {
+    "id": "pg-567",
+    "title": "Plasterer Glenbrook | Lower Mountains Ceiling Repairs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-steel-stud-framing-insulation-board-ready-plasterboard.webp",
+     "alt": "Steel stud framing with insulation board ready for plasterboard"
+    }
+   },
+   {
+    "id": "pg-568",
+    "title": "Plasterer Glenfield | Ceilings, Cracks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-glenfield-job.webp",
+     "alt": "Repaired ceiling and curved plaster cornice above ivory walls in the hallway"
+    }
+   },
+   {
+    "id": "pg-569",
+    "title": "Plasterer Glenmore Park | Ceilings, Cracks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-glenmore-park-job.webp",
+     "alt": "Repaired ceiling and plain plaster cornice above linen walls in the home office"
+    }
+   },
+   {
+    "id": "pg-570",
+    "title": "Plasterer Glenwood | Ceilings, Cracks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-glenwood-job.webp",
+     "alt": "Repaired ceiling and rounded cove cornice above light taupe walls in the upstairs retreat"
+    }
+   },
+   {
+    "id": "pg-571",
+    "title": "Plasterer Gosford | Ceilings, Units & Fit-Outs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-long-tenancy-walls-set-sanded-paint.webp",
+     "alt": "Long tenancy with walls set and sanded before paint"
+    }
+   },
+   {
+    "id": "pg-572",
+    "title": "Plasterer Greenacre | Ceilings, Cornices & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-greenacre-job.webp",
+     "alt": "Repaired ceiling and slim two-step cornice above linen walls in the formal entry"
+    }
+   },
+   {
+    "id": "pg-573",
+    "title": "Plasterer Green Valley | Ceilings, Cracks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-green-valley-job.webp",
+     "alt": "Repaired ceiling and curved plaster cornice above linen walls in the dining area"
+    }
+   },
+   {
+    "id": "pg-574",
+    "title": "Plasterer Greystanes | Ceiling Cracks in 1970s Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/ceiling-repair-raked-ceiling-trusses-insulation-windows-below.webp",
+     "alt": "Raked ceiling trusses and insulation, windows below"
+    }
+   },
+   {
+    "id": "pg-575",
+    "title": "Plasterer Guildford West | Ceilings, Sheeting & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-guildford-west-job.webp",
+     "alt": "Repaired ceiling and swept cove cornice above muted eucalyptus walls in the breakfast nook"
+    }
+   },
+   {
+    "id": "pg-576",
+    "title": "Plasterer Gymea | Ceilings, Cornices & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-gymea-job.webp",
+     "alt": "Repaired ceiling and shallow scalloped cornice above chalk white walls in the front room"
+    }
+   },
+   {
+    "id": "pg-577",
+    "title": "Plasterer Haberfield | Old Plaster & Cornices",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-haberfield-job.webp",
+     "alt": "Repaired ceiling and swept cove cornice above sand walls in the front sitting room"
+    }
+   },
+   {
+    "id": "pg-578",
+    "title": "Plasterer Harrington Park | Ceilings, Cracks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-harrington-park-job.webp",
+     "alt": "Repaired ceiling and three-step cornice above stone walls in the back bedroom"
+    }
+   },
+   {
+    "id": "pg-579",
+    "title": "Plasterer Heathcote | Bushland Homes & Damp Walls",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-dark-room-new-plasterboard-window.webp",
+     "alt": "Dark room with new plasterboard and window"
+    }
+   },
+   {
+    "id": "pg-580",
+    "title": "Plasterer Hinchinbrook | Ceilings, Cracks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-hinchinbrook-job.webp",
+     "alt": "Repaired ceiling and rounded cove cornice above ivory walls in the upper hallway"
+    }
+   },
+   {
+    "id": "pg-581",
+    "title": "Plasterer Hobartville | Ceilings, Cracks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-hobartville-job.webp",
+     "alt": "Repaired ceiling and plain plaster cornice above sand walls in the lounge room"
+    }
+   },
+   {
+    "id": "pg-582",
+    "title": "Plasterer Holsworthy | Ceilings, Cracks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-holsworthy-job.webp",
+     "alt": "Repaired ceiling and slim two-step cornice above oyster walls in the guest room"
+    }
+   },
+   {
+    "id": "pg-583",
+    "title": "Plasterer Homebush | Old Plaster & Cornices",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-homebush-job.webp",
+     "alt": "Repaired ceiling and low-relief cornice above soft blue-grey walls in the dining area"
+    }
+   },
+   {
+    "id": "pg-584",
+    "title": "Plasterer Homebush West | Ceilings, Cornices & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-homebush-west-job.webp",
+     "alt": "Repaired ceiling and plain plaster cornice above warm white walls in the study nook"
+    }
+   },
+   {
+    "id": "pg-585",
+    "title": "Plasterer Hornsby | Older Homes & Apartments",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-long-plasterboard-wall-beside-brickwork-commercial-space.webp",
+     "alt": "Long plasterboard wall beside brickwork in a commercial space"
+    }
+   },
+   {
+    "id": "pg-586",
+    "title": "Plasterer Hornsby Heights | Split-Levels & Bushland Blocks",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-office-fit-out-new-plasterboard-walls-worker.webp",
+     "alt": "Office fit-out with new plasterboard walls and worker on ladder"
+    }
+   },
+   {
+    "id": "pg-587",
+    "title": "Plasterer Hunters Hill | Old Plaster & Cornices",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-hunters-hill-job.webp",
+     "alt": "Repaired ceiling and double-line cornice above off-white walls in the library"
+    }
+   },
+   {
+    "id": "pg-588",
+    "title": "Plasterer Hurstville | Apartments & Brick Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/ceiling-repair-suspended-ceiling-grid-exposed-cabling-sheeting.webp",
+     "alt": "Suspended ceiling grid with exposed cabling before sheeting"
+    }
+   },
+   {
+    "id": "pg-589",
+    "title": "Plasterer Illawong | Ceilings, Leaks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-illawong-job.webp",
+     "alt": "Repaired ceiling and narrow moulded cornice above sand walls in the family room"
+    }
+   },
+   {
+    "id": "pg-590",
+    "title": "Plasterer Ingleburn | Sagging Ceilings & Extensions",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/feature-wall-wave-plaster-feature-wall-lit-behind-close.webp",
+     "alt": "Wave plaster feature wall lit from behind, close view"
+    }
+   },
+   {
+    "id": "pg-591",
+    "title": "Plasterer Jannali | Ceilings, Cornices & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-jannali-job.webp",
+     "alt": "Repaired ceiling and low-relief cornice above soft blue-grey walls in the back room"
+    }
+   },
+   {
+    "id": "pg-592",
+    "title": "Plasterer Jordan Springs | Set Joints, Cracks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-jordan-springs-job.webp",
+     "alt": "Repaired ceiling and narrow moulded cornice above pale clay walls in the open kitchen"
+    }
+   },
+   {
+    "id": "pg-593",
+    "title": "Plasterer Kellyville | New-Build Cracks & Media Rooms",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/commercial-painting-charcoal-painted-ceiling-over-commercial-servery.webp",
+     "alt": "Charcoal painted ceiling over a commercial servery"
+    }
+   },
+   {
+    "id": "pg-594",
+    "title": "Plasterer Killarney Vale | Ceilings, Cornices & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-killarney-vale-job.webp",
+     "alt": "Repaired ceiling and curved plaster cornice above mist grey walls in the spare bedroom"
+    }
+   },
+   {
+    "id": "pg-595",
+    "title": "Plasterer Kincumber | Ceilings, Leaks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-kincumber-job.webp",
+     "alt": "Repaired ceiling and three-step cornice above pale sage walls in the lounge room"
+    }
+   },
+   {
+    "id": "pg-596",
+    "title": "Plasterer Kingsford | Units, Leaks & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-kingsford-job.webp",
+     "alt": "Repaired ceiling and slim two-step cornice above soft blue-grey walls in the front room"
+    }
+   },
+   {
+    "id": "pg-597",
+    "title": "Plasterer Kingsgrove | Ceilings, Cornices & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-kingsgrove-job.webp",
+     "alt": "Repaired ceiling and beaded cornice above pale clay walls in the breakfast room"
+    }
+   },
+   {
+    "id": "pg-598",
+    "title": "Plasterer Kings Langley | Cornice Cracks & Patch Repairs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/commercial-painting-commercial-kitchen-corridor-fresh-ceiling.webp",
+     "alt": "Commercial kitchen corridor with fresh ceiling"
+    }
+   },
+   {
+    "id": "pg-599",
+    "title": "Plasterer Kirrawee | Ceilings, Cornices & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-kirrawee-job.webp",
+     "alt": "Repaired ceiling and low-relief cornice above stone walls in the upstairs study"
+    }
+   },
+   {
+    "id": "pg-600",
+    "title": "Plasterer Kirribilli | Ceilings, Leaks & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-kirribilli-job.webp",
+     "alt": "Repaired ceiling and stepped cornice above warm white walls in the dining room"
+    }
+   },
+   {
+    "id": "pg-601",
+    "title": "Plasterer Kogarah | Units, Leaks & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-kogarah-job.webp",
+     "alt": "Repaired ceiling and curved plaster cornice above pale putty walls in the main bedroom"
+    }
+   },
+   {
+    "id": "pg-602",
+    "title": "Plasterer Kurnell | Ceilings, Leaks & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-kurnell-job.webp",
+     "alt": "Repaired ceiling and low-relief cornice above ivory walls in the side entry"
+    }
+   },
+   {
+    "id": "pg-603",
+    "title": "Plasterer Lakemba | Ceilings, Cornices & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-lakemba-job.webp",
+     "alt": "Repaired ceiling and low-relief cornice above oyster walls in the meals area"
+    }
+   },
+   {
+    "id": "pg-604",
+    "title": "Plasterer Lake Munmorah | Lakeside Homes & Damp Ceilings",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/commercial-painting-commercial-kitchen-bulkhead-painted-white-above-tiles.webp",
+     "alt": "Commercial kitchen bulkhead painted white above tiles"
+    }
+   },
+   {
+    "id": "pg-605",
+    "title": "Plasterer Lambton | Old Plaster & Cornices",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-lambton-job.webp",
+     "alt": "Repaired ceiling and small cove cornice above light taupe walls in the front lounge"
+    }
+   },
+   {
+    "id": "pg-606",
+    "title": "Plasterer Lane Cove | Damp Ceilings & Repairs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-lane-cove-job.webp",
+     "alt": "Repaired ceiling and curved plaster cornice above linen walls in the upstairs lounge"
+    }
+   },
+   {
+    "id": "pg-607",
+    "title": "Plasterer Lane Cove West | Damp Ceilings & Repairs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-lane-cove-west-job.webp",
+     "alt": "Repaired ceiling and swept cove cornice above off-white walls in the family room"
+    }
+   },
+   {
+    "id": "pg-608",
+    "title": "Plasterer Leichhardt | Terrace Lath & Plaster Repairs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/commercial-painting-commercial-space-white-walls-suspended-ceiling.webp",
+     "alt": "Commercial space with white walls and suspended ceiling"
+    }
+   },
+   {
+    "id": "pg-609",
+    "title": "Plasterer Lidcombe | Units, Leaks & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-lidcombe-job.webp",
+     "alt": "Repaired ceiling and small cove cornice above pale sage walls in the open dining room"
+    }
+   },
+   {
+    "id": "pg-610",
+    "title": "Plasterer Lilli Pilli | Ceilings, Leaks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-lilli-pilli-job.webp",
+     "alt": "Repaired ceiling and beaded cornice above light taupe walls in the sunken lounge"
+    }
+   },
+   {
+    "id": "pg-611",
+    "title": "Plasterer Lisarow | Damp Ceilings & Repairs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-lisarow-job.webp",
+     "alt": "Repaired ceiling and low-relief cornice above stone walls in the country dining room"
+    }
+   },
+   {
+    "id": "pg-612",
+    "title": "Plasterer Little Bay | Ceilings, Leaks & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-little-bay-job.webp",
+     "alt": "Repaired ceiling and shallow scalloped cornice above soft blue-grey walls in the main bedroom"
+    }
+   },
+   {
+    "id": "pg-613",
+    "title": "Plasterer Liverpool | Homes, Estates & Granny Flats",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/commercial-painting-commercial-kitchen-fresh-ceiling-over-white-tiles.webp",
+     "alt": "Commercial kitchen with fresh ceiling over white tiles"
+    }
+   },
+   {
+    "id": "pg-614",
+    "title": "Plasterer Lurnea | Ceilings, Sheeting & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-lurnea-job.webp",
+     "alt": "Repaired ceiling and rounded cove cornice above stone walls in the family kitchen"
+    }
+   },
+   {
+    "id": "pg-615",
+    "title": "Plasterer Macquarie Park | Units, Leaks & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-macquarie-park-job.webp",
+     "alt": "Repaired ceiling and small cove cornice above stone walls in the living space"
+    }
+   },
+   {
+    "id": "pg-616",
+    "title": "Plasterer Manly | Salt Air, Damp & Period Ceilings",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/commercial-painting-childcare-building-exterior-masking-drop-sheets.webp",
+     "alt": "Childcare building exterior with masking and drop sheets"
+    }
+   },
+   {
+    "id": "pg-617",
+    "title": "Plasterer Maroubra | Unit Ceilings & Damp Walls",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painting-preparation-commercial-room-wrapped-plastic-drop-sheets.webp",
+     "alt": "Commercial room wrapped in plastic with drop sheets"
+    }
+   },
+   {
+    "id": "pg-618",
+    "title": "Plasterer Marrickville | Lath & Plaster, Cornices & Roses",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-extension-framed-steel-studs-insulation.webp",
+     "alt": "Extension framed in steel studs with insulation"
+    }
+   },
+   {
+    "id": "pg-619",
+    "title": "Plasterer Mascot | Apartments & Cottage Ceilings",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/commercial-painting-commercial-kitchen-fresh-ceiling-lights.webp",
+     "alt": "Commercial kitchen with fresh ceiling and lights"
+    }
+   },
+   {
+    "id": "pg-620",
+    "title": "Plasterer Matraville | Ceilings, Cornices & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-matraville-job.webp",
+     "alt": "Repaired ceiling and beaded cornice above ivory walls in the breakfast room"
+    }
+   },
+   {
+    "id": "pg-621",
+    "title": "Plasterer Mayfield | Old Plaster & Cornices",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-mayfield-job.webp",
+     "alt": "Repaired ceiling and swept cove cornice above chalk white walls in the dining room"
+    }
+   },
+   {
+    "id": "pg-622",
+    "title": "Plasterer Menai | Damp Ceilings & Repairs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-menai-job.webp",
+     "alt": "Repaired ceiling and small cove cornice above pale clay walls in the media room"
+    }
+   },
+   {
+    "id": "pg-623",
+    "title": "Plasterer Merrylands | Older Homes & New Units",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/commercial-painting-commercial-kitchen-ceiling-walls-painted.webp",
+     "alt": "Commercial kitchen ceiling and walls painted"
+    }
+   },
+   {
+    "id": "pg-624",
+    "title": "Plasterer Milsons Point | Ceilings, Leaks & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-milsons-point-job.webp",
+     "alt": "Repaired ceiling and rounded cove cornice above stone walls in the lounge"
+    }
+   },
+   {
+    "id": "pg-625",
+    "title": "Plasterer Minchinbury | Ceilings, Cracks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-minchinbury-job.webp",
+     "alt": "Repaired ceiling and wide cove cornice above linen walls in the main bedroom"
+    }
+   },
+   {
+    "id": "pg-626",
+    "title": "Plasterer Minto | Ceilings, Cracks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-minto-job.webp",
+     "alt": "Repaired ceiling and small cove cornice above off-white walls in the entry hallway"
+    }
+   },
+   {
+    "id": "pg-627",
+    "title": "Plasterer Miranda | Units & Brick Family Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/commercial-painting-narrow-kitchen-corridor-fresh-ceiling.webp",
+     "alt": "Narrow kitchen corridor with fresh ceiling"
+    }
+   },
+   {
+    "id": "pg-628",
+    "title": "Plasterer Mona Vale | Coastal Homes & Shops",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/commercial-painting-storeroom-fresh-ceiling-above-shelving.webp",
+     "alt": "Storeroom with fresh ceiling above shelving"
+    }
+   },
+   {
+    "id": "pg-629",
+    "title": "Plasterer Monterey | Ceilings, Leaks & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-monterey-job.webp",
+     "alt": "Repaired ceiling and wide cove cornice above mist grey walls in the sunroom"
+    }
+   },
+   {
+    "id": "pg-630",
+    "title": "Plasterer Moorebank | Ceilings, Leaks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-moorebank-job.webp",
+     "alt": "Repaired ceiling and beaded cornice above linen walls in the back living area"
+    }
+   },
+   {
+    "id": "pg-631",
+    "title": "Plasterer Mortdale | Interwar Plaster & Water Damage",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/commercial-painting-pharmacy-interior-under-plastic-ceiling-wall-works.webp",
+     "alt": "Pharmacy interior under plastic during ceiling and wall works"
+    }
+   },
+   {
+    "id": "pg-632",
+    "title": "Plasterer Mosman | Federation Ceilings & Cornices",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/commercial-painting-commercial-kitchen-ceiling-walls-freshly-painted.webp",
+     "alt": "Commercial kitchen ceiling and walls freshly painted"
+    }
+   },
+   {
+    "id": "pg-633",
+    "title": "Plasterer Mount Annan | Settlement Cracks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/commercial-painting-commercial-kitchen-fresh-ceiling.webp",
+     "alt": "Commercial kitchen with fresh ceiling"
+    }
+   },
+   {
+    "id": "pg-634",
+    "title": "Plasterer Mount Colah | Damp Ceilings & Repairs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-mount-colah-job.webp",
+     "alt": "Repaired ceiling and simple concave cornice above sand walls in the study"
+    }
+   },
+   {
+    "id": "pg-635",
+    "title": "Plasterer Mount Druitt | Older Homes & Rental Refreshes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/commercial-painting-commercial-kitchen-lounge-ceiling-sheeting-covered.webp",
+     "alt": "Commercial kitchen and lounge with ceiling sheeting covered"
+    }
+   },
+   {
+    "id": "pg-636",
+    "title": "Plasterer Narellan | Ceilings, Cracks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-narellan-job.webp",
+     "alt": "Repaired ceiling and swept cove cornice above pale sage walls in the hallway"
+    }
+   },
+   {
+    "id": "pg-637",
+    "title": "Plasterer Narellan Vale | Cornices & Slab-Movement Cracks",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/commercial-painting-upper-level-balustrade-coffered-ceiling-fit-out.webp",
+     "alt": "Upper level with balustrade and coffered ceiling during a fit-out"
+    }
+   },
+   {
+    "id": "pg-638",
+    "title": "Plasterer Naremburn | Old Plaster & Cornices",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-naremburn-job.webp",
+     "alt": "Repaired ceiling and curved plaster cornice above pale clay walls in the front bedroom"
+    }
+   },
+   {
+    "id": "pg-639",
+    "title": "Plasterer Narraweena | Damp Ceilings & Repairs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-narraweena-job.webp",
+     "alt": "Repaired ceiling and low-relief cornice above duck-egg blue walls in the dining area"
+    }
+   },
+   {
+    "id": "pg-640",
+    "title": "Plasterer Narwee | Ceilings, Cornices & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-narwee-job.webp",
+     "alt": "Repaired ceiling and narrow moulded cornice above stone walls in the rear lounge"
+    }
+   },
+   {
+    "id": "pg-641",
+    "title": "Plasterer Neutral Bay | Interwar Flats & Strata Repairs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/commercial-painting-kitchen-corridor-fresh-ceiling-over-white-tiles.webp",
+     "alt": "Kitchen corridor with fresh ceiling over white tiles"
+    }
+   },
+   {
+    "id": "pg-642",
+    "title": "Plasterer Newcastle NSW | Plaster & Gyprock Repairs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-new-ceiling-timber-look-lining-plaster-walls.webp",
+     "alt": "New ceiling with timber-look lining and plaster walls"
+    }
+   },
+   {
+    "id": "pg-643",
+    "title": "Plasterer Newington | Units, Leaks & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-newington-job.webp",
+     "alt": "Repaired ceiling and three-step cornice above ivory walls in the upper bedroom"
+    }
+   },
+   {
+    "id": "pg-644",
+    "title": "Plasterer Newtown | Old Plaster & Cornices",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-newtown-job.webp",
+     "alt": "Repaired ceiling and narrow moulded cornice above muted eucalyptus walls in the rear dining room"
+    }
+   },
+   {
+    "id": "pg-645",
+    "title": "Plasterer North Parramatta | Older Ceilings & Unit Repairs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/commercial-painting-commercial-fit-out-charcoal-ceiling-counters.webp",
+     "alt": "Commercial fit-out with charcoal ceiling and counters"
+    }
+   },
+   {
+    "id": "pg-646",
+    "title": "Plasterer North Rocks | Ceilings, Cornices & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-north-rocks-job.webp",
+     "alt": "Repaired ceiling and small cove cornice above duck-egg blue walls in the lounge area"
+    }
+   },
+   {
+    "id": "pg-647",
+    "title": "Plasterer North Ryde | Brick Homes & Townhouse Ceilings",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/commercial-painting-commercial-kitchen-fresh-white-walls-ceiling.webp",
+     "alt": "Commercial kitchen with fresh white walls and ceiling"
+    }
+   },
+   {
+    "id": "pg-648",
+    "title": "Plasterer North Sydney | Units, Leaks & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-north-sydney-job.webp",
+     "alt": "Repaired ceiling and low-relief cornice above oyster walls in the side room"
+    }
+   },
+   {
+    "id": "pg-649",
+    "title": "Plasterer Oatley | Older Homes on Sloping Blocks",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/commercial-painting-small-office-fresh-white-walls-ceiling-fan.webp",
+     "alt": "Small office with fresh white walls and ceiling fan"
+    }
+   },
+   {
+    "id": "pg-650",
+    "title": "Plasterer Old Guildford | Ceilings, Sheeting & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-old-guildford-job.webp",
+     "alt": "Repaired ceiling and low-relief cornice above muted eucalyptus walls in the kitchen"
+    }
+   },
+   {
+    "id": "pg-651",
+    "title": "Plasterer Old Toongabbie | Ceilings, Sheeting & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-old-toongabbie-job.webp",
+     "alt": "Repaired ceiling and swept cove cornice above mist grey walls in the hall"
+    }
+   },
+   {
+    "id": "pg-652",
+    "title": "Plasterer Oran Park | Set Joints, Cracks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-oran-park-job.webp",
+     "alt": "Repaired ceiling and small cove cornice above warm white walls in the family area"
+    }
+   },
+   {
+    "id": "pg-653",
+    "title": "Plasterer Ourimbah | Damp Ceilings & Repairs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-ourimbah-job.webp",
+     "alt": "Repaired ceiling and shallow scalloped cornice above oyster walls in the sitting room"
+    }
+   },
+   {
+    "id": "pg-654",
+    "title": "Plasterer Oyster Bay | Ceilings, Leaks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-oyster-bay-job.webp",
+     "alt": "Repaired ceiling and beaded cornice above pale clay walls in the living room"
+    }
+   },
+   {
+    "id": "pg-655",
+    "title": "Plasterer Padstow | Ceilings, Cornices & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-padstow-job.webp",
+     "alt": "Repaired ceiling and stepped cornice above muted eucalyptus walls in the dining nook"
+    }
+   },
+   {
+    "id": "pg-656",
+    "title": "Plasterer Palm Beach | Ceilings, Leaks & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-palm-beach-job.webp",
+     "alt": "Repaired ceiling and rounded cove cornice above chalk white walls in the upstairs retreat"
+    }
+   },
+   {
+    "id": "pg-657",
+    "title": "Plasterer Panania | Ceilings, Cornices & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-panania-job.webp",
+     "alt": "Repaired ceiling and low-relief cornice above ivory walls in the upstairs landing"
+    }
+   },
+   {
+    "id": "pg-658",
+    "title": "Plasterer Parramatta | Apartments, Offices & Period Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/commercial-painting-retail-fit-out-green-painted-wall-dark.webp",
+     "alt": "Retail fit-out with green painted wall and dark ceiling"
+    }
+   },
+   {
+    "id": "pg-659",
+    "title": "Plasterer Pendle Hill | Ceilings, Sheeting & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-pendle-hill-job.webp",
+     "alt": "Repaired ceiling and shallow scalloped cornice above stone walls in the front bedroom"
+    }
+   },
+   {
+    "id": "pg-660",
+    "title": "Plasterer Pennant Hills | Larger Homes & Leafy Blocks",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/commercial-painting-office-fit-out-being-painted-paint-tins.webp",
+     "alt": "Office fit-out being painted, paint tins on drop sheets"
+    }
+   },
+   {
+    "id": "pg-661",
+    "title": "Plasterer Penrith | Ceilings for Hot Western Summers",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-penrith-local-project.webp",
+     "alt": "Plastering job in or near Penrith"
+    }
+   },
+   {
+    "id": "pg-662",
+    "title": "Plasterer Penshurst | Old Plaster & Cornices",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-penshurst-job.webp",
+     "alt": "Repaired ceiling and beaded cornice above pale sage walls in the living room"
+    }
+   },
+   {
+    "id": "pg-663",
+    "title": "Plasterer Potts Point | Units, Leaks & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-potts-point-job.webp",
+     "alt": "Repaired ceiling and curved plaster cornice above mist grey walls in the entry gallery"
+    }
+   },
+   {
+    "id": "pg-664",
+    "title": "Plasterer Prestons | Ceilings, Cracks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-prestons-job.webp",
+     "alt": "Repaired ceiling and wide cove cornice above ivory walls in the rumpus room"
+    }
+   },
+   {
+    "id": "pg-665",
+    "title": "Plasterer Punchbowl | Ceilings, Cornices & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-punchbowl-job.webp",
+     "alt": "Repaired ceiling and small cove cornice above pale sage walls in the kitchen area"
+    }
+   },
+   {
+    "id": "pg-666",
+    "title": "Plasterer Pyrmont | Units, Leaks & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-pyrmont-job.webp",
+     "alt": "Repaired ceiling and narrow moulded cornice above duck-egg blue walls in the study"
+    }
+   },
+   {
+    "id": "pg-667",
+    "title": "Plasterer Quakers Hill | Ceilings, Cracks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-quakers-hill-job.webp",
+     "alt": "Repaired ceiling and plain plaster cornice above pale putty walls in the front lounge"
+    }
+   },
+   {
+    "id": "pg-668",
+    "title": "Plasterer Randwick | Old Plaster & Cornices",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-randwick-job.webp",
+     "alt": "Repaired ceiling and small cove cornice above light taupe walls in the upper sitting room"
+    }
+   },
+   {
+    "id": "pg-669",
+    "title": "Plasterer Redfern | Old Plaster & Cornices",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-redfern-job.webp",
+     "alt": "Repaired ceiling and small cove cornice above soft blue-grey walls in the front room"
+    }
+   },
+   {
+    "id": "pg-670",
+    "title": "Plasterer Regents Park | Ceilings, Cornices & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-regents-park-job.webp",
+     "alt": "Repaired ceiling and low-relief cornice above light taupe walls in the lounge room"
+    }
+   },
+   {
+    "id": "pg-671",
+    "title": "Plasterer Revesby | Cornices & Rear Extensions",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-revesby-local-project.webp",
+     "alt": "Plastering job completed in Revesby"
+    }
+   },
+   {
+    "id": "pg-672",
+    "title": "Plasterer Richmond | Older Homes & Extensions",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-richmond-local-project.webp",
+     "alt": "Plastering job completed in Richmond"
+    }
+   },
+   {
+    "id": "pg-673",
+    "title": "Plasterer Riverstone | New Estates & Older Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-riverstone-local-project.webp",
+     "alt": "Plastering job completed in Riverstone"
+    }
+   },
+   {
+    "id": "pg-674",
+    "title": "Plasterer Riverwood | Ceilings, Cornices & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-riverwood-job.webp",
+     "alt": "Repaired ceiling and narrow moulded cornice above ivory walls in the small dining room"
+    }
+   },
+   {
+    "id": "pg-675",
+    "title": "Plasterer Rockdale | Period Plaster & Unit Repairs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-rockdale-local-project.webp",
+     "alt": "Plastering job completed in Rockdale"
+    }
+   },
+   {
+    "id": "pg-676",
+    "title": "Plasterer Rooty Hill | Cornices & Granny Flats",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-rooty-hill-local-project.webp",
+     "alt": "Plastering job completed in Rooty Hill"
+    }
+   },
+   {
+    "id": "pg-677",
+    "title": "Plasterer Rosebery | Units, Leaks & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-rosebery-job.webp",
+     "alt": "Repaired ceiling and stepped cornice above mist grey walls in the sleeping area"
+    }
+   },
+   {
+    "id": "pg-678",
+    "title": "Plasterer Roselands | Ceilings, Cornices & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-roselands-job.webp",
+     "alt": "Repaired ceiling and low-relief cornice above muted eucalyptus walls in the main living room"
+    }
+   },
+   {
+    "id": "pg-679",
+    "title": "Plasterer Rouse Hill | Estate Homes & Media Rooms",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-rouse-hill-local-project.webp",
+     "alt": "Plastering job completed in Rouse Hill"
+    }
+   },
+   {
+    "id": "pg-680",
+    "title": "Plasterer Rozelle | Old Plaster & Cornices",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-rozelle-job.webp",
+     "alt": "Repaired ceiling and wide cove cornice above oyster walls in the hallway"
+    }
+   },
+   {
+    "id": "pg-681",
+    "title": "Plasterer Ryde | Ceilings, Cornices & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-ryde-job.webp",
+     "alt": "Repaired ceiling and low-relief cornice above mist grey walls in the upstairs lounge"
+    }
+   },
+   {
+    "id": "pg-682",
+    "title": "Plasterer Sandringham | Ceilings, Leaks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-sandringham-job.webp",
+     "alt": "Repaired ceiling and small cove cornice above duck-egg blue walls in the formal dining room"
+    }
+   },
+   {
+    "id": "pg-683",
+    "title": "Plasterer Saratoga | Ceilings, Leaks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-saratoga-job.webp",
+     "alt": "Repaired ceiling and low-relief cornice above duck-egg blue walls in the breakfast nook"
+    }
+   },
+   {
+    "id": "pg-684",
+    "title": "Plasterer Schofields | Set Joints, Cracks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-schofields-job.webp",
+     "alt": "Repaired ceiling and swept cove cornice above duck-egg blue walls in the second bedroom"
+    }
+   },
+   {
+    "id": "pg-685",
+    "title": "Plasterer Seven Hills | 1960s Ceilings & Cornices",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-seven-hills-job.webp",
+     "alt": "Repaired ceiling and beaded cornice above sand walls in the lounge"
+    }
+   },
+   {
+    "id": "pg-686",
+    "title": "Plasterer Shortland | Ceilings, Cornices & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-shortland-job.webp",
+     "alt": "Repaired ceiling and three-step cornice above linen walls in the rear dining room"
+    }
+   },
+   {
+    "id": "pg-687",
+    "title": "Plasterer Silverwater | Offices, Ceilings & Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-silverwater-job.webp",
+     "alt": "Repaired ceiling and three-step cornice above chalk white walls in the upper landing"
+    }
+   },
+   {
+    "id": "pg-688",
+    "title": "Plasterer Smithfield | Offices, Ceilings & Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-smithfield-job.webp",
+     "alt": "Repaired ceiling and rounded cove cornice above pale sage walls in the kitchen"
+    }
+   },
+   {
+    "id": "pg-689",
+    "title": "Plasterer South Turramurra | Damp Ceilings & Repairs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-south-turramurra-job.webp",
+     "alt": "Repaired ceiling and three-step cornice above pale sage walls in the living area"
+    }
+   },
+   {
+    "id": "pg-690",
+    "title": "Plasterer Springwood | Mountain Homes & Condensation",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-springwood-local-project.webp",
+     "alt": "Plastering job completed in Springwood"
+    }
+   },
+   {
+    "id": "pg-691",
+    "title": "Plasterer Stanhope Gardens | Ceilings, Cracks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-stanhope-gardens-job.webp",
+     "alt": "Repaired ceiling and double-line cornice above soft blue-grey walls in the front study"
+    }
+   },
+   {
+    "id": "pg-692",
+    "title": "Plasterer Stanmore | Old Plaster & Cornices",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-stanmore-job.webp",
+     "alt": "Repaired ceiling and slim two-step cornice above chalk white walls in the dining room"
+    }
+   },
+   {
+    "id": "pg-693",
+    "title": "Plasterer St Clair | 1980s Homes & Cornices",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-st-clair-local-project.webp",
+     "alt": "Plastering job completed in St Clair"
+    }
+   },
+   {
+    "id": "pg-694",
+    "title": "Plasterer St Ives | Family Homes & Renovations",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-st-ives-local-project.webp",
+     "alt": "Plastering job completed in St Ives"
+    }
+   },
+   {
+    "id": "pg-695",
+    "title": "Plasterer St Leonards | Units, Leaks & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-st-leonards-job.webp",
+     "alt": "Repaired ceiling and plain plaster cornice above mist grey walls in the home office"
+    }
+   },
+   {
+    "id": "pg-696",
+    "title": "Plasterer St Marys | Fibro-Era Ceilings & Duplexes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-st-marys-local-project.webp",
+     "alt": "Plastering job completed in St Marys"
+    }
+   },
+   {
+    "id": "pg-697",
+    "title": "Plasterer Summer Hill | Old Plaster & Cornices",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-summer-hill-job.webp",
+     "alt": "Repaired ceiling and stepped cornice above stone walls in the bedroom"
+    }
+   },
+   {
+    "id": "pg-698",
+    "title": "Plasterer Sutherland | Shire Homes & Renovations",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-sutherland-job.webp",
+     "alt": "Repaired ceiling and double-line cornice above soft blue-grey walls in the entry passage"
+    }
+   },
+   {
+    "id": "pg-699",
+    "title": "Plasterer Sydney Olympic Park | Units, Leaks & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-sydney-olympic-park-job.webp",
+     "alt": "Repaired ceiling and double-line cornice above muted eucalyptus walls in the living area"
+    }
+   },
+   {
+    "id": "pg-700",
+    "title": "Plasterer Taren Point | Offices, Ceilings & Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-taren-point-job.webp",
+     "alt": "Repaired ceiling and double-line cornice above soft blue-grey walls in the rear lounge"
+    }
+   },
+   {
+    "id": "pg-701",
+    "title": "Plasterer Tempe | Old Plaster & Cornices",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-tempe-job.webp",
+     "alt": "Repaired ceiling and rounded cove cornice above light taupe walls in the back dining room"
+    }
+   },
+   {
+    "id": "pg-702",
+    "title": "Plasterer Terrigal | Ceilings, Leaks & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-terrigal-job.webp",
+     "alt": "Repaired ceiling and curved plaster cornice above mist grey walls in the bedroom"
+    }
+   },
+   {
+    "id": "pg-703",
+    "title": "Plasterer The Ponds | Set Joints, Cracks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-the-ponds-job.webp",
+     "alt": "Repaired ceiling and curved plaster cornice above light taupe walls in the upper lounge"
+    }
+   },
+   {
+    "id": "pg-704",
+    "title": "Plasterer Thornleigh | Post-War Homes & Damp Walls",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-thornleigh-local-project.webp",
+     "alt": "Plastering job completed in Thornleigh"
+    }
+   },
+   {
+    "id": "pg-705",
+    "title": "Plasterer Toongabbie | Ceilings, Cracks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-toongabbie-job.webp",
+     "alt": "Repaired ceiling and beaded cornice above chalk white walls in the family room"
+    }
+   },
+   {
+    "id": "pg-706",
+    "title": "Plasterer Turramurra | Damp Ceilings & Repairs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-turramurra-job.webp",
+     "alt": "Repaired ceiling and double-line cornice above mist grey walls in the formal lounge"
+    }
+   },
+   {
+    "id": "pg-707",
+    "title": "Plasterer Umina Beach | Ceilings, Leaks & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-umina-beach-job.webp",
+     "alt": "Repaired ceiling and double-line cornice above off-white walls in the small bedroom"
+    }
+   },
+   {
+    "id": "pg-708",
+    "title": "Plasterer Villawood | Offices, Ceilings & Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-villawood-job.webp",
+     "alt": "Repaired ceiling and beaded cornice above chalk white walls in the front entry"
+    }
+   },
+   {
+    "id": "pg-709",
+    "title": "Plasterer Wadalba | Set Joints, Cracks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-wadalba-job.webp",
+     "alt": "Repaired ceiling and curved plaster cornice above linen walls in the casual dining area"
+    }
+   },
+   {
+    "id": "pg-710",
+    "title": "Plasterer Wallsend | Ceilings, Cornices & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-wallsend-job.webp",
+     "alt": "Repaired ceiling and stepped cornice above soft blue-grey walls in the front sitting room"
+    }
+   },
+   {
+    "id": "pg-711",
+    "title": "Plasterer Warriewood | Ceilings, Leaks & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-warriewood-job.webp",
+     "alt": "Repaired ceiling and simple concave cornice above soft blue-grey walls in the main bedroom"
+    }
+   },
+   {
+    "id": "pg-712",
+    "title": "Plasterer Waterloo | Units, Leaks & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-waterloo-job.webp",
+     "alt": "Repaired ceiling and beaded cornice above ivory walls in the front room"
+    }
+   },
+   {
+    "id": "pg-713",
+    "title": "Plasterer Wattle Grove | Ceilings, Cracks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-wattle-grove-job.webp",
+     "alt": "Repaired ceiling and low-relief cornice above sand walls in the guest bedroom"
+    }
+   },
+   {
+    "id": "pg-714",
+    "title": "Plasterer Waverley | Old Plaster & Cornices",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-waverley-job.webp",
+     "alt": "Repaired ceiling and stepped cornice above oyster walls in the sunroom"
+    }
+   },
+   {
+    "id": "pg-715",
+    "title": "Plasterer Wentworthville | Ceilings, Sheeting & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-wentworthville-job.webp",
+     "alt": "Repaired ceiling and simple concave cornice above pale putty walls in the entry"
+    }
+   },
+   {
+    "id": "pg-716",
+    "title": "Plasterer West Pennant Hills | Damp Ceilings & Repairs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-west-pennant-hills-job.webp",
+     "alt": "Repaired ceiling and shallow scalloped cornice above light taupe walls in the formal dining room"
+    }
+   },
+   {
+    "id": "pg-717",
+    "title": "Plasterer West Pymble | Damp Ceilings & Repairs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-west-pymble-job.webp",
+     "alt": "Repaired ceiling and curved plaster cornice above muted eucalyptus walls in the reading corner"
+    }
+   },
+   {
+    "id": "pg-718",
+    "title": "Plasterer West Ryde | Cornices, Units & Duplexes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-west-ryde-local-project.webp",
+     "alt": "Plastering job completed in West Ryde"
+    }
+   },
+   {
+    "id": "pg-719",
+    "title": "Plasterer Wetherill Park | Offices, Ceilings & Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-wetherill-park-job.webp",
+     "alt": "Repaired ceiling and low-relief cornice above linen walls in the back living area"
+    }
+   },
+   {
+    "id": "pg-720",
+    "title": "Plasterer Windsor | Heritage Homes & Flood Damage",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-windsor-local-project.webp",
+     "alt": "Plastering job completed in Windsor"
+    }
+   },
+   {
+    "id": "pg-721",
+    "title": "Plasterer Winmalee | Damp Ceilings & Repairs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-winmalee-job.webp",
+     "alt": "Repaired ceiling and low-relief cornice above duck-egg blue walls in the family lounge"
+    }
+   },
+   {
+    "id": "pg-722",
+    "title": "Plasterer Winston Hills | Ceilings, Cornices & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-winston-hills-job.webp",
+     "alt": "Repaired ceiling and beaded cornice above pale putty walls in the dining room"
+    }
+   },
+   {
+    "id": "pg-723",
+    "title": "Plasterer Wolli Creek | Units, Leaks & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-wolli-creek-job.webp",
+     "alt": "Repaired ceiling and swept cove cornice above pale sage walls in the living area"
+    }
+   },
+   {
+    "id": "pg-724",
+    "title": "Plasterer Woollahra | Old Plaster & Cornices",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-woollahra-job.webp",
+     "alt": "Repaired ceiling and low-relief cornice above chalk white walls in the formal front room"
+    }
+   },
+   {
+    "id": "pg-725",
+    "title": "Plasterer Wyong | Ceilings, Cornices & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-wyong-job.webp",
+     "alt": "Repaired ceiling and rounded cove cornice above pale clay walls in the kitchen"
+    }
+   },
+   {
+    "id": "pg-726",
+    "title": "Plasterer Yagoona | Ceilings, Sheeting & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-yagoona-job.webp",
+     "alt": "Repaired ceiling and double-line cornice above warm white walls in the hallway"
+    }
+   },
+   {
+    "id": "pg-727",
+    "title": "Plasterer Zetland | Units, Leaks & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-zetland-job.webp",
+     "alt": "Repaired ceiling and simple concave cornice above duck-egg blue walls in the dining space"
+    }
+   },
+   {
+    "id": "pg-746",
+    "title": "Plastering Sydney | Licensed Plasterers | Mi Painting",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-plasterer-working-under-set-raked-ceiling-exposed.webp",
+     "alt": "Mi Painting and Maintenance plasterer working under a newly set raked ceiling with exposed beams"
+    }
+   },
+   {
+    "id": "pg-747",
+    "title": "Pressure Cleaning Sydney | Driveways, Roofs & Houses",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/pressure-cleaning-photo.webp",
+     "alt": "Partly pressure-cleaned driveway showing a curved pass through surface grime."
+    }
+   },
+   {
+    "id": "pg-748",
+    "title": "Roofing Demolition Sydney | Sheds, Carports & Patios",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/roof-painting-corrugated-metal-roof-sheet-painted-steel-rail.webp",
+     "alt": "Corrugated metal roof sheet with painted steel rail, sunny day"
+    }
+   },
+   {
+    "id": "pg-749",
+    "title": "Roof Painting Sydney | Tile & Colorbond Roof Painters",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/roof-painting-painter-harness-metal-roof-handrail.webp",
+     "alt": "Painter in a harness painting a metal roof handrail"
+    }
+   },
+   {
+    "id": "pg-750",
+    "title": "Shed, Fence & Garage Demolition Sydney | Mi Painting",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/shed-demolition-photo.webp",
+     "alt": "A worker removing a wall panel from an old metal garden shed."
+    }
+   },
+   {
+    "id": "pg-751",
+    "title": "Spray Painting Sydney | Doors, Joinery & Walls",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/spray-painting-photo.webp",
+     "alt": "Painter applying a spray finish to an upright four-panel interior door."
+    }
+   },
+   {
+    "id": "pg-752",
+    "title": "Strip Out Demolition Sydney | Shops & Offices",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/commercial-painting-shopfront-room-stripped-back-protection-taped-down.webp",
+     "alt": "Shopfront room stripped back with protection taped down"
+    }
+   },
+   {
+    "id": "pg-753",
+    "title": "Timber Varnish & Deck Restoration Sydney | Mi Painting",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/timber-finish-stained-timber-cladding-feature-beside-front-door.webp",
+     "alt": "Stained timber cladding feature beside a front door"
+    }
+   },
+   {
+    "id": "pg-754",
+    "title": "Wall Demolition Sydney | Non-Structural Walls",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/ceiling-repair-ceiling-walls-stripped-frame-full-replacement.webp",
+     "alt": "Ceiling and walls stripped to the frame for full replacement"
+    }
+   },
+   {
+    "id": "pg-755",
+    "title": "Wallpapering Sydney | Wallpaper Installers",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/wallpaper-installation-photo.webp",
+     "alt": "Olive leaf wallpaper above a linen sofa in a living room."
+    }
+   }
+  ]
+ },
+ {
   "id": "run-mxtjit0g",
   "at": "2026-12-18T22:08:56.670Z",
   "author": "derek",
