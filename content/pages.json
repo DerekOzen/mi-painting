@@ -500,13 +500,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T08:34:03.104Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T01:43:21.158Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:20:53.448Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/why-does-your-paint-smell-bad-after-application-inline.webp",
-    "featuredImageAlt": "Privacy Policy"
+    "featuredImageAlt": "Privacy Policy",
+    "isHome": false
   },
   {
     "id": "pg-32",
