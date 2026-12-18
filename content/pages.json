@@ -3789,14 +3789,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:53:45.580Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:41:04.705Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:34.949Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/commercial-painting-drive-through-lane-dark-building-exterior.webp",
-    "featuredImageAlt": "Drive-through lane and dark building exterior"
+    "featuredImageAlt": "Drive-through lane and dark building exterior",
+    "isHome": false
   },
   {
     "id": "pg-234",
@@ -3808,14 +3809,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:53:45.580Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:42:09.979Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:34.949Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/commercial-painting-office-fit-out-being-painted-paint-tins.webp",
-    "featuredImageAlt": "Office fit-out being painted, paint tins on drop sheets"
+    "featuredImageAlt": "Office fit-out being painted, paint tins on drop sheets",
+    "isHome": false
   },
   {
     "id": "pg-235",
@@ -3827,14 +3829,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:53:45.580Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:44:26.983Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:34.949Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/interior-painting-long-hallway-fresh-white-walls-ceiling.webp",
-    "featuredImageAlt": "Long hallway with fresh white walls and ceiling"
+    "featuredImageAlt": "Long hallway with fresh white walls and ceiling",
+    "isHome": false
   },
   {
     "id": "pg-236",
@@ -3846,14 +3849,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:53:45.580Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:47:20.368Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:34.949Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/commercial-painting-drive-through-window-red-frame-charcoal-soffit.webp",
-    "featuredImageAlt": "Drive-through window with red frame and charcoal soffit, ladders below"
+    "featuredImageAlt": "Drive-through window with red frame and charcoal soffit, ladders below",
+    "isHome": false
   },
   {
     "id": "pg-237",
@@ -3865,14 +3869,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:53:45.580Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:47:53.810Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:34.949Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/commercial-painting-white-rendered-commercial-wall-beside-drive-through.webp",
-    "featuredImageAlt": "White rendered commercial wall beside a drive-through lane"
+    "featuredImageAlt": "White rendered commercial wall beside a drive-through lane",
+    "isHome": false
   },
   {
     "id": "pg-238",
@@ -3884,14 +3889,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:53:45.580Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:48:00.340Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:34.949Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/commercial-painting-entry-red-painted-columns-glazed-doors.webp",
-    "featuredImageAlt": "Entry with red painted columns and glazed doors"
+    "featuredImageAlt": "Entry with red painted columns and glazed doors",
+    "isHome": false
   },
   {
     "id": "pg-239",
@@ -3903,14 +3909,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:53:45.580Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:48:28.384Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:34.949Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/commercial-painting-charcoal-painted-cladding-white-conduit-commercial-wall.webp",
-    "featuredImageAlt": "Charcoal painted cladding with white conduit on a commercial wall"
+    "featuredImageAlt": "Charcoal painted cladding with white conduit on a commercial wall",
+    "isHome": false
   },
   {
     "id": "pg-240",
