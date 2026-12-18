@@ -5969,7 +5969,7 @@
   },
   {
     "id": "pg-335",
-    "path": "/commercial-painting-2",
+    "path": "/commercial-painting",
     "type": "industry",
     "title": "Commercial Painters Sydney | Building & Industrial",
     "seoTitle": "Commercial Painters Sydney | Building & Industrial",
@@ -5977,11 +5977,12 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T01:23:58.347Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:23:58.347Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T01:25:53.975Z",
+    "updatedBy": "derek",
+    "category": "Services"
   },
   {
     "id": "pg-336",
