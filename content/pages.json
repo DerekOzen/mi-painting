@@ -4232,7 +4232,7 @@
   },
   {
     "id": "pg-347",
-    "path": "/contact-2",
+    "path": "/contact",
     "type": "page",
     "title": "Contact Mi Painting & Maintenance | Free Quote",
     "seoTitle": "Contact Mi Painting & Maintenance | Free Quote",
@@ -4240,10 +4240,10 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T01:13:23.718Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:13:23.718Z",
+    "updatedAt": "2026-12-18T01:19:55.059Z",
     "updatedBy": "derek"
   },
   {
