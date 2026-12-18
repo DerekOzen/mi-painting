@@ -195,13 +195,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T08:34:03.104Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:28:43.566Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:25:39.959Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/commercial-painting-painter-ladder-fascia-two-storey-commercial-building.webp",
-    "featuredImageAlt": "Painter on a ladder painting the fascia of a two-storey commercial building"
+    "featuredImageAlt": "Painter on a ladder painting the fascia of a two-storey commercial building",
+    "isHome": false
   },
   {
     "id": "pg-15",
