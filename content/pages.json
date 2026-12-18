@@ -5828,7 +5828,7 @@
   },
   {
     "id": "pg-327",
-    "path": "/areas-we-serve-2",
+    "path": "/areas-we-serve",
     "type": "pressure-cleaning-locations",
     "title": "Areas We Serve | Sydney, Central Coast & Newcastle",
     "seoTitle": "Areas We Serve | Sydney, Central Coast & Newcastle",
@@ -5836,11 +5836,11 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "draft",
-    "category": "Pressure Cleaning Locations",
+    "status": "published",
+    "category": "Locations",
     "createdAt": "2026-12-18T01:30:17.185Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:30:17.185Z",
+    "updatedAt": "2026-12-18T01:31:06.056Z",
     "updatedBy": "derek"
   },
   {
