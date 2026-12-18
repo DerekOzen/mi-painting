@@ -12977,7 +12977,7 @@
   },
   {
     "id": "pg-1028",
-    "path": "/bathroom-demolition-2",
+    "path": "/bathroom-demolition",
     "type": "service",
     "title": "Bathroom Demolition Sydney | Bathroom Strip Outs",
     "seoTitle": "Bathroom Demolition Sydney | Bathroom Strip Outs",
@@ -12985,10 +12985,10 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T01:38:50.872Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:38:50.872Z",
+    "updatedAt": "2026-12-18T01:41:19.594Z",
     "updatedBy": "derek"
   },
   {
