@@ -427,13 +427,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T08:34:09.783Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T01:33:46.738Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T02:01:40.595Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/timber-finish-stained-timber-cladding-feature-beside-front-door.webp",
-    "featuredImageAlt": "Stained timber cladding feature beside a front door"
+    "featuredImageAlt": "Stained timber cladding feature beside a front door",
+    "isHome": false
   },
   {
     "id": "pg-40",
