@@ -9,13 +9,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T08:31:28.370Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:29:10.882Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/interior-painting-painters-work-kitchen-living-area.webp",
-    "featuredImageAlt": "Mi Painting and Maintenance painters at work in a kitchen and living area during an interior repaint"
+    "featuredImageAlt": "Mi Painting and Maintenance painters at work in a kitchen and living area during an interior repaint",
+    "isHome": false
   },
   {
     "id": "pg-3",
@@ -4171,13 +4172,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T08:59:54.704Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:27:34.455Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/roof-painting-corrugated-metal-roof-sheet-painted-steel-rail.webp",
-    "featuredImageAlt": "Corrugated metal roof sheet with painted steel rail, sunny day"
+    "featuredImageAlt": "Corrugated metal roof sheet with painted steel rail, sunny day",
+    "isHome": false
   },
   {
     "id": "pg-246",
@@ -4189,13 +4191,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T08:59:54.704Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:28:15.247Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/can-you-safely-paint-over-rust-stains-featured.webp",
-    "featuredImageAlt": "An exterior rendered wall with orange rust stains running down from an old metal bracket, early morning light"
+    "featuredImageAlt": "An exterior rendered wall with orange rust stains running down from an old metal bracket, early morning light",
+    "isHome": false
   },
   {
     "id": "pg-247",
@@ -4207,13 +4210,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T08:59:54.704Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:28:50.489Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/common-diy-exterior-painting-mistakes-that-cost-homeowners-featured.webp",
-    "featuredImageAlt": "A weatherboard house exterior with peeling paint on the lower boards and a ladder leaning on the wall, overcast day"
+    "featuredImageAlt": "A weatherboard house exterior with peeling paint on the lower boards and a ladder leaning on the wall, overcast day",
+    "isHome": false
   },
   {
     "id": "pg-248",
@@ -4225,13 +4229,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T08:59:54.704Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:29:26.477Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/diy-patching-mistakes-that-create-bigger-plaster-problems-featured.webp",
-    "featuredImageAlt": "A white plaster wall with a lumpy, visible DIY patch under a bright work light, paint brush and putty knife on a step ladder"
+    "featuredImageAlt": "A white plaster wall with a lumpy, visible DIY patch under a bright work light, paint brush and putty knife on a step ladder",
+    "isHome": false
   },
   {
     "id": "pg-249",
@@ -4243,13 +4248,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T08:59:54.704Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:30:27.023Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/gyprock-drying-time-before-painting-featured.webp",
-    "featuredImageAlt": "A newly sheeted and set gyprock room with smooth sanded joints, waiting for paint, clean light from a large window"
+    "featuredImageAlt": "A newly sheeted and set gyprock room with smooth sanded joints, waiting for paint, clean light from a large window",
+    "isHome": false
   },
   {
     "id": "pg-250",
@@ -4261,13 +4267,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T08:59:54.704Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:30:33.963Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/hairline-vs-structural-cracks-how-to-tell-what-your-sydney-featured.webp",
-    "featuredImageAlt": "A white interior wall with a fine hairline crack running from the corner of a door frame, soft side light"
+    "featuredImageAlt": "A white interior wall with a fine hairline crack running from the corner of a door frame, soft side light",
+    "isHome": false
   },
   {
     "id": "pg-251",
@@ -4279,13 +4286,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T08:59:54.704Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:31:01.450Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/how-does-brick-wall-plastering-protect-your-home-featured.webp",
-    "featuredImageAlt": "A solid brick interior wall being rendered with a smooth plaster coat, half finished, trowel and hawk on a trestle"
+    "featuredImageAlt": "A solid brick interior wall being rendered with a smooth plaster coat, half finished, trowel and hawk on a trestle",
+    "isHome": false
   },
   {
     "id": "pg-252",
@@ -4297,13 +4305,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T08:59:54.704Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:30:47.342Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/how-do-you-paint-without-leaving-brush-marks-featured.webp",
-    "featuredImageAlt": "A smooth, evenly painted feature wall in a modern living room, light grazing across it showing no brush or roller marks"
+    "featuredImageAlt": "A smooth, evenly painted feature wall in a modern living room, light grazing across it showing no brush or roller marks",
+    "isHome": false
   },
   {
     "id": "pg-253",
@@ -4315,13 +4324,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T08:59:54.704Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:31:47.990Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/how-much-does-plastering-cost-featured.webp",
-    "featuredImageAlt": "A living room ceiling being re-sheeted with new plasterboard, temporary props in place"
+    "featuredImageAlt": "A living room ceiling being re-sheeted with new plasterboard, temporary props in place",
+    "isHome": false
   },
   {
     "id": "pg-254",
@@ -4333,13 +4343,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T08:59:54.704Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:31:40.925Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/how-much-do-painters-charge-per-hour-featured.webp",
-    "featuredImageAlt": "A professional painter's tools neatly laid out on a drop sheet, rollers, brushes, tray, tape and a ladder"
+    "featuredImageAlt": "A professional painter's tools neatly laid out on a drop sheet, rollers, brushes, tray, tape and a ladder",
+    "isHome": false
   },
   {
     "id": "pg-255",
@@ -4351,13 +4362,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T08:59:54.704Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:31:55.059Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/how-much-paint-do-i-need-featured.webp",
-    "featuredImageAlt": "Several unlabelled paint tins of different sizes on a drop sheet in an empty bedroom ready for painting"
+    "featuredImageAlt": "Several unlabelled paint tins of different sizes on a drop sheet in an empty bedroom ready for painting",
+    "isHome": false
   },
   {
     "id": "pg-256",
@@ -4369,13 +4381,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T08:59:54.704Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:32:33.490Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/how-to-fix-a-hole-in-a-plaster-wall-featured.webp",
-    "featuredImageAlt": "A plaster wall with a fist-sized hole being repaired, patch backing in place, tools on a small step ladder"
+    "featuredImageAlt": "A plaster wall with a fist-sized hole being repaired, patch backing in place, tools on a small step ladder",
+    "isHome": false
   },
   {
     "id": "pg-257",
@@ -4387,13 +4400,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T08:59:54.704Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:32:40.003Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/how-to-fix-cornice-coming-away-from-the-ceiling-featured.webp",
-    "featuredImageAlt": "A living room ceiling where a length of cove cornice has pulled away from the ceiling, leaving a visible gap and crack"
+    "featuredImageAlt": "A living room ceiling where a length of cove cornice has pulled away from the ceiling, leaving a visible gap and crack",
+    "isHome": false
   },
   {
     "id": "pg-258",
@@ -4405,13 +4419,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T08:59:54.704Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:32:46.087Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/how-to-fix-cracks-in-a-ceiling-featured.webp",
-    "featuredImageAlt": "A white plaster ceiling with a long crack running across it, viewed from below in a bedroom"
+    "featuredImageAlt": "A white plaster ceiling with a long crack running across it, viewed from below in a bedroom",
+    "isHome": false
   },
   {
     "id": "pg-259",
@@ -4423,13 +4438,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T08:59:54.704Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:33:05.611Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/how-to-plaster-a-ceiling-complete-guide-featured.webp",
-    "featuredImageAlt": "A ceiling being set with joint compound, first coat over taped joints visible across the room, trestles below"
+    "featuredImageAlt": "A ceiling being set with joint compound, first coat over taped joints visible across the room, trestles below",
+    "isHome": false
   },
   {
     "id": "pg-260",
@@ -4441,13 +4457,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T08:59:54.704Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:33:19.557Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/how-to-prevent-gyprock-nails-or-screws-from-popping-out-featured.webp",
-    "featuredImageAlt": "A plasterboard wall with several small round bumps where screws have popped, side light showing them clearly"
+    "featuredImageAlt": "A plasterboard wall with several small round bumps where screws have popped, side light showing them clearly",
+    "isHome": false
   },
   {
     "id": "pg-261",
@@ -4459,13 +4476,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T08:59:54.704Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:33:28.249Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/how-to-put-a-gyprock-on-a-brick-wall-featured.webp",
-    "featuredImageAlt": "A brick wall in a renovation being battened and lined with gyprock sheets, half finished"
+    "featuredImageAlt": "A brick wall in a renovation being battened and lined with gyprock sheets, half finished",
+    "isHome": false
   },
   {
     "id": "pg-262",
@@ -4477,13 +4495,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T08:59:54.704Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:33:41.968Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/how-to-remove-mould-from-a-bathroom-ceiling-featured.webp",
-    "featuredImageAlt": "A bathroom ceiling with black mould spots near the exhaust fan, steam on the mirror"
+    "featuredImageAlt": "A bathroom ceiling with black mould spots near the exhaust fan, steam on the mirror",
+    "isHome": false
   },
   {
     "id": "pg-263",
@@ -4495,13 +4514,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T08:59:54.704Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:34:08.941Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/how-to-stop-a-houses-exterior-paint-from-peeling-featured.webp",
-    "featuredImageAlt": "An exterior timber wall with paint peeling in strips below the eaves, ladder set up for repairs"
+    "featuredImageAlt": "An exterior timber wall with paint peeling in strips below the eaves, ladder set up for repairs",
+    "isHome": false
   },
   {
     "id": "pg-264",
@@ -4513,13 +4533,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T08:59:54.704Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:34:45.655Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/is-gyprocking-the-right-choice-for-your-new-walls-featured.webp",
-    "featuredImageAlt": "A new interior stud wall being lined with gyprock sheets in a renovation, clean and well lit"
+    "featuredImageAlt": "A new interior stud wall being lined with gyprock sheets in a renovation, clean and well lit",
+    "isHome": false
   },
   {
     "id": "pg-265",
@@ -4531,13 +4552,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T08:59:54.704Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:35:35.344Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/new-build-paint-issues-why-walls-show-marks-patches-featured.webp",
-    "featuredImageAlt": "A new build interior wall showing patchy flashing and roller marks in raking light, empty room"
+    "featuredImageAlt": "A new build interior wall showing patchy flashing and roller marks in raking light, empty room",
+    "isHome": false
   },
   {
     "id": "pg-266",
@@ -4549,13 +4571,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T08:59:54.704Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:48:58.430Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plaster-vs-gyprock-featured.webp",
-    "featuredImageAlt": "Side by side, a traditional solid plaster wall and a gyprock sheet wall in a renovation, both unpainted"
+    "featuredImageAlt": "Side by side, a traditional solid plaster wall and a gyprock sheet wall in a renovation, both unpainted",
+    "isHome": false
   },
   {
     "id": "pg-267",
@@ -4567,13 +4590,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T08:59:54.704Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:58:52.859Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/sagging-ceiling-causes-and-dangers-featured.webp",
-    "featuredImageAlt": "A plaster ceiling sagging noticeably in the middle of a living room, viewed from below"
+    "featuredImageAlt": "A plaster ceiling sagging noticeably in the middle of a living room, viewed from below",
+    "isHome": false
   },
   {
     "id": "pg-268",
@@ -4585,13 +4609,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T08:59:54.704Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T01:34:06.269Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/water-damaged-ceiling-what-to-do-featured.webp",
-    "featuredImageAlt": "A bedroom ceiling with a large brown water stain spreading from a corner, viewed from below"
+    "featuredImageAlt": "A bedroom ceiling with a large brown water stain spreading from a corner, viewed from below",
+    "isHome": false
   },
   {
     "id": "pg-269",
@@ -4603,13 +4628,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T08:59:54.704Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T01:34:12.380Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/what-causes-paint-cracking-on-interior-walls-featured.webp",
-    "featuredImageAlt": "An interior wall with paint cracking in a fine crazed pattern, side light"
+    "featuredImageAlt": "An interior wall with paint cracking in a fine crazed pattern, side light",
+    "isHome": false
   },
   {
     "id": "pg-270",
@@ -4621,13 +4647,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:00:00.381Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T01:34:19.626Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/what-causes-paint-to-not-stick-to-a-wall-featured.webp",
-    "featuredImageAlt": "An interior wall where fresh paint is peeling off in sheets, showing glossy old paint underneath"
+    "featuredImageAlt": "An interior wall where fresh paint is peeling off in sheets, showing glossy old paint underneath",
+    "isHome": false
   },
   {
     "id": "pg-271",
@@ -4639,13 +4666,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:00:00.381Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T01:34:38.968Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/what-is-the-best-method-for-plastering-internal-walls-featured.webp",
-    "featuredImageAlt": "A room with internal walls being plastered with a smooth set finish, trestles and lights in place"
+    "featuredImageAlt": "A room with internal walls being plastered with a smooth set finish, trestles and lights in place",
+    "isHome": false
   },
   {
     "id": "pg-272",
@@ -4657,13 +4685,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:00:00.381Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T01:34:51.530Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/what-should-you-do-if-your-interior-paint-has-an-uneven-featured.webp",
-    "featuredImageAlt": "An interior wall with patchy sheen visible in raking light, some areas shinier than others"
+    "featuredImageAlt": "An interior wall with patchy sheen visible in raking light, some areas shinier than others",
+    "isHome": false
   },
   {
     "id": "pg-273",
@@ -4675,13 +4704,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:00:00.381Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T01:35:11.716Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/which-techniques-help-paint-adhere-better-to-exterior-featured.webp",
-    "featuredImageAlt": "An exterior wall being prepared for paint, washed, scraped and spot primed, ladder in place"
+    "featuredImageAlt": "An exterior wall being prepared for paint, washed, scraped and spot primed, ladder in place",
+    "isHome": false
   },
   {
     "id": "pg-274",
@@ -4693,13 +4723,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:00:00.381Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T01:35:31.601Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/why-does-your-paint-smell-bad-after-application-featured.webp",
-    "featuredImageAlt": "A freshly painted room with windows wide open and a fan running to clear paint fumes"
+    "featuredImageAlt": "A freshly painted room with windows wide open and a fan running to clear paint fumes",
+    "isHome": false
   },
   {
     "id": "pg-275",
@@ -4711,13 +4742,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:00:00.381Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T01:35:24.536Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/why-do-gyprock-cracks-keep-coming-back-7-underlying-causes-featured.webp",
-    "featuredImageAlt": "A gyprock wall with a crack that has reappeared along a previously repaired joint, side light"
+    "featuredImageAlt": "A gyprock wall with a crack that has reappeared along a previously repaired joint, side light",
+    "isHome": false
   },
   {
     "id": "pg-276",
@@ -4729,13 +4761,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:29:03.145Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:27:42.053Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/can-you-make-a-painted-door-look-spray-finished-featured.webp",
-    "featuredImageAlt": "A freshly painted white four-panel interior door on trestles in a garage workshop, smooth satin finish catching soft daylight"
+    "featuredImageAlt": "A freshly painted white four-panel interior door on trestles in a garage workshop, smooth satin finish catching soft daylight",
+    "isHome": false
   },
   {
     "id": "pg-277",
@@ -4747,13 +4780,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:29:03.145Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:27:48.923Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/can-you-paint-aluminium-window-frames-featured.webp",
-    "featuredImageAlt": "A single-storey Australian brick home with freshly painted charcoal aluminium window frames, clean white sills, bright daylight"
+    "featuredImageAlt": "A single-storey Australian brick home with freshly painted charcoal aluminium window frames, clean white sills, bright daylight",
+    "isHome": false
   },
   {
     "id": "pg-278",
@@ -4765,13 +4799,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:29:03.145Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:27:55.385Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/can-you-paint-over-gloss-paint-without-sanding-it-first-featured.webp",
-    "featuredImageAlt": "A glossy older timber skirting board and door frame in a hallway, part sanded dull and part freshly primed white"
+    "featuredImageAlt": "A glossy older timber skirting board and door frame in a hallway, part sanded dull and part freshly primed white",
+    "isHome": false
   },
   {
     "id": "pg-279",
@@ -4783,13 +4818,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:29:03.145Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:28:01.613Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/can-you-paint-over-wallpaper-featured.webp",
-    "featuredImageAlt": "A living room wall with old patterned wallpaper half covered by a fresh coat of white paint, roller tray on the floor"
+    "featuredImageAlt": "A living room wall with old patterned wallpaper half covered by a fresh coat of white paint, roller tray on the floor",
+    "isHome": false
   },
   {
     "id": "pg-280",
@@ -4801,13 +4837,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:29:03.145Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:28:08.386Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/can-you-paint-tiles-featured.webp",
-    "featuredImageAlt": "A dated bathroom with old cream wall tiles being repainted a soft white, half the wall done, drop sheet on the floor"
+    "featuredImageAlt": "A dated bathroom with old cream wall tiles being repainted a soft white, half the wall done, drop sheet on the floor",
+    "isHome": false
   },
   {
     "id": "pg-281",
@@ -4819,13 +4856,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:29:03.145Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:28:22.469Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/can-you-use-exterior-paint-inside-featured.webp",
-    "featuredImageAlt": "Two paint tins side by side on a drop sheet in a bright living room, one labelled generically as exterior and one as interior"
+    "featuredImageAlt": "Two paint tins side by side on a drop sheet in a bright living room, one labelled generically as exterior and one as interior",
+    "isHome": false
   },
   {
     "id": "pg-282",
@@ -4837,13 +4875,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:29:03.145Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:29:51.592Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/exterior-timber-varnish-how-often-featured.webp",
-    "featuredImageAlt": "A timber pergola and deck on an Australian backyard with weathered, greying varnish on the posts, late afternoon sun"
+    "featuredImageAlt": "A timber pergola and deck on an Australian backyard with weathered, greying varnish on the posts, late afternoon sun",
+    "isHome": false
   },
   {
     "id": "pg-283",
@@ -4855,13 +4894,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:29:03.145Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:30:54.940Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/how-do-you-prep-kitchen-cabinets-for-painting-featured.webp",
-    "featuredImageAlt": "A kitchen with cabinet doors removed and laid on trestles for painting, hinges bagged, benchtops masked"
+    "featuredImageAlt": "A kitchen with cabinet doors removed and laid on trestles for painting, hinges bagged, benchtops masked",
+    "isHome": false
   },
   {
     "id": "pg-284",
@@ -4873,13 +4913,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:29:03.145Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:31:17.102Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/how-long-does-decking-oil-take-to-dry-featured.webp",
-    "featuredImageAlt": "A freshly oiled hardwood deck glowing warm in afternoon light in an Australian backyard"
+    "featuredImageAlt": "A freshly oiled hardwood deck glowing warm in afternoon light in an Australian backyard",
+    "isHome": false
   },
   {
     "id": "pg-285",
@@ -4891,13 +4932,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:29:03.145Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:31:33.464Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/how-long-does-primer-take-to-dry-featured.webp",
-    "featuredImageAlt": "A room with walls freshly coated in white primer, roller and tray on the floor, soft daylight"
+    "featuredImageAlt": "A room with walls freshly coated in white primer, roller and tray on the floor, soft daylight",
+    "isHome": false
   },
   {
     "id": "pg-286",
@@ -4909,13 +4951,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:29:03.145Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:32:27.326Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/how-to-clean-walls-to-remove-scuffs-and-stains-featured.webp",
-    "featuredImageAlt": "A hallway wall with scuff marks being cleaned with a soft cloth, bucket of soapy water on the floor"
+    "featuredImageAlt": "A hallway wall with scuff marks being cleaned with a soft cloth, bucket of soapy water on the floor",
+    "isHome": false
   },
   {
     "id": "pg-287",
@@ -4927,13 +4970,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:29:03.145Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:32:52.985Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/how-to-paint-a-ceiling-without-streaks-drips-or-roller-featured.webp",
-    "featuredImageAlt": "A freshly painted flat white ceiling in an empty room, evenly lit with no streaks, extension pole roller resting against the wall"
+    "featuredImageAlt": "A freshly painted flat white ceiling in an empty room, evenly lit with no streaks, extension pole roller resting against the wall",
+    "isHome": false
   },
   {
     "id": "pg-288",
@@ -4945,13 +4989,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:29:03.145Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:33:12.793Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/how-to-prepare-walls-for-painting-a-step-by-step-checklist-featured.webp",
-    "featuredImageAlt": "A room prepared for painting, furniture covered, walls filled and sanded, edges masked, drop sheets down"
+    "featuredImageAlt": "A room prepared for painting, furniture covered, walls filled and sanded, edges masked, drop sheets down",
+    "isHome": false
   },
   {
     "id": "pg-289",
@@ -4963,13 +5008,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:29:03.145Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:33:48.956Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/how-to-remove-paint-from-brick-featured.webp",
-    "featuredImageAlt": "A face brick wall with old flaking white paint being stripped back, part of the brick restored to its natural colour"
+    "featuredImageAlt": "A face brick wall with old flaking white paint being stripped back, part of the brick restored to its natural colour",
+    "isHome": false
   },
   {
     "id": "pg-290",
@@ -4981,13 +5027,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:29:03.145Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:33:55.330Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/how-to-repair-cracks-in-render-featured.webp",
-    "featuredImageAlt": "A rendered house wall with a crack running from a window corner, ladder and render tools nearby"
+    "featuredImageAlt": "A rendered house wall with a crack running from a window corner, ladder and render tools nearby",
+    "isHome": false
   },
   {
     "id": "pg-291",
@@ -4999,13 +5046,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:29:03.145Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:34:03.233Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/how-to-safely-store-leftover-paint-from-interior-projects-featured.webp",
-    "featuredImageAlt": "Leftover paint tins sealed and stored neatly on a shelf in a garage, labelled with blank tape"
+    "featuredImageAlt": "Leftover paint tins sealed and stored neatly on a shelf in a garage, labelled with blank tape",
+    "isHome": false
   },
   {
     "id": "pg-292",
@@ -5017,13 +5065,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:29:03.145Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:34:33.287Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/is-eco-friendly-house-paint-worth-the-extra-cost-featured.webp",
-    "featuredImageAlt": "A nursery being painted in a soft pastel, windows open, low-odour paint tin with a generic leaf label"
+    "featuredImageAlt": "A nursery being painted in a soft pastel, windows open, low-odour paint tin with a generic leaf label",
+    "isHome": false
   },
   {
     "id": "pg-293",
@@ -5035,13 +5084,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:29:03.145Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:34:52.169Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/is-it-possible-to-paint-over-textured-or-popcorn-ceilings-featured.webp",
-    "featuredImageAlt": "A living room ceiling with an old popcorn texture, part of it freshly painted white with a thick-nap roller"
+    "featuredImageAlt": "A living room ceiling with an old popcorn texture, part of it freshly painted white with a thick-nap roller",
+    "isHome": false
   },
   {
     "id": "pg-294",
@@ -5053,13 +5103,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:29:03.145Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:34:59.141Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/is-spray-painting-walls-indoors-effective-than-brushing-featured.webp",
-    "featuredImageAlt": "An empty apartment room being spray painted, airless spray gun on a stand, windows and floors fully masked"
+    "featuredImageAlt": "An empty apartment room being spray painted, airless spray gun on a stand, windows and floors fully masked",
+    "isHome": false
   },
   {
     "id": "pg-295",
@@ -5071,13 +5122,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:29:03.145Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:35:13.096Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/is-varnish-or-polyurethane-the-right-finish-for-you-featured.webp",
-    "featuredImageAlt": "A timber dining table with half the top finished in clear polyurethane and half in traditional varnish, side light"
+    "featuredImageAlt": "A timber dining table with half the top finished in clear polyurethane and half in traditional varnish, side light",
+    "isHome": false
   },
   {
     "id": "pg-296",
@@ -5089,13 +5141,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:29:03.145Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:48:35.661Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/painting-a-room-step-by-step-a-professional-guide-featured.webp",
-    "featuredImageAlt": "A bedroom mid repaint with walls cut in around the edges and half rolled, tools set out neatly"
+    "featuredImageAlt": "A bedroom mid repaint with walls cut in around the edges and half rolled, tools set out neatly",
+    "isHome": false
   },
   {
     "id": "pg-297",
@@ -5107,13 +5160,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:29:03.145Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:58:21.000Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/primer-vs-paint-which-is-necessary-for-painting-walls-featured.webp",
-    "featuredImageAlt": "A bare plasterboard room being primed, one wall primed white and one still bare, roller on the floor"
+    "featuredImageAlt": "A bare plasterboard room being primed, one wall primed white and one still bare, roller on the floor",
+    "isHome": false
   },
   {
     "id": "pg-298",
@@ -5125,13 +5179,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:29:03.145Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:58:30.853Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/render-weatherboard-or-brick-how-your-exterior-surface-featured.webp",
-    "featuredImageAlt": "Three Australian house exteriors side by side in one frame, rendered, weatherboard and face brick, bright daylight"
+    "featuredImageAlt": "Three Australian house exteriors side by side in one frame, rendered, weatherboard and face brick, bright daylight",
+    "isHome": false
   },
   {
     "id": "pg-299",
@@ -5143,13 +5198,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:29:03.145Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T01:33:39.643Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/the-definitive-guide-to-textured-paint-the-different-types-featured.webp",
-    "featuredImageAlt": "A wall sample board showing several textured paint finishes side by side, studio light"
+    "featuredImageAlt": "A wall sample board showing several textured paint finishes side by side, studio light",
+    "isHome": false
   },
   {
     "id": "pg-300",
@@ -5161,13 +5217,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:29:03.145Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T01:34:26.013Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/what-does-polyurethane-do-to-wood-high-gloss-polyurethane-featured.webp",
-    "featuredImageAlt": "A timber floorboard section with a fresh clear polyurethane coat glowing in soft daylight"
+    "featuredImageAlt": "A timber floorboard section with a fresh clear polyurethane coat glowing in soft daylight",
+    "isHome": false
   },
   {
     "id": "pg-301",
@@ -5179,13 +5236,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:29:10.120Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T01:34:32.569Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/what-is-the-best-interior-paint-in-sydney-australia-featured.webp",
-    "featuredImageAlt": "A bright, freshly painted Sydney living room with a durable washable finish, natural light"
+    "featuredImageAlt": "A bright, freshly painted Sydney living room with a durable washable finish, natural light",
+    "isHome": false
   },
   {
     "id": "pg-302",
@@ -5197,13 +5255,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:29:10.120Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T01:34:45.126Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/what-is-the-best-way-to-paint-interior-brick-walls-at-home-featured.webp",
-    "featuredImageAlt": "An interior face brick feature wall freshly painted white in a modern living room"
+    "featuredImageAlt": "An interior face brick feature wall freshly painted white in a modern living room",
+    "isHome": false
   },
   {
     "id": "pg-303",
@@ -5215,13 +5274,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:29:10.120Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T01:34:58.097Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/when-to-opt-for-elastomeric-paint-for-home-exteriors-featured.webp",
-    "featuredImageAlt": "A rendered exterior wall with hairline cracks being coated in a thick flexible membrane paint"
+    "featuredImageAlt": "A rendered exterior wall with hairline cracks being coated in a thick flexible membrane paint",
+    "isHome": false
   },
   {
     "id": "pg-304",
@@ -5233,13 +5293,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:29:10.120Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T01:35:04.987Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/when-was-lead-paint-banned-in-australia-featured.webp",
-    "featuredImageAlt": "An old weatherboard home with layers of flaking original paint on window frames, period details"
+    "featuredImageAlt": "An old weatherboard home with layers of flaking original paint on window frames, period details",
+    "isHome": false
   },
   {
     "id": "pg-305",
@@ -5251,13 +5312,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:29:10.120Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T01:35:17.979Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/whitewash-vs-limewash-vs-german-smear-know-the-differences-featured.webp",
-    "featuredImageAlt": "Three brick wall sample panels side by side, whitewashed, limewashed and German smeared"
+    "featuredImageAlt": "Three brick wall sample panels side by side, whitewashed, limewashed and German smeared",
+    "isHome": false
   },
   {
     "id": "pg-306",
@@ -5269,13 +5331,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:30:46.570Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:27:28.233Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/can-asbestos-be-an-issue-during-bathroom-demolition-featured.webp",
-    "featuredImageAlt": "A gutted older bathroom mid strip-out, wall tiles partly removed, the area sealed off with plastic sheeting across the doorway"
+    "featuredImageAlt": "A gutted older bathroom mid strip-out, wall tiles partly removed, the area sealed off with plastic sheeting across the doorway",
+    "isHome": false
   },
   {
     "id": "pg-307",
@@ -5287,13 +5350,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:30:46.570Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:28:36.622Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/commercial-painting-office-charcoal-white-painted-walls-new-carpet.webp",
-    "featuredImageAlt": "Office with charcoal and white painted walls and new carpet"
+    "featuredImageAlt": "Office with charcoal and white painted walls and new carpet",
+    "isHome": false
   },
   {
     "id": "pg-308",
@@ -5305,13 +5369,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:30:46.570Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:29:32.207Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/commercial-painting-painter-ladders-commercial-room-under-plastic-protection.webp",
-    "featuredImageAlt": "Painter on ladders in a commercial room under plastic protection"
+    "featuredImageAlt": "Painter on ladders in a commercial room under plastic protection",
+    "isHome": false
   },
   {
     "id": "pg-309",
@@ -5323,13 +5388,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:30:46.570Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:29:39.116Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/does-weather-affect-the-best-time-to-paint-house-interior-featured.webp",
-    "featuredImageAlt": "A bright, empty living room ready for painting, windows open for ventilation, drop sheets down and soft morning sunlight"
+    "featuredImageAlt": "A bright, empty living room ready for painting, windows open for ventilation, drop sheets down and soft morning sunlight",
+    "isHome": false
   },
   {
     "id": "pg-310",
@@ -5341,13 +5407,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:30:46.570Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:30:40.359Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/how-do-you-choose-fence-painting-colours-for-australian-featured.webp",
-    "featuredImageAlt": "A row of freshly painted timber picket and lap fences in muted Australian colours along a suburban street, bright sun"
+    "featuredImageAlt": "A row of freshly painted timber picket and lap fences in muted Australian colours along a suburban street, bright sun",
+    "isHome": false
   },
   {
     "id": "pg-311",
@@ -5359,13 +5426,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:30:46.570Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:31:09.325Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/commercial-painting-fitting-rooms-fresh-white-walls-curtains.webp",
-    "featuredImageAlt": "Fitting rooms with fresh white walls and curtains"
+    "featuredImageAlt": "Fitting rooms with fresh white walls and curtains",
+    "isHome": false
   },
   {
     "id": "pg-312",
@@ -5377,13 +5445,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:30:46.570Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:31:26.836Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/how-long-does-exterior-paint-last-in-sydney-featured.webp",
-    "featuredImageAlt": "A two-storey rendered Sydney home with a fresh exterior paint job, blue sky, gum trees in the background"
+    "featuredImageAlt": "A two-storey rendered Sydney home with a fresh exterior paint job, blue sky, gum trees in the background",
+    "isHome": false
   },
   {
     "id": "pg-313",
@@ -5395,13 +5464,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:30:46.570Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:32:00.750Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/how-often-pressure-clean-driveway-sydney-featured.webp",
-    "featuredImageAlt": "A concrete driveway half pressure cleaned, the clean section bright and the other dark with grime, suburban home behind"
+    "featuredImageAlt": "A concrete driveway half pressure cleaned, the clean section bright and the other dark with grime, suburban home behind",
+    "isHome": false
   },
   {
     "id": "pg-314",
@@ -5413,13 +5483,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:30:46.570Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:32:07.301Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/how-often-should-you-repaint-your-home-featured.webp",
-    "featuredImageAlt": "A suburban Australian home exterior with faded, tired paint next to a freshly repainted neighbour, same street"
+    "featuredImageAlt": "A suburban Australian home exterior with faded, tired paint next to a freshly repainted neighbour, same street",
+    "isHome": false
   },
   {
     "id": "pg-315",
@@ -5431,13 +5502,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:30:46.570Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:32:14.654Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/how-to-choose-the-best-interior-paint-colours-featured.webp",
-    "featuredImageAlt": "A bright living room with soft neutral walls and a muted green feature wall, natural light and simple furniture"
+    "featuredImageAlt": "A bright living room with soft neutral walls and a muted green feature wall, natural light and simple furniture",
+    "isHome": false
   },
   {
     "id": "pg-316",
@@ -5449,13 +5521,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:30:46.570Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:32:20.501Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/commercial-painting-commercial-kitchen-fresh-white-walls-ceiling.webp",
-    "featuredImageAlt": "Commercial kitchen with fresh white walls and ceiling"
+    "featuredImageAlt": "Commercial kitchen with fresh white walls and ceiling",
+    "isHome": false
   },
   {
     "id": "pg-317",
@@ -5467,13 +5540,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:30:46.570Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:32:59.038Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/how-to-paint-a-colorbond-fence-so-the-finish-lasts-featured.webp",
-    "featuredImageAlt": "A steel Colorbond style fence freshly painted in a dark grey, suburban backyard, clear day"
+    "featuredImageAlt": "A steel Colorbond style fence freshly painted in a dark grey, suburban backyard, clear day",
+    "isHome": false
   },
   {
     "id": "pg-318",
@@ -5485,13 +5559,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:30:46.570Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:33:34.945Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/how-to-remove-an-oil-based-wood-stain-from-a-fence-featured.webp",
-    "featuredImageAlt": "A timber paling fence with old orange oil-based stain partly stripped back to bare grey timber"
+    "featuredImageAlt": "A timber paling fence with old orange oil-based stain partly stripped back to bare grey timber",
+    "isHome": false
   },
   {
     "id": "pg-319",
@@ -5503,13 +5578,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:30:46.570Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:34:28.099Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/is-dark-exterior-paint-a-good-choice-for-sydney-homes-pros-featured.webp",
-    "featuredImageAlt": "A modern Australian home painted in a dark charcoal with white trim, bright summer sun"
+    "featuredImageAlt": "A modern Australian home painted in a dark charcoal with white trim, bright summer sun",
+    "isHome": false
   },
   {
     "id": "pg-320",
@@ -5521,13 +5597,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:30:46.570Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:34:39.453Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/is-garage-painting-a-good-investment-for-your-home-featured.webp",
-    "featuredImageAlt": "A clean, freshly painted garage interior with light grey walls and a painted concrete floor"
+    "featuredImageAlt": "A clean, freshly painted garage interior with light grey walls and a painted concrete floor",
+    "isHome": false
   },
   {
     "id": "pg-321",
@@ -5539,13 +5616,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:30:46.570Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:35:06.347Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/is-there-a-standard-timeline-for-the-bathroom-demolition-featured.webp",
-    "featuredImageAlt": "A bathroom mid demolition with the old vanity and tiles removed, debris bagged neatly near the door"
+    "featuredImageAlt": "A bathroom mid demolition with the old vanity and tiles removed, debris bagged neatly near the door",
+    "isHome": false
   },
   {
     "id": "pg-322",
@@ -5557,13 +5635,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:30:46.570Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:48:42.466Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/painting-vs-staining-a-timber-fence-sydney-featured.webp",
-    "featuredImageAlt": "A timber paling fence with half the panels painted and half stained, backyard garden, sunny day"
+    "featuredImageAlt": "A timber paling fence with half the panels painted and half stained, backyard garden, sunny day",
+    "isHome": false
   },
   {
     "id": "pg-323",
@@ -5575,13 +5654,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:30:46.570Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T09:45:01.204Z",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/roof-and-house-pressure-washing-sydney-featured.webp",
-    "featuredImageAlt": "A terracotta tiled roof half pressure cleaned, the clean side bright and the other side dark with lichen"
+    "featuredImageAlt": "A terracotta tiled roof half pressure cleaned, the clean side bright and the other side dark with lichen",
+    "isHome": false
   },
   {
     "id": "pg-324",
@@ -5593,13 +5673,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:30:46.570Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T09:45:01.204Z",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/commercial-painting-bright-commercial-foyer-timber-batten-feature-fresh.webp",
-    "featuredImageAlt": "Bright commercial foyer with timber batten feature and fresh walls"
+    "featuredImageAlt": "Bright commercial foyer with timber batten feature and fresh walls",
+    "isHome": false
   },
   {
     "id": "pg-325",
@@ -5611,13 +5692,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:30:46.570Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T09:45:01.204Z",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/should-you-power-wash-paver-patio-featured.webp",
-    "featuredImageAlt": "A paver patio half power washed, the clean pavers bright and the rest dark and mossy, outdoor furniture moved aside"
+    "featuredImageAlt": "A paver patio half power washed, the clean pavers bright and the rest dark and mossy, outdoor furniture moved aside",
+    "isHome": false
   },
   {
     "id": "pg-326",
@@ -5629,13 +5711,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:30:46.570Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T09:45:01.204Z",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/commercial-painting-small-office-fresh-white-walls-ceiling-fan.webp",
-    "featuredImageAlt": "Small office with fresh white walls and ceiling fan"
+    "featuredImageAlt": "Small office with fresh white walls and ceiling fan",
+    "isHome": false
   },
   {
     "id": "pg-327",
@@ -5647,13 +5730,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:30:46.570Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T09:45:01.204Z",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/commercial-painting-commercial-space-grey-epoxy-look-floor-fresh.webp",
-    "featuredImageAlt": "Commercial space with grey epoxy-look floor and fresh white walls"
+    "featuredImageAlt": "Commercial space with grey epoxy-look floor and fresh white walls",
+    "isHome": false
   },
   {
     "id": "pg-328",
@@ -5665,13 +5749,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:30:46.570Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T09:45:01.204Z",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/the-sydney-interior-painting-checklist-what-to-do-before-featured.webp",
-    "featuredImageAlt": "A living room cleared for painters, furniture moved to the centre and covered, pictures off the walls"
+    "featuredImageAlt": "A living room cleared for painters, furniture moved to the centre and covered, pictures off the walls",
+    "isHome": false
   },
   {
     "id": "pg-329",
@@ -5683,13 +5768,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:30:46.570Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T09:45:01.204Z",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/the-ultimate-guide-to-feature-wall-ideas-indoor-outdoor-featured.webp",
-    "featuredImageAlt": "A living room with a deep green feature wall behind a sofa, and through the window a painted outdoor feature wall"
+    "featuredImageAlt": "A living room with a deep green feature wall behind a sofa, and through the window a painted outdoor feature wall",
+    "isHome": false
   },
   {
     "id": "pg-330",
@@ -5701,13 +5787,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:30:46.570Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T09:45:01.204Z",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/what-does-a-painter-and-decorator-do-featured.webp",
-    "featuredImageAlt": "A decorated living room with freshly painted walls, a wallpapered feature wall and painted timber trim"
+    "featuredImageAlt": "A decorated living room with freshly painted walls, a wallpapered feature wall and painted timber trim",
+    "isHome": false
   },
   {
     "id": "pg-331",
@@ -5719,13 +5806,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:30:52.237Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T09:45:01.204Z",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/what-house-colour-scheme-ideas-enhance-your-exterior-featured.webp",
-    "featuredImageAlt": "A single-storey Australian home with a fresh three-colour exterior scheme, light walls, dark trim and a contrasting front door"
+    "featuredImageAlt": "A single-storey Australian home with a fresh three-colour exterior scheme, light walls, dark trim and a contrasting front door",
+    "isHome": false
   },
   {
     "id": "pg-332",
@@ -5737,13 +5825,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:30:52.237Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T09:45:01.204Z",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/what-makes-roof-pressure-cleaning-so-effective-featured.webp",
-    "featuredImageAlt": "A concrete tile roof after pressure cleaning, crisp and clean against a blue sky"
+    "featuredImageAlt": "A concrete tile roof after pressure cleaning, crisp and clean against a blue sky",
+    "isHome": false
   },
   {
     "id": "pg-333",
@@ -5755,13 +5844,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T09:30:52.237Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T09:45:01.204Z",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/what-should-you-look-for-in-a-house-painter-featured.webp",
-    "featuredImageAlt": "A tidy painting job in progress, masked windows, drop sheets and tools neatly arranged in a living room"
+    "featuredImageAlt": "A tidy painting job in progress, masked windows, drop sheets and tools neatly arranged in a living room",
+    "isHome": false
   },
   {
     "id": "pg-335",
@@ -5773,13 +5863,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-11T01:50:10.388Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-14T00:05:57.584Z",
-    "updatedBy": "gabriel",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/water-damaged-ceiling-what-the-signs-mea-205a1538.jpg",
-    "featuredImageAlt": "Water damaged ceiling showing brown stains and peeling paint from a leak."
+    "featuredImageAlt": "Water damaged ceiling showing brown stains and peeling paint from a leak.",
+    "isHome": false
   },
   {
     "id": "pg-336",
@@ -5791,13 +5882,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-11T01:50:10.388Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-14T00:11:16.877Z",
-    "updatedBy": "gabriel",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/oil-based-vs-water-based-paint-differenc-0a4e8f07.jpg",
-    "featuredImageAlt": "Oil-based vs water-based paint displayed with paint tins and brushes."
+    "featuredImageAlt": "Oil-based vs water-based paint displayed with paint tins and brushes.",
+    "isHome": false
   },
   {
     "id": "pg-337",
@@ -5809,13 +5901,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-11T01:50:10.388Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-14T00:18:41.828Z",
-    "updatedBy": "gabriel",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/low-sheen-vs-matt-paint-which-finish-sui-28d11e25.jpg",
-    "featuredImageAlt": "Low sheen vs matt paint finishes on interior walls in a modern living room."
+    "featuredImageAlt": "Low sheen vs matt paint finishes on interior walls in a modern living room.",
+    "isHome": false
   },
   {
     "id": "pg-338",
@@ -5827,13 +5920,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-14T00:41:13.162Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-14T00:48:35.005Z",
-    "updatedBy": "gabriel",
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/commercial-painting-childcare-entry-freshly-painted-walls-posts.webp",
-    "featuredImageAlt": "Childcare entry with freshly painted walls and posts"
+    "featuredImageAlt": "Childcare entry with freshly painted walls and posts",
+    "isHome": false
   },
   {
     "id": "pg-341",
@@ -6025,11 +6119,12 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "draft",
+    "status": "deleted",
     "createdAt": "2026-12-18T01:14:10.130Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:14:10.130Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-452",
@@ -6041,10 +6136,11 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "draft",
+    "status": "deleted",
     "createdAt": "2026-12-18T01:14:10.130Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:14:10.130Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T01:15:28.661Z",
+    "updatedBy": "derek",
+    "isHome": false
   }
 ]
