@@ -5959,5 +5959,21 @@
     "createdAt": "2026-12-18T00:31:29.957Z",
     "createdBy": "derek",
     "isHome": false
+  },
+  {
+    "id": "pg-344",
+    "path": "/new-header",
+    "type": "page",
+    "title": "NEW HEADER",
+    "seoTitle": "Painters Sydney | Licensed House Painters | Mi Painting",
+    "seoDescription": "Licensed Sydney house painters, 40+ years in the trade. Interior, exterior, roof, strata and commercial painting. Rated 5.0 on Google. Free on-site quote.",
+    "layout": "mockup",
+    "headerPartId": "header-7",
+    "footerPartId": "footer-7",
+    "status": "draft",
+    "updatedAt": "2026-12-18T01:12:42.552Z",
+    "updatedBy": "derek",
+    "createdAt": "2026-12-18T01:12:42.552Z",
+    "createdBy": "derek"
   }
 ]
