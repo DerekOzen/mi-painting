@@ -13462,7 +13462,7 @@
   },
   {
     "id": "pg-1057",
-    "path": "/timber-varnish-2",
+    "path": "/timber-varnish",
     "type": "service",
     "title": "Timber Varnish & Deck Restoration Sydney | Mi Painting",
     "seoTitle": "Timber Varnish & Deck Restoration Sydney | Mi Painting",
@@ -13470,10 +13470,10 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T01:38:57.300Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:38:57.300Z",
+    "updatedAt": "2026-12-18T02:02:05.600Z",
     "updatedBy": "derek"
   },
   {
