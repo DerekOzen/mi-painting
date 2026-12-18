@@ -293,13 +293,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T08:34:03.104Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:35:56.593Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:52:33.421Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-skylight-shaft-lined-set-plasterboard.webp",
-    "featuredImageAlt": "Skylight shaft lined and set with plasterboard"
+    "featuredImageAlt": "Skylight shaft lined and set with plasterboard",
+    "isHome": false
   },
   {
     "id": "pg-29",
