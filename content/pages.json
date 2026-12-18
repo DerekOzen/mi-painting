@@ -45,11 +45,12 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
-    "updatedAt": "2026-12-18T01:12:52.691Z",
+    "status": "deleted",
+    "updatedAt": "2026-12-18T09:07:09.644Z",
     "updatedBy": "derek",
     "createdAt": "2026-12-18T01:12:42.552Z",
-    "createdBy": "derek"
+    "createdBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-345",
@@ -61,11 +62,12 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-18T01:13:23.718Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:19:17.579Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-347",
@@ -77,11 +79,12 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-18T01:13:23.718Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:19:55.059Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-348",
@@ -93,11 +96,12 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-18T01:13:23.718Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:22:12.346Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-349",
@@ -126,11 +130,12 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-18T01:13:23.718Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:21:04.819Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-351",
@@ -142,11 +147,12 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-18T01:13:23.718Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:21:38.284Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-352",
@@ -158,12 +164,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-18T01:13:23.718Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:22:58.595Z",
+    "updatedAt": "2026-12-18T09:07:09.644Z",
     "updatedBy": "derek",
-    "noindex": true
+    "noindex": true,
+    "isHome": false
   },
   {
     "id": "pg-332",
@@ -227,12 +234,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:17.185Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-329",
@@ -244,12 +252,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:17.185Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-330",
@@ -261,12 +270,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:17.185Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-331",
@@ -278,12 +288,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:17.185Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-450",
@@ -295,12 +306,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:17.185Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-451",
@@ -312,12 +324,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:17.185Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-452",
@@ -329,12 +342,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:17.185Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-453",
@@ -346,12 +360,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:17.185Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-454",
@@ -363,12 +378,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:17.185Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-455",
@@ -380,12 +396,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:17.185Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-456",
@@ -397,12 +414,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:17.185Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-457",
@@ -414,12 +432,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:17.185Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-458",
@@ -431,12 +450,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:17.185Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-459",
@@ -448,12 +468,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:17.185Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-460",
@@ -465,12 +486,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:17.185Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-461",
@@ -482,12 +504,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:17.185Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-462",
@@ -499,12 +522,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:17.185Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-463",
@@ -516,12 +540,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:17.185Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-464",
@@ -533,12 +558,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:17.185Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-465",
@@ -550,12 +576,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:17.185Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-466",
@@ -567,12 +594,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:17.185Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-467",
@@ -584,12 +612,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:17.185Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-468",
@@ -601,12 +630,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:17.185Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-469",
@@ -618,12 +648,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:17.185Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-470",
@@ -635,12 +666,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:23.859Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-471",
@@ -652,12 +684,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:23.859Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-472",
@@ -669,12 +702,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:23.859Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-473",
@@ -686,12 +720,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:23.859Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-474",
@@ -703,12 +738,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:23.859Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-475",
@@ -720,12 +756,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:23.859Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-476",
@@ -737,12 +774,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:23.859Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-477",
@@ -754,12 +792,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:23.859Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-478",
@@ -771,12 +810,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:23.859Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-479",
@@ -788,12 +828,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:23.859Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-480",
@@ -805,12 +846,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:23.859Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-481",
@@ -822,12 +864,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:23.859Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-482",
@@ -839,12 +882,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:23.859Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-483",
@@ -856,12 +900,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:23.859Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-484",
@@ -873,12 +918,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:23.859Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-485",
@@ -890,12 +936,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:23.859Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-486",
@@ -907,12 +954,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:23.859Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-487",
@@ -924,12 +972,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:23.859Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-488",
@@ -941,12 +990,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:23.859Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-489",
@@ -958,12 +1008,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:23.859Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-490",
@@ -975,12 +1026,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:23.859Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-491",
@@ -992,12 +1044,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:23.859Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-492",
@@ -1009,12 +1062,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:23.859Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-493",
@@ -1026,12 +1080,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:23.859Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-494",
@@ -1043,12 +1098,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:23.859Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-495",
@@ -1060,12 +1116,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:29.742Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-496",
@@ -1077,12 +1134,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:29.742Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-497",
@@ -1094,12 +1152,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:29.742Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-498",
@@ -1111,12 +1170,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:29.742Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-499",
@@ -1128,12 +1188,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:29.742Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-500",
@@ -1145,12 +1206,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:29.742Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-501",
@@ -1162,12 +1224,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:29.742Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-502",
@@ -1179,12 +1242,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:29.742Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-503",
@@ -1196,12 +1260,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:29.742Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-504",
@@ -1213,12 +1278,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:29.742Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-505",
@@ -1230,12 +1296,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:29.742Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-506",
@@ -1247,12 +1314,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:29.742Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-507",
@@ -1264,12 +1332,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:29.742Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-508",
@@ -1281,12 +1350,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:29.742Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-509",
@@ -1298,12 +1368,13 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:29.742Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-510",
@@ -1315,11 +1386,12 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T01:30:29.742Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:31:24.020Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T09:07:09.644Z",
+    "updatedBy": "derek",
+    "isHome": false
   }
 ]
