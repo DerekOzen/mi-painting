@@ -13329,7 +13329,7 @@
   },
   {
     "id": "pg-1049",
-    "path": "/pressure-cleaning-2",
+    "path": "/pressure-cleaning",
     "type": "service",
     "title": "Pressure Cleaning Sydney | Driveways, Roofs & Houses",
     "seoTitle": "Pressure Cleaning Sydney | Driveways, Roofs & Houses",
@@ -13337,10 +13337,10 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T01:38:50.872Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:38:50.872Z",
+    "updatedAt": "2026-12-18T01:55:22.080Z",
     "updatedBy": "derek"
   },
   {
