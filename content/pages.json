@@ -13210,7 +13210,7 @@
   },
   {
     "id": "pg-1042",
-    "path": "/internal-demolition-2",
+    "path": "/internal-demolition",
     "type": "service",
     "title": "Internal Demolition & Strip Outs Sydney | Mi Painting",
     "seoTitle": "Internal Demolition & Strip Outs Sydney | Mi Painting",
@@ -13218,10 +13218,10 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T01:38:50.872Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:38:50.872Z",
+    "updatedAt": "2026-12-18T01:49:47.368Z",
     "updatedBy": "derek"
   },
   {
