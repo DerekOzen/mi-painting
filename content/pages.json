@@ -4282,7 +4282,7 @@
   },
   {
     "id": "pg-350",
-    "path": "/privacy-policy-2",
+    "path": "/privacy-policy",
     "type": "page",
     "title": "Privacy Policy | Mi Painting & Maintenance",
     "seoTitle": "Privacy Policy | Mi Painting & Maintenance",
@@ -4290,10 +4290,10 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T01:13:23.718Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:13:23.718Z",
+    "updatedAt": "2026-12-18T01:21:04.819Z",
     "updatedBy": "derek"
   },
   {
