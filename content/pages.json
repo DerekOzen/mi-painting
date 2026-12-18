@@ -13160,7 +13160,7 @@
   },
   {
     "id": "pg-1039",
-    "path": "/garage-door-painting-2",
+    "path": "/garage-door-painting",
     "type": "service",
     "title": "Garage Door Painting Sydney | Roller & Panel Doors",
     "seoTitle": "Garage Door Painting Sydney | Roller & Panel Doors",
@@ -13168,10 +13168,10 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T01:38:50.872Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:38:50.872Z",
+    "updatedAt": "2026-12-18T01:46:43.660Z",
     "updatedBy": "derek"
   },
   {
