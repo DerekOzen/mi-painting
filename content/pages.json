@@ -13094,7 +13094,7 @@
   },
   {
     "id": "pg-1035",
-    "path": "/exterior-painting-2",
+    "path": "/exterior-painting",
     "type": "service",
     "title": "Exterior Painting Sydney | Exterior House Painters",
     "seoTitle": "Exterior Painting Sydney | Exterior House Painters",
@@ -13102,10 +13102,10 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T01:38:50.872Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:38:50.872Z",
+    "updatedAt": "2026-12-18T01:44:24.981Z",
     "updatedBy": "derek"
   },
   {
