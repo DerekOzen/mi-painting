@@ -13061,7 +13061,7 @@
   },
   {
     "id": "pg-1033",
-    "path": "/decoration-2",
+    "path": "/decoration",
     "type": "service",
     "title": "Painting & Decorating Sydney | Painter and Decorator",
     "seoTitle": "Painting & Decorating Sydney | Painter and Decorator",
@@ -13069,10 +13069,10 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T01:38:50.872Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:38:50.872Z",
+    "updatedAt": "2026-12-18T01:43:48.935Z",
     "updatedBy": "derek"
   },
   {
