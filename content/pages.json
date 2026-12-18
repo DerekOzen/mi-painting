@@ -5902,10 +5902,10 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T01:16:20.372Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:16:20.372Z",
+    "updatedAt": "2026-12-18T01:18:36.170Z",
     "updatedBy": "derek"
   },
   {
@@ -5918,10 +5918,10 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T01:16:20.372Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:16:20.372Z",
+    "updatedAt": "2026-12-18T01:18:36.170Z",
     "updatedBy": "derek"
   }
 ]
