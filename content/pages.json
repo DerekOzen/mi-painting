@@ -858,13 +858,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T08:43:13.162Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:27:02.157Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:30:51.371Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/interior-painting-living-room-under-drop-sheets-mid-repaint.webp",
-    "featuredImageAlt": "Living room under drop sheets mid repaint, plantation shutters"
+    "featuredImageAlt": "Living room under drop sheets mid repaint, plantation shutters",
+    "isHome": false
   },
   {
     "id": "pg-84",
