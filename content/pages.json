@@ -5999,7 +5999,7 @@
   },
   {
     "id": "pg-346",
-    "path": "/blogs-2",
+    "path": "/blogs",
     "type": "page",
     "title": "Painting & Plastering Guides | Mi Painting Blog",
     "seoTitle": "Painting & Plastering Guides | Mi Painting Blog",
@@ -6007,11 +6007,12 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T01:13:23.718Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:13:23.718Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T01:17:40.239Z",
+    "updatedBy": "derek",
+    "category": "Blog"
   },
   {
     "id": "pg-347",
