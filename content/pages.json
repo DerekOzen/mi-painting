@@ -198,13 +198,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T08:34:03.104Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:30:19.589Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:47:49.017Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-bedroom-walls-patched-set-ready-sanding.webp",
-    "featuredImageAlt": "Bedroom walls patched and set ready for sanding"
+    "featuredImageAlt": "Bedroom walls patched and set ready for sanding",
+    "isHome": false
   },
   {
     "id": "pg-23",
