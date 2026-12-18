@@ -13429,7 +13429,7 @@
   },
   {
     "id": "pg-1055",
-    "path": "/spray-painting-2",
+    "path": "/spray-painting",
     "type": "service",
     "title": "Spray Painting Sydney | Doors, Joinery & Walls",
     "seoTitle": "Spray Painting Sydney | Doors, Joinery & Walls",
@@ -13437,10 +13437,10 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T01:38:57.300Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:38:57.300Z",
+    "updatedAt": "2026-12-18T02:00:50.323Z",
     "updatedBy": "derek"
   },
   {
