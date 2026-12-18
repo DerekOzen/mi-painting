@@ -1,5 +1,4812 @@
 [
  {
+  "id": "run-mxtjit0g",
+  "at": "2026-12-18T22:08:56.670Z",
+  "author": "derek",
+  "changes": [
+   {
+    "id": "pg-342",
+    "title": "Painters Sydney | Licensed, Free On-Site Quote | Mi Painting",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-open-plan-living-room-timber-floors-fresh.webp",
+     "alt": "Open plan living room with timber floors and fresh white walls"
+    }
+   },
+   {
+    "id": "pg-5",
+    "title": "About Mi Painting & Maintenance | Sydney Painters",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painting-team-two-team-members-freshly-painted-commercial-room.webp",
+     "alt": "Two Mi Painting team members in a freshly painted commercial room"
+    }
+   },
+   {
+    "id": "pg-6",
+    "title": "Painting & Plastering Guides | Mi Painting Blog",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/commercial-painting-childcare-entry-freshly-painted-walls-posts.webp",
+     "alt": "Childcare entry with freshly painted walls and posts"
+    }
+   },
+   {
+    "id": "pg-7",
+    "title": "Contact Mi Painting & Maintenance | Free Quote",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-living-room-fresh-grey-walls-tiled-floor.webp",
+     "alt": "Living room with fresh grey walls and tiled floor"
+    }
+   },
+   {
+    "id": "pg-8",
+    "title": "Our Projects | Painting & Plastering Work | Mi Painting",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-living-area-grey-walls-white-cornice-repaint.webp",
+     "alt": "Living area with grey walls and white cornice after repaint"
+    }
+   },
+   {
+    "id": "pg-13",
+    "title": "Asbestos in Bathroom Demolition | What to Know",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/can-asbestos-be-an-issue-during-bathroom-demolition-featured.webp",
+     "alt": "Clear plastic sheeting seals the doorway of a partially stripped bathroom."
+    }
+   },
+   {
+    "id": "pg-14",
+    "title": "Waterproof Gyprock | Where It Can and Cannot Go",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/can-waterproof-gyprock-be-used-in-all-areas-of-a-home-photo.webp",
+     "alt": "Moisture-resistant plasterboard in a bathroom with a waterproofed shower recess."
+    }
+   },
+   {
+    "id": "pg-15",
+    "title": "Can a Brushed Door Look Spray Finished?",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/can-you-make-a-painted-door-look-spray-finished-featured.webp",
+     "alt": "A freshly painted four-panel door on trestles in a garage."
+    }
+   },
+   {
+    "id": "pg-16",
+    "title": "Can You Paint Aluminium Window Frames?",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/can-you-paint-aluminium-window-frames-featured.webp",
+     "alt": "Charcoal aluminium window frames and white sills on a single-storey brick home."
+    }
+   },
+   {
+    "id": "pg-17",
+    "title": "Painting Over Gloss Paint Without Sanding",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/can-you-paint-over-gloss-paint-without-sanding-it-first-featured.webp",
+     "alt": "Glossy, sanded and primed sections of timber trim in a hallway."
+    }
+   },
+   {
+    "id": "pg-18",
+    "title": "Can You Paint Over Wallpaper or Remove It First?",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/can-you-paint-over-wallpaper-featured.webp",
+     "alt": "White paint partly covers floral wallpaper above a roller tray."
+    }
+   },
+   {
+    "id": "pg-19",
+    "title": "Can You Paint Tiles? Bathroom and Kitchen Guide",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/can-you-paint-tiles-featured.webp",
+     "alt": "Cream bathroom tiles partly repainted white above a drop sheet."
+    }
+   },
+   {
+    "id": "pg-20",
+    "title": "Can You Paint Over Rust? Stains and Metal",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/can-you-safely-paint-over-rust-stains-featured.webp",
+     "alt": "Orange rust stains run down render beneath a metal bracket."
+    }
+   },
+   {
+    "id": "pg-21",
+    "title": "Can You Use Exterior Paint Inside the House?",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/can-you-use-exterior-paint-inside-featured.webp",
+     "alt": "Two paint tins marked with a house and a sofa sit on a living room drop sheet."
+    }
+   },
+   {
+    "id": "pg-22",
+    "title": "DIY Exterior Painting Mistakes That Cost More",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/common-diy-exterior-painting-mistakes-that-cost-homeowners-featured.webp",
+     "alt": "Paint peels from lower weatherboards near a ladder."
+    }
+   },
+   {
+    "id": "pg-23",
+    "title": "Cost to Paint a House in Sydney (2026 Guide)",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/cost-to-paint-a-house-in-sydney-photo.webp",
+     "alt": "A painter surveys a weatherboard bungalow and its verandah for a quote."
+    }
+   },
+   {
+    "id": "pg-24",
+    "title": "Best Time of Year to Paint Your House Interior",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/does-weather-affect-the-best-time-to-paint-house-interior-featured.webp",
+     "alt": "Open windows and drop sheets in an empty living room ready for painting."
+    }
+   },
+   {
+    "id": "pg-25",
+    "title": "How Often to Re-Varnish Exterior Timber",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/exterior-timber-varnish-how-often-featured.webp",
+     "alt": "Weathered varnish on timber pergola posts beside a backyard deck."
+    }
+   },
+   {
+    "id": "pg-26",
+    "title": "Gyprock Drying Time Before Painting",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/gyprock-drying-time-before-painting-featured.webp",
+     "alt": "Sanded plasterboard joints in a newly lined room awaiting paint."
+    }
+   },
+   {
+    "id": "pg-27",
+    "title": "Hairline vs Structural Cracks in Walls",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/hairline-vs-structural-cracks-how-to-tell-what-your-sydney-featured.webp",
+     "alt": "A hairline crack extends from the corner of a door frame."
+    }
+   },
+   {
+    "id": "pg-28",
+    "title": "Brick Wall Plastering | Benefits and Methods",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/how-does-brick-wall-plastering-protect-your-home-featured.webp",
+     "alt": "A partly plastered brick wall with a hawk and trowel on a trestle."
+    }
+   },
+   {
+    "id": "pg-29",
+    "title": "Choosing Fence Paint Colours for Australian Weather",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/how-do-you-choose-fence-painting-colours-for-australian-featured.webp",
+     "alt": "White picket and grey timber paling fences along a suburban street."
+    }
+   },
+   {
+    "id": "pg-30",
+    "title": "How to Paint Without Brush Marks or Drips",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/how-do-you-paint-without-leaving-brush-marks-featured.webp",
+     "alt": "Light falls evenly across a smooth clay-coloured living room wall."
+    }
+   },
+   {
+    "id": "pg-31",
+    "title": "How to Prep Kitchen Cabinets So Paint Does Not Peel",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/how-do-you-prep-kitchen-cabinets-for-painting-featured.webp",
+     "alt": "Removed cabinet doors on trestles beside masked kitchen benchtops and bagged hinges."
+    }
+   },
+   {
+    "id": "pg-32",
+    "title": "How Long Does a Commercial Repaint Take?",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/commercial-painting-fitting-rooms-fresh-white-walls-curtains.webp",
+     "alt": "Fitting rooms with fresh white walls and curtains"
+    }
+   },
+   {
+    "id": "pg-33",
+    "title": "How Long Does Decking Oil Take to Dry in Sydney?",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/how-long-does-decking-oil-take-to-dry-featured.webp",
+     "alt": "Afternoon light on freshly oiled hardwood decking."
+    }
+   },
+   {
+    "id": "pg-34",
+    "title": "How Long Does Exterior Paint Last in Sydney?",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/how-long-does-exterior-paint-last-in-sydney-featured.webp",
+     "alt": "A freshly painted two-storey rendered home framed by gum trees."
+    }
+   },
+   {
+    "id": "pg-35",
+    "title": "How Long Does Primer Take to Dry Before Painting?",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/how-long-does-primer-take-to-dry-featured.webp",
+     "alt": "A roller and tray on the floor of a freshly primed white room."
+    }
+   },
+   {
+    "id": "pg-36",
+    "title": "How Much Does Plastering Cost in Sydney?",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/how-much-does-plastering-cost-featured.webp",
+     "alt": "Temporary props support a new plasterboard ceiling sheet in a living room."
+    }
+   },
+   {
+    "id": "pg-37",
+    "title": "Painter Hourly Rates in Sydney | What to Expect",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/how-much-do-painters-charge-per-hour-featured.webp",
+     "alt": "Rollers, brushes, a tray and masking tape laid out beside a stepladder."
+    }
+   },
+   {
+    "id": "pg-38",
+    "title": "How Much More Paint Does a Sprayer Use Than a Roller?",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/how-much-more-paint-does-a-paint-sprayer-use-than-a-roller-photo.webp",
+     "alt": "An airless paint sprayer, paint tins and a roller on a drop sheet."
+    }
+   },
+   {
+    "id": "pg-39",
+    "title": "How Much Paint Do I Need? Room and House Guide",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/how-much-paint-do-i-need-featured.webp",
+     "alt": "Three sizes of paint tin on a drop sheet in an empty bedroom."
+    }
+   },
+   {
+    "id": "pg-40",
+    "title": "How Often to Pressure Clean a Sydney Driveway",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/how-often-pressure-clean-driveway-sydney-featured.webp",
+     "alt": "A driveway with clean concrete on one side and dark grime on the other."
+    }
+   },
+   {
+    "id": "pg-41",
+    "title": "How to Choose Interior Paint Colours That Work",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/how-to-choose-the-best-interior-paint-colours-featured.webp",
+     "alt": "Sage green feature wall beside a linen armchair and a sunlit window."
+    }
+   },
+   {
+    "id": "pg-42",
+    "title": "Paint Finishes for High-Traffic Commercial Spaces",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/how-to-choose-the-right-paint-finish-for-high-traffic-commer-photo1.webp",
+     "alt": "Low-sheen corridor walls and satin door trim in a commercial building."
+    }
+   },
+   {
+    "id": "pg-43",
+    "title": "How to Clean Painted Walls and Remove Scuffs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/how-to-clean-walls-to-remove-scuffs-and-stains-featured.webp",
+     "alt": "A hand wipes scuffs from a hallway wall beside a bucket of soapy water."
+    }
+   },
+   {
+    "id": "pg-44",
+    "title": "How to Fix a Hole in a Plaster Wall",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/how-to-fix-a-hole-in-a-plaster-wall-featured.webp",
+     "alt": "A backing strip is visible through a hole in plasterboard beside repair tools."
+    }
+   },
+   {
+    "id": "pg-45",
+    "title": "Cornice Coming Away From the Ceiling | Causes and Fix",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/how-to-fix-cornice-coming-away-from-the-ceiling-featured.webp",
+     "alt": "A gap between the living room ceiling and a loose length of cove cornice."
+    }
+   },
+   {
+    "id": "pg-46",
+    "title": "How to Fix Ceiling Cracks (and When Not To)",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/how-to-fix-cracks-in-a-ceiling-featured.webp",
+     "alt": "A long crack runs across a white bedroom ceiling."
+    }
+   },
+   {
+    "id": "pg-47",
+    "title": "How to Paint a Ceiling Without Streaks or Drips",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/how-to-paint-a-ceiling-without-streaks-drips-or-roller-featured.webp",
+     "alt": "An evenly painted white ceiling above an extension roller in an empty room."
+    }
+   },
+   {
+    "id": "pg-48",
+    "title": "How to Paint a Colorbond Fence So It Lasts",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/how-to-paint-a-colorbond-fence-so-the-finish-lasts-featured.webp",
+     "alt": "A freshly painted dark grey steel fence beside a backyard garden bed."
+    }
+   },
+   {
+    "id": "pg-49",
+    "title": "How to Plaster a Ceiling | Complete Guide",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/how-to-plaster-a-ceiling-complete-guide-featured.webp",
+     "alt": "Taped ceiling joints covered by the first coat of compound above work trestles."
+    }
+   },
+   {
+    "id": "pg-50",
+    "title": "How to Prepare Walls for Painting | Step by Step",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/how-to-prepare-walls-for-painting-a-step-by-step-checklist-featured.webp",
+     "alt": "Covered furniture, sanded wall patches and taped edges in a room ready for paint."
+    }
+   },
+   {
+    "id": "pg-51",
+    "title": "How to Stop Gyprock Nails and Screws Popping",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/how-to-prevent-gyprock-nails-or-screws-from-popping-out-featured.webp",
+     "alt": "Small round bumps from popped screws in a plasterboard wall."
+    }
+   },
+   {
+    "id": "pg-52",
+    "title": "How to Put Gyprock on a Brick Wall",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/how-to-put-a-gyprock-on-a-brick-wall-featured.webp",
+     "alt": "Timber battens and plasterboard partly cover an internal brick wall."
+    }
+   },
+   {
+    "id": "pg-53",
+    "title": "How to Remove Oil-Based Stain From a Timber Fence",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/how-to-remove-an-oil-based-wood-stain-from-a-fence-featured.webp",
+     "alt": "Old orange stain partly removed from weathered timber palings."
+    }
+   },
+   {
+    "id": "pg-54",
+    "title": "How to Remove Mould From a Bathroom Ceiling",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/how-to-remove-mould-from-a-bathroom-ceiling-featured.webp",
+     "alt": "Dark mould spots near a bathroom exhaust fan above a misted mirror."
+    }
+   },
+   {
+    "id": "pg-55",
+    "title": "How to Remove Paint From Brick (Safely)",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/how-to-remove-paint-from-brick-featured.webp",
+     "alt": "Old white paint partly stripped from a red brick wall."
+    }
+   },
+   {
+    "id": "pg-56",
+    "title": "How to Repair Cracks in Render Before Repainting",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/how-to-repair-cracks-in-render-featured.webp",
+     "alt": "A crack runs from a window corner across a rendered wall above repair tools."
+    }
+   },
+   {
+    "id": "pg-57",
+    "title": "How to Store Leftover Paint and Clean Brushes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/how-to-safely-store-leftover-paint-from-interior-projects-featured.webp",
+     "alt": "Sealed paint tins with blank tape strips stored on a garage shelf."
+    }
+   },
+   {
+    "id": "pg-58",
+    "title": "How to Stop Exterior Paint From Peeling",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/how-to-stop-a-houses-exterior-paint-from-peeling-featured.webp",
+     "alt": "Paint peels below the eaves of a timber house beside a ladder."
+    }
+   },
+   {
+    "id": "pg-59",
+    "title": "Dark Exterior Paint in Sydney | Pros, Cons and Heat",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/is-dark-exterior-paint-a-good-choice-for-sydney-homes-pros-featured.webp",
+     "alt": "Dark charcoal cladding and white trim on a sunlit modern home."
+    }
+   },
+   {
+    "id": "pg-60",
+    "title": "Eco-Friendly and Low-VOC Paint | Is It Worth It?",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/is-eco-friendly-house-paint-worth-the-extra-cost-featured.webp",
+     "alt": "A pastel nursery with open windows and a paint tin bearing a leaf symbol."
+    }
+   },
+   {
+    "id": "pg-61",
+    "title": "Garage Painting | Walls, Floors and Doors",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/is-garage-painting-a-good-investment-for-your-home-featured.webp",
+     "alt": "Fresh light grey walls and a painted concrete garage floor."
+    }
+   },
+   {
+    "id": "pg-62",
+    "title": "Can You Paint Over a Popcorn or Textured Ceiling?",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/is-it-possible-to-paint-over-textured-or-popcorn-ceilings-featured.webp",
+     "alt": "Part of a textured living room ceiling has been rolled bright white."
+    }
+   },
+   {
+    "id": "pg-63",
+    "title": "Spray Painting vs Rolling Interior Walls",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/is-spray-painting-walls-indoors-effective-than-brushing-featured.webp",
+     "alt": "An airless spray gun on a stand in a fully masked apartment room."
+    }
+   },
+   {
+    "id": "pg-64",
+    "title": "Varnish vs Polyurethane for Timber",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/is-varnish-or-polyurethane-the-right-finish-for-you-featured.webp",
+     "alt": "Two clear timber finishes meet across the grain of a dining table."
+    }
+   },
+   {
+    "id": "pg-65",
+    "title": "New Build Paint Problems | Marks and Flashing",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/new-build-paint-issues-why-walls-show-marks-patches-featured.webp",
+     "alt": "Roller marks and uneven sheen on a newly painted wall in an empty room."
+    }
+   },
+   {
+    "id": "pg-66",
+    "title": "How to Paint a Room Step by Step | A Pro Guide",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painting-a-room-step-by-step-a-professional-guide-featured.webp",
+     "alt": "A bedroom wall partly rolled blue after the edges were cut in."
+    }
+   },
+   {
+    "id": "pg-67",
+    "title": "Plaster vs Gyprock | What Is the Difference?",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plaster-vs-gyprock-featured.webp",
+     "alt": "Solid plaster over masonry beside an unpainted plasterboard partition."
+    }
+   },
+   {
+    "id": "pg-101",
+    "title": "Commercial Painters Sydney | Building & Industrial",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/commercial-painting-painter-ladder-fascia-two-storey-commercial-building.webp",
+     "alt": "Painter on a ladder painting the fascia of a two-storey commercial building"
+    }
+   },
+   {
+    "id": "pg-103",
+    "title": "Areas We Serve | Sydney, Central Coast & Newcastle",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/commercial-painting-covered-entry-red-walls-charcoal-soffit.webp",
+     "alt": "Covered entry with red walls and charcoal soffit after painting"
+    }
+   },
+   {
+    "id": "pg-169",
+    "title": "Painters Abbotsbury | Family Homes & Exteriors",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-abbotsbury-job.webp",
+     "alt": "Painter folding a canvas drop sheet in a freshly painted white room with tall windows."
+    }
+   },
+   {
+    "id": "pg-170",
+    "title": "Painters Abbotsford | Waterfront Homes & Decks",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-abbotsford-job.webp",
+     "alt": "Drop sheet being collected in a freshly painted living room beside a timber mantelpiece."
+    }
+   },
+   {
+    "id": "pg-171",
+    "title": "Painters Alexandria | Warehouse Homes & Apartments",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/exterior-painting-plunge-pool-area-walls-being-painted-equipment.webp",
+     "alt": "Plunge pool area with walls being painted, equipment on site"
+    }
+   },
+   {
+    "id": "pg-172",
+    "title": "Painters Allambie Heights | Homes, Timber & Mould",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-allambie-heights-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with soft putty walls and clerestory windows facing gums."
+    }
+   },
+   {
+    "id": "pg-173",
+    "title": "Painters Allawah | Repaints, Trims & Ceilings",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-allawah-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale taupe walls and a shallow plaster arch."
+    }
+   },
+   {
+    "id": "pg-174",
+    "title": "Painters Annandale | Period Homes & Lead-Safe Prep",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-annandale-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale oatmeal walls and a high picture rail and cornice."
+    }
+   },
+   {
+    "id": "pg-175",
+    "title": "Painters Arncliffe | Homes Near the Cooks River",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painting-preparation-room-furniture-under-plastic-drop-sheets.webp",
+     "alt": "Room with furniture under plastic and drop sheets"
+    }
+   },
+   {
+    "id": "pg-176",
+    "title": "Painters Ashfield | Federation Homes & Flats",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/staircase-painting-painter-brushing-white-stair-balusters.webp",
+     "alt": "Painter brushing white stair balusters"
+    }
+   },
+   {
+    "id": "pg-177",
+    "title": "Painters Auburn | Cumberland Area House Painters",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-living-room-ceiling-rose-chandelier-furniture-bunched.webp",
+     "alt": "Living room with ceiling rose and chandelier, furniture bunched"
+    }
+   },
+   {
+    "id": "pg-178",
+    "title": "Painters Austral | First Repaints & New Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-austral-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with soft sand walls and a recessed TV wall."
+    }
+   },
+   {
+    "id": "pg-179",
+    "title": "Painters Avoca Beach | Beach Houses & Holiday Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-narrow-room-fresh-walls-floor-protection-glazed.webp",
+     "alt": "Narrow room with fresh walls and floor protection by a glazed door"
+    }
+   },
+   {
+    "id": "pg-180",
+    "title": "Painters Balgowlah | Homes & Units Above the Harbour",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-bright-bedroom-fresh-white-walls-timber-floors.webp",
+     "alt": "Bright bedroom with fresh white walls and timber floors"
+    }
+   },
+   {
+    "id": "pg-181",
+    "title": "Painters Balmain | Cottages & Sandstone Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/door-painting-white-panel-door-grey-walls-masking-floor.webp",
+     "alt": "White panel door and grey walls with masking at the floor"
+    }
+   },
+   {
+    "id": "pg-182",
+    "title": "Painters Bangor | Homes, Timber & Mould",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-bangor-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with warm ivory walls and a low brick hearth."
+    }
+   },
+   {
+    "id": "pg-183",
+    "title": "Painters Banksia | Repaints, Trims & Ceilings",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-banksia-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with oyster white walls and a three-panel casement window."
+    }
+   },
+   {
+    "id": "pg-184",
+    "title": "Painters Bankstown | Older Homes & Repaints",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-bankstown-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with warm white walls and a slatted oak room divider."
+    }
+   },
+   {
+    "id": "pg-185",
+    "title": "Painters Bass Hill | Repaints, Trims & Ceilings",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-bass-hill-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with soft sand walls and a broad opening into the dining room."
+    }
+   },
+   {
+    "id": "pg-186",
+    "title": "Baulkham Hills Painters | Interior & Exterior",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painting-preparation-shelving-wrapped-plastic-repaint.webp",
+     "alt": "Shelving wrapped in plastic during a repaint"
+    }
+   },
+   {
+    "id": "pg-187",
+    "title": "Painters Bayside Sydney | Brighton-Le-Sands to Mascot",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-room-fresh-grey-walls-white-door-frame.webp",
+     "alt": "Room with fresh grey walls and white door frame"
+    }
+   },
+   {
+    "id": "pg-188",
+    "title": "Painters Beecroft | Federation & Weatherboard Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/staircase-painting-timber-stair-wrought-iron-balusters-freshly-painted.webp",
+     "alt": "Timber stair with wrought iron balusters and freshly painted walls"
+    }
+   },
+   {
+    "id": "pg-189",
+    "title": "Painters Bella Vista | First Repaints & New Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-bella-vista-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with soft putty walls and a double-height stairwell wall."
+    }
+   },
+   {
+    "id": "pg-190",
+    "title": "Painters Belrose | Homes, Timber & Mould",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-belrose-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with off-white walls and a raked ceiling with exposed beams."
+    }
+   },
+   {
+    "id": "pg-191",
+    "title": "Painters Beresfield | Homes & Business Premises",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-beresfield-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with muted sage walls and a timber-lined window recess."
+    }
+   },
+   {
+    "id": "pg-192",
+    "title": "Painters Beverly Hills | Repaints, Trims & Ceilings",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-beverly-hills-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with warm ivory walls and a curved bay with leadlights."
+    }
+   },
+   {
+    "id": "pg-193",
+    "title": "Painters Bexley | Interwar Homes, Render & Trims",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/staircase-painting-stair-landing-hallway-two-storey-home.webp",
+     "alt": "Stair landing and hallway in a two-storey home"
+    }
+   },
+   {
+    "id": "pg-194",
+    "title": "Painters Bidwill | Older Homes & Repaints",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-bidwill-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with soft sand walls and an open doorway to a tiled hall."
+    }
+   },
+   {
+    "id": "pg-195",
+    "title": "Painters Blackett | Older Homes & Repaints",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-blackett-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale oatmeal walls and a wide front window with a pelmet."
+    }
+   },
+   {
+    "id": "pg-196",
+    "title": "Painters Blacktown | New Estates & Family Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-kitchen-island-living-area-mid-project.webp",
+     "alt": "Kitchen island and living area mid project"
+    }
+   },
+   {
+    "id": "pg-197",
+    "title": "Painters Bligh Park | Family Homes & Damp-Prone Areas",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/exterior-painting-cottage-red-roof-white-verandah-exterior-repaint.webp",
+     "alt": "Cottage with red roof and white verandah after an exterior repaint"
+    }
+   },
+   {
+    "id": "pg-198",
+    "title": "Painters Blue Mountains | Cold Climate Home Painting",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-hallway-masking-tape-frames-ready-paint.webp",
+     "alt": "Hallway with masking tape on frames ready to paint"
+    }
+   },
+   {
+    "id": "pg-199",
+    "title": "Painters Bondi | Apartments & Coastal Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painting-preparation-room-plastic-floor-protection.webp",
+     "alt": "Room with plastic floor protection before painting"
+    }
+   },
+   {
+    "id": "pg-200",
+    "title": "Painters Bonnyrigg | Family Homes & Exteriors",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-bonnyrigg-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale taupe walls and a wide square-set opening."
+    }
+   },
+   {
+    "id": "pg-201",
+    "title": "Painters Bossley Park | Family Homes & Exteriors",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-bossley-park-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with warm ivory walls and a pair of broad internal arches."
+    }
+   },
+   {
+    "id": "pg-202",
+    "title": "Painters Botany | Cottages & Townhouses",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/exterior-painting-backyard-studio-charcoal-cladding-mid-construction.webp",
+     "alt": "Backyard studio with charcoal cladding mid construction"
+    }
+   },
+   {
+    "id": "pg-203",
+    "title": "Painters Breakfast Point | Units, Strata & Rentals",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-breakfast-point-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale grey-green walls and French doors to a courtyard."
+    }
+   },
+   {
+    "id": "pg-204",
+    "title": "Painters Brighton Le Sands | Coastal Homes & Units",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-brighton-le-sands-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale blue-grey walls and a deep-set balcony door."
+    }
+   },
+   {
+    "id": "pg-205",
+    "title": "Painters Buff Point | Lakeside Homes & Timber",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-buff-point-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with soft grey walls and a timber-lined ceiling."
+    }
+   },
+   {
+    "id": "pg-206",
+    "title": "Painters Burwood | Period Homes & Lead-Safe Prep",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-burwood-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with chalk white walls and a sculpted plaster ceiling rose."
+    }
+   },
+   {
+    "id": "pg-207",
+    "title": "Painters Busby | Family Homes & Exteriors",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-busby-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale mushroom walls and a corner window over low sills."
+    }
+   },
+   {
+    "id": "pg-208",
+    "title": "Painters Cabramatta | Brick Homes, Units & Shopfronts",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-room-ceiling-walls-set-floor-protected.webp",
+     "alt": "Room with ceiling and walls set before painting, floor protected"
+    }
+   },
+   {
+    "id": "pg-209",
+    "title": "Painters Camden | Period Homes & Lead-Safe Prep",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-camden-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with light stone walls and an old fireplace with a tiled hearth."
+    }
+   },
+   {
+    "id": "pg-210",
+    "title": "Campbelltown Painters | Camden, Narellan & Oran Park",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-bedroom-painted-deep-teal-ceiling-fan.webp",
+     "alt": "Bedroom painted deep teal with ceiling fan"
+    }
+   },
+   {
+    "id": "pg-211",
+    "title": "Painters Campsie | Brick Homes & Walk-Up Flats",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/feature-wall-wave-feature-wall-reflected-polished-tiles.webp",
+     "alt": "Wave feature wall reflected in polished tiles"
+    }
+   },
+   {
+    "id": "pg-212",
+    "title": "Painters Bankstown & Canterbury | Homes and Duplexes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-white-fireplace-surround-timber-mantel-boxes-beside.webp",
+     "alt": "White fireplace surround and timber mantel, boxes beside"
+    }
+   },
+   {
+    "id": "pg-213",
+    "title": "Painters Caringbah | Homes South of the Kingsway",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/exterior-painting-heritage-two-storey-building-exterior-repaint-street.webp",
+     "alt": "Heritage two-storey building exterior after repaint, street view"
+    }
+   },
+   {
+    "id": "pg-214",
+    "title": "Painters Carlingford | Brick Homes & New Apartments",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painting-preparation-hallway-drop-sheets-laid.webp",
+     "alt": "Hallway with drop sheets laid during painting"
+    }
+   },
+   {
+    "id": "pg-215",
+    "title": "Painters Carlton | Repaints, Trims & Ceilings",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-carlton-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with oyster white walls and a wide timber window stool."
+    }
+   },
+   {
+    "id": "pg-216",
+    "title": "Painters Castle Cove | Homes, Timber & Mould",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-castle-cove-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale oatmeal walls and a broad glass corner overlooking trees."
+    }
+   },
+   {
+    "id": "pg-217",
+    "title": "Painters Castlecrag | Homes, Timber & Mould",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-castlecrag-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with muted sage walls and a sandstone fireplace wall."
+    }
+   },
+   {
+    "id": "pg-218",
+    "title": "Painters Castle Hill | House Painters NSW 2154",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/exterior-painting-white-weatherboard-wall-cream-trims-tiled-verandah.webp",
+     "alt": "White weatherboard wall with cream trims on a tiled verandah"
+    }
+   },
+   {
+    "id": "pg-219",
+    "title": "Painters Casula | Waterfront Homes & Decks",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-casula-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with warm white walls and a stair landing behind a half-wall."
+    }
+   },
+   {
+    "id": "pg-220",
+    "title": "Painters Cecil Hills | Family Homes & Exteriors",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-cecil-hills-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with light clay walls and a large half-round fanlight."
+    }
+   },
+   {
+    "id": "pg-221",
+    "title": "Painters Central Coast NSW | Gosford, Terrigal & Wyong",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-bedroom-grey-walls-blue-shutters-painter-s.webp",
+     "alt": "Bedroom with grey walls and blue shutters, painter's step ladder"
+    }
+   },
+   {
+    "id": "pg-222",
+    "title": "Painters Charmhaven | Lakeside Homes & Timber",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-charmhaven-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale taupe walls and a broad garden-facing window."
+    }
+   },
+   {
+    "id": "pg-223",
+    "title": "Painters Chatswood | Strata Units & Brick Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-room-fireplace-surround-fresh-grey-walls.webp",
+     "alt": "Room with fireplace surround and fresh grey walls"
+    }
+   },
+   {
+    "id": "pg-224",
+    "title": "Painters Cherrybrook | Repaints, Trims & Ceilings",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-cherrybrook-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with warm white walls and a formal lounge with a wide arch."
+    }
+   },
+   {
+    "id": "pg-225",
+    "title": "Painters Chester Hill | Older Homes & Repaints",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-chester-hill-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with mist grey walls and a low rectangular fireplace."
+    }
+   },
+   {
+    "id": "pg-226",
+    "title": "Painters Chippendale | Terraces & Rentals",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/staircase-painting-white-painted-stair-balustrade-protected-drop-sheets.webp",
+     "alt": "White painted stair balustrade protected with drop sheets"
+    }
+   },
+   {
+    "id": "pg-227",
+    "title": "Painters Chullora | Homes & Business Premises",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-chullora-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with oyster white walls and a row of high privacy windows."
+    }
+   },
+   {
+    "id": "pg-228",
+    "title": "Painters Claremont Meadows | Family Homes & Exteriors",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-claremont-meadows-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with light stone walls and an angled wall at the lounge entrance."
+    }
+   },
+   {
+    "id": "pg-229",
+    "title": "Painters Cobbitty | Family Homes & Exteriors",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-cobbitty-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with soft sand walls and tall doors opening onto pasture."
+    }
+   },
+   {
+    "id": "pg-230",
+    "title": "Painters Colebee | First Repaints & New Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-colebee-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with eggshell white walls and a recessed media niche."
+    }
+   },
+   {
+    "id": "pg-231",
+    "title": "Painters Colyton | Family Homes & Exteriors",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-colyton-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with light clay walls and a wide sill above polished floorboards."
+    }
+   },
+   {
+    "id": "pg-232",
+    "title": "Painters Concord | Period Homes & Lead-Safe Prep",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-concord-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale duck-egg blue walls and a leadlight transom."
+    }
+   },
+   {
+    "id": "pg-233",
+    "title": "Painters Condell Park | Homes & Business Premises",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-condell-park-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale blue-grey walls and a deep cased opening."
+    }
+   },
+   {
+    "id": "pg-234",
+    "title": "Painters Coogee | Coastal Homes & Units",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-coogee-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with light stone walls and a curved window wall."
+    }
+   },
+   {
+    "id": "pg-235",
+    "title": "Painters Cooks Hill | Period Homes & Lead-Safe Prep",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-cooks-hill-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with off-white walls and a slim mantel between alcoves."
+    }
+   },
+   {
+    "id": "pg-236",
+    "title": "Painters Cranebrook | Family Homes & Exteriors",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-cranebrook-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with oyster white walls and a sunken lounge step."
+    }
+   },
+   {
+    "id": "pg-237",
+    "title": "Painters Cremorne | Harbourside Units & Federation Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/door-painting-grey-painted-door-vents-storeroom.webp",
+     "alt": "Grey painted door with vents in a storeroom"
+    }
+   },
+   {
+    "id": "pg-238",
+    "title": "Painters Cromer | Homes & Business Premises",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-cromer-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with off-white walls and a large sliding door recess."
+    }
+   },
+   {
+    "id": "pg-239",
+    "title": "Painters Cronulla | Beachside Units & Townhouses",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/exterior-painting-narrow-side-path-beside-white-weatherboard-wall.webp",
+     "alt": "Narrow side path beside a white weatherboard wall"
+    }
+   },
+   {
+    "id": "pg-240",
+    "title": "Painters Crows Nest | Units, Strata & Rentals",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-crows-nest-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with soft sand walls and a tall front sash window."
+    }
+   },
+   {
+    "id": "pg-241",
+    "title": "Painters Croydon | Period Homes & Lead-Safe Prep",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-croydon-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with warm white walls and an ornamental frieze and picture rail."
+    }
+   },
+   {
+    "id": "pg-242",
+    "title": "Painters Curl Curl | Coastal Homes & Units",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-curl-curl-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with cool white walls and whitewashed ceiling boards."
+    }
+   },
+   {
+    "id": "pg-243",
+    "title": "Painters Darlinghurst | Period Homes & Lead-Safe Prep",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-darlinghurst-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with light clay walls and a fluted plaster fireplace."
+    }
+   },
+   {
+    "id": "pg-244",
+    "title": "Painters Darlington | Period Homes & Lead-Safe Prep",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-darlington-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with soft grey walls and a chimney breast in a narrow lounge."
+    }
+   },
+   {
+    "id": "pg-245",
+    "title": "Painters Davidson | Homes, Timber & Mould",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-davidson-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with light stone walls and an exposed ceiling beam above a wide window."
+    }
+   },
+   {
+    "id": "pg-246",
+    "title": "Painters Dee Why | Coastal Units & Strata",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-room-fresh-walls-dark-timber-door-flooring.webp",
+     "alt": "Room with fresh walls and dark timber door before flooring"
+    }
+   },
+   {
+    "id": "pg-247",
+    "title": "Painters Denham Court | First Repaints & New Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-denham-court-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale duck-egg blue walls and a long wall beside a floating stair."
+    }
+   },
+   {
+    "id": "pg-248",
+    "title": "Painters Dolls Point | Coastal Homes & Units",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-dolls-point-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale mushroom walls and a low wall beneath wraparound glazing."
+    }
+   },
+   {
+    "id": "pg-249",
+    "title": "Painters Double Bay | Units, Strata & Rentals",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-double-bay-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with light clay walls and fluted wall mouldings."
+    }
+   },
+   {
+    "id": "pg-250",
+    "title": "Painters Doyalson | Lakeside Homes & Timber",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-doyalson-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale blue-grey walls and an opening to a newer family room."
+    }
+   },
+   {
+    "id": "pg-251",
+    "title": "Painters Drummoyne | Federation & Waterfront Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-long-hallway-fresh-pale-walls-dark-floor.webp",
+     "alt": "Long hallway with fresh pale walls and dark floor"
+    }
+   },
+   {
+    "id": "pg-252",
+    "title": "Painters Dulwich Hill | Period Homes & Lead-Safe Prep",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-dulwich-hill-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale blue-grey walls and a stepped plaster archway."
+    }
+   },
+   {
+    "id": "pg-253",
+    "title": "Painters Dundas | Repaints, Trims & Ceilings",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-dundas-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with muted sage walls and a narrow bookcase alcove."
+    }
+   },
+   {
+    "id": "pg-254",
+    "title": "Painters Eagle Vale | Family Homes & Exteriors",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-eagle-vale-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with soft cream walls and a rounded internal arch."
+    }
+   },
+   {
+    "id": "pg-255",
+    "title": "Painters Earlwood | Repaints, Trims & Ceilings",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-earlwood-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with soft cream walls and a pair of timber-framed leadlights."
+    }
+   },
+   {
+    "id": "pg-256",
+    "title": "Painters Eastern Creek | Homes & Business Premises",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-eastern-creek-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale grey-green walls and a screened front window."
+    }
+   },
+   {
+    "id": "pg-257",
+    "title": "Painters Eastern Suburbs Sydney | Homes & Apartments",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painting-preparation-bedroom-furniture-wrapped-plastic.webp",
+     "alt": "Bedroom with furniture wrapped in plastic before painting"
+    }
+   },
+   {
+    "id": "pg-258",
+    "title": "Painters Eastlakes | Units, Strata & Rentals",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-eastlakes-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with soft grey walls and a window opening onto a communal garden."
+    }
+   },
+   {
+    "id": "pg-259",
+    "title": "Painters Edensor Park | Family Homes & Exteriors",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-edensor-park-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with light clay walls and a plaster column beside the dining area."
+    }
+   },
+   {
+    "id": "pg-260",
+    "title": "Painters Edmondson Park | First Repaints & New Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-edmondson-park-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with soft grey walls and sliding doors to a compact courtyard."
+    }
+   },
+   {
+    "id": "pg-261",
+    "title": "Painters Elizabeth Hills | First Repaints & New Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-elizabeth-hills-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with eggshell white walls and a tall window beside a stair void."
+    }
+   },
+   {
+    "id": "pg-262",
+    "title": "Painters Empire Bay | Waterfront Homes & Decks",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-empire-bay-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale blue-grey walls and wide folding doors facing the water."
+    }
+   },
+   {
+    "id": "pg-263",
+    "title": "Painters Emu Plains | Waterfront Homes & Decks",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-emu-plains-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with cool white walls and a front window with timber shutters."
+    }
+   },
+   {
+    "id": "pg-264",
+    "title": "Painters Engadine | Homes, Timber & Mould",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-engadine-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with eggshell white walls and a wood heater recess."
+    }
+   },
+   {
+    "id": "pg-265",
+    "title": "Painters Enmore | Period Homes & Lead-Safe Prep",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-enmore-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with chalk white walls and a panelled lounge door."
+    }
+   },
+   {
+    "id": "pg-266",
+    "title": "Painters Epping | Towers & Older Brick Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/exterior-painting-verandah-side-path-weatherboard-house.webp",
+     "alt": "Verandah and side path of a weatherboard house after painting"
+    }
+   },
+   {
+    "id": "pg-267",
+    "title": "Painters Erina | Lakeside Homes & Timber",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-erina-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with muted eucalyptus green walls and a bay window facing a garden."
+    }
+   },
+   {
+    "id": "pg-268",
+    "title": "Painters Erskine Park | Family Homes & Exteriors",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-erskine-park-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with off-white walls and a deep square opening onto a dining nook."
+    }
+   },
+   {
+    "id": "pg-269",
+    "title": "Painters Erskineville | Period Homes & Lead-Safe Prep",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-erskineville-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with soft grey walls and a low tiled hearth in a narrow room."
+    }
+   },
+   {
+    "id": "pg-270",
+    "title": "Fairfield Painters | Cabramatta & Wetherill Park",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-room-tools-drop-sheets.webp",
+     "alt": "Room with tools and drop sheets during painting"
+    }
+   },
+   {
+    "id": "pg-271",
+    "title": "Painters Fairlight | Coastal Homes & Units",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-fairlight-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with soft putty walls and a window seat overlooking water."
+    }
+   },
+   {
+    "id": "pg-272",
+    "title": "Painters Five Dock | Repaints, Trims & Ceilings",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-five-dock-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale oatmeal walls and a high plate rail."
+    }
+   },
+   {
+    "id": "pg-273",
+    "title": "Painters Forest Lodge | Period Homes & Lead-Safe Prep",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-forest-lodge-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with light stone walls and a high arch on the hall side."
+    }
+   },
+   {
+    "id": "pg-274",
+    "title": "Painters Forestville | 1960s to 1970s Bushland Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/door-painting-white-door-frame-freshly-painted-timber-floor.webp",
+     "alt": "White door and frame freshly painted with timber floor"
+    }
+   },
+   {
+    "id": "pg-275",
+    "title": "Painters Forresters Beach | Coastal Homes & Timber",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/staircase-painting-open-timber-staircase-white-walls-steel-balustrade.webp",
+     "alt": "Open timber staircase with white walls and steel balustrade"
+    }
+   },
+   {
+    "id": "pg-276",
+    "title": "Painters Frenchs Forest | Updating 1960s to 1970s Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/door-painting-timber-door-dark-painted-entry.webp",
+     "alt": "Timber door in a dark painted entry"
+    }
+   },
+   {
+    "id": "pg-277",
+    "title": "Painters Georges Hall | Waterfront Homes & Decks",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-georges-hall-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with warm white walls and a wide window with a tiled sill."
+    }
+   },
+   {
+    "id": "pg-278",
+    "title": "Painters Gladesville | Period Homes Near the River",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/commercial-painting-commercial-back-house-red-door-fresh-walls.webp",
+     "alt": "Commercial back-of-house with red door and fresh walls"
+    }
+   },
+   {
+    "id": "pg-279",
+    "title": "Painters Glebe | Period Homes & Lead-Safe Prep",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-glebe-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with muted eucalyptus green walls and a deep reveal in a masonry wall."
+    }
+   },
+   {
+    "id": "pg-280",
+    "title": "Painters Gledswood Hills | First Repaints & New Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-gledswood-hills-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale taupe walls and a wide opening to a covered patio."
+    }
+   },
+   {
+    "id": "pg-281",
+    "title": "Painters Glendenning | Homes & Business Premises",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-glendenning-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale mushroom walls and a high-set band of windows."
+    }
+   },
+   {
+    "id": "pg-282",
+    "title": "Painters Glenfield | Family Homes & Exteriors",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-glenfield-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with warm ivory walls and a wall along an open staircase."
+    }
+   },
+   {
+    "id": "pg-283",
+    "title": "Painters Glenhaven | Homes, Timber & Mould",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-glenhaven-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with soft putty walls and a tall stone hearth."
+    }
+   },
+   {
+    "id": "pg-284",
+    "title": "Painters Glenmore Park | Estate Homes, Eaves & Trims",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/feature-wall-wave-feature-wall-led-glow-low-angle.webp",
+     "alt": "Wave feature wall with LED glow, low angle"
+    }
+   },
+   {
+    "id": "pg-285",
+    "title": "Painters Glenwood | Family Homes & Exteriors",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-glenwood-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale blue-grey walls and a stepped ceiling cornice."
+    }
+   },
+   {
+    "id": "pg-286",
+    "title": "Painters Gosford | Homes, Units & Businesses",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/exterior-painting-granny-flat-exterior-painted-white-black-window.webp",
+     "alt": "Granny flat exterior painted white with black window frames"
+    }
+   },
+   {
+    "id": "pg-287",
+    "title": "Painters Granville | Weatherboard & Brick Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/commercial-painting-back-house-storeroom-fresh-ceiling-red-door.webp",
+     "alt": "Back-of-house storeroom with fresh ceiling and red door"
+    }
+   },
+   {
+    "id": "pg-288",
+    "title": "Painters Grasmere | Family Homes & Exteriors",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-grasmere-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with off-white walls and a double door opening onto paddocks."
+    }
+   },
+   {
+    "id": "pg-289",
+    "title": "Painters Greenacre | Extensions & New Double-Storeys",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/door-painting-pink-beige-painted-door-numbered-2-corridor.webp",
+     "alt": "Pink-beige painted door numbered 2 in a corridor"
+    }
+   },
+   {
+    "id": "pg-290",
+    "title": "Painters Greenfield Park | Family Homes & Exteriors",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-greenfield-park-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with mist grey walls and a display recess beside an archway."
+    }
+   },
+   {
+    "id": "pg-291",
+    "title": "Painters Green Point | Lakeside Homes & Timber",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-green-point-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with warm white walls and a picture window facing the water."
+    }
+   },
+   {
+    "id": "pg-292",
+    "title": "Painters Green Valley | Family Homes & Exteriors",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-green-valley-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with warm ivory walls and a broad painted sill over a tiled floor."
+    }
+   },
+   {
+    "id": "pg-293",
+    "title": "Painters Gregory Hills | Estate Homes & Colour Changes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-upstairs-hallway-under-skylight-floor-protection.webp",
+     "alt": "Upstairs hallway under a skylight with floor protection"
+    }
+   },
+   {
+    "id": "pg-294",
+    "title": "Painters Greystanes | Brick Homes, Eaves & Trims",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/exterior-painting-weatherboard-cottage-verandah-timber-deck-repaint.webp",
+     "alt": "Weatherboard cottage verandah with timber deck after repaint"
+    }
+   },
+   {
+    "id": "pg-295",
+    "title": "Painters Guildford | Older Homes & Repaints",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-guildford-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with light clay walls and a timber-framed corner window."
+    }
+   },
+   {
+    "id": "pg-296",
+    "title": "Painters Gwandalan | Lakeside Homes & Weatherboards",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/staircase-painting-narrow-stair-fresh-walls-skylight-above.webp",
+     "alt": "Narrow stair with fresh walls and skylight above"
+    }
+   },
+   {
+    "id": "pg-297",
+    "title": "Painters Gymea | Repaints, Trims & Ceilings",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-gymea-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with light clay walls and a shallow fireplace and timber shelf."
+    }
+   },
+   {
+    "id": "pg-298",
+    "title": "Painters Haberfield | Period Homes & Lead-Safe Prep",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-haberfield-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with off-white walls and a stained glass bay window."
+    }
+   },
+   {
+    "id": "pg-299",
+    "title": "Painters Hammondville | Older Homes & Repaints",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-hammondville-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with off-white walls and a simple fireplace between windows."
+    }
+   },
+   {
+    "id": "pg-300",
+    "title": "Painters Hardys Bay | Coastal Homes & Units",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-hardys-bay-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale mushroom walls and a pitched timber ceiling."
+    }
+   },
+   {
+    "id": "pg-301",
+    "title": "Painters Harrington Park | Larger Two-Storey Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-large-room-fresh-white-walls-steps-doorway.webp",
+     "alt": "Large room with fresh white walls and steps to a doorway"
+    }
+   },
+   {
+    "id": "pg-302",
+    "title": "Painters Harris Park | Period Homes & Lead-Safe Prep",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-harris-park-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with muted eucalyptus green walls and a high chimney breast with a cast iron insert."
+    }
+   },
+   {
+    "id": "pg-303",
+    "title": "Painters Hassall Grove | Family Homes & Exteriors",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-hassall-grove-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale taupe walls and a long lounge wall facing a patio."
+    }
+   },
+   {
+    "id": "pg-304",
+    "title": "Hawkesbury Painters | Windsor, Richmond & Acreage",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/door-painting-timber-front-door-glass-inserts-masking-paint.webp",
+     "alt": "Timber front door with glass inserts after masking for paint"
+    }
+   },
+   {
+    "id": "pg-305",
+    "title": "Painters Hawkesbury Heights | Homes, Timber & Mould",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-hawkesbury-heights-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with oyster white walls and a timber stair balustrade beside a window."
+    }
+   },
+   {
+    "id": "pg-306",
+    "title": "Painters Hebersham | Family Homes & Exteriors",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-hebersham-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with warm white walls and a picture window above a slim skirting board."
+    }
+   },
+   {
+    "id": "pg-307",
+    "title": "Painters Homebush | Period Homes & Lead-Safe Prep",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-homebush-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale blue-grey walls and a high decorative cornice over a window bay."
+    }
+   },
+   {
+    "id": "pg-308",
+    "title": "Painters Hornsby | Pennant Hills, Cherrybrook & Epping",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-kitchen-living-area-mid-project-furniture-stacked.webp",
+     "alt": "Kitchen and living area mid project with furniture stacked"
+    }
+   },
+   {
+    "id": "pg-309",
+    "title": "Hurstville Painters | Georges River & St George Area",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-bedroom-living-area-grey-walls.webp",
+     "alt": "Bedroom and living area with grey walls after painting"
+    }
+   },
+   {
+    "id": "pg-310",
+    "title": "Painters Illawong | Waterfront Homes & Decks",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-illawong-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with warm white walls and a tall window framing the river valley."
+    }
+   },
+   {
+    "id": "pg-311",
+    "title": "Painters Ingleburn | 1960s Homes & New Estates",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painting-preparation-small-room-masked-blue-tape-drop-sheets.webp",
+     "alt": "Small room masked with blue tape and drop sheets"
+    }
+   },
+   {
+    "id": "pg-312",
+    "title": "Painters Inner West | Terrace & Heritage Home Painting",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-corridor-fresh-white-walls-masking.webp",
+     "alt": "Corridor with fresh white walls and masking"
+    }
+   },
+   {
+    "id": "pg-313",
+    "title": "Painters Jamisontown | Family Homes & Exteriors",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-jamisontown-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with soft cream walls and a low partition by a tiled entry."
+    }
+   },
+   {
+    "id": "pg-314",
+    "title": "Painters Jannali | Repaints, Trims & Ceilings",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-jannali-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with soft grey walls and a picture rail above a fireplace."
+    }
+   },
+   {
+    "id": "pg-315",
+    "title": "Painters Jordan Springs | First Repaints & New Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-jordan-springs-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with soft grey walls and a recessed ceiling over the lounge."
+    }
+   },
+   {
+    "id": "pg-316",
+    "title": "Painters Kareela | Homes, Timber & Mould",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-kareela-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with muted sage walls and a varnished beam above a doorway."
+    }
+   },
+   {
+    "id": "pg-317",
+    "title": "Kellyville Painters | New Home Repaints & Touch-Ups",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-wall-mounted-unit-freshly-painted-lined-ceiling.webp",
+     "alt": "Wall-mounted unit on a freshly painted lined ceiling"
+    }
+   },
+   {
+    "id": "pg-318",
+    "title": "Painters Killara | Federation & Heritage Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-open-plan-living-area-timber-floors-stair.webp",
+     "alt": "Open plan living area with timber floors and stair void"
+    }
+   },
+   {
+    "id": "pg-319",
+    "title": "Painters Killcare | Timber Holiday Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/door-painting-pink-beige-door-numbered-4-freshly-painted.webp",
+     "alt": "Pink-beige door numbered 4 freshly painted"
+    }
+   },
+   {
+    "id": "pg-320",
+    "title": "Painters Kincumber | Waterfront Homes & Decks",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-kincumber-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with oyster white walls and a wide window over a garden courtyard."
+    }
+   },
+   {
+    "id": "pg-321",
+    "title": "Painters Kingsford | Units, Strata & Rentals",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-kingsford-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale duck-egg blue walls and a pair of small high windows."
+    }
+   },
+   {
+    "id": "pg-322",
+    "title": "Painters Kingsgrove | Brick Homes & Render",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/exterior-painting-weatherboard-verandah-side-timber-posts.webp",
+     "alt": "Weatherboard verandah side with timber posts"
+    }
+   },
+   {
+    "id": "pg-323",
+    "title": "Painters Kings Langley | Brick Homes, Eaves & Garages",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-wall-timber-skirting-masked-beside-stone.webp",
+     "alt": "Wall and timber skirting masked beside stone"
+    }
+   },
+   {
+    "id": "pg-324",
+    "title": "Painters Kings Park | Homes & Business Premises",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-kings-park-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale blue-grey walls and a half-height wall dividing lounge and hall."
+    }
+   },
+   {
+    "id": "pg-325",
+    "title": "Painters Kingswood | Family Homes & Exteriors",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-kingswood-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with cool white walls and a shallow sliding door recess."
+    }
+   },
+   {
+    "id": "pg-326",
+    "title": "Painters Kirribilli | Coastal Homes & Units",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-kirribilli-job.webp",
+     "alt": "Painter folding a drop sheet in a green living room with a fireplace and French doors."
+    }
+   },
+   {
+    "id": "pg-327",
+    "title": "Painters Kogarah | Units, Strata & Rentals",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-kogarah-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with soft putty walls and a window looking over a small courtyard."
+    }
+   },
+   {
+    "id": "pg-328",
+    "title": "Painters Kotara | Repaints, Trims & Ceilings",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-kotara-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with warm white walls and a broad window with a garden outlook."
+    }
+   },
+   {
+    "id": "pg-329",
+    "title": "Painters Lakemba | Repaints, Trims & Ceilings",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-lakemba-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with muted sage walls and a faceted bay window."
+    }
+   },
+   {
+    "id": "pg-330",
+    "title": "Painters Lalor Park | Older Homes & Repaints",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-lalor-park-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with soft sand walls and a simple arch into the hall."
+    }
+   },
+   {
+    "id": "pg-331",
+    "title": "Painters Lane Cove | Homes, Timber & Mould",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-lane-cove-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale blue-grey walls and a low built-in bookcase."
+    }
+   },
+   {
+    "id": "pg-332",
+    "title": "Painters Leichhardt | Terraces & Heritage Cottages",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/door-painting-charcoal-painted-door-frame-masking-hallway.webp",
+     "alt": "Charcoal painted door and frame with masking in a hallway"
+    }
+   },
+   {
+    "id": "pg-333",
+    "title": "Painters Leppington | First Repaints & New Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-leppington-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale taupe walls and a tall window beside the courtyard door."
+    }
+   },
+   {
+    "id": "pg-334",
+    "title": "Lidcombe Painters | Units, Townhouses & Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-long-hallway-fresh-white-walls-polished-boards.webp",
+     "alt": "Long hallway with fresh white walls and polished boards"
+    }
+   },
+   {
+    "id": "pg-335",
+    "title": "Painters Lindfield | Arts & Crafts Homes & Apartments",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/exterior-painting-two-storey-heritage-building-painted-white-street.webp",
+     "alt": "Two-storey heritage building painted white on a street corner"
+    }
+   },
+   {
+    "id": "pg-336",
+    "title": "Painters Little Bay | Coastal Homes & Units",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-little-bay-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with light stone walls and a broad wall facing a glazed courtyard."
+    }
+   },
+   {
+    "id": "pg-337",
+    "title": "Painters Liverpool NSW | Homes, Units & Offices",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-living-room-fresh-grey-walls-large-window.webp",
+     "alt": "Living room with fresh grey walls and large window"
+    }
+   },
+   {
+    "id": "pg-338",
+    "title": "Painters Long Jetty | Lakeside Homes & Timber",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-long-jetty-job.webp",
+     "alt": "Painter folding a canvas drop sheet beside white wall panelling and a low window."
+    }
+   },
+   {
+    "id": "pg-339",
+    "title": "Painters Longueville | Waterfront Homes & Decks",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-longueville-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with off-white walls and a deep window seat over the bay."
+    }
+   },
+   {
+    "id": "pg-340",
+    "title": "Painters Lugarno | Waterfront Homes & Decks",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-lugarno-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with chalk white walls and a stepped floor beside a picture window."
+    }
+   },
+   {
+    "id": "pg-343",
+    "title": "Painters Macquarie Links | Family Homes & Exteriors",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-macquarie-links-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with warm ivory walls and a broad bay looking onto grass."
+    }
+   },
+   {
+    "id": "pg-344",
+    "title": "Painters Macquarie Park | Apartments & Offices",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/door-painting-charcoal-painted-double-doors-kick-plates.webp",
+     "alt": "Charcoal painted double doors with kick plates"
+    }
+   },
+   {
+    "id": "pg-345",
+    "title": "Painters Manly | Heritage Homes & Beachfront Units",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-fireplace-painted-white-repaint.webp",
+     "alt": "Fireplace painted white after the repaint"
+    }
+   },
+   {
+    "id": "pg-346",
+    "title": "Painters Mannering Park | Lakeside Homes & Timber",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-mannering-park-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with cool white walls and a painted timber ceiling beam."
+    }
+   },
+   {
+    "id": "pg-347",
+    "title": "Painters Maroubra | Coastal Homes & Red-Brick Units",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-two-storey-home-interior-viewed-upstairs-landing.webp",
+     "alt": "Two-storey home interior viewed from the upstairs landing"
+    }
+   },
+   {
+    "id": "pg-348",
+    "title": "Painters Marrickville | Terraces, Semis & Heritage",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-living-room-charcoal-wall-drop-sheets-mid.webp",
+     "alt": "Living room with charcoal wall and drop sheets mid project"
+    }
+   },
+   {
+    "id": "pg-350",
+    "title": "Painters Marsden Park | First Repaints & Touch-Ups",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/exterior-painting-blue-weatherboard-gable-end-white-window-trims.webp",
+     "alt": "Blue weatherboard gable end with white window trims"
+    }
+   },
+   {
+    "id": "pg-351",
+    "title": "Painters Mascot | High-Rise Strata & Cottages",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/door-painting-green-painted-door-frame-white-panel-door.webp",
+     "alt": "Green painted door frame and white panel door"
+    }
+   },
+   {
+    "id": "pg-352",
+    "title": "Painters Matcham | Homes, Timber & Mould",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-matcham-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with soft grey walls and a long window bank facing pasture."
+    }
+   },
+   {
+    "id": "pg-353",
+    "title": "Painters Matraville | Repaints, Trims & Ceilings",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-matraville-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with soft cream walls and a broad timber-lined doorway."
+    }
+   },
+   {
+    "id": "pg-354",
+    "title": "Painters Meadowbank | Units, Strata & Rentals",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-meadowbank-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale taupe walls and a broad sliding glass partition."
+    }
+   },
+   {
+    "id": "pg-355",
+    "title": "Painters Menai | 1980s Homes, Eaves & Fascias",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-hallway-looking-through-doorways-interior-repaint.webp",
+     "alt": "Hallway looking through doorways after an interior repaint"
+    }
+   },
+   {
+    "id": "pg-356",
+    "title": "Painters Merrylands | Repaints, Trims & Ceilings",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-merrylands-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with soft putty walls and a central fireplace with a shallow shelf."
+    }
+   },
+   {
+    "id": "pg-357",
+    "title": "Painters Middleton Grange | First Repaints & New Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-middleton-grange-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with warm ivory walls and a void above the lounge entry."
+    }
+   },
+   {
+    "id": "pg-358",
+    "title": "Painters Minto | Family Homes & Exteriors",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-minto-job.webp",
+     "alt": "A painter gathers a drop sheet along a freshly painted wall leading into a dining area."
+    }
+   },
+   {
+    "id": "pg-359",
+    "title": "Painters Miranda | Repaints, Trims & Ceilings",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-miranda-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with off-white walls and a narrow row of casements."
+    }
+   },
+   {
+    "id": "pg-360",
+    "title": "Painters Mona Vale | Beachside Homes & Bayview",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-empty-room-dark-green-feature-wall-floor.webp",
+     "alt": "Empty room with dark green feature wall and floor protection"
+    }
+   },
+   {
+    "id": "pg-361",
+    "title": "Painters Monterey | Coastal Homes & Units",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-monterey-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with off-white walls and a deep-set window with a broad sill."
+    }
+   },
+   {
+    "id": "pg-362",
+    "title": "Painters Moorebank | 1980s Brick Homes & Fascias",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/exterior-painting-plunge-pool-stone-wall-charcoal-painted-wall.webp",
+     "alt": "Plunge pool with stone wall and charcoal painted wall"
+    }
+   },
+   {
+    "id": "pg-363",
+    "title": "Painters Mortdale | Repaints, Trims & Ceilings",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-mortdale-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with warm ivory walls and a wall beneath an open stair."
+    }
+   },
+   {
+    "id": "pg-364",
+    "title": "Painters Mosman | Federation Homes & Fine Interiors",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/exterior-painting-painter-ladder-rendered-rear-wall.webp",
+     "alt": "Painter on a ladder painting a rendered rear wall"
+    }
+   },
+   {
+    "id": "pg-365",
+    "title": "Painters Mount Annan | Family Homes & Exteriors",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-mount-annan-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with mist grey walls and a half-round arch into a formal lounge."
+    }
+   },
+   {
+    "id": "pg-366",
+    "title": "Painters Mount Druitt | Brick, Fibro & Rental Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-hallway-older-home-freshly-painted-white-timber.webp",
+     "alt": "Hallway of an older home freshly painted white with timber floors"
+    }
+   },
+   {
+    "id": "pg-367",
+    "title": "Painters Mount Riverview | Homes, Timber & Mould",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-mount-riverview-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale mushroom walls and a high window overlooking a gully."
+    }
+   },
+   {
+    "id": "pg-368",
+    "title": "Painters Narellan | Established Homes & New Estates",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/exterior-painting-weatherboard-wall-painted-white-ladder-drop-sheets.webp",
+     "alt": "Weatherboard wall painted white with ladder and drop sheets"
+    }
+   },
+   {
+    "id": "pg-369",
+    "title": "Painter Newcastle NSW | Homes, Strata & Businesses",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-long-hallway-fresh-white-walls-ceiling.webp",
+     "alt": "Long hallway with fresh white walls and ceiling"
+    }
+   },
+   {
+    "id": "pg-370",
+    "title": "Painters Newington | Units, Strata & Rentals",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-newington-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with soft grey walls and a slim courtyard window."
+    }
+   },
+   {
+    "id": "pg-371",
+    "title": "Painters Newport | Coastal Homes & Units",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-newport-job.webp",
+     "alt": "A painter gathers the coverings in a living room with folding doors onto a deck."
+    }
+   },
+   {
+    "id": "pg-372",
+    "title": "Painters Newtown | Terraces & King Street Shops",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/metal-painting-close-up-painter-brushing-steel-pipe-roof.webp",
+     "alt": "Close up of painter brushing a steel pipe on a roof"
+    }
+   },
+   {
+    "id": "pg-373",
+    "title": "Northern Beaches Painters | Coastal Home Painting",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-room-fresh-white-walls-white-door-timber.webp",
+     "alt": "Room with fresh white walls and white door, timber floor"
+    }
+   },
+   {
+    "id": "pg-374",
+    "title": "Painters Northmead | Repaints, Trims & Ceilings",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-northmead-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with cool white walls and a short return wall near a tiled hearth."
+    }
+   },
+   {
+    "id": "pg-375",
+    "title": "Painters North Rocks | Repaints, Trims & Ceilings",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-north-rocks-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with soft putty walls and a wide step to a raised dining room."
+    }
+   },
+   {
+    "id": "pg-376",
+    "title": "North Shore Painters | Upper & Lower North Shore",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-room-fresh-white-ceiling-walls-built-joinery.webp",
+     "alt": "Room with fresh white ceiling and walls, built-in joinery"
+    }
+   },
+   {
+    "id": "pg-377",
+    "title": "Painters North Strathfield | Repaints, Trims & Ceilings",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-north-strathfield-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale grey-green walls and an open alcove beside a glass door."
+    }
+   },
+   {
+    "id": "pg-378",
+    "title": "Painters North Sydney | Units, Strata & Rentals",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-north-sydney-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with cool white walls and a tall sash beneath a ceiling rose."
+    }
+   },
+   {
+    "id": "pg-379",
+    "title": "Painters Oatlands | Repaints, Trims & Ceilings",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-oatlands-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale mushroom walls and a double doorway beneath a tall cornice."
+    }
+   },
+   {
+    "id": "pg-380",
+    "title": "Painters Old Toongabbie | Older Homes & Repaints",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-old-toongabbie-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with muted sage walls and a broad lounge window with low joinery."
+    }
+   },
+   {
+    "id": "pg-381",
+    "title": "Painters Oran Park | New Estate Repaints & Facades",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/exterior-painting-side-wall-heritage-building-freshly-painted-white.webp",
+     "alt": "Side wall of a heritage building freshly painted white"
+    }
+   },
+   {
+    "id": "pg-382",
+    "title": "Painters Oxley Park | Older Homes & Repaints",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-oxley-park-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with cool white walls and a timber sill above a low wall."
+    }
+   },
+   {
+    "id": "pg-383",
+    "title": "Painters Padstow | Post-War Homes & Extensions",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-living-room-ceiling-walls-set.webp",
+     "alt": "Living room with ceiling and walls set before painting"
+    }
+   },
+   {
+    "id": "pg-384",
+    "title": "Painters Panania | Post-War Homes Ready to Sell",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/exterior-painting-two-storey-rendered-house-exterior-suburban-street.webp",
+     "alt": "Two-storey rendered house exterior on a suburban street"
+    }
+   },
+   {
+    "id": "pg-385",
+    "title": "Painters Parramatta | Residential & Commercial",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-empty-room-fresh-white-walls-ladders.webp",
+     "alt": "Empty room with fresh white walls and ladders"
+    }
+   },
+   {
+    "id": "pg-386",
+    "title": "Painters Peakhurst | Repaints, Trims & Ceilings",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-peakhurst-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale mushroom walls and a wide opening into a later addition."
+    }
+   },
+   {
+    "id": "pg-387",
+    "title": "Painters Pemulwuy | First Repaints & New Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-pemulwuy-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with soft sand walls and a tall recess wrapping a corner window."
+    }
+   },
+   {
+    "id": "pg-388",
+    "title": "Painters Pennant Hills | Homes, Timber & Mould",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-pennant-hills-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with mist grey walls and a picture window with a timber seat."
+    }
+   },
+   {
+    "id": "pg-389",
+    "title": "Penrith Painters | Interior & Exterior Home Painting",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-bedroom-fresh-white-walls-ceiling-fan-black.webp",
+     "alt": "Bedroom with fresh white walls, ceiling fan and black window frame"
+    }
+   },
+   {
+    "id": "pg-390",
+    "title": "Painters Penshurst | Period Homes & Lead-Safe Prep",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-penshurst-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with light clay walls and a decorative band above leadlight windows."
+    }
+   },
+   {
+    "id": "pg-391",
+    "title": "Painters Petersham | Period Homes & Lead-Safe Prep",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-petersham-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale oatmeal walls and a cast iron fireplace under a plaster mantel."
+    }
+   },
+   {
+    "id": "pg-392",
+    "title": "Painters Phegans Bay | Waterfront Homes & Decks",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-phegans-bay-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with soft cream walls and a corner of glass above a sloping garden."
+    }
+   },
+   {
+    "id": "pg-393",
+    "title": "Painters Potts Point | Units, Strata & Rentals",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-potts-point-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with chalk white walls and a curved wall meeting a picture rail."
+    }
+   },
+   {
+    "id": "pg-394",
+    "title": "Painters Prestons | Brick & Render Family Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-dated-timber-kitchen-repainting.webp",
+     "alt": "Dated timber kitchen before repainting"
+    }
+   },
+   {
+    "id": "pg-395",
+    "title": "Painters Prospect | Older Homes & Rentals",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-hallway-drop-sheets-painter-ladder.webp",
+     "alt": "Hallway with drop sheets and painter on a ladder"
+    }
+   },
+   {
+    "id": "pg-396",
+    "title": "Painters Punchbowl | Repaints, Trims & Ceilings",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-punchbowl-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with warm white walls and a full-height opening into a courtyard."
+    }
+   },
+   {
+    "id": "pg-397",
+    "title": "Painters Putney | Waterfront Homes & Decks",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-putney-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale oatmeal walls and a recessed bench below a wide window."
+    }
+   },
+   {
+    "id": "pg-398",
+    "title": "Painters Pyrmont | Units, Strata & Rentals",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-pyrmont-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with cool white walls and a broad timber column beside painted plaster."
+    }
+   },
+   {
+    "id": "pg-399",
+    "title": "Painters Quakers Hill | Family Homes & Exteriors",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-quakers-hill-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale mushroom walls and a timber pelmet over a sliding door."
+    }
+   },
+   {
+    "id": "pg-400",
+    "title": "Painters Queens Park | Period Homes & Lead-Safe Prep",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-queens-park-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with light clay walls and a shared-wall fireplace and timber floor."
+    }
+   },
+   {
+    "id": "pg-401",
+    "title": "Painters Ramsgate | Coastal Homes & Units",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-ramsgate-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with soft cream walls and a shallow corner bay."
+    }
+   },
+   {
+    "id": "pg-402",
+    "title": "Painters Randwick | Period Homes & Lead-Safe Prep",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-randwick-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale duck-egg blue walls and a plaster arch with floral detailing."
+    }
+   },
+   {
+    "id": "pg-403",
+    "title": "Painters Redfern | Period Homes & Lead-Safe Prep",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-redfern-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with warm white walls and a long dividing wall with an original mantel."
+    }
+   },
+   {
+    "id": "pg-404",
+    "title": "Painters Revesby | Brick Homes & Townhouses",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-stairwell-fresh-white-walls-carpeted-stairs.webp",
+     "alt": "Stairwell with fresh white walls and carpeted stairs"
+    }
+   },
+   {
+    "id": "pg-405",
+    "title": "Painters Rhodes | Units, Strata & Rentals",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-rhodes-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale mushroom walls and floor-to-ceiling glass facing a balcony."
+    }
+   },
+   {
+    "id": "pg-406",
+    "title": "Richmond NSW Painters | Homes & Local Businesses",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/exterior-painting-plunge-pool-beside-charcoal-painted-wall-stone.webp",
+     "alt": "Plunge pool beside charcoal painted wall and stone feature"
+    }
+   },
+   {
+    "id": "pg-407",
+    "title": "Painters Riverstone | Family Homes & Exteriors",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-riverstone-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with oyster white walls and a panelled wall flanking an original window."
+    }
+   },
+   {
+    "id": "pg-408",
+    "title": "Painters Rockdale | Interwar Homes & New Apartments",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-living-room-grey-walls-white-shutters-repaint.webp",
+     "alt": "Living room with grey walls and white shutters after a repaint"
+    }
+   },
+   {
+    "id": "pg-409",
+    "title": "Painters Rooty Hill | Family Homes & Exteriors",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-rooty-hill-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with off-white walls and a long lounge wall with a shallow arch."
+    }
+   },
+   {
+    "id": "pg-410",
+    "title": "Painters Ropes Crossing | First Repaints & New Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-ropes-crossing-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with cool white walls and a deep wall niche for shelving."
+    }
+   },
+   {
+    "id": "pg-411",
+    "title": "Painters Rose Bay | Coastal Homes & Units",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-rose-bay-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with warm white walls and a curved corner with steel casements."
+    }
+   },
+   {
+    "id": "pg-412",
+    "title": "Painters Rosebery | Units, Strata & Rentals",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-rosebery-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with muted sage walls and a projecting bay with a timber sill."
+    }
+   },
+   {
+    "id": "pg-413",
+    "title": "Painters Roselands | Repaints, Trims & Ceilings",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-roselands-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale grey-green walls and a front window with a wide pelmet."
+    }
+   },
+   {
+    "id": "pg-414",
+    "title": "Painters Rouse Hill | Estate Homes & High Voids",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/exterior-painting-plunge-pool-courtyard-charcoal-painted-wall.webp",
+     "alt": "Plunge pool courtyard with charcoal painted wall"
+    }
+   },
+   {
+    "id": "pg-415",
+    "title": "Painters Rozelle | Period Homes & Lead-Safe Prep",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-rozelle-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale grey-green walls and a short chimney wall with side alcoves."
+    }
+   },
+   {
+    "id": "pg-416",
+    "title": "Painters Rydalmere | Homes & Business Premises",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-rydalmere-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with mist grey walls and a broad door to a side garden."
+    }
+   },
+   {
+    "id": "pg-417",
+    "title": "Ryde Painters | Eastwood, Gladesville & Macquarie Park",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-open-living-area-drop-sheets-repaint.webp",
+     "alt": "Open living area with drop sheets during a repaint"
+    }
+   },
+   {
+    "id": "pg-418",
+    "title": "Painters San Remo | Lakeside Homes & Timber",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-san-remo-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with oyster white walls and a wall opening onto a garden patio."
+    }
+   },
+   {
+    "id": "pg-419",
+    "title": "Painters Sans Souci | Waterfront Homes & Decks",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-sans-souci-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with light stone walls and tall glazing framing bay light."
+    }
+   },
+   {
+    "id": "pg-420",
+    "title": "Painters Schofields | New Estates & Rendered Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-living-area-mid-repaint-drop-sheets-tools.webp",
+     "alt": "Living area mid repaint with drop sheets and tools"
+    }
+   },
+   {
+    "id": "pg-421",
+    "title": "Painters Seaforth | Harbourside Homes on Steep Blocks",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-seaforth-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale duck-egg blue walls and a corner stair with a timber handrail."
+    }
+   },
+   {
+    "id": "pg-422",
+    "title": "Painters Silverwater | Warehouses & Apartments",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-silverwater-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with muted sage walls and a high side window along a party wall."
+    }
+   },
+   {
+    "id": "pg-423",
+    "title": "Painters South Penrith | Family Homes & Exteriors",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-south-penrith-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with light clay walls and a low wall below a louvred window."
+    }
+   },
+   {
+    "id": "pg-424",
+    "title": "Painters Spring Farm | First Repaints & New Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-spring-farm-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with chalk white walls and a square opening to the family room."
+    }
+   },
+   {
+    "id": "pg-425",
+    "title": "Painters Springfield | Lakeside Homes & Timber",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-springfield-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with cool white walls and a split-level lounge landing."
+    }
+   },
+   {
+    "id": "pg-426",
+    "title": "Painters Springwood | Homes, Timber & Mould",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-springwood-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with mist grey walls and a timber-lined chimney breast."
+    }
+   },
+   {
+    "id": "pg-427",
+    "title": "Painters St Andrews | Family Homes & Exteriors",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-st-andrews-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with muted eucalyptus green walls and a double opening into the hall."
+    }
+   },
+   {
+    "id": "pg-428",
+    "title": "Painters Stanhope Gardens | Two-Storey & Rendered Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-stanhope-gardens-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale duck-egg blue walls and a broad recess behind the lounge."
+    }
+   },
+   {
+    "id": "pg-429",
+    "title": "Painters Stanmore | Period Homes & Lead-Safe Prep",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-stanmore-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with soft cream walls and a patterned ceiling and picture rail."
+    }
+   },
+   {
+    "id": "pg-430",
+    "title": "Painters St Clair | Brick Family Homes & Rentals",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-st-clair-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale taupe walls and a garden-facing wall with sliding doors."
+    }
+   },
+   {
+    "id": "pg-431",
+    "title": "Painters St Helens Park | Family Homes & Exteriors",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-st-helens-park-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with off-white walls and a deep window bay facing native trees."
+    }
+   },
+   {
+    "id": "pg-432",
+    "title": "St Ives Painters | Family Homes & Pre-Sale Repaints",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-st-ives-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with chalk white walls and a wide fireplace wall with joinery."
+    }
+   },
+   {
+    "id": "pg-433",
+    "title": "Painters St Leonards | Units, Strata & Rentals",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-st-leonards-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with muted sage walls and a structural pier between tall windows."
+    }
+   },
+   {
+    "id": "pg-434",
+    "title": "Painters St Marys | Older Homes & Repaints",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-st-marys-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale duck-egg blue walls and a stairwell wall beside a courtyard opening."
+    }
+   },
+   {
+    "id": "pg-435",
+    "title": "Painters Stockton | Coastal Homes & Units",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-stockton-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale taupe walls and a timber-lined front room with sash windows."
+    }
+   },
+   {
+    "id": "pg-436",
+    "title": "Painters Strathfield | Period Homes & Lead-Safe Prep",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-strathfield-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with soft grey walls and a broad decorative fireplace surround."
+    }
+   },
+   {
+    "id": "pg-437",
+    "title": "Painters Summerland Point | Lakeside Homes & Timber",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-summerland-point-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with warm ivory walls and sliding doors opening onto a broad deck."
+    }
+   },
+   {
+    "id": "pg-438",
+    "title": "Painters Surry Hills | Terraces, Studios & Cafes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-surry-hills-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale oatmeal walls and a long lounge opening to a lightwell."
+    }
+   },
+   {
+    "id": "pg-439",
+    "title": "Painters Sutherland Shire | Cronulla to Engadine",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-wall-ceiling-corner-exposed-pipe-patching.webp",
+     "alt": "Wall and ceiling corner with exposed pipe before patching"
+    }
+   },
+   {
+    "id": "pg-440",
+    "title": "Painters Taren Point | Homes & Business Premises",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-taren-point-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale blue-grey walls and a wide window facing a sheltered inlet."
+    }
+   },
+   {
+    "id": "pg-441",
+    "title": "Painters Terrigal | Beachfront Homes & Apartments",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-terrigal-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with oyster white walls and a bright opening to a coastal deck."
+    }
+   },
+   {
+    "id": "pg-442",
+    "title": "Painters The Entrance | Coastal Homes & Units",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-the-entrance-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with soft cream walls and a deep recess by a balcony slider."
+    }
+   },
+   {
+    "id": "pg-443",
+    "title": "Hills District Painters | Homes Across The Hills Shire",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-room-fresh-walls-black-door-frame-floor.webp",
+     "alt": "Room with fresh walls and black door frame, floor protected"
+    }
+   },
+   {
+    "id": "pg-444",
+    "title": "Painters The Ponds | First Repaints & New Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-the-ponds-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale taupe walls and a stepped wall under a stair."
+    }
+   },
+   {
+    "id": "pg-445",
+    "title": "Painters Thornleigh | Homes, Timber & Mould",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-thornleigh-job.webp",
+     "alt": "A painter gathers a canvas drop sheet by a timber-framed opening into the dining room."
+    }
+   },
+   {
+    "id": "pg-446",
+    "title": "Painters Toongabbie | Brick & Fibro Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-toongabbie-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with eggshell white walls and a return wall beside a small tiled entry."
+    }
+   },
+   {
+    "id": "pg-447",
+    "title": "Painters Toukley | Lakeside Homes & Timber",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-toukley-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with warm white walls and a row of timber casements."
+    }
+   },
+   {
+    "id": "pg-448",
+    "title": "Painters Tuggerah | Lakeside Homes & Timber",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-tuggerah-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with soft sand walls and a recessed opening onto a rear patio."
+    }
+   },
+   {
+    "id": "pg-449",
+    "title": "Painters Turramurra | Large Homes Under Tall Trees",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-turramurra-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with warm white walls and a panelled fireplace and side window."
+    }
+   },
+   {
+    "id": "pg-450",
+    "title": "Painters Ultimo | Units, Strata & Rentals",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-ultimo-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale duck-egg blue walls and a tall front window beside a narrow hall."
+    }
+   },
+   {
+    "id": "pg-451",
+    "title": "Painters Umina Beach | Coastal Homes & Units",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-umina-beach-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale blue-grey walls and a shallow sill below a broad window."
+    }
+   },
+   {
+    "id": "pg-452",
+    "title": "Painters Villawood | Homes & Business Premises",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-villawood-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with soft sand walls and a long sill facing a small lawn."
+    }
+   },
+   {
+    "id": "pg-453",
+    "title": "Wahroonga Painters | Federation & Period Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-wahroonga-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale mushroom walls and a built-in seat beneath casement windows."
+    }
+   },
+   {
+    "id": "pg-454",
+    "title": "Painters Wallsend | Repaints, Trims & Ceilings",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-wallsend-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with mist grey walls and a central fireplace and wide floorboards."
+    }
+   },
+   {
+    "id": "pg-455",
+    "title": "Painters Wamberal | Beach & Lagoon-Side Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-wamberal-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with light clay walls and a raked ceiling above deck doors."
+    }
+   },
+   {
+    "id": "pg-456",
+    "title": "Painters Waratah | Period Homes & Lead-Safe Prep",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-waratah-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with light clay walls and a timber fireplace with a simple mantel."
+    }
+   },
+   {
+    "id": "pg-457",
+    "title": "Painters Warnervale | New Estate Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-warnervale-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with light clay walls and an open lounge with a garden-facing recess."
+    }
+   },
+   {
+    "id": "pg-458",
+    "title": "Painters Waterloo | Units, Strata & Rentals",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-waterloo-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with light stone walls and a ceiling rose over a narrow living space."
+    }
+   },
+   {
+    "id": "pg-459",
+    "title": "Painters Wentworth Point | Units, Strata & Rentals",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-wentworth-point-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with oyster white walls and a long window wall facing a winter garden."
+    }
+   },
+   {
+    "id": "pg-460",
+    "title": "Painters Wentworthville | Older Homes & Repaints",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-wentworthville-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with light clay walls and a painted hearth flanked by shelves."
+    }
+   },
+   {
+    "id": "pg-461",
+    "title": "Painters Westleigh | Homes, Timber & Mould",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-westleigh-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with off-white walls and a timber-lined ceiling with high windows."
+    }
+   },
+   {
+    "id": "pg-462",
+    "title": "Painters Westmead | Units & Older Rentals",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-westmead-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with mist grey walls and a wide doorway to a central hallway."
+    }
+   },
+   {
+    "id": "pg-463",
+    "title": "Painters West Pennant Hills | Homes, Timber & Mould",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-west-pennant-hills-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with light clay walls and a long wall with paired windows."
+    }
+   },
+   {
+    "id": "pg-464",
+    "title": "Painters Wetherill Park | Brick Homes & Factories",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-wetherill-park-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with light stone walls and a long wall with a narrow window."
+    }
+   },
+   {
+    "id": "pg-465",
+    "title": "Painters Wheeler Heights | Coastal Homes & Units",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-wheeler-heights-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with soft cream walls and a deep picture window looking over trees."
+    }
+   },
+   {
+    "id": "pg-466",
+    "title": "Painters Wiley Park | Repaints, Trims & Ceilings",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-wiley-park-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with soft sand walls and a high plaster frieze above a doorway."
+    }
+   },
+   {
+    "id": "pg-467",
+    "title": "Painters Willoughby | Period Homes & Lead-Safe Prep",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-willoughby-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with chalk white walls and a leadlight window with a timber seat."
+    }
+   },
+   {
+    "id": "pg-468",
+    "title": "Painters Windsor NSW | Historic & Acreage Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-windsor-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with muted sage walls and a wide timber doorway and tall ceiling."
+    }
+   },
+   {
+    "id": "pg-469",
+    "title": "Painters Winmalee | Homes, Timber & Mould",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-winmalee-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with chalk white walls and a raked ceiling over a wide lounge."
+    }
+   },
+   {
+    "id": "pg-470",
+    "title": "Painters Winston Hills | Repaints, Trims & Ceilings",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-winston-hills-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with soft cream walls and a central archway into the dining area."
+    }
+   },
+   {
+    "id": "pg-471",
+    "title": "Painters Wolli Creek | Units, Strata & Rentals",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-wolli-creek-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with pale taupe walls and a full-height glazed corner."
+    }
+   },
+   {
+    "id": "pg-472",
+    "title": "Painters Woolloomooloo | Units, Strata & Rentals",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-woolloomooloo-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with oyster white walls and a painted partition between heavy timber beams."
+    }
+   },
+   {
+    "id": "pg-473",
+    "title": "Painters Woongarrah | First Repaints & New Homes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-woongarrah-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with mist grey walls and a broad wall wrapping a media recess."
+    }
+   },
+   {
+    "id": "pg-474",
+    "title": "Painters Woronora Heights | Homes, Timber & Mould",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-woronora-heights-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with oyster white walls and a corner window facing treetops."
+    }
+   },
+   {
+    "id": "pg-475",
+    "title": "Painters Woy Woy | Waterfront Homes & Decks",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-woy-woy-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with off-white walls and a timber dado below high windows."
+    }
+   },
+   {
+    "id": "pg-476",
+    "title": "Painters Wyoming | Lakeside Homes & Timber",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-wyoming-job.webp",
+     "alt": "Worker folding a dust sheet by a newly painted wall in a sunlit room with a timber ceiling."
+    }
+   },
+   {
+    "id": "pg-477",
+    "title": "Painters Wyong | Town Centre Weatherboards",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/painter-wyong-job.webp",
+     "alt": "A painter folding a drop sheet in a freshly painted living room with light stone walls and a tall timber architrave around a sash window."
+    }
+   },
+   {
+    "id": "pg-478",
+    "title": "Plasterer Arncliffe | Units, Leaks & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-arncliffe-job.webp",
+     "alt": "Repaired ceiling and small cove cornice above off-white walls in the front lounge"
+    }
+   },
+   {
+    "id": "pg-479",
+    "title": "Plasterer Artarmon | Old Plaster & Cornices",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-artarmon-job.webp",
+     "alt": "Repaired ceiling and swept cove cornice above sand walls in the sunroom"
+    }
+   },
+   {
+    "id": "pg-480",
+    "title": "Plasterer Ashfield | Old Plaster & Cornices",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-ashfield-job.webp",
+     "alt": "Repaired ceiling and shallow scalloped cornice above pale putty walls in the dining room"
+    }
+   },
+   {
+    "id": "pg-481",
+    "title": "Plasterer Asquith | Damp Ceilings & Repairs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-asquith-job.webp",
+     "alt": "Repaired ceiling and shallow scalloped cornice above duck-egg blue walls in the back bedroom"
+    }
+   },
+   {
+    "id": "pg-482",
+    "title": "Plasterer Auburn | Ceilings, Cornices & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-auburn-job.webp",
+     "alt": "Repaired ceiling and stepped cornice above duck-egg blue walls in the entry hall"
+    }
+   },
+   {
+    "id": "pg-483",
+    "title": "Plasterer Avalon Beach | Beach House Ceilings & Walls",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/ceiling-repair-suspended-ceiling-bulkhead-above-supermarket-aisle.webp",
+     "alt": "Suspended ceiling bulkhead above a supermarket aisle"
+    }
+   },
+   {
+    "id": "pg-484",
+    "title": "Plasterer Balgowlah Heights | Ceilings, Leaks & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-balgowlah-heights-job.webp",
+     "alt": "Repaired ceiling and wide cove cornice above muted eucalyptus walls in the family room"
+    }
+   },
+   {
+    "id": "pg-485",
+    "title": "Plasterer Balmain | Old Plaster & Cornices",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-balmain-job.webp",
+     "alt": "Repaired ceiling and low-relief cornice above oyster walls in the front parlour"
+    }
+   },
+   {
+    "id": "pg-486",
+    "title": "Plasterer Bangor | 1970s Homes & Ceiling Repairs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-small-office-plaster-set-walls-ceiling-opening.webp",
+     "alt": "Small office with plaster set walls and ceiling opening"
+    }
+   },
+   {
+    "id": "pg-487",
+    "title": "Plasterer Bankstown | Ceilings, Fibro-Era Homes & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-wall-plasterboard-joints-set-around-blue-window.webp",
+     "alt": "Wall with plasterboard joints set around a blue window frame"
+    }
+   },
+   {
+    "id": "pg-488",
+    "title": "Plasterer Bass Hill | Ceilings, Cornices & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-bass-hill-job.webp",
+     "alt": "Repaired ceiling and simple concave cornice above mist grey walls in the kitchen"
+    }
+   },
+   {
+    "id": "pg-489",
+    "title": "Plasterer Bateau Bay | Ceilings, Leaks & Patching",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-bateau-bay-job.webp",
+     "alt": "Repaired ceiling and slim two-step cornice above light taupe walls in the living room"
+    }
+   },
+   {
+    "id": "pg-490",
+    "title": "Plasterer Baulkham Hills | Ceilings & Extensions",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-commercial-floor-ceiling-joints-set-windows-along.webp",
+     "alt": "Commercial floor with ceiling joints set and windows along one side"
+    }
+   },
+   {
+    "id": "pg-491",
+    "title": "Plasterer Beaumont Hills | Set Joints, Cracks & Gyprock",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-beaumont-hills-job.webp",
+     "alt": "Repaired ceiling and shallow scalloped cornice above oyster walls in the upstairs landing"
+    }
+   },
+   {
+    "id": "pg-728",
+    "title": "Aluminium Window Painting Sydney | Frames & Doors",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/exterior-painting-weatherboard-wall-window-frame-close-up-sky.webp",
+     "alt": "Weatherboard wall and window frame close up, sky behind"
+    }
+   },
+   {
+    "id": "pg-729",
+    "title": "Bathroom Demolition Sydney | Bathroom Strip Outs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/bathroom-demolition-photo.webp",
+     "alt": "Bathroom stripped back to timber framing and exposed pipework."
+    }
+   },
+   {
+    "id": "pg-730",
+    "title": "Bathroom Painting Sydney | Mould-Resistant Finishes",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/door-painting-black-painted-door-dark-commercial-bathroom.webp",
+     "alt": "Black painted door in a dark commercial bathroom"
+    }
+   },
+   {
+    "id": "pg-731",
+    "title": "Ceiling Demolition Sydney | Old & Damaged Ceilings",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/ceiling-repair-retail-ceiling-tiles-removed-services-exposed.webp",
+     "alt": "Retail ceiling with tiles removed and services exposed"
+    }
+   },
+   {
+    "id": "pg-732",
+    "title": "Ceiling Repairs Sydney | Cracks, Holes & Replacement",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-ceiling-sheets-set-joints-painter-working-below.webp",
+     "alt": "Ceiling sheets set at the joints, painter working below"
+    }
+   },
+   {
+    "id": "pg-733",
+    "title": "Cornice Installation & Repairs Sydney | Mi Painting",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/door-painting-red-door-mint-walls-white-cornice.webp",
+     "alt": "Red door and mint walls with white cornice after painting"
+    }
+   },
+   {
+    "id": "pg-734",
+    "title": "Painting & Decorating Sydney | Painter and Decorator",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/feature-wall-dining-room-curved-plaster-feature-wall-led.webp",
+     "alt": "Dining room with a curved plaster feature wall and LED lighting after painting"
+    }
+   },
+   {
+    "id": "pg-735",
+    "title": "Exterior Painting Sydney | Exterior House Painters",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/exterior-painting-two-storey-home-resurfaced-driveway-front-view.webp",
+     "alt": "Two-storey home with resurfaced driveway, front view"
+    }
+   },
+   {
+    "id": "pg-736",
+    "title": "Fence Demolition Sydney | Old Fence Removal",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/fence-demolition-photo.webp",
+     "alt": "Worker levering a weathered timber paling off a backyard fence."
+    }
+   },
+   {
+    "id": "pg-737",
+    "title": "Fence Painting Sydney | Colorbond & Timber Fences",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/fence-painting-photo.webp",
+     "alt": "Charcoal paint on a timber paling fence beside a brick garden path."
+    }
+   },
+   {
+    "id": "pg-738",
+    "title": "Garage Demolition Sydney | Small Garages & Carports",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/exterior-painting-two-storey-brick-cladding-home-street-garage.webp",
+     "alt": "Two-storey brick and cladding home from the street with garage"
+    }
+   },
+   {
+    "id": "pg-739",
+    "title": "Garage Door Painting Sydney | Roller & Panel Doors",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/door-painting-painter-preparing-large-roller-shutter-between-red.webp",
+     "alt": "Painter preparing a large roller shutter between red walls"
+    }
+   },
+   {
+    "id": "pg-740",
+    "title": "Gyprock Repairs & Installation Sydney | Gyprockers",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-small-room-sheeted-plasterboard-window.webp",
+     "alt": "Small room sheeted in plasterboard with window"
+    }
+   },
+   {
+    "id": "pg-741",
+    "title": "Interior Painters Sydney | Walls, Ceilings & Trims",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-open-plan-living-room-dark-herringbone-floors.webp",
+     "alt": "Open plan living room with dark herringbone floors and fresh walls"
+    }
+   },
+   {
+    "id": "pg-742",
+    "title": "Internal Demolition & Strip Outs Sydney | Mi Painting",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/ceiling-repair-ceiling-stripped-back-framing-insulation-hallway.webp",
+     "alt": "Ceiling stripped back to framing and insulation in a hallway"
+    }
+   },
+   {
+    "id": "pg-743",
+    "title": "Kitchen Cabinet Painting Sydney | Spray Finished",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-small-cupboard-space-fresh-white-paint.webp",
+     "alt": "Small cupboard space with fresh white paint"
+    }
+   },
+   {
+    "id": "pg-744",
+    "title": "Kitchen Demolition Sydney | Kitchen Strip Outs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/ceiling-repair-kitchen-ceiling-removed-rafters-renovation.webp",
+     "alt": "Kitchen with ceiling removed to the rafters during renovation"
+    }
+   },
+   {
+    "id": "pg-745",
+    "title": "Laundry Demolition Sydney | Laundry Strip-Outs",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-laundry-fresh-white-walls.webp",
+     "alt": "Laundry with fresh white walls"
+    }
+   }
+  ]
+ },
+ {
   "id": "run-mxo6xwrs",
   "at": "2026-12-15T04:17:55.512Z",
   "author": "sebastian",

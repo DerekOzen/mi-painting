@@ -33,7 +33,9 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-16T07:49:53.883Z",
     "updatedBy": "derek",
-    "noindex": true
+    "noindex": true,
+    "featuredImage": "/uploads/interior-painting-open-plan-living-room-timber-floors-fresh.webp",
+    "featuredImageAlt": "Open plan living room with timber floors and fresh white walls"
   },
   {
     "id": "pg-5",
@@ -49,7 +51,9 @@
     "createdAt": "2026-12-18T09:09:52.872Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painting-team-two-team-members-freshly-painted-commercial-room.webp",
+    "featuredImageAlt": "Two Mi Painting team members in a freshly painted commercial room"
   },
   {
     "id": "pg-6",
@@ -65,7 +69,9 @@
     "createdAt": "2026-12-18T09:09:52.872Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:41.172Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/commercial-painting-childcare-entry-freshly-painted-walls-posts.webp",
+    "featuredImageAlt": "Childcare entry with freshly painted walls and posts"
   },
   {
     "id": "pg-7",
@@ -81,7 +87,9 @@
     "createdAt": "2026-12-18T09:09:52.872Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-living-room-fresh-grey-walls-tiled-floor.webp",
+    "featuredImageAlt": "Living room with fresh grey walls and tiled floor"
   },
   {
     "id": "pg-8",
@@ -97,7 +105,9 @@
     "createdAt": "2026-12-18T09:09:52.872Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:41.172Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-living-area-grey-walls-white-cornice-repaint.webp",
+    "featuredImageAlt": "Living area with grey walls and white cornice after repaint"
   },
   {
     "id": "pg-9",
@@ -181,7 +191,9 @@
     "createdAt": "2026-12-18T09:10:13.367Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/can-asbestos-be-an-issue-during-bathroom-demolition-featured.webp",
+    "featuredImageAlt": "Clear plastic sheeting seals the doorway of a partially stripped bathroom."
   },
   {
     "id": "pg-14",
@@ -197,7 +209,9 @@
     "createdAt": "2026-12-18T09:10:13.367Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/can-waterproof-gyprock-be-used-in-all-areas-of-a-home-photo.webp",
+    "featuredImageAlt": "Moisture-resistant plasterboard in a bathroom with a waterproofed shower recess."
   },
   {
     "id": "pg-15",
@@ -213,7 +227,9 @@
     "createdAt": "2026-12-18T09:10:13.367Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/can-you-make-a-painted-door-look-spray-finished-featured.webp",
+    "featuredImageAlt": "A freshly painted four-panel door on trestles in a garage."
   },
   {
     "id": "pg-16",
@@ -229,7 +245,9 @@
     "createdAt": "2026-12-18T09:10:13.367Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/can-you-paint-aluminium-window-frames-featured.webp",
+    "featuredImageAlt": "Charcoal aluminium window frames and white sills on a single-storey brick home."
   },
   {
     "id": "pg-17",
@@ -245,7 +263,9 @@
     "createdAt": "2026-12-18T09:10:13.367Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/can-you-paint-over-gloss-paint-without-sanding-it-first-featured.webp",
+    "featuredImageAlt": "Glossy, sanded and primed sections of timber trim in a hallway."
   },
   {
     "id": "pg-18",
@@ -261,7 +281,9 @@
     "createdAt": "2026-12-18T09:10:13.367Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/can-you-paint-over-wallpaper-featured.webp",
+    "featuredImageAlt": "White paint partly covers floral wallpaper above a roller tray."
   },
   {
     "id": "pg-19",
@@ -277,7 +299,9 @@
     "createdAt": "2026-12-18T09:10:13.367Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/can-you-paint-tiles-featured.webp",
+    "featuredImageAlt": "Cream bathroom tiles partly repainted white above a drop sheet."
   },
   {
     "id": "pg-20",
@@ -293,7 +317,9 @@
     "createdAt": "2026-12-18T09:10:13.367Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/can-you-safely-paint-over-rust-stains-featured.webp",
+    "featuredImageAlt": "Orange rust stains run down render beneath a metal bracket."
   },
   {
     "id": "pg-21",
@@ -309,7 +335,9 @@
     "createdAt": "2026-12-18T09:10:13.367Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/can-you-use-exterior-paint-inside-featured.webp",
+    "featuredImageAlt": "Two paint tins marked with a house and a sofa sit on a living room drop sheet."
   },
   {
     "id": "pg-22",
@@ -325,7 +353,9 @@
     "createdAt": "2026-12-18T09:10:13.367Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/common-diy-exterior-painting-mistakes-that-cost-homeowners-featured.webp",
+    "featuredImageAlt": "Paint peels from lower weatherboards near a ladder."
   },
   {
     "id": "pg-23",
@@ -341,7 +371,9 @@
     "createdAt": "2026-12-18T09:10:13.367Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/cost-to-paint-a-house-in-sydney-photo.webp",
+    "featuredImageAlt": "A painter surveys a weatherboard bungalow and its verandah for a quote."
   },
   {
     "id": "pg-24",
@@ -357,7 +389,9 @@
     "createdAt": "2026-12-18T09:10:13.367Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/does-weather-affect-the-best-time-to-paint-house-interior-featured.webp",
+    "featuredImageAlt": "Open windows and drop sheets in an empty living room ready for painting."
   },
   {
     "id": "pg-25",
@@ -373,7 +407,9 @@
     "createdAt": "2026-12-18T09:10:13.367Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/exterior-timber-varnish-how-often-featured.webp",
+    "featuredImageAlt": "Weathered varnish on timber pergola posts beside a backyard deck."
   },
   {
     "id": "pg-26",
@@ -389,7 +425,9 @@
     "createdAt": "2026-12-18T09:10:13.367Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/gyprock-drying-time-before-painting-featured.webp",
+    "featuredImageAlt": "Sanded plasterboard joints in a newly lined room awaiting paint."
   },
   {
     "id": "pg-27",
@@ -405,7 +443,9 @@
     "createdAt": "2026-12-18T09:10:13.367Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/hairline-vs-structural-cracks-how-to-tell-what-your-sydney-featured.webp",
+    "featuredImageAlt": "A hairline crack extends from the corner of a door frame."
   },
   {
     "id": "pg-28",
@@ -421,7 +461,9 @@
     "createdAt": "2026-12-18T09:10:13.367Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/how-does-brick-wall-plastering-protect-your-home-featured.webp",
+    "featuredImageAlt": "A partly plastered brick wall with a hawk and trowel on a trestle."
   },
   {
     "id": "pg-29",
@@ -437,7 +479,9 @@
     "createdAt": "2026-12-18T09:10:13.367Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/how-do-you-choose-fence-painting-colours-for-australian-featured.webp",
+    "featuredImageAlt": "White picket and grey timber paling fences along a suburban street."
   },
   {
     "id": "pg-30",
@@ -453,7 +497,9 @@
     "createdAt": "2026-12-18T09:10:13.367Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/how-do-you-paint-without-leaving-brush-marks-featured.webp",
+    "featuredImageAlt": "Light falls evenly across a smooth clay-coloured living room wall."
   },
   {
     "id": "pg-31",
@@ -469,7 +515,9 @@
     "createdAt": "2026-12-18T09:10:13.367Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/how-do-you-prep-kitchen-cabinets-for-painting-featured.webp",
+    "featuredImageAlt": "Removed cabinet doors on trestles beside masked kitchen benchtops and bagged hinges."
   },
   {
     "id": "pg-32",
@@ -485,7 +533,9 @@
     "createdAt": "2026-12-18T09:10:13.367Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/commercial-painting-fitting-rooms-fresh-white-walls-curtains.webp",
+    "featuredImageAlt": "Fitting rooms with fresh white walls and curtains"
   },
   {
     "id": "pg-33",
@@ -501,7 +551,9 @@
     "createdAt": "2026-12-18T09:10:13.367Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/how-long-does-decking-oil-take-to-dry-featured.webp",
+    "featuredImageAlt": "Afternoon light on freshly oiled hardwood decking."
   },
   {
     "id": "pg-34",
@@ -517,7 +569,9 @@
     "createdAt": "2026-12-18T09:10:13.367Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/how-long-does-exterior-paint-last-in-sydney-featured.webp",
+    "featuredImageAlt": "A freshly painted two-storey rendered home framed by gum trees."
   },
   {
     "id": "pg-35",
@@ -533,7 +587,9 @@
     "createdAt": "2026-12-18T09:10:13.367Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/how-long-does-primer-take-to-dry-featured.webp",
+    "featuredImageAlt": "A roller and tray on the floor of a freshly primed white room."
   },
   {
     "id": "pg-36",
@@ -549,7 +605,9 @@
     "createdAt": "2026-12-18T09:10:13.367Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/how-much-does-plastering-cost-featured.webp",
+    "featuredImageAlt": "Temporary props support a new plasterboard ceiling sheet in a living room."
   },
   {
     "id": "pg-37",
@@ -565,7 +623,9 @@
     "createdAt": "2026-12-18T09:10:13.367Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/how-much-do-painters-charge-per-hour-featured.webp",
+    "featuredImageAlt": "Rollers, brushes, a tray and masking tape laid out beside a stepladder."
   },
   {
     "id": "pg-38",
@@ -581,7 +641,9 @@
     "createdAt": "2026-12-18T09:10:19.174Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/how-much-more-paint-does-a-paint-sprayer-use-than-a-roller-photo.webp",
+    "featuredImageAlt": "An airless paint sprayer, paint tins and a roller on a drop sheet."
   },
   {
     "id": "pg-39",
@@ -597,7 +659,9 @@
     "createdAt": "2026-12-18T09:10:19.174Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/how-much-paint-do-i-need-featured.webp",
+    "featuredImageAlt": "Three sizes of paint tin on a drop sheet in an empty bedroom."
   },
   {
     "id": "pg-40",
@@ -613,7 +677,9 @@
     "createdAt": "2026-12-18T09:10:19.174Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/how-often-pressure-clean-driveway-sydney-featured.webp",
+    "featuredImageAlt": "A driveway with clean concrete on one side and dark grime on the other."
   },
   {
     "id": "pg-41",
@@ -629,7 +695,9 @@
     "createdAt": "2026-12-18T09:10:19.174Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/how-to-choose-the-best-interior-paint-colours-featured.webp",
+    "featuredImageAlt": "Sage green feature wall beside a linen armchair and a sunlit window."
   },
   {
     "id": "pg-42",
@@ -645,7 +713,9 @@
     "createdAt": "2026-12-18T09:10:19.174Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/how-to-choose-the-right-paint-finish-for-high-traffic-commer-photo1.webp",
+    "featuredImageAlt": "Low-sheen corridor walls and satin door trim in a commercial building."
   },
   {
     "id": "pg-43",
@@ -661,7 +731,9 @@
     "createdAt": "2026-12-18T09:10:19.174Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/how-to-clean-walls-to-remove-scuffs-and-stains-featured.webp",
+    "featuredImageAlt": "A hand wipes scuffs from a hallway wall beside a bucket of soapy water."
   },
   {
     "id": "pg-44",
@@ -677,7 +749,9 @@
     "createdAt": "2026-12-18T09:10:19.174Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/how-to-fix-a-hole-in-a-plaster-wall-featured.webp",
+    "featuredImageAlt": "A backing strip is visible through a hole in plasterboard beside repair tools."
   },
   {
     "id": "pg-45",
@@ -693,7 +767,9 @@
     "createdAt": "2026-12-18T09:10:19.174Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/how-to-fix-cornice-coming-away-from-the-ceiling-featured.webp",
+    "featuredImageAlt": "A gap between the living room ceiling and a loose length of cove cornice."
   },
   {
     "id": "pg-46",
@@ -709,7 +785,9 @@
     "createdAt": "2026-12-18T09:10:19.174Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/how-to-fix-cracks-in-a-ceiling-featured.webp",
+    "featuredImageAlt": "A long crack runs across a white bedroom ceiling."
   },
   {
     "id": "pg-47",
@@ -725,7 +803,9 @@
     "createdAt": "2026-12-18T09:10:19.174Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/how-to-paint-a-ceiling-without-streaks-drips-or-roller-featured.webp",
+    "featuredImageAlt": "An evenly painted white ceiling above an extension roller in an empty room."
   },
   {
     "id": "pg-48",
@@ -741,7 +821,9 @@
     "createdAt": "2026-12-18T09:10:19.174Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/how-to-paint-a-colorbond-fence-so-the-finish-lasts-featured.webp",
+    "featuredImageAlt": "A freshly painted dark grey steel fence beside a backyard garden bed."
   },
   {
     "id": "pg-49",
@@ -757,7 +839,9 @@
     "createdAt": "2026-12-18T09:10:19.174Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/how-to-plaster-a-ceiling-complete-guide-featured.webp",
+    "featuredImageAlt": "Taped ceiling joints covered by the first coat of compound above work trestles."
   },
   {
     "id": "pg-50",
@@ -773,7 +857,9 @@
     "createdAt": "2026-12-18T09:10:19.174Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/how-to-prepare-walls-for-painting-a-step-by-step-checklist-featured.webp",
+    "featuredImageAlt": "Covered furniture, sanded wall patches and taped edges in a room ready for paint."
   },
   {
     "id": "pg-51",
@@ -789,7 +875,9 @@
     "createdAt": "2026-12-18T09:10:19.174Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/how-to-prevent-gyprock-nails-or-screws-from-popping-out-featured.webp",
+    "featuredImageAlt": "Small round bumps from popped screws in a plasterboard wall."
   },
   {
     "id": "pg-52",
@@ -805,7 +893,9 @@
     "createdAt": "2026-12-18T09:10:19.174Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/how-to-put-a-gyprock-on-a-brick-wall-featured.webp",
+    "featuredImageAlt": "Timber battens and plasterboard partly cover an internal brick wall."
   },
   {
     "id": "pg-53",
@@ -821,7 +911,9 @@
     "createdAt": "2026-12-18T09:10:19.174Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/how-to-remove-an-oil-based-wood-stain-from-a-fence-featured.webp",
+    "featuredImageAlt": "Old orange stain partly removed from weathered timber palings."
   },
   {
     "id": "pg-54",
@@ -837,7 +929,9 @@
     "createdAt": "2026-12-18T09:10:19.174Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/how-to-remove-mould-from-a-bathroom-ceiling-featured.webp",
+    "featuredImageAlt": "Dark mould spots near a bathroom exhaust fan above a misted mirror."
   },
   {
     "id": "pg-55",
@@ -853,7 +947,9 @@
     "createdAt": "2026-12-18T09:10:19.174Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/how-to-remove-paint-from-brick-featured.webp",
+    "featuredImageAlt": "Old white paint partly stripped from a red brick wall."
   },
   {
     "id": "pg-56",
@@ -869,7 +965,9 @@
     "createdAt": "2026-12-18T09:10:19.174Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/how-to-repair-cracks-in-render-featured.webp",
+    "featuredImageAlt": "A crack runs from a window corner across a rendered wall above repair tools."
   },
   {
     "id": "pg-57",
@@ -885,7 +983,9 @@
     "createdAt": "2026-12-18T09:10:19.174Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/how-to-safely-store-leftover-paint-from-interior-projects-featured.webp",
+    "featuredImageAlt": "Sealed paint tins with blank tape strips stored on a garage shelf."
   },
   {
     "id": "pg-58",
@@ -901,7 +1001,9 @@
     "createdAt": "2026-12-18T09:10:19.174Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/how-to-stop-a-houses-exterior-paint-from-peeling-featured.webp",
+    "featuredImageAlt": "Paint peels below the eaves of a timber house beside a ladder."
   },
   {
     "id": "pg-59",
@@ -917,7 +1019,9 @@
     "createdAt": "2026-12-18T09:10:19.174Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/is-dark-exterior-paint-a-good-choice-for-sydney-homes-pros-featured.webp",
+    "featuredImageAlt": "Dark charcoal cladding and white trim on a sunlit modern home."
   },
   {
     "id": "pg-60",
@@ -933,7 +1037,9 @@
     "createdAt": "2026-12-18T09:10:19.174Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/is-eco-friendly-house-paint-worth-the-extra-cost-featured.webp",
+    "featuredImageAlt": "A pastel nursery with open windows and a paint tin bearing a leaf symbol."
   },
   {
     "id": "pg-61",
@@ -949,7 +1055,9 @@
     "createdAt": "2026-12-18T09:10:19.174Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/is-garage-painting-a-good-investment-for-your-home-featured.webp",
+    "featuredImageAlt": "Fresh light grey walls and a painted concrete garage floor."
   },
   {
     "id": "pg-62",
@@ -965,7 +1073,9 @@
     "createdAt": "2026-12-18T09:10:19.174Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/is-it-possible-to-paint-over-textured-or-popcorn-ceilings-featured.webp",
+    "featuredImageAlt": "Part of a textured living room ceiling has been rolled bright white."
   },
   {
     "id": "pg-63",
@@ -981,7 +1091,9 @@
     "createdAt": "2026-12-18T09:10:25.145Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/is-spray-painting-walls-indoors-effective-than-brushing-featured.webp",
+    "featuredImageAlt": "An airless spray gun on a stand in a fully masked apartment room."
   },
   {
     "id": "pg-64",
@@ -997,7 +1109,9 @@
     "createdAt": "2026-12-18T09:10:25.145Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/is-varnish-or-polyurethane-the-right-finish-for-you-featured.webp",
+    "featuredImageAlt": "Two clear timber finishes meet across the grain of a dining table."
   },
   {
     "id": "pg-65",
@@ -1013,7 +1127,9 @@
     "createdAt": "2026-12-18T09:10:25.145Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/new-build-paint-issues-why-walls-show-marks-patches-featured.webp",
+    "featuredImageAlt": "Roller marks and uneven sheen on a newly painted wall in an empty room."
   },
   {
     "id": "pg-66",
@@ -1029,7 +1145,9 @@
     "createdAt": "2026-12-18T09:10:25.145Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painting-a-room-step-by-step-a-professional-guide-featured.webp",
+    "featuredImageAlt": "A bedroom wall partly rolled blue after the edges were cut in."
   },
   {
     "id": "pg-67",
@@ -1045,7 +1163,9 @@
     "createdAt": "2026-12-18T09:10:25.145Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:30.406Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/plaster-vs-gyprock-featured.webp",
+    "featuredImageAlt": "Solid plaster over masonry beside an unpainted plasterboard partition."
   },
   {
     "id": "pg-68",
@@ -1589,7 +1709,9 @@
     "createdAt": "2026-12-18T09:10:51.896Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:19.022Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/commercial-painting-painter-ladder-fascia-two-storey-commercial-building.webp",
+    "featuredImageAlt": "Painter on a ladder painting the fascia of a two-storey commercial building"
   },
   {
     "id": "pg-102",
@@ -1622,7 +1744,9 @@
     "createdAt": "2026-12-18T09:11:18.145Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:41.172Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/commercial-painting-covered-entry-red-walls-charcoal-soffit.webp",
+    "featuredImageAlt": "Covered entry with red walls and charcoal soffit after painting"
   },
   {
     "id": "pg-104",
@@ -2744,7 +2868,9 @@
     "createdAt": "2026-12-18T09:12:01.584Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-abbotsbury-job.webp",
+    "featuredImageAlt": "Painter folding a canvas drop sheet in a freshly painted white room with tall windows."
   },
   {
     "id": "pg-170",
@@ -2761,7 +2887,9 @@
     "createdAt": "2026-12-18T09:12:01.584Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-abbotsford-job.webp",
+    "featuredImageAlt": "Drop sheet being collected in a freshly painted living room beside a timber mantelpiece."
   },
   {
     "id": "pg-171",
@@ -2778,7 +2906,9 @@
     "createdAt": "2026-12-18T09:12:01.584Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/exterior-painting-plunge-pool-area-walls-being-painted-equipment.webp",
+    "featuredImageAlt": "Plunge pool area with walls being painted, equipment on site"
   },
   {
     "id": "pg-172",
@@ -2795,7 +2925,9 @@
     "createdAt": "2026-12-18T09:12:01.584Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-allambie-heights-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with soft putty walls and clerestory windows facing gums."
   },
   {
     "id": "pg-173",
@@ -2812,7 +2944,9 @@
     "createdAt": "2026-12-18T09:12:01.584Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-allawah-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale taupe walls and a shallow plaster arch."
   },
   {
     "id": "pg-174",
@@ -2829,7 +2963,9 @@
     "createdAt": "2026-12-18T09:12:01.584Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-annandale-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale oatmeal walls and a high picture rail and cornice."
   },
   {
     "id": "pg-175",
@@ -2846,7 +2982,9 @@
     "createdAt": "2026-12-18T09:12:01.584Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painting-preparation-room-furniture-under-plastic-drop-sheets.webp",
+    "featuredImageAlt": "Room with furniture under plastic and drop sheets"
   },
   {
     "id": "pg-176",
@@ -2863,7 +3001,9 @@
     "createdAt": "2026-12-18T09:12:01.584Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/staircase-painting-painter-brushing-white-stair-balusters.webp",
+    "featuredImageAlt": "Painter brushing white stair balusters"
   },
   {
     "id": "pg-177",
@@ -2880,7 +3020,9 @@
     "createdAt": "2026-12-18T09:12:01.584Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-living-room-ceiling-rose-chandelier-furniture-bunched.webp",
+    "featuredImageAlt": "Living room with ceiling rose and chandelier, furniture bunched"
   },
   {
     "id": "pg-178",
@@ -2897,7 +3039,9 @@
     "createdAt": "2026-12-18T09:12:01.584Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-austral-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with soft sand walls and a recessed TV wall."
   },
   {
     "id": "pg-179",
@@ -2914,7 +3058,9 @@
     "createdAt": "2026-12-18T09:12:01.584Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-narrow-room-fresh-walls-floor-protection-glazed.webp",
+    "featuredImageAlt": "Narrow room with fresh walls and floor protection by a glazed door"
   },
   {
     "id": "pg-180",
@@ -2931,7 +3077,9 @@
     "createdAt": "2026-12-18T09:12:01.584Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-bright-bedroom-fresh-white-walls-timber-floors.webp",
+    "featuredImageAlt": "Bright bedroom with fresh white walls and timber floors"
   },
   {
     "id": "pg-181",
@@ -2948,7 +3096,9 @@
     "createdAt": "2026-12-18T09:12:01.584Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/door-painting-white-panel-door-grey-walls-masking-floor.webp",
+    "featuredImageAlt": "White panel door and grey walls with masking at the floor"
   },
   {
     "id": "pg-182",
@@ -2965,7 +3115,9 @@
     "createdAt": "2026-12-18T09:12:01.584Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-bangor-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with warm ivory walls and a low brick hearth."
   },
   {
     "id": "pg-183",
@@ -2982,7 +3134,9 @@
     "createdAt": "2026-12-18T09:12:01.584Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-banksia-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with oyster white walls and a three-panel casement window."
   },
   {
     "id": "pg-184",
@@ -2999,7 +3153,9 @@
     "createdAt": "2026-12-18T09:12:01.584Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-bankstown-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with warm white walls and a slatted oak room divider."
   },
   {
     "id": "pg-185",
@@ -3016,7 +3172,9 @@
     "createdAt": "2026-12-18T09:12:01.584Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-bass-hill-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with soft sand walls and a broad opening into the dining room."
   },
   {
     "id": "pg-186",
@@ -3033,7 +3191,9 @@
     "createdAt": "2026-12-18T09:12:01.584Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painting-preparation-shelving-wrapped-plastic-repaint.webp",
+    "featuredImageAlt": "Shelving wrapped in plastic during a repaint"
   },
   {
     "id": "pg-187",
@@ -3050,7 +3210,9 @@
     "createdAt": "2026-12-18T09:12:01.584Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-room-fresh-grey-walls-white-door-frame.webp",
+    "featuredImageAlt": "Room with fresh grey walls and white door frame"
   },
   {
     "id": "pg-188",
@@ -3067,7 +3229,9 @@
     "createdAt": "2026-12-18T09:12:01.584Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/staircase-painting-timber-stair-wrought-iron-balusters-freshly-painted.webp",
+    "featuredImageAlt": "Timber stair with wrought iron balusters and freshly painted walls"
   },
   {
     "id": "pg-189",
@@ -3084,7 +3248,9 @@
     "createdAt": "2026-12-18T09:12:01.584Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-bella-vista-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with soft putty walls and a double-height stairwell wall."
   },
   {
     "id": "pg-190",
@@ -3101,7 +3267,9 @@
     "createdAt": "2026-12-18T09:12:01.584Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-belrose-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with off-white walls and a raked ceiling with exposed beams."
   },
   {
     "id": "pg-191",
@@ -3118,7 +3286,9 @@
     "createdAt": "2026-12-18T09:12:01.584Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-beresfield-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with muted sage walls and a timber-lined window recess."
   },
   {
     "id": "pg-192",
@@ -3135,7 +3305,9 @@
     "createdAt": "2026-12-18T09:12:01.584Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-beverly-hills-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with warm ivory walls and a curved bay with leadlights."
   },
   {
     "id": "pg-193",
@@ -3152,7 +3324,9 @@
     "createdAt": "2026-12-18T09:12:01.584Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/staircase-painting-stair-landing-hallway-two-storey-home.webp",
+    "featuredImageAlt": "Stair landing and hallway in a two-storey home"
   },
   {
     "id": "pg-194",
@@ -3169,7 +3343,9 @@
     "createdAt": "2026-12-18T09:12:07.822Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-bidwill-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with soft sand walls and an open doorway to a tiled hall."
   },
   {
     "id": "pg-195",
@@ -3186,7 +3362,9 @@
     "createdAt": "2026-12-18T09:12:07.822Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-blackett-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale oatmeal walls and a wide front window with a pelmet."
   },
   {
     "id": "pg-196",
@@ -3203,7 +3381,9 @@
     "createdAt": "2026-12-18T09:12:07.822Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-kitchen-island-living-area-mid-project.webp",
+    "featuredImageAlt": "Kitchen island and living area mid project"
   },
   {
     "id": "pg-197",
@@ -3220,7 +3400,9 @@
     "createdAt": "2026-12-18T09:12:07.822Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/exterior-painting-cottage-red-roof-white-verandah-exterior-repaint.webp",
+    "featuredImageAlt": "Cottage with red roof and white verandah after an exterior repaint"
   },
   {
     "id": "pg-198",
@@ -3237,7 +3419,9 @@
     "createdAt": "2026-12-18T09:12:07.822Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-hallway-masking-tape-frames-ready-paint.webp",
+    "featuredImageAlt": "Hallway with masking tape on frames ready to paint"
   },
   {
     "id": "pg-199",
@@ -3254,7 +3438,9 @@
     "createdAt": "2026-12-18T09:12:07.822Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painting-preparation-room-plastic-floor-protection.webp",
+    "featuredImageAlt": "Room with plastic floor protection before painting"
   },
   {
     "id": "pg-200",
@@ -3271,7 +3457,9 @@
     "createdAt": "2026-12-18T09:12:07.822Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-bonnyrigg-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale taupe walls and a wide square-set opening."
   },
   {
     "id": "pg-201",
@@ -3288,7 +3476,9 @@
     "createdAt": "2026-12-18T09:12:07.822Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-bossley-park-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with warm ivory walls and a pair of broad internal arches."
   },
   {
     "id": "pg-202",
@@ -3305,7 +3495,9 @@
     "createdAt": "2026-12-18T09:12:07.822Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/exterior-painting-backyard-studio-charcoal-cladding-mid-construction.webp",
+    "featuredImageAlt": "Backyard studio with charcoal cladding mid construction"
   },
   {
     "id": "pg-203",
@@ -3322,7 +3514,9 @@
     "createdAt": "2026-12-18T09:12:07.822Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-breakfast-point-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale grey-green walls and French doors to a courtyard."
   },
   {
     "id": "pg-204",
@@ -3339,7 +3533,9 @@
     "createdAt": "2026-12-18T09:12:07.822Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-brighton-le-sands-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale blue-grey walls and a deep-set balcony door."
   },
   {
     "id": "pg-205",
@@ -3356,7 +3552,9 @@
     "createdAt": "2026-12-18T09:12:07.822Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-buff-point-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with soft grey walls and a timber-lined ceiling."
   },
   {
     "id": "pg-206",
@@ -3373,7 +3571,9 @@
     "createdAt": "2026-12-18T09:12:07.822Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-burwood-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with chalk white walls and a sculpted plaster ceiling rose."
   },
   {
     "id": "pg-207",
@@ -3390,7 +3590,9 @@
     "createdAt": "2026-12-18T09:12:07.822Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-busby-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale mushroom walls and a corner window over low sills."
   },
   {
     "id": "pg-208",
@@ -3407,7 +3609,9 @@
     "createdAt": "2026-12-18T09:12:07.822Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/plastering-room-ceiling-walls-set-floor-protected.webp",
+    "featuredImageAlt": "Room with ceiling and walls set before painting, floor protected"
   },
   {
     "id": "pg-209",
@@ -3424,7 +3628,9 @@
     "createdAt": "2026-12-18T09:12:07.822Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-camden-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with light stone walls and an old fireplace with a tiled hearth."
   },
   {
     "id": "pg-210",
@@ -3441,7 +3647,9 @@
     "createdAt": "2026-12-18T09:12:07.822Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-bedroom-painted-deep-teal-ceiling-fan.webp",
+    "featuredImageAlt": "Bedroom painted deep teal with ceiling fan"
   },
   {
     "id": "pg-211",
@@ -3458,7 +3666,9 @@
     "createdAt": "2026-12-18T09:12:07.822Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/feature-wall-wave-feature-wall-reflected-polished-tiles.webp",
+    "featuredImageAlt": "Wave feature wall reflected in polished tiles"
   },
   {
     "id": "pg-212",
@@ -3475,7 +3685,9 @@
     "createdAt": "2026-12-18T09:12:07.822Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-white-fireplace-surround-timber-mantel-boxes-beside.webp",
+    "featuredImageAlt": "White fireplace surround and timber mantel, boxes beside"
   },
   {
     "id": "pg-213",
@@ -3492,7 +3704,9 @@
     "createdAt": "2026-12-18T09:12:07.822Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/exterior-painting-heritage-two-storey-building-exterior-repaint-street.webp",
+    "featuredImageAlt": "Heritage two-storey building exterior after repaint, street view"
   },
   {
     "id": "pg-214",
@@ -3509,7 +3723,9 @@
     "createdAt": "2026-12-18T09:12:07.822Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painting-preparation-hallway-drop-sheets-laid.webp",
+    "featuredImageAlt": "Hallway with drop sheets laid during painting"
   },
   {
     "id": "pg-215",
@@ -3526,7 +3742,9 @@
     "createdAt": "2026-12-18T09:12:07.822Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-carlton-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with oyster white walls and a wide timber window stool."
   },
   {
     "id": "pg-216",
@@ -3543,7 +3761,9 @@
     "createdAt": "2026-12-18T09:12:07.822Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-castle-cove-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale oatmeal walls and a broad glass corner overlooking trees."
   },
   {
     "id": "pg-217",
@@ -3560,7 +3780,9 @@
     "createdAt": "2026-12-18T09:12:07.822Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-castlecrag-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with muted sage walls and a sandstone fireplace wall."
   },
   {
     "id": "pg-218",
@@ -3577,7 +3799,9 @@
     "createdAt": "2026-12-18T09:12:07.822Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/exterior-painting-white-weatherboard-wall-cream-trims-tiled-verandah.webp",
+    "featuredImageAlt": "White weatherboard wall with cream trims on a tiled verandah"
   },
   {
     "id": "pg-219",
@@ -3594,7 +3818,9 @@
     "createdAt": "2026-12-18T09:12:14.551Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-casula-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with warm white walls and a stair landing behind a half-wall."
   },
   {
     "id": "pg-220",
@@ -3611,7 +3837,9 @@
     "createdAt": "2026-12-18T09:12:14.551Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-cecil-hills-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with light clay walls and a large half-round fanlight."
   },
   {
     "id": "pg-221",
@@ -3628,7 +3856,9 @@
     "createdAt": "2026-12-18T09:12:14.551Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-bedroom-grey-walls-blue-shutters-painter-s.webp",
+    "featuredImageAlt": "Bedroom with grey walls and blue shutters, painter's step ladder"
   },
   {
     "id": "pg-222",
@@ -3645,7 +3875,9 @@
     "createdAt": "2026-12-18T09:12:14.551Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-charmhaven-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale taupe walls and a broad garden-facing window."
   },
   {
     "id": "pg-223",
@@ -3662,7 +3894,9 @@
     "createdAt": "2026-12-18T09:12:14.551Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-room-fireplace-surround-fresh-grey-walls.webp",
+    "featuredImageAlt": "Room with fireplace surround and fresh grey walls"
   },
   {
     "id": "pg-224",
@@ -3679,7 +3913,9 @@
     "createdAt": "2026-12-18T09:12:14.551Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-cherrybrook-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with warm white walls and a formal lounge with a wide arch."
   },
   {
     "id": "pg-225",
@@ -3696,7 +3932,9 @@
     "createdAt": "2026-12-18T09:12:14.551Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-chester-hill-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with mist grey walls and a low rectangular fireplace."
   },
   {
     "id": "pg-226",
@@ -3713,7 +3951,9 @@
     "createdAt": "2026-12-18T09:12:14.551Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/staircase-painting-white-painted-stair-balustrade-protected-drop-sheets.webp",
+    "featuredImageAlt": "White painted stair balustrade protected with drop sheets"
   },
   {
     "id": "pg-227",
@@ -3730,7 +3970,9 @@
     "createdAt": "2026-12-18T09:12:14.551Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-chullora-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with oyster white walls and a row of high privacy windows."
   },
   {
     "id": "pg-228",
@@ -3747,7 +3989,9 @@
     "createdAt": "2026-12-18T09:12:14.551Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-claremont-meadows-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with light stone walls and an angled wall at the lounge entrance."
   },
   {
     "id": "pg-229",
@@ -3764,7 +4008,9 @@
     "createdAt": "2026-12-18T09:12:14.551Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-cobbitty-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with soft sand walls and tall doors opening onto pasture."
   },
   {
     "id": "pg-230",
@@ -3781,7 +4027,9 @@
     "createdAt": "2026-12-18T09:12:14.551Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-colebee-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with eggshell white walls and a recessed media niche."
   },
   {
     "id": "pg-231",
@@ -3798,7 +4046,9 @@
     "createdAt": "2026-12-18T09:12:14.551Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-colyton-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with light clay walls and a wide sill above polished floorboards."
   },
   {
     "id": "pg-232",
@@ -3815,7 +4065,9 @@
     "createdAt": "2026-12-18T09:12:14.551Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-concord-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale duck-egg blue walls and a leadlight transom."
   },
   {
     "id": "pg-233",
@@ -3832,7 +4084,9 @@
     "createdAt": "2026-12-18T09:12:14.551Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-condell-park-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale blue-grey walls and a deep cased opening."
   },
   {
     "id": "pg-234",
@@ -3849,7 +4103,9 @@
     "createdAt": "2026-12-18T09:12:14.551Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-coogee-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with light stone walls and a curved window wall."
   },
   {
     "id": "pg-235",
@@ -3866,7 +4122,9 @@
     "createdAt": "2026-12-18T09:12:14.551Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-cooks-hill-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with off-white walls and a slim mantel between alcoves."
   },
   {
     "id": "pg-236",
@@ -3883,7 +4141,9 @@
     "createdAt": "2026-12-18T09:12:14.551Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-cranebrook-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with oyster white walls and a sunken lounge step."
   },
   {
     "id": "pg-237",
@@ -3900,7 +4160,9 @@
     "createdAt": "2026-12-18T09:12:14.551Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/door-painting-grey-painted-door-vents-storeroom.webp",
+    "featuredImageAlt": "Grey painted door with vents in a storeroom"
   },
   {
     "id": "pg-238",
@@ -3917,7 +4179,9 @@
     "createdAt": "2026-12-18T09:12:14.551Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-cromer-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with off-white walls and a large sliding door recess."
   },
   {
     "id": "pg-239",
@@ -3934,7 +4198,9 @@
     "createdAt": "2026-12-18T09:12:14.551Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/exterior-painting-narrow-side-path-beside-white-weatherboard-wall.webp",
+    "featuredImageAlt": "Narrow side path beside a white weatherboard wall"
   },
   {
     "id": "pg-240",
@@ -3951,7 +4217,9 @@
     "createdAt": "2026-12-18T09:12:14.551Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-crows-nest-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with soft sand walls and a tall front sash window."
   },
   {
     "id": "pg-241",
@@ -3968,7 +4236,9 @@
     "createdAt": "2026-12-18T09:12:14.551Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-croydon-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with warm white walls and an ornamental frieze and picture rail."
   },
   {
     "id": "pg-242",
@@ -3985,7 +4255,9 @@
     "createdAt": "2026-12-18T09:12:14.551Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-curl-curl-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with cool white walls and whitewashed ceiling boards."
   },
   {
     "id": "pg-243",
@@ -4002,7 +4274,9 @@
     "createdAt": "2026-12-18T09:12:14.551Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-darlinghurst-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with light clay walls and a fluted plaster fireplace."
   },
   {
     "id": "pg-244",
@@ -4019,7 +4293,9 @@
     "createdAt": "2026-12-18T09:12:21.067Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-darlington-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with soft grey walls and a chimney breast in a narrow lounge."
   },
   {
     "id": "pg-245",
@@ -4036,7 +4312,9 @@
     "createdAt": "2026-12-18T09:12:21.067Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-davidson-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with light stone walls and an exposed ceiling beam above a wide window."
   },
   {
     "id": "pg-246",
@@ -4053,7 +4331,9 @@
     "createdAt": "2026-12-18T09:12:21.067Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-room-fresh-walls-dark-timber-door-flooring.webp",
+    "featuredImageAlt": "Room with fresh walls and dark timber door before flooring"
   },
   {
     "id": "pg-247",
@@ -4070,7 +4350,9 @@
     "createdAt": "2026-12-18T09:12:21.067Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-denham-court-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale duck-egg blue walls and a long wall beside a floating stair."
   },
   {
     "id": "pg-248",
@@ -4087,7 +4369,9 @@
     "createdAt": "2026-12-18T09:12:21.067Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-dolls-point-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale mushroom walls and a low wall beneath wraparound glazing."
   },
   {
     "id": "pg-249",
@@ -4104,7 +4388,9 @@
     "createdAt": "2026-12-18T09:12:21.067Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-double-bay-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with light clay walls and fluted wall mouldings."
   },
   {
     "id": "pg-250",
@@ -4121,7 +4407,9 @@
     "createdAt": "2026-12-18T09:12:21.067Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-doyalson-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale blue-grey walls and an opening to a newer family room."
   },
   {
     "id": "pg-251",
@@ -4138,7 +4426,9 @@
     "createdAt": "2026-12-18T09:12:21.067Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-long-hallway-fresh-pale-walls-dark-floor.webp",
+    "featuredImageAlt": "Long hallway with fresh pale walls and dark floor"
   },
   {
     "id": "pg-252",
@@ -4155,7 +4445,9 @@
     "createdAt": "2026-12-18T09:12:21.067Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-dulwich-hill-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale blue-grey walls and a stepped plaster archway."
   },
   {
     "id": "pg-253",
@@ -4172,7 +4464,9 @@
     "createdAt": "2026-12-18T09:12:21.067Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-dundas-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with muted sage walls and a narrow bookcase alcove."
   },
   {
     "id": "pg-254",
@@ -4189,7 +4483,9 @@
     "createdAt": "2026-12-18T09:12:21.067Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-eagle-vale-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with soft cream walls and a rounded internal arch."
   },
   {
     "id": "pg-255",
@@ -4206,7 +4502,9 @@
     "createdAt": "2026-12-18T09:12:21.067Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-earlwood-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with soft cream walls and a pair of timber-framed leadlights."
   },
   {
     "id": "pg-256",
@@ -4223,7 +4521,9 @@
     "createdAt": "2026-12-18T09:12:21.067Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-eastern-creek-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale grey-green walls and a screened front window."
   },
   {
     "id": "pg-257",
@@ -4240,7 +4540,9 @@
     "createdAt": "2026-12-18T09:12:21.067Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painting-preparation-bedroom-furniture-wrapped-plastic.webp",
+    "featuredImageAlt": "Bedroom with furniture wrapped in plastic before painting"
   },
   {
     "id": "pg-258",
@@ -4257,7 +4559,9 @@
     "createdAt": "2026-12-18T09:12:21.067Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-eastlakes-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with soft grey walls and a window opening onto a communal garden."
   },
   {
     "id": "pg-259",
@@ -4274,7 +4578,9 @@
     "createdAt": "2026-12-18T09:12:21.067Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-edensor-park-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with light clay walls and a plaster column beside the dining area."
   },
   {
     "id": "pg-260",
@@ -4291,7 +4597,9 @@
     "createdAt": "2026-12-18T09:12:21.067Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-edmondson-park-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with soft grey walls and sliding doors to a compact courtyard."
   },
   {
     "id": "pg-261",
@@ -4308,7 +4616,9 @@
     "createdAt": "2026-12-18T09:12:21.067Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-elizabeth-hills-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with eggshell white walls and a tall window beside a stair void."
   },
   {
     "id": "pg-262",
@@ -4325,7 +4635,9 @@
     "createdAt": "2026-12-18T09:12:21.067Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-empire-bay-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale blue-grey walls and wide folding doors facing the water."
   },
   {
     "id": "pg-263",
@@ -4342,7 +4654,9 @@
     "createdAt": "2026-12-18T09:12:21.067Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-emu-plains-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with cool white walls and a front window with timber shutters."
   },
   {
     "id": "pg-264",
@@ -4359,7 +4673,9 @@
     "createdAt": "2026-12-18T09:12:21.067Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-engadine-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with eggshell white walls and a wood heater recess."
   },
   {
     "id": "pg-265",
@@ -4376,7 +4692,9 @@
     "createdAt": "2026-12-18T09:12:21.067Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-enmore-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with chalk white walls and a panelled lounge door."
   },
   {
     "id": "pg-266",
@@ -4393,7 +4711,9 @@
     "createdAt": "2026-12-18T09:12:21.067Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/exterior-painting-verandah-side-path-weatherboard-house.webp",
+    "featuredImageAlt": "Verandah and side path of a weatherboard house after painting"
   },
   {
     "id": "pg-267",
@@ -4410,7 +4730,9 @@
     "createdAt": "2026-12-18T09:12:21.067Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-erina-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with muted eucalyptus green walls and a bay window facing a garden."
   },
   {
     "id": "pg-268",
@@ -4427,7 +4749,9 @@
     "createdAt": "2026-12-18T09:12:21.067Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:48.288Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-erskine-park-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with off-white walls and a deep square opening onto a dining nook."
   },
   {
     "id": "pg-269",
@@ -4444,7 +4768,9 @@
     "createdAt": "2026-12-18T09:12:26.820Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-erskineville-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with soft grey walls and a low tiled hearth in a narrow room."
   },
   {
     "id": "pg-270",
@@ -4461,7 +4787,9 @@
     "createdAt": "2026-12-18T09:12:26.820Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-room-tools-drop-sheets.webp",
+    "featuredImageAlt": "Room with tools and drop sheets during painting"
   },
   {
     "id": "pg-271",
@@ -4478,7 +4806,9 @@
     "createdAt": "2026-12-18T09:12:26.820Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-fairlight-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with soft putty walls and a window seat overlooking water."
   },
   {
     "id": "pg-272",
@@ -4495,7 +4825,9 @@
     "createdAt": "2026-12-18T09:12:26.820Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-five-dock-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale oatmeal walls and a high plate rail."
   },
   {
     "id": "pg-273",
@@ -4512,7 +4844,9 @@
     "createdAt": "2026-12-18T09:12:26.820Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-forest-lodge-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with light stone walls and a high arch on the hall side."
   },
   {
     "id": "pg-274",
@@ -4529,7 +4863,9 @@
     "createdAt": "2026-12-18T09:12:26.820Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/door-painting-white-door-frame-freshly-painted-timber-floor.webp",
+    "featuredImageAlt": "White door and frame freshly painted with timber floor"
   },
   {
     "id": "pg-275",
@@ -4546,7 +4882,9 @@
     "createdAt": "2026-12-18T09:12:26.820Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/staircase-painting-open-timber-staircase-white-walls-steel-balustrade.webp",
+    "featuredImageAlt": "Open timber staircase with white walls and steel balustrade"
   },
   {
     "id": "pg-276",
@@ -4563,7 +4901,9 @@
     "createdAt": "2026-12-18T09:12:26.820Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/door-painting-timber-door-dark-painted-entry.webp",
+    "featuredImageAlt": "Timber door in a dark painted entry"
   },
   {
     "id": "pg-277",
@@ -4580,7 +4920,9 @@
     "createdAt": "2026-12-18T09:12:26.820Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-georges-hall-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with warm white walls and a wide window with a tiled sill."
   },
   {
     "id": "pg-278",
@@ -4597,7 +4939,9 @@
     "createdAt": "2026-12-18T09:12:26.820Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/commercial-painting-commercial-back-house-red-door-fresh-walls.webp",
+    "featuredImageAlt": "Commercial back-of-house with red door and fresh walls"
   },
   {
     "id": "pg-279",
@@ -4614,7 +4958,9 @@
     "createdAt": "2026-12-18T09:12:26.820Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-glebe-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with muted eucalyptus green walls and a deep reveal in a masonry wall."
   },
   {
     "id": "pg-280",
@@ -4631,7 +4977,9 @@
     "createdAt": "2026-12-18T09:12:26.820Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-gledswood-hills-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale taupe walls and a wide opening to a covered patio."
   },
   {
     "id": "pg-281",
@@ -4648,7 +4996,9 @@
     "createdAt": "2026-12-18T09:12:26.820Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-glendenning-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale mushroom walls and a high-set band of windows."
   },
   {
     "id": "pg-282",
@@ -4665,7 +5015,9 @@
     "createdAt": "2026-12-18T09:12:26.820Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-glenfield-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with warm ivory walls and a wall along an open staircase."
   },
   {
     "id": "pg-283",
@@ -4682,7 +5034,9 @@
     "createdAt": "2026-12-18T09:12:26.820Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-glenhaven-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with soft putty walls and a tall stone hearth."
   },
   {
     "id": "pg-284",
@@ -4699,7 +5053,9 @@
     "createdAt": "2026-12-18T09:12:26.820Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/feature-wall-wave-feature-wall-led-glow-low-angle.webp",
+    "featuredImageAlt": "Wave feature wall with LED glow, low angle"
   },
   {
     "id": "pg-285",
@@ -4716,7 +5072,9 @@
     "createdAt": "2026-12-18T09:12:26.820Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-glenwood-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale blue-grey walls and a stepped ceiling cornice."
   },
   {
     "id": "pg-286",
@@ -4733,7 +5091,9 @@
     "createdAt": "2026-12-18T09:12:26.820Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/exterior-painting-granny-flat-exterior-painted-white-black-window.webp",
+    "featuredImageAlt": "Granny flat exterior painted white with black window frames"
   },
   {
     "id": "pg-287",
@@ -4750,7 +5110,9 @@
     "createdAt": "2026-12-18T09:12:26.820Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/commercial-painting-back-house-storeroom-fresh-ceiling-red-door.webp",
+    "featuredImageAlt": "Back-of-house storeroom with fresh ceiling and red door"
   },
   {
     "id": "pg-288",
@@ -4767,7 +5129,9 @@
     "createdAt": "2026-12-18T09:12:26.820Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-grasmere-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with off-white walls and a double door opening onto paddocks."
   },
   {
     "id": "pg-289",
@@ -4784,7 +5148,9 @@
     "createdAt": "2026-12-18T09:12:26.820Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/door-painting-pink-beige-painted-door-numbered-2-corridor.webp",
+    "featuredImageAlt": "Pink-beige painted door numbered 2 in a corridor"
   },
   {
     "id": "pg-290",
@@ -4801,7 +5167,9 @@
     "createdAt": "2026-12-18T09:12:26.820Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-greenfield-park-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with mist grey walls and a display recess beside an archway."
   },
   {
     "id": "pg-291",
@@ -4818,7 +5186,9 @@
     "createdAt": "2026-12-18T09:12:26.820Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-green-point-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with warm white walls and a picture window facing the water."
   },
   {
     "id": "pg-292",
@@ -4835,7 +5205,9 @@
     "createdAt": "2026-12-18T09:12:26.820Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-green-valley-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with warm ivory walls and a broad painted sill over a tiled floor."
   },
   {
     "id": "pg-293",
@@ -4852,7 +5224,9 @@
     "createdAt": "2026-12-18T09:12:26.820Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-upstairs-hallway-under-skylight-floor-protection.webp",
+    "featuredImageAlt": "Upstairs hallway under a skylight with floor protection"
   },
   {
     "id": "pg-294",
@@ -4869,7 +5243,9 @@
     "createdAt": "2026-12-18T09:12:32.969Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/exterior-painting-weatherboard-cottage-verandah-timber-deck-repaint.webp",
+    "featuredImageAlt": "Weatherboard cottage verandah with timber deck after repaint"
   },
   {
     "id": "pg-295",
@@ -4886,7 +5262,9 @@
     "createdAt": "2026-12-18T09:12:32.969Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-guildford-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with light clay walls and a timber-framed corner window."
   },
   {
     "id": "pg-296",
@@ -4903,7 +5281,9 @@
     "createdAt": "2026-12-18T09:12:32.969Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/staircase-painting-narrow-stair-fresh-walls-skylight-above.webp",
+    "featuredImageAlt": "Narrow stair with fresh walls and skylight above"
   },
   {
     "id": "pg-297",
@@ -4920,7 +5300,9 @@
     "createdAt": "2026-12-18T09:12:32.969Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-gymea-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with light clay walls and a shallow fireplace and timber shelf."
   },
   {
     "id": "pg-298",
@@ -4937,7 +5319,9 @@
     "createdAt": "2026-12-18T09:12:32.969Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-haberfield-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with off-white walls and a stained glass bay window."
   },
   {
     "id": "pg-299",
@@ -4954,7 +5338,9 @@
     "createdAt": "2026-12-18T09:12:32.969Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-hammondville-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with off-white walls and a simple fireplace between windows."
   },
   {
     "id": "pg-300",
@@ -4971,7 +5357,9 @@
     "createdAt": "2026-12-18T09:12:32.969Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-hardys-bay-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale mushroom walls and a pitched timber ceiling."
   },
   {
     "id": "pg-301",
@@ -4988,7 +5376,9 @@
     "createdAt": "2026-12-18T09:12:32.969Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-large-room-fresh-white-walls-steps-doorway.webp",
+    "featuredImageAlt": "Large room with fresh white walls and steps to a doorway"
   },
   {
     "id": "pg-302",
@@ -5005,7 +5395,9 @@
     "createdAt": "2026-12-18T09:12:32.969Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-harris-park-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with muted eucalyptus green walls and a high chimney breast with a cast iron insert."
   },
   {
     "id": "pg-303",
@@ -5022,7 +5414,9 @@
     "createdAt": "2026-12-18T09:12:32.969Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-hassall-grove-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale taupe walls and a long lounge wall facing a patio."
   },
   {
     "id": "pg-304",
@@ -5039,7 +5433,9 @@
     "createdAt": "2026-12-18T09:12:32.969Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/door-painting-timber-front-door-glass-inserts-masking-paint.webp",
+    "featuredImageAlt": "Timber front door with glass inserts after masking for paint"
   },
   {
     "id": "pg-305",
@@ -5056,7 +5452,9 @@
     "createdAt": "2026-12-18T09:12:32.969Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-hawkesbury-heights-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with oyster white walls and a timber stair balustrade beside a window."
   },
   {
     "id": "pg-306",
@@ -5073,7 +5471,9 @@
     "createdAt": "2026-12-18T09:12:32.969Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-hebersham-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with warm white walls and a picture window above a slim skirting board."
   },
   {
     "id": "pg-307",
@@ -5090,7 +5490,9 @@
     "createdAt": "2026-12-18T09:12:32.969Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-homebush-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale blue-grey walls and a high decorative cornice over a window bay."
   },
   {
     "id": "pg-308",
@@ -5107,7 +5509,9 @@
     "createdAt": "2026-12-18T09:12:32.969Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-kitchen-living-area-mid-project-furniture-stacked.webp",
+    "featuredImageAlt": "Kitchen and living area mid project with furniture stacked"
   },
   {
     "id": "pg-309",
@@ -5124,7 +5528,9 @@
     "createdAt": "2026-12-18T09:12:32.969Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-bedroom-living-area-grey-walls.webp",
+    "featuredImageAlt": "Bedroom and living area with grey walls after painting"
   },
   {
     "id": "pg-310",
@@ -5141,7 +5547,9 @@
     "createdAt": "2026-12-18T09:12:32.969Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-illawong-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with warm white walls and a tall window framing the river valley."
   },
   {
     "id": "pg-311",
@@ -5158,7 +5566,9 @@
     "createdAt": "2026-12-18T09:12:32.969Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painting-preparation-small-room-masked-blue-tape-drop-sheets.webp",
+    "featuredImageAlt": "Small room masked with blue tape and drop sheets"
   },
   {
     "id": "pg-312",
@@ -5175,7 +5585,9 @@
     "createdAt": "2026-12-18T09:12:32.969Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-corridor-fresh-white-walls-masking.webp",
+    "featuredImageAlt": "Corridor with fresh white walls and masking"
   },
   {
     "id": "pg-313",
@@ -5192,7 +5604,9 @@
     "createdAt": "2026-12-18T09:12:32.969Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-jamisontown-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with soft cream walls and a low partition by a tiled entry."
   },
   {
     "id": "pg-314",
@@ -5209,7 +5623,9 @@
     "createdAt": "2026-12-18T09:12:32.969Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-jannali-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with soft grey walls and a picture rail above a fireplace."
   },
   {
     "id": "pg-315",
@@ -5226,7 +5642,9 @@
     "createdAt": "2026-12-18T09:12:32.969Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-jordan-springs-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with soft grey walls and a recessed ceiling over the lounge."
   },
   {
     "id": "pg-316",
@@ -5243,7 +5661,9 @@
     "createdAt": "2026-12-18T09:12:32.969Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-kareela-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with muted sage walls and a varnished beam above a doorway."
   },
   {
     "id": "pg-317",
@@ -5260,7 +5680,9 @@
     "createdAt": "2026-12-18T09:12:32.969Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-wall-mounted-unit-freshly-painted-lined-ceiling.webp",
+    "featuredImageAlt": "Wall-mounted unit on a freshly painted lined ceiling"
   },
   {
     "id": "pg-318",
@@ -5277,7 +5699,9 @@
     "createdAt": "2026-12-18T09:12:32.969Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-open-plan-living-area-timber-floors-stair.webp",
+    "featuredImageAlt": "Open plan living area with timber floors and stair void"
   },
   {
     "id": "pg-319",
@@ -5294,7 +5718,9 @@
     "createdAt": "2026-12-18T09:12:38.232Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/door-painting-pink-beige-door-numbered-4-freshly-painted.webp",
+    "featuredImageAlt": "Pink-beige door numbered 4 freshly painted"
   },
   {
     "id": "pg-320",
@@ -5311,7 +5737,9 @@
     "createdAt": "2026-12-18T09:12:38.232Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-kincumber-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with oyster white walls and a wide window over a garden courtyard."
   },
   {
     "id": "pg-321",
@@ -5328,7 +5756,9 @@
     "createdAt": "2026-12-18T09:12:38.232Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-kingsford-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale duck-egg blue walls and a pair of small high windows."
   },
   {
     "id": "pg-322",
@@ -5345,7 +5775,9 @@
     "createdAt": "2026-12-18T09:12:38.232Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/exterior-painting-weatherboard-verandah-side-timber-posts.webp",
+    "featuredImageAlt": "Weatherboard verandah side with timber posts"
   },
   {
     "id": "pg-323",
@@ -5362,7 +5794,9 @@
     "createdAt": "2026-12-18T09:12:38.232Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-wall-timber-skirting-masked-beside-stone.webp",
+    "featuredImageAlt": "Wall and timber skirting masked beside stone"
   },
   {
     "id": "pg-324",
@@ -5379,7 +5813,9 @@
     "createdAt": "2026-12-18T09:12:38.232Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-kings-park-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale blue-grey walls and a half-height wall dividing lounge and hall."
   },
   {
     "id": "pg-325",
@@ -5396,7 +5832,9 @@
     "createdAt": "2026-12-18T09:12:38.232Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-kingswood-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with cool white walls and a shallow sliding door recess."
   },
   {
     "id": "pg-326",
@@ -5413,7 +5851,9 @@
     "createdAt": "2026-12-18T09:12:38.232Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-kirribilli-job.webp",
+    "featuredImageAlt": "Painter folding a drop sheet in a green living room with a fireplace and French doors."
   },
   {
     "id": "pg-327",
@@ -5430,7 +5870,9 @@
     "createdAt": "2026-12-18T09:12:38.232Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-kogarah-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with soft putty walls and a window looking over a small courtyard."
   },
   {
     "id": "pg-328",
@@ -5447,7 +5889,9 @@
     "createdAt": "2026-12-18T09:12:38.232Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-kotara-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with warm white walls and a broad window with a garden outlook."
   },
   {
     "id": "pg-329",
@@ -5464,7 +5908,9 @@
     "createdAt": "2026-12-18T09:12:38.232Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-lakemba-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with muted sage walls and a faceted bay window."
   },
   {
     "id": "pg-330",
@@ -5481,7 +5927,9 @@
     "createdAt": "2026-12-18T09:12:38.232Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-lalor-park-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with soft sand walls and a simple arch into the hall."
   },
   {
     "id": "pg-331",
@@ -5498,7 +5946,9 @@
     "createdAt": "2026-12-18T09:12:38.232Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-lane-cove-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale blue-grey walls and a low built-in bookcase."
   },
   {
     "id": "pg-332",
@@ -5515,7 +5965,9 @@
     "createdAt": "2026-12-18T09:12:38.232Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/door-painting-charcoal-painted-door-frame-masking-hallway.webp",
+    "featuredImageAlt": "Charcoal painted door and frame with masking in a hallway"
   },
   {
     "id": "pg-333",
@@ -5532,7 +5984,9 @@
     "createdAt": "2026-12-18T09:12:38.232Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-leppington-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale taupe walls and a tall window beside the courtyard door."
   },
   {
     "id": "pg-334",
@@ -5549,7 +6003,9 @@
     "createdAt": "2026-12-18T09:12:38.232Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-long-hallway-fresh-white-walls-polished-boards.webp",
+    "featuredImageAlt": "Long hallway with fresh white walls and polished boards"
   },
   {
     "id": "pg-335",
@@ -5566,7 +6022,9 @@
     "createdAt": "2026-12-18T09:12:38.232Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/exterior-painting-two-storey-heritage-building-painted-white-street.webp",
+    "featuredImageAlt": "Two-storey heritage building painted white on a street corner"
   },
   {
     "id": "pg-336",
@@ -5583,7 +6041,9 @@
     "createdAt": "2026-12-18T09:12:38.232Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-little-bay-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with light stone walls and a broad wall facing a glazed courtyard."
   },
   {
     "id": "pg-337",
@@ -5600,7 +6060,9 @@
     "createdAt": "2026-12-18T09:12:38.232Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-living-room-fresh-grey-walls-large-window.webp",
+    "featuredImageAlt": "Living room with fresh grey walls and large window"
   },
   {
     "id": "pg-338",
@@ -5617,7 +6079,9 @@
     "createdAt": "2026-12-18T09:12:38.232Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-long-jetty-job.webp",
+    "featuredImageAlt": "Painter folding a canvas drop sheet beside white wall panelling and a low window."
   },
   {
     "id": "pg-339",
@@ -5634,7 +6098,9 @@
     "createdAt": "2026-12-18T09:12:38.232Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-longueville-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with off-white walls and a deep window seat over the bay."
   },
   {
     "id": "pg-340",
@@ -5651,7 +6117,9 @@
     "createdAt": "2026-12-18T09:12:38.232Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-lugarno-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with chalk white walls and a stepped floor beside a picture window."
   },
   {
     "id": "pg-343",
@@ -5668,7 +6136,9 @@
     "createdAt": "2026-12-18T09:12:38.232Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-macquarie-links-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with warm ivory walls and a broad bay looking onto grass."
   },
   {
     "id": "pg-344",
@@ -5685,7 +6155,9 @@
     "createdAt": "2026-12-18T09:12:38.232Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/door-painting-charcoal-painted-double-doors-kick-plates.webp",
+    "featuredImageAlt": "Charcoal painted double doors with kick plates"
   },
   {
     "id": "pg-345",
@@ -5702,7 +6174,9 @@
     "createdAt": "2026-12-18T09:12:38.232Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-fireplace-painted-white-repaint.webp",
+    "featuredImageAlt": "Fireplace painted white after the repaint"
   },
   {
     "id": "pg-346",
@@ -5719,7 +6193,9 @@
     "createdAt": "2026-12-18T09:12:44.853Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-mannering-park-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with cool white walls and a painted timber ceiling beam."
   },
   {
     "id": "pg-347",
@@ -5736,7 +6212,9 @@
     "createdAt": "2026-12-18T09:12:44.853Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-two-storey-home-interior-viewed-upstairs-landing.webp",
+    "featuredImageAlt": "Two-storey home interior viewed from the upstairs landing"
   },
   {
     "id": "pg-348",
@@ -5753,7 +6231,9 @@
     "createdAt": "2026-12-18T09:12:44.853Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-living-room-charcoal-wall-drop-sheets-mid.webp",
+    "featuredImageAlt": "Living room with charcoal wall and drop sheets mid project"
   },
   {
     "id": "pg-350",
@@ -5770,7 +6250,9 @@
     "createdAt": "2026-12-18T09:12:44.853Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/exterior-painting-blue-weatherboard-gable-end-white-window-trims.webp",
+    "featuredImageAlt": "Blue weatherboard gable end with white window trims"
   },
   {
     "id": "pg-351",
@@ -5787,7 +6269,9 @@
     "createdAt": "2026-12-18T09:12:44.853Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/door-painting-green-painted-door-frame-white-panel-door.webp",
+    "featuredImageAlt": "Green painted door frame and white panel door"
   },
   {
     "id": "pg-352",
@@ -5804,7 +6288,9 @@
     "createdAt": "2026-12-18T09:12:44.853Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-matcham-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with soft grey walls and a long window bank facing pasture."
   },
   {
     "id": "pg-353",
@@ -5821,7 +6307,9 @@
     "createdAt": "2026-12-18T09:12:44.853Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-matraville-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with soft cream walls and a broad timber-lined doorway."
   },
   {
     "id": "pg-354",
@@ -5838,7 +6326,9 @@
     "createdAt": "2026-12-18T09:12:44.853Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-meadowbank-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale taupe walls and a broad sliding glass partition."
   },
   {
     "id": "pg-355",
@@ -5855,7 +6345,9 @@
     "createdAt": "2026-12-18T09:12:44.853Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-hallway-looking-through-doorways-interior-repaint.webp",
+    "featuredImageAlt": "Hallway looking through doorways after an interior repaint"
   },
   {
     "id": "pg-356",
@@ -5872,7 +6364,9 @@
     "createdAt": "2026-12-18T09:12:44.853Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-merrylands-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with soft putty walls and a central fireplace with a shallow shelf."
   },
   {
     "id": "pg-357",
@@ -5889,7 +6383,9 @@
     "createdAt": "2026-12-18T09:12:44.853Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-middleton-grange-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with warm ivory walls and a void above the lounge entry."
   },
   {
     "id": "pg-358",
@@ -5906,7 +6402,9 @@
     "createdAt": "2026-12-18T09:12:44.853Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-minto-job.webp",
+    "featuredImageAlt": "A painter gathers a drop sheet along a freshly painted wall leading into a dining area."
   },
   {
     "id": "pg-359",
@@ -5923,7 +6421,9 @@
     "createdAt": "2026-12-18T09:12:44.853Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-miranda-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with off-white walls and a narrow row of casements."
   },
   {
     "id": "pg-360",
@@ -5940,7 +6440,9 @@
     "createdAt": "2026-12-18T09:12:44.853Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-empty-room-dark-green-feature-wall-floor.webp",
+    "featuredImageAlt": "Empty room with dark green feature wall and floor protection"
   },
   {
     "id": "pg-361",
@@ -5957,7 +6459,9 @@
     "createdAt": "2026-12-18T09:12:44.853Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-monterey-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with off-white walls and a deep-set window with a broad sill."
   },
   {
     "id": "pg-362",
@@ -5974,7 +6478,9 @@
     "createdAt": "2026-12-18T09:12:44.853Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/exterior-painting-plunge-pool-stone-wall-charcoal-painted-wall.webp",
+    "featuredImageAlt": "Plunge pool with stone wall and charcoal painted wall"
   },
   {
     "id": "pg-363",
@@ -5991,7 +6497,9 @@
     "createdAt": "2026-12-18T09:12:44.853Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-mortdale-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with warm ivory walls and a wall beneath an open stair."
   },
   {
     "id": "pg-364",
@@ -6008,7 +6516,9 @@
     "createdAt": "2026-12-18T09:12:44.853Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/exterior-painting-painter-ladder-rendered-rear-wall.webp",
+    "featuredImageAlt": "Painter on a ladder painting a rendered rear wall"
   },
   {
     "id": "pg-365",
@@ -6025,7 +6535,9 @@
     "createdAt": "2026-12-18T09:12:44.853Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-mount-annan-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with mist grey walls and a half-round arch into a formal lounge."
   },
   {
     "id": "pg-366",
@@ -6042,7 +6554,9 @@
     "createdAt": "2026-12-18T09:12:44.853Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-hallway-older-home-freshly-painted-white-timber.webp",
+    "featuredImageAlt": "Hallway of an older home freshly painted white with timber floors"
   },
   {
     "id": "pg-367",
@@ -6059,7 +6573,9 @@
     "createdAt": "2026-12-18T09:12:44.853Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-mount-riverview-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale mushroom walls and a high window overlooking a gully."
   },
   {
     "id": "pg-368",
@@ -6076,7 +6592,9 @@
     "createdAt": "2026-12-18T09:12:44.853Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/exterior-painting-weatherboard-wall-painted-white-ladder-drop-sheets.webp",
+    "featuredImageAlt": "Weatherboard wall painted white with ladder and drop sheets"
   },
   {
     "id": "pg-369",
@@ -6093,7 +6611,9 @@
     "createdAt": "2026-12-18T09:12:44.853Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-long-hallway-fresh-white-walls-ceiling.webp",
+    "featuredImageAlt": "Long hallway with fresh white walls and ceiling"
   },
   {
     "id": "pg-370",
@@ -6110,7 +6630,9 @@
     "createdAt": "2026-12-18T09:12:44.853Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-newington-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with soft grey walls and a slim courtyard window."
   },
   {
     "id": "pg-371",
@@ -6127,7 +6649,9 @@
     "createdAt": "2026-12-18T09:12:44.853Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:55.602Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-newport-job.webp",
+    "featuredImageAlt": "A painter gathers the coverings in a living room with folding doors onto a deck."
   },
   {
     "id": "pg-372",
@@ -6144,7 +6668,9 @@
     "createdAt": "2026-12-18T09:12:50.163Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/metal-painting-close-up-painter-brushing-steel-pipe-roof.webp",
+    "featuredImageAlt": "Close up of painter brushing a steel pipe on a roof"
   },
   {
     "id": "pg-373",
@@ -6161,7 +6687,9 @@
     "createdAt": "2026-12-18T09:12:50.163Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-room-fresh-white-walls-white-door-timber.webp",
+    "featuredImageAlt": "Room with fresh white walls and white door, timber floor"
   },
   {
     "id": "pg-374",
@@ -6178,7 +6706,9 @@
     "createdAt": "2026-12-18T09:12:50.163Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-northmead-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with cool white walls and a short return wall near a tiled hearth."
   },
   {
     "id": "pg-375",
@@ -6195,7 +6725,9 @@
     "createdAt": "2026-12-18T09:12:50.163Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-north-rocks-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with soft putty walls and a wide step to a raised dining room."
   },
   {
     "id": "pg-376",
@@ -6212,7 +6744,9 @@
     "createdAt": "2026-12-18T09:12:50.163Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-room-fresh-white-ceiling-walls-built-joinery.webp",
+    "featuredImageAlt": "Room with fresh white ceiling and walls, built-in joinery"
   },
   {
     "id": "pg-377",
@@ -6229,7 +6763,9 @@
     "createdAt": "2026-12-18T09:12:50.163Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-north-strathfield-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale grey-green walls and an open alcove beside a glass door."
   },
   {
     "id": "pg-378",
@@ -6246,7 +6782,9 @@
     "createdAt": "2026-12-18T09:12:50.163Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-north-sydney-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with cool white walls and a tall sash beneath a ceiling rose."
   },
   {
     "id": "pg-379",
@@ -6263,7 +6801,9 @@
     "createdAt": "2026-12-18T09:12:50.163Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-oatlands-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale mushroom walls and a double doorway beneath a tall cornice."
   },
   {
     "id": "pg-380",
@@ -6280,7 +6820,9 @@
     "createdAt": "2026-12-18T09:12:50.163Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-old-toongabbie-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with muted sage walls and a broad lounge window with low joinery."
   },
   {
     "id": "pg-381",
@@ -6297,7 +6839,9 @@
     "createdAt": "2026-12-18T09:12:50.163Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/exterior-painting-side-wall-heritage-building-freshly-painted-white.webp",
+    "featuredImageAlt": "Side wall of a heritage building freshly painted white"
   },
   {
     "id": "pg-382",
@@ -6314,7 +6858,9 @@
     "createdAt": "2026-12-18T09:12:50.163Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-oxley-park-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with cool white walls and a timber sill above a low wall."
   },
   {
     "id": "pg-383",
@@ -6331,7 +6877,9 @@
     "createdAt": "2026-12-18T09:12:50.163Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/plastering-living-room-ceiling-walls-set.webp",
+    "featuredImageAlt": "Living room with ceiling and walls set before painting"
   },
   {
     "id": "pg-384",
@@ -6348,7 +6896,9 @@
     "createdAt": "2026-12-18T09:12:50.163Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/exterior-painting-two-storey-rendered-house-exterior-suburban-street.webp",
+    "featuredImageAlt": "Two-storey rendered house exterior on a suburban street"
   },
   {
     "id": "pg-385",
@@ -6365,7 +6915,9 @@
     "createdAt": "2026-12-18T09:12:50.163Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-empty-room-fresh-white-walls-ladders.webp",
+    "featuredImageAlt": "Empty room with fresh white walls and ladders"
   },
   {
     "id": "pg-386",
@@ -6382,7 +6934,9 @@
     "createdAt": "2026-12-18T09:12:50.163Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-peakhurst-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale mushroom walls and a wide opening into a later addition."
   },
   {
     "id": "pg-387",
@@ -6399,7 +6953,9 @@
     "createdAt": "2026-12-18T09:12:50.163Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-pemulwuy-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with soft sand walls and a tall recess wrapping a corner window."
   },
   {
     "id": "pg-388",
@@ -6416,7 +6972,9 @@
     "createdAt": "2026-12-18T09:12:50.163Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-pennant-hills-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with mist grey walls and a picture window with a timber seat."
   },
   {
     "id": "pg-389",
@@ -6433,7 +6991,9 @@
     "createdAt": "2026-12-18T09:12:50.163Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-bedroom-fresh-white-walls-ceiling-fan-black.webp",
+    "featuredImageAlt": "Bedroom with fresh white walls, ceiling fan and black window frame"
   },
   {
     "id": "pg-390",
@@ -6450,7 +7010,9 @@
     "createdAt": "2026-12-18T09:12:50.163Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-penshurst-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with light clay walls and a decorative band above leadlight windows."
   },
   {
     "id": "pg-391",
@@ -6467,7 +7029,9 @@
     "createdAt": "2026-12-18T09:12:50.163Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-petersham-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale oatmeal walls and a cast iron fireplace under a plaster mantel."
   },
   {
     "id": "pg-392",
@@ -6484,7 +7048,9 @@
     "createdAt": "2026-12-18T09:12:50.163Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-phegans-bay-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with soft cream walls and a corner of glass above a sloping garden."
   },
   {
     "id": "pg-393",
@@ -6501,7 +7067,9 @@
     "createdAt": "2026-12-18T09:12:50.163Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-potts-point-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with chalk white walls and a curved wall meeting a picture rail."
   },
   {
     "id": "pg-394",
@@ -6518,7 +7086,9 @@
     "createdAt": "2026-12-18T09:12:50.163Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-dated-timber-kitchen-repainting.webp",
+    "featuredImageAlt": "Dated timber kitchen before repainting"
   },
   {
     "id": "pg-395",
@@ -6535,7 +7105,9 @@
     "createdAt": "2026-12-18T09:12:50.163Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-hallway-drop-sheets-painter-ladder.webp",
+    "featuredImageAlt": "Hallway with drop sheets and painter on a ladder"
   },
   {
     "id": "pg-396",
@@ -6552,7 +7124,9 @@
     "createdAt": "2026-12-18T09:12:50.163Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-punchbowl-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with warm white walls and a full-height opening into a courtyard."
   },
   {
     "id": "pg-397",
@@ -6569,7 +7143,9 @@
     "createdAt": "2026-12-18T09:12:56.171Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-putney-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale oatmeal walls and a recessed bench below a wide window."
   },
   {
     "id": "pg-398",
@@ -6586,7 +7162,9 @@
     "createdAt": "2026-12-18T09:12:56.171Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-pyrmont-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with cool white walls and a broad timber column beside painted plaster."
   },
   {
     "id": "pg-399",
@@ -6603,7 +7181,9 @@
     "createdAt": "2026-12-18T09:12:56.171Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-quakers-hill-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale mushroom walls and a timber pelmet over a sliding door."
   },
   {
     "id": "pg-400",
@@ -6620,7 +7200,9 @@
     "createdAt": "2026-12-18T09:12:56.171Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-queens-park-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with light clay walls and a shared-wall fireplace and timber floor."
   },
   {
     "id": "pg-401",
@@ -6637,7 +7219,9 @@
     "createdAt": "2026-12-18T09:12:56.171Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-ramsgate-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with soft cream walls and a shallow corner bay."
   },
   {
     "id": "pg-402",
@@ -6654,7 +7238,9 @@
     "createdAt": "2026-12-18T09:12:56.171Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-randwick-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale duck-egg blue walls and a plaster arch with floral detailing."
   },
   {
     "id": "pg-403",
@@ -6671,7 +7257,9 @@
     "createdAt": "2026-12-18T09:12:56.171Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-redfern-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with warm white walls and a long dividing wall with an original mantel."
   },
   {
     "id": "pg-404",
@@ -6688,7 +7276,9 @@
     "createdAt": "2026-12-18T09:12:56.171Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-stairwell-fresh-white-walls-carpeted-stairs.webp",
+    "featuredImageAlt": "Stairwell with fresh white walls and carpeted stairs"
   },
   {
     "id": "pg-405",
@@ -6705,7 +7295,9 @@
     "createdAt": "2026-12-18T09:12:56.171Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-rhodes-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale mushroom walls and floor-to-ceiling glass facing a balcony."
   },
   {
     "id": "pg-406",
@@ -6722,7 +7314,9 @@
     "createdAt": "2026-12-18T09:12:56.171Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/exterior-painting-plunge-pool-beside-charcoal-painted-wall-stone.webp",
+    "featuredImageAlt": "Plunge pool beside charcoal painted wall and stone feature"
   },
   {
     "id": "pg-407",
@@ -6739,7 +7333,9 @@
     "createdAt": "2026-12-18T09:12:56.171Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-riverstone-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with oyster white walls and a panelled wall flanking an original window."
   },
   {
     "id": "pg-408",
@@ -6756,7 +7352,9 @@
     "createdAt": "2026-12-18T09:12:56.171Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-living-room-grey-walls-white-shutters-repaint.webp",
+    "featuredImageAlt": "Living room with grey walls and white shutters after a repaint"
   },
   {
     "id": "pg-409",
@@ -6773,7 +7371,9 @@
     "createdAt": "2026-12-18T09:12:56.171Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-rooty-hill-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with off-white walls and a long lounge wall with a shallow arch."
   },
   {
     "id": "pg-410",
@@ -6790,7 +7390,9 @@
     "createdAt": "2026-12-18T09:12:56.171Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-ropes-crossing-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with cool white walls and a deep wall niche for shelving."
   },
   {
     "id": "pg-411",
@@ -6807,7 +7409,9 @@
     "createdAt": "2026-12-18T09:12:56.171Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-rose-bay-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with warm white walls and a curved corner with steel casements."
   },
   {
     "id": "pg-412",
@@ -6824,7 +7428,9 @@
     "createdAt": "2026-12-18T09:12:56.171Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-rosebery-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with muted sage walls and a projecting bay with a timber sill."
   },
   {
     "id": "pg-413",
@@ -6841,7 +7447,9 @@
     "createdAt": "2026-12-18T09:12:56.171Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-roselands-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale grey-green walls and a front window with a wide pelmet."
   },
   {
     "id": "pg-414",
@@ -6858,7 +7466,9 @@
     "createdAt": "2026-12-18T09:12:56.171Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/exterior-painting-plunge-pool-courtyard-charcoal-painted-wall.webp",
+    "featuredImageAlt": "Plunge pool courtyard with charcoal painted wall"
   },
   {
     "id": "pg-415",
@@ -6875,7 +7485,9 @@
     "createdAt": "2026-12-18T09:12:56.171Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-rozelle-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale grey-green walls and a short chimney wall with side alcoves."
   },
   {
     "id": "pg-416",
@@ -6892,7 +7504,9 @@
     "createdAt": "2026-12-18T09:12:56.171Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-rydalmere-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with mist grey walls and a broad door to a side garden."
   },
   {
     "id": "pg-417",
@@ -6909,7 +7523,9 @@
     "createdAt": "2026-12-18T09:12:56.171Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-open-living-area-drop-sheets-repaint.webp",
+    "featuredImageAlt": "Open living area with drop sheets during a repaint"
   },
   {
     "id": "pg-418",
@@ -6926,7 +7542,9 @@
     "createdAt": "2026-12-18T09:12:56.171Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-san-remo-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with oyster white walls and a wall opening onto a garden patio."
   },
   {
     "id": "pg-419",
@@ -6943,7 +7561,9 @@
     "createdAt": "2026-12-18T09:12:56.171Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-sans-souci-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with light stone walls and tall glazing framing bay light."
   },
   {
     "id": "pg-420",
@@ -6960,7 +7580,9 @@
     "createdAt": "2026-12-18T09:12:56.171Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-living-area-mid-repaint-drop-sheets-tools.webp",
+    "featuredImageAlt": "Living area mid repaint with drop sheets and tools"
   },
   {
     "id": "pg-421",
@@ -6977,7 +7599,9 @@
     "createdAt": "2026-12-18T09:12:56.171Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-seaforth-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale duck-egg blue walls and a corner stair with a timber handrail."
   },
   {
     "id": "pg-422",
@@ -6994,7 +7618,9 @@
     "createdAt": "2026-12-18T09:13:02.700Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-silverwater-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with muted sage walls and a high side window along a party wall."
   },
   {
     "id": "pg-423",
@@ -7011,7 +7637,9 @@
     "createdAt": "2026-12-18T09:13:02.700Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-south-penrith-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with light clay walls and a low wall below a louvred window."
   },
   {
     "id": "pg-424",
@@ -7028,7 +7656,9 @@
     "createdAt": "2026-12-18T09:13:02.700Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-spring-farm-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with chalk white walls and a square opening to the family room."
   },
   {
     "id": "pg-425",
@@ -7045,7 +7675,9 @@
     "createdAt": "2026-12-18T09:13:02.700Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-springfield-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with cool white walls and a split-level lounge landing."
   },
   {
     "id": "pg-426",
@@ -7062,7 +7694,9 @@
     "createdAt": "2026-12-18T09:13:02.700Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-springwood-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with mist grey walls and a timber-lined chimney breast."
   },
   {
     "id": "pg-427",
@@ -7079,7 +7713,9 @@
     "createdAt": "2026-12-18T09:13:02.700Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-st-andrews-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with muted eucalyptus green walls and a double opening into the hall."
   },
   {
     "id": "pg-428",
@@ -7096,7 +7732,9 @@
     "createdAt": "2026-12-18T09:13:02.700Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-stanhope-gardens-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale duck-egg blue walls and a broad recess behind the lounge."
   },
   {
     "id": "pg-429",
@@ -7113,7 +7751,9 @@
     "createdAt": "2026-12-18T09:13:02.700Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-stanmore-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with soft cream walls and a patterned ceiling and picture rail."
   },
   {
     "id": "pg-430",
@@ -7130,7 +7770,9 @@
     "createdAt": "2026-12-18T09:13:02.700Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-st-clair-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale taupe walls and a garden-facing wall with sliding doors."
   },
   {
     "id": "pg-431",
@@ -7147,7 +7789,9 @@
     "createdAt": "2026-12-18T09:13:02.700Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-st-helens-park-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with off-white walls and a deep window bay facing native trees."
   },
   {
     "id": "pg-432",
@@ -7164,7 +7808,9 @@
     "createdAt": "2026-12-18T09:13:02.700Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-st-ives-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with chalk white walls and a wide fireplace wall with joinery."
   },
   {
     "id": "pg-433",
@@ -7181,7 +7827,9 @@
     "createdAt": "2026-12-18T09:13:02.700Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-st-leonards-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with muted sage walls and a structural pier between tall windows."
   },
   {
     "id": "pg-434",
@@ -7198,7 +7846,9 @@
     "createdAt": "2026-12-18T09:13:02.700Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-st-marys-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale duck-egg blue walls and a stairwell wall beside a courtyard opening."
   },
   {
     "id": "pg-435",
@@ -7215,7 +7865,9 @@
     "createdAt": "2026-12-18T09:13:02.700Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-stockton-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale taupe walls and a timber-lined front room with sash windows."
   },
   {
     "id": "pg-436",
@@ -7232,7 +7884,9 @@
     "createdAt": "2026-12-18T09:13:02.700Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-strathfield-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with soft grey walls and a broad decorative fireplace surround."
   },
   {
     "id": "pg-437",
@@ -7249,7 +7903,9 @@
     "createdAt": "2026-12-18T09:13:02.700Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-summerland-point-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with warm ivory walls and sliding doors opening onto a broad deck."
   },
   {
     "id": "pg-438",
@@ -7266,7 +7922,9 @@
     "createdAt": "2026-12-18T09:13:02.700Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-surry-hills-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale oatmeal walls and a long lounge opening to a lightwell."
   },
   {
     "id": "pg-439",
@@ -7283,7 +7941,9 @@
     "createdAt": "2026-12-18T09:13:02.700Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-wall-ceiling-corner-exposed-pipe-patching.webp",
+    "featuredImageAlt": "Wall and ceiling corner with exposed pipe before patching"
   },
   {
     "id": "pg-440",
@@ -7300,7 +7960,9 @@
     "createdAt": "2026-12-18T09:13:02.700Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-taren-point-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale blue-grey walls and a wide window facing a sheltered inlet."
   },
   {
     "id": "pg-441",
@@ -7317,7 +7979,9 @@
     "createdAt": "2026-12-18T09:13:02.700Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-terrigal-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with oyster white walls and a bright opening to a coastal deck."
   },
   {
     "id": "pg-442",
@@ -7334,7 +7998,9 @@
     "createdAt": "2026-12-18T09:13:02.700Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-the-entrance-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with soft cream walls and a deep recess by a balcony slider."
   },
   {
     "id": "pg-443",
@@ -7351,7 +8017,9 @@
     "createdAt": "2026-12-18T09:13:02.700Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-room-fresh-walls-black-door-frame-floor.webp",
+    "featuredImageAlt": "Room with fresh walls and black door frame, floor protected"
   },
   {
     "id": "pg-444",
@@ -7368,7 +8036,9 @@
     "createdAt": "2026-12-18T09:13:02.700Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-the-ponds-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale taupe walls and a stepped wall under a stair."
   },
   {
     "id": "pg-445",
@@ -7385,7 +8055,9 @@
     "createdAt": "2026-12-18T09:13:02.700Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-thornleigh-job.webp",
+    "featuredImageAlt": "A painter gathers a canvas drop sheet by a timber-framed opening into the dining room."
   },
   {
     "id": "pg-446",
@@ -7402,7 +8074,9 @@
     "createdAt": "2026-12-18T09:13:02.700Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-toongabbie-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with eggshell white walls and a return wall beside a small tiled entry."
   },
   {
     "id": "pg-447",
@@ -7419,7 +8093,9 @@
     "createdAt": "2026-12-18T09:13:09.389Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-toukley-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with warm white walls and a row of timber casements."
   },
   {
     "id": "pg-448",
@@ -7436,7 +8112,9 @@
     "createdAt": "2026-12-18T09:13:09.389Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-tuggerah-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with soft sand walls and a recessed opening onto a rear patio."
   },
   {
     "id": "pg-449",
@@ -7453,7 +8131,9 @@
     "createdAt": "2026-12-18T09:13:09.389Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-turramurra-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with warm white walls and a panelled fireplace and side window."
   },
   {
     "id": "pg-450",
@@ -7470,7 +8150,9 @@
     "createdAt": "2026-12-18T09:13:09.389Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-ultimo-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale duck-egg blue walls and a tall front window beside a narrow hall."
   },
   {
     "id": "pg-451",
@@ -7487,7 +8169,9 @@
     "createdAt": "2026-12-18T09:13:09.389Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-umina-beach-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale blue-grey walls and a shallow sill below a broad window."
   },
   {
     "id": "pg-452",
@@ -7504,7 +8188,9 @@
     "createdAt": "2026-12-18T09:13:09.389Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-villawood-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with soft sand walls and a long sill facing a small lawn."
   },
   {
     "id": "pg-453",
@@ -7521,7 +8207,9 @@
     "createdAt": "2026-12-18T09:13:09.389Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-wahroonga-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale mushroom walls and a built-in seat beneath casement windows."
   },
   {
     "id": "pg-454",
@@ -7538,7 +8226,9 @@
     "createdAt": "2026-12-18T09:13:09.389Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-wallsend-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with mist grey walls and a central fireplace and wide floorboards."
   },
   {
     "id": "pg-455",
@@ -7555,7 +8245,9 @@
     "createdAt": "2026-12-18T09:13:09.389Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-wamberal-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with light clay walls and a raked ceiling above deck doors."
   },
   {
     "id": "pg-456",
@@ -7572,7 +8264,9 @@
     "createdAt": "2026-12-18T09:13:09.389Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-waratah-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with light clay walls and a timber fireplace with a simple mantel."
   },
   {
     "id": "pg-457",
@@ -7589,7 +8283,9 @@
     "createdAt": "2026-12-18T09:13:09.389Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-warnervale-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with light clay walls and an open lounge with a garden-facing recess."
   },
   {
     "id": "pg-458",
@@ -7606,7 +8302,9 @@
     "createdAt": "2026-12-18T09:13:09.389Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-waterloo-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with light stone walls and a ceiling rose over a narrow living space."
   },
   {
     "id": "pg-459",
@@ -7623,7 +8321,9 @@
     "createdAt": "2026-12-18T09:13:09.389Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-wentworth-point-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with oyster white walls and a long window wall facing a winter garden."
   },
   {
     "id": "pg-460",
@@ -7640,7 +8340,9 @@
     "createdAt": "2026-12-18T09:13:09.389Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-wentworthville-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with light clay walls and a painted hearth flanked by shelves."
   },
   {
     "id": "pg-461",
@@ -7657,7 +8359,9 @@
     "createdAt": "2026-12-18T09:13:09.389Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-westleigh-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with off-white walls and a timber-lined ceiling with high windows."
   },
   {
     "id": "pg-462",
@@ -7674,7 +8378,9 @@
     "createdAt": "2026-12-18T09:13:09.389Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-westmead-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with mist grey walls and a wide doorway to a central hallway."
   },
   {
     "id": "pg-463",
@@ -7691,7 +8397,9 @@
     "createdAt": "2026-12-18T09:13:09.389Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-west-pennant-hills-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with light clay walls and a long wall with paired windows."
   },
   {
     "id": "pg-464",
@@ -7708,7 +8416,9 @@
     "createdAt": "2026-12-18T09:13:09.389Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-wetherill-park-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with light stone walls and a long wall with a narrow window."
   },
   {
     "id": "pg-465",
@@ -7725,7 +8435,9 @@
     "createdAt": "2026-12-18T09:13:09.389Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-wheeler-heights-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with soft cream walls and a deep picture window looking over trees."
   },
   {
     "id": "pg-466",
@@ -7742,7 +8454,9 @@
     "createdAt": "2026-12-18T09:13:09.389Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-wiley-park-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with soft sand walls and a high plaster frieze above a doorway."
   },
   {
     "id": "pg-467",
@@ -7759,7 +8473,9 @@
     "createdAt": "2026-12-18T09:13:09.389Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-willoughby-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with chalk white walls and a leadlight window with a timber seat."
   },
   {
     "id": "pg-468",
@@ -7776,7 +8492,9 @@
     "createdAt": "2026-12-18T09:13:09.389Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-windsor-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with muted sage walls and a wide timber doorway and tall ceiling."
   },
   {
     "id": "pg-469",
@@ -7793,7 +8511,9 @@
     "createdAt": "2026-12-18T09:13:09.389Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-winmalee-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with chalk white walls and a raked ceiling over a wide lounge."
   },
   {
     "id": "pg-470",
@@ -7810,7 +8530,9 @@
     "createdAt": "2026-12-18T09:13:09.389Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-winston-hills-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with soft cream walls and a central archway into the dining area."
   },
   {
     "id": "pg-471",
@@ -7827,7 +8549,9 @@
     "createdAt": "2026-12-18T09:13:09.389Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-wolli-creek-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with pale taupe walls and a full-height glazed corner."
   },
   {
     "id": "pg-472",
@@ -7844,7 +8568,9 @@
     "createdAt": "2026-12-18T09:13:15.262Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:08.909Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-woolloomooloo-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with oyster white walls and a painted partition between heavy timber beams."
   },
   {
     "id": "pg-473",
@@ -7861,7 +8587,9 @@
     "createdAt": "2026-12-18T09:13:15.262Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:08.909Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-woongarrah-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with mist grey walls and a broad wall wrapping a media recess."
   },
   {
     "id": "pg-474",
@@ -7878,7 +8606,9 @@
     "createdAt": "2026-12-18T09:13:15.262Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:08.909Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-woronora-heights-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with oyster white walls and a corner window facing treetops."
   },
   {
     "id": "pg-475",
@@ -7895,7 +8625,9 @@
     "createdAt": "2026-12-18T09:13:15.262Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:08.909Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-woy-woy-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with off-white walls and a timber dado below high windows."
   },
   {
     "id": "pg-476",
@@ -7912,7 +8644,9 @@
     "createdAt": "2026-12-18T09:13:15.262Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:08.909Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-wyoming-job.webp",
+    "featuredImageAlt": "Worker folding a dust sheet by a newly painted wall in a sunlit room with a timber ceiling."
   },
   {
     "id": "pg-477",
@@ -7929,7 +8663,9 @@
     "createdAt": "2026-12-18T09:13:15.262Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:08.909Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/painter-wyong-job.webp",
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with light stone walls and a tall timber architrave around a sash window."
   },
   {
     "id": "pg-478",
@@ -7946,7 +8682,9 @@
     "createdAt": "2026-12-18T09:13:37.508Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:15.552Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/plastering-arncliffe-job.webp",
+    "featuredImageAlt": "Repaired ceiling and small cove cornice above off-white walls in the front lounge"
   },
   {
     "id": "pg-479",
@@ -7963,7 +8701,9 @@
     "createdAt": "2026-12-18T09:13:37.508Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:15.552Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/plastering-artarmon-job.webp",
+    "featuredImageAlt": "Repaired ceiling and swept cove cornice above sand walls in the sunroom"
   },
   {
     "id": "pg-480",
@@ -7980,7 +8720,9 @@
     "createdAt": "2026-12-18T09:13:37.508Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:15.552Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/plastering-ashfield-job.webp",
+    "featuredImageAlt": "Repaired ceiling and shallow scalloped cornice above pale putty walls in the dining room"
   },
   {
     "id": "pg-481",
@@ -7997,7 +8739,9 @@
     "createdAt": "2026-12-18T09:13:37.508Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:15.552Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/plastering-asquith-job.webp",
+    "featuredImageAlt": "Repaired ceiling and shallow scalloped cornice above duck-egg blue walls in the back bedroom"
   },
   {
     "id": "pg-482",
@@ -8014,7 +8758,9 @@
     "createdAt": "2026-12-18T09:13:37.508Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:15.552Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/plastering-auburn-job.webp",
+    "featuredImageAlt": "Repaired ceiling and stepped cornice above duck-egg blue walls in the entry hall"
   },
   {
     "id": "pg-483",
@@ -8031,7 +8777,9 @@
     "createdAt": "2026-12-18T09:13:37.508Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:15.552Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/ceiling-repair-suspended-ceiling-bulkhead-above-supermarket-aisle.webp",
+    "featuredImageAlt": "Suspended ceiling bulkhead above a supermarket aisle"
   },
   {
     "id": "pg-484",
@@ -8048,7 +8796,9 @@
     "createdAt": "2026-12-18T09:13:37.508Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:15.552Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/plastering-balgowlah-heights-job.webp",
+    "featuredImageAlt": "Repaired ceiling and wide cove cornice above muted eucalyptus walls in the family room"
   },
   {
     "id": "pg-485",
@@ -8065,7 +8815,9 @@
     "createdAt": "2026-12-18T09:13:37.508Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:15.552Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/plastering-balmain-job.webp",
+    "featuredImageAlt": "Repaired ceiling and low-relief cornice above oyster walls in the front parlour"
   },
   {
     "id": "pg-486",
@@ -8082,7 +8834,9 @@
     "createdAt": "2026-12-18T09:13:37.508Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:15.552Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/plastering-small-office-plaster-set-walls-ceiling-opening.webp",
+    "featuredImageAlt": "Small office with plaster set walls and ceiling opening"
   },
   {
     "id": "pg-487",
@@ -8099,7 +8853,9 @@
     "createdAt": "2026-12-18T09:13:37.508Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:15.552Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/plastering-wall-plasterboard-joints-set-around-blue-window.webp",
+    "featuredImageAlt": "Wall with plasterboard joints set around a blue window frame"
   },
   {
     "id": "pg-488",
@@ -8116,7 +8872,9 @@
     "createdAt": "2026-12-18T09:13:37.508Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:15.552Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/plastering-bass-hill-job.webp",
+    "featuredImageAlt": "Repaired ceiling and simple concave cornice above mist grey walls in the kitchen"
   },
   {
     "id": "pg-489",
@@ -8133,7 +8891,9 @@
     "createdAt": "2026-12-18T09:13:37.508Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:15.552Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/plastering-bateau-bay-job.webp",
+    "featuredImageAlt": "Repaired ceiling and slim two-step cornice above light taupe walls in the living room"
   },
   {
     "id": "pg-490",
@@ -8150,7 +8910,9 @@
     "createdAt": "2026-12-18T09:13:37.508Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:15.552Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/plastering-commercial-floor-ceiling-joints-set-windows-along.webp",
+    "featuredImageAlt": "Commercial floor with ceiling joints set and windows along one side"
   },
   {
     "id": "pg-491",
@@ -8167,7 +8929,9 @@
     "createdAt": "2026-12-18T09:13:37.508Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:18:15.552Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/plastering-beaumont-hills-job.webp",
+    "featuredImageAlt": "Repaired ceiling and shallow scalloped cornice above oyster walls in the upstairs landing"
   },
   {
     "id": "pg-492",
@@ -12195,7 +12959,9 @@
     "createdAt": "2026-12-18T09:15:14.259Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:19.022Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/exterior-painting-weatherboard-wall-window-frame-close-up-sky.webp",
+    "featuredImageAlt": "Weatherboard wall and window frame close up, sky behind"
   },
   {
     "id": "pg-729",
@@ -12211,7 +12977,9 @@
     "createdAt": "2026-12-18T09:15:14.259Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:19.022Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/bathroom-demolition-photo.webp",
+    "featuredImageAlt": "Bathroom stripped back to timber framing and exposed pipework."
   },
   {
     "id": "pg-730",
@@ -12227,7 +12995,9 @@
     "createdAt": "2026-12-18T09:15:14.259Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:19.022Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/door-painting-black-painted-door-dark-commercial-bathroom.webp",
+    "featuredImageAlt": "Black painted door in a dark commercial bathroom"
   },
   {
     "id": "pg-731",
@@ -12243,7 +13013,9 @@
     "createdAt": "2026-12-18T09:15:14.259Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:19.022Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/ceiling-repair-retail-ceiling-tiles-removed-services-exposed.webp",
+    "featuredImageAlt": "Retail ceiling with tiles removed and services exposed"
   },
   {
     "id": "pg-732",
@@ -12259,7 +13031,9 @@
     "createdAt": "2026-12-18T09:15:14.259Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:19.022Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/plastering-ceiling-sheets-set-joints-painter-working-below.webp",
+    "featuredImageAlt": "Ceiling sheets set at the joints, painter working below"
   },
   {
     "id": "pg-733",
@@ -12275,7 +13049,9 @@
     "createdAt": "2026-12-18T09:15:14.259Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:19.022Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/door-painting-red-door-mint-walls-white-cornice.webp",
+    "featuredImageAlt": "Red door and mint walls with white cornice after painting"
   },
   {
     "id": "pg-734",
@@ -12291,7 +13067,9 @@
     "createdAt": "2026-12-18T09:15:14.259Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:19.022Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/feature-wall-dining-room-curved-plaster-feature-wall-led.webp",
+    "featuredImageAlt": "Dining room with a curved plaster feature wall and LED lighting after painting"
   },
   {
     "id": "pg-735",
@@ -12307,7 +13085,9 @@
     "createdAt": "2026-12-18T09:15:14.259Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:19.022Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/exterior-painting-two-storey-home-resurfaced-driveway-front-view.webp",
+    "featuredImageAlt": "Two-storey home with resurfaced driveway, front view"
   },
   {
     "id": "pg-736",
@@ -12323,7 +13103,9 @@
     "createdAt": "2026-12-18T09:15:14.259Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:19.022Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/fence-demolition-photo.webp",
+    "featuredImageAlt": "Worker levering a weathered timber paling off a backyard fence."
   },
   {
     "id": "pg-737",
@@ -12339,7 +13121,9 @@
     "createdAt": "2026-12-18T09:15:14.259Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:19.022Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/fence-painting-photo.webp",
+    "featuredImageAlt": "Charcoal paint on a timber paling fence beside a brick garden path."
   },
   {
     "id": "pg-738",
@@ -12355,7 +13139,9 @@
     "createdAt": "2026-12-18T09:15:14.259Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:19.022Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/exterior-painting-two-storey-brick-cladding-home-street-garage.webp",
+    "featuredImageAlt": "Two-storey brick and cladding home from the street with garage"
   },
   {
     "id": "pg-739",
@@ -12371,7 +13157,9 @@
     "createdAt": "2026-12-18T09:15:14.259Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:19.022Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/door-painting-painter-preparing-large-roller-shutter-between-red.webp",
+    "featuredImageAlt": "Painter preparing a large roller shutter between red walls"
   },
   {
     "id": "pg-740",
@@ -12387,7 +13175,9 @@
     "createdAt": "2026-12-18T09:15:14.259Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:19.022Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/plastering-small-room-sheeted-plasterboard-window.webp",
+    "featuredImageAlt": "Small room sheeted in plasterboard with window"
   },
   {
     "id": "pg-741",
@@ -12403,7 +13193,9 @@
     "createdAt": "2026-12-18T09:15:14.259Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:19.022Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-open-plan-living-room-dark-herringbone-floors.webp",
+    "featuredImageAlt": "Open plan living room with dark herringbone floors and fresh walls"
   },
   {
     "id": "pg-742",
@@ -12419,7 +13211,9 @@
     "createdAt": "2026-12-18T09:15:14.259Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:19.022Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/ceiling-repair-ceiling-stripped-back-framing-insulation-hallway.webp",
+    "featuredImageAlt": "Ceiling stripped back to framing and insulation in a hallway"
   },
   {
     "id": "pg-743",
@@ -12435,7 +13229,9 @@
     "createdAt": "2026-12-18T09:15:14.259Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:19.022Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-small-cupboard-space-fresh-white-paint.webp",
+    "featuredImageAlt": "Small cupboard space with fresh white paint"
   },
   {
     "id": "pg-744",
@@ -12451,7 +13247,9 @@
     "createdAt": "2026-12-18T09:15:14.259Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:19.022Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/ceiling-repair-kitchen-ceiling-removed-rafters-renovation.webp",
+    "featuredImageAlt": "Kitchen with ceiling removed to the rafters during renovation"
   },
   {
     "id": "pg-745",
@@ -12467,7 +13265,9 @@
     "createdAt": "2026-12-18T09:15:14.259Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:17:19.022Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/interior-painting-laundry-fresh-white-walls.webp",
+    "featuredImageAlt": "Laundry with fresh white walls"
   },
   {
     "id": "pg-746",
