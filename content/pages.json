@@ -6021,7 +6021,7 @@
   },
   {
     "id": "pg-338",
-    "path": "/residential-painting-2",
+    "path": "/residential-painting",
     "type": "industry",
     "title": "Residential Painting Sydney | Homes, Units & Rentals",
     "seoTitle": "Residential Painting Sydney | Homes, Units & Rentals",
@@ -6029,11 +6029,12 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T01:23:58.347Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:23:58.347Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T01:27:57.427Z",
+    "updatedBy": "derek",
+    "category": "Services"
   },
   {
     "id": "pg-449",
