@@ -122,13 +122,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T08:34:03.104Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:26:55.879Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:24:21.242Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/strata-painting-long-common-area-corridor-fresh-white-walls.webp",
-    "featuredImageAlt": "Long common area corridor with fresh white walls"
+    "featuredImageAlt": "Long common area corridor with fresh white walls",
+    "isHome": false
   },
   {
     "id": "pg-10",
