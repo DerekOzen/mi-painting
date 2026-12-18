@@ -12610,5 +12610,53 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-18T09:15:14.259Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-753",
+    "path": "/timber-varnish",
+    "type": "service",
+    "title": "Timber Varnish & Deck Restoration Sydney | Mi Painting",
+    "seoTitle": "Timber Varnish & Deck Restoration Sydney | Mi Painting",
+    "seoDescription": "Timber varnishing, staining and deck restoration across Sydney. We sand, clean and coat decks, pergolas and joinery to protect them from sun and rain.",
+    "layout": "mockup",
+    "headerPartId": "header-6",
+    "footerPartId": "footer-6",
+    "status": "draft",
+    "createdAt": "2026-12-18T09:15:22.096Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-18T09:15:22.096Z",
+    "updatedBy": "derek"
+  },
+  {
+    "id": "pg-754",
+    "path": "/wall-demolition",
+    "type": "service",
+    "title": "Wall Demolition Sydney | Non-Structural Walls",
+    "seoTitle": "Wall Demolition Sydney | Non-Structural Walls",
+    "seoDescription": "Wall demolition in Sydney for non-structural internal walls, taken out cleanly for open-plan living. Free on-site quote from licensed trades.",
+    "layout": "mockup",
+    "headerPartId": "header-6",
+    "footerPartId": "footer-6",
+    "status": "draft",
+    "createdAt": "2026-12-18T09:15:22.096Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-18T09:15:22.096Z",
+    "updatedBy": "derek"
+  },
+  {
+    "id": "pg-755",
+    "path": "/wallpaper-installation",
+    "type": "service",
+    "title": "Wallpapering Sydney | Wallpaper Installers",
+    "seoTitle": "Wallpapering Sydney | Wallpaper Installers",
+    "seoDescription": "Wallpaper installers in Sydney for feature walls and full rooms, plus careful wallpaper removal and wall prep. Patterns matched and seams sealed.",
+    "layout": "mockup",
+    "headerPartId": "header-6",
+    "footerPartId": "footer-6",
+    "status": "draft",
+    "createdAt": "2026-12-18T09:15:22.096Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-18T09:15:22.096Z",
+    "updatedBy": "derek"
   }
 ]
