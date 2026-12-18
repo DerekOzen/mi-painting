@@ -5953,10 +5953,11 @@
     "layout": "mockup",
     "headerPartId": "header-6",
     "footerPartId": "footer-6",
-    "status": "draft",
-    "updatedAt": "2026-12-18T00:31:29.957Z",
+    "status": "deleted",
+    "updatedAt": "2026-12-18T01:10:16.830Z",
     "updatedBy": "derek",
     "createdAt": "2026-12-18T00:31:29.957Z",
-    "createdBy": "derek"
+    "createdBy": "derek",
+    "isHome": false
   }
 ]
