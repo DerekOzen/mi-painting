@@ -70,10 +70,11 @@
     "status": "published",
     "createdAt": "2026-12-18T09:09:52.872Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T09:17:41.172Z",
+    "updatedAt": "2026-12-18T22:12:21.093Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/commercial-painting-childcare-entry-freshly-painted-walls-posts.webp",
-    "featuredImageAlt": "Childcare entry with freshly painted walls and posts"
+    "featuredImageAlt": "Childcare entry with freshly painted walls and posts",
+    "isBlogIndex": true
   },
   {
     "id": "pg-7",
