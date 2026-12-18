@@ -478,14 +478,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:37:11.363Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:36:17.651Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/interior-painting-living-room-ceiling-rose-chandelier-furniture-bunched.webp",
-    "featuredImageAlt": "Living room with ceiling rose and chandelier, furniture bunched"
+    "featuredImageAlt": "Living room with ceiling rose and chandelier, furniture bunched",
+    "isHome": false
   },
   {
     "id": "pg-44",
@@ -497,14 +498,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:37:11.363Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:36:56.240Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/interior-painting-room-fresh-grey-walls-white-door-frame.webp",
-    "featuredImageAlt": "Room with fresh grey walls and white door frame"
+    "featuredImageAlt": "Room with fresh grey walls and white door frame",
+    "isHome": false
   },
   {
     "id": "pg-45",
@@ -516,14 +518,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:37:11.363Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:37:18.624Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/interior-painting-living-room-mustard-yellow-feature-wall.webp",
-    "featuredImageAlt": "Living room with mustard yellow feature wall after painting"
+    "featuredImageAlt": "Living room with mustard yellow feature wall after painting",
+    "isHome": false
   },
   {
     "id": "pg-46",
@@ -535,14 +538,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:37:11.363Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:37:32.308Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/interior-painting-hallway-masking-tape-frames-ready-paint.webp",
-    "featuredImageAlt": "Hallway with masking tape on frames ready to paint"
+    "featuredImageAlt": "Hallway with masking tape on frames ready to paint",
+    "isHome": false
   },
   {
     "id": "pg-47",
@@ -554,14 +558,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:37:11.363Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:38:00.370Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/interior-painting-bedroom-painted-deep-teal-ceiling-fan.webp",
-    "featuredImageAlt": "Bedroom painted deep teal with ceiling fan"
+    "featuredImageAlt": "Bedroom painted deep teal with ceiling fan",
+    "isHome": false
   },
   {
     "id": "pg-48",
@@ -573,14 +578,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:37:11.363Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:38:16.141Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/interior-painting-kitchen-island-living-area-mid-project.webp",
-    "featuredImageAlt": "Kitchen island and living area mid project"
+    "featuredImageAlt": "Kitchen island and living area mid project",
+    "isHome": false
   },
   {
     "id": "pg-49",
@@ -592,14 +598,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:37:11.363Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:39:29.522Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/interior-painting-room-corner-blue-feature-wall-white-cornice.webp",
-    "featuredImageAlt": "Room corner with blue feature wall and white cornice"
+    "featuredImageAlt": "Room corner with blue feature wall and white cornice",
+    "isHome": false
   },
   {
     "id": "pg-50",
@@ -611,14 +618,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:37:11.363Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:39:42.443Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/interior-painting-room-tools-drop-sheets.webp",
-    "featuredImageAlt": "Room with tools and drop sheets during painting"
+    "featuredImageAlt": "Room with tools and drop sheets during painting",
+    "isHome": false
   },
   {
     "id": "pg-51",
@@ -630,14 +638,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:37:11.363Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:41:18.632Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/interior-painting-bright-room-fresh-white-walls-windows.webp",
-    "featuredImageAlt": "Bright room with fresh white walls and windows"
+    "featuredImageAlt": "Bright room with fresh white walls and windows",
+    "isHome": false
   },
   {
     "id": "pg-52",
@@ -649,14 +658,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:37:11.363Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:41:24.377Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/interior-painting-kitchen-living-area-mid-project-furniture-stacked.webp",
-    "featuredImageAlt": "Kitchen and living area mid project with furniture stacked"
+    "featuredImageAlt": "Kitchen and living area mid project with furniture stacked",
+    "isHome": false
   },
   {
     "id": "pg-53",
@@ -668,14 +678,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:37:11.363Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:41:31.767Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/interior-painting-bedroom-living-area-grey-walls.webp",
-    "featuredImageAlt": "Bedroom and living area with grey walls after painting"
+    "featuredImageAlt": "Bedroom and living area with grey walls after painting",
+    "isHome": false
   },
   {
     "id": "pg-54",
@@ -687,14 +698,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:37:11.363Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:41:44.768Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/interior-painting-corridor-fresh-white-walls-masking.webp",
-    "featuredImageAlt": "Corridor with fresh white walls and masking"
+    "featuredImageAlt": "Corridor with fresh white walls and masking",
+    "isHome": false
   },
   {
     "id": "pg-55",
@@ -706,14 +718,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:37:11.363Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:42:52.224Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/interior-painting-living-room-fresh-grey-walls-large-window.webp",
-    "featuredImageAlt": "Living room with fresh grey walls and large window"
+    "featuredImageAlt": "Living room with fresh grey walls and large window",
+    "isHome": false
   },
   {
     "id": "pg-56",
@@ -725,14 +738,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:37:11.363Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:44:50.906Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/interior-painting-room-fresh-white-walls-white-door-timber.webp",
-    "featuredImageAlt": "Room with fresh white walls and white door, timber floor"
+    "featuredImageAlt": "Room with fresh white walls and white door, timber floor",
+    "isHome": false
   },
   {
     "id": "pg-57",
@@ -744,14 +758,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:37:11.363Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:44:43.698Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/interior-painting-room-fresh-white-ceiling-walls-built-joinery.webp",
-    "featuredImageAlt": "Room with fresh white ceiling and walls, built-in joinery"
+    "featuredImageAlt": "Room with fresh white ceiling and walls, built-in joinery",
+    "isHome": false
   },
   {
     "id": "pg-58",
@@ -763,14 +778,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:37:11.363Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:45:18.014Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/interior-painting-empty-room-fresh-white-walls-ladders.webp",
-    "featuredImageAlt": "Empty room with fresh white walls and ladders"
+    "featuredImageAlt": "Empty room with fresh white walls and ladders",
+    "isHome": false
   },
   {
     "id": "pg-59",
@@ -782,14 +798,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:37:11.363Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:45:25.159Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/interior-painting-bedroom-fresh-white-walls-ceiling-fan-black.webp",
-    "featuredImageAlt": "Bedroom with fresh white walls, ceiling fan and black window frame"
+    "featuredImageAlt": "Bedroom with fresh white walls, ceiling fan and black window frame",
+    "isHome": false
   },
   {
     "id": "pg-60",
@@ -801,14 +818,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:37:11.363Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:46:11.717Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/interior-painting-open-living-area-drop-sheets-repaint.webp",
-    "featuredImageAlt": "Open living area with drop sheets during a repaint"
+    "featuredImageAlt": "Open living area with drop sheets during a repaint",
+    "isHome": false
   },
   {
     "id": "pg-61",
@@ -820,14 +838,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:37:11.363Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:47:14.167Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/interior-painting-wall-ceiling-corner-exposed-pipe-patching.webp",
-    "featuredImageAlt": "Wall and ceiling corner with exposed pipe before patching"
+    "featuredImageAlt": "Wall and ceiling corner with exposed pipe before patching",
+    "isHome": false
   },
   {
     "id": "pg-62",
@@ -839,14 +858,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:37:11.363Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:47:26.956Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/interior-painting-room-fresh-walls-black-door-frame-floor.webp",
-    "featuredImageAlt": "Room with fresh walls and black door frame, floor protected"
+    "featuredImageAlt": "Room with fresh walls and black door frame, floor protected",
+    "isHome": false
   },
   {
     "id": "pg-84",
@@ -858,14 +878,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:00.429Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:35:48.645Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/exterior-painting-plunge-pool-area-walls-being-painted-equipment.webp",
-    "featuredImageAlt": "Plunge pool area with walls being painted, equipment on site"
+    "featuredImageAlt": "Plunge pool area with walls being painted, equipment on site",
+    "isHome": false
   },
   {
     "id": "pg-85",
@@ -877,14 +898,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:00.429Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:36:04.210Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/painting-preparation-room-furniture-under-plastic-drop-sheets.webp",
-    "featuredImageAlt": "Room with furniture under plastic and drop sheets"
+    "featuredImageAlt": "Room with furniture under plastic and drop sheets",
+    "isHome": false
   },
   {
     "id": "pg-86",
@@ -896,14 +918,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:00.429Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:36:10.735Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/staircase-painting-painter-brushing-white-stair-balusters.webp",
-    "featuredImageAlt": "Painter brushing white stair balusters"
+    "featuredImageAlt": "Painter brushing white stair balusters",
+    "isHome": false
   },
   {
     "id": "pg-87",
@@ -915,14 +938,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:00.429Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:36:32.393Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/commercial-painting-commercial-interior-mid-fit-out-mint-feature.webp",
-    "featuredImageAlt": "Commercial interior mid fit-out with mint feature wall"
+    "featuredImageAlt": "Commercial interior mid fit-out with mint feature wall",
+    "isHome": false
   },
   {
     "id": "pg-88",
@@ -934,14 +958,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:00.429Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:36:40.070Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/commercial-painting-commercial-building-charcoal-red-cladding-landscaped-verge.webp",
-    "featuredImageAlt": "Commercial building with charcoal and red cladding, landscaped verge"
+    "featuredImageAlt": "Commercial building with charcoal and red cladding, landscaped verge",
+    "isHome": false
   },
   {
     "id": "pg-89",
@@ -953,14 +978,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:00.429Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:36:48.084Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/interior-painting-room-cornice-fresh-cream-walls-ceiling-fan.webp",
-    "featuredImageAlt": "Room with cornice and fresh cream walls, ceiling fan"
+    "featuredImageAlt": "Room with cornice and fresh cream walls, ceiling fan",
+    "isHome": false
   },
   {
     "id": "pg-90",
@@ -972,14 +998,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:00.429Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:37:04.043Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/painting-preparation-shelving-wrapped-plastic-repaint.webp",
-    "featuredImageAlt": "Shelving wrapped in plastic during a repaint"
+    "featuredImageAlt": "Shelving wrapped in plastic during a repaint",
+    "isHome": false
   },
   {
     "id": "pg-91",
@@ -991,14 +1018,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:00.429Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:37:11.253Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/staircase-painting-stair-landing-hallway-two-storey-home.webp",
-    "featuredImageAlt": "Stair landing and hallway in a two-storey home"
+    "featuredImageAlt": "Stair landing and hallway in a two-storey home",
+    "isHome": false
   },
   {
     "id": "pg-92",
@@ -1010,14 +1038,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:00.429Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:37:25.868Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/staircase-painting-white-curved-stair-rail-painted-commercial-fit.webp",
-    "featuredImageAlt": "White curved stair rail painted in a commercial fit-out"
+    "featuredImageAlt": "White curved stair rail painted in a commercial fit-out",
+    "isHome": false
   },
   {
     "id": "pg-93",
@@ -1029,14 +1058,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:00.429Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:37:40.583Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/door-painting-black-painted-door-tiles-commercial-bathroom-entry.webp",
-    "featuredImageAlt": "Black painted door and tiles in a commercial bathroom entry"
+    "featuredImageAlt": "Black painted door and tiles in a commercial bathroom entry",
+    "isHome": false
   },
   {
     "id": "pg-94",
@@ -1048,14 +1078,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:00.429Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:37:47.207Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/exterior-painting-backyard-studio-charcoal-cladding-mid-construction.webp",
-    "featuredImageAlt": "Backyard studio with charcoal cladding mid construction"
+    "featuredImageAlt": "Backyard studio with charcoal cladding mid construction",
+    "isHome": false
   },
   {
     "id": "pg-95",
@@ -1067,14 +1098,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:00.429Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:37:53.322Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/exterior-painting-weatherboard-cottage-red-roof-across-green-lawn.webp",
-    "featuredImageAlt": "Weatherboard cottage with red roof across a green lawn"
+    "featuredImageAlt": "Weatherboard cottage with red roof across a green lawn",
+    "isHome": false
   },
   {
     "id": "pg-96",
@@ -1086,14 +1118,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:00.429Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:38:06.954Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/interior-painting-bedroom-fresh-grey-walls-black-window-frames.webp",
-    "featuredImageAlt": "Bedroom with fresh grey walls and black window frames"
+    "featuredImageAlt": "Bedroom with fresh grey walls and black window frames",
+    "isHome": false
   },
   {
     "id": "pg-97",
@@ -1105,14 +1138,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:00.429Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:38:22.965Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/painting-preparation-commercial-kitchen-equipment-wrapped.webp",
-    "featuredImageAlt": "Commercial kitchen equipment wrapped before painting"
+    "featuredImageAlt": "Commercial kitchen equipment wrapped before painting",
+    "isHome": false
   },
   {
     "id": "pg-98",
@@ -1124,14 +1158,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:00.429Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:38:29.275Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/painting-preparation-hallway-drop-sheets-laid.webp",
-    "featuredImageAlt": "Hallway with drop sheets laid during painting"
+    "featuredImageAlt": "Hallway with drop sheets laid during painting",
+    "isHome": false
   },
   {
     "id": "pg-99",
@@ -1143,14 +1178,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:00.429Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:38:35.959Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/interior-painting-narrow-room-fresh-walls-floor-protection-glazed.webp",
-    "featuredImageAlt": "Narrow room with fresh walls and floor protection by a glazed door"
+    "featuredImageAlt": "Narrow room with fresh walls and floor protection by a glazed door",
+    "isHome": false
   },
   {
     "id": "pg-100",
@@ -1162,14 +1198,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:00.429Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:38:48.000Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/commercial-painting-red-timber-look-feature-walls-commercial-entrance.webp",
-    "featuredImageAlt": "Red and timber-look feature walls at a commercial entrance"
+    "featuredImageAlt": "Red and timber-look feature walls at a commercial entrance",
+    "isHome": false
   },
   {
     "id": "pg-101",
@@ -1181,14 +1218,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:00.429Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:38:54.165Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/staircase-painting-white-painted-stair-balustrade-protected-drop-sheets.webp",
-    "featuredImageAlt": "White painted stair balustrade protected with drop sheets"
+    "featuredImageAlt": "White painted stair balustrade protected with drop sheets",
+    "isHome": false
   },
   {
     "id": "pg-102",
@@ -1200,14 +1238,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:00.429Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:39:00.936Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/commercial-painting-painted-blockwork-corridor-grey-doors.webp",
-    "featuredImageAlt": "Painted blockwork corridor with grey doors"
+    "featuredImageAlt": "Painted blockwork corridor with grey doors",
+    "isHome": false
   },
   {
     "id": "pg-103",
@@ -1219,14 +1258,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:00.429Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:39:07.625Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/painting-preparation-corridor-plastic-protection-painter-archway.webp",
-    "featuredImageAlt": "Corridor with plastic protection and painter at an archway"
+    "featuredImageAlt": "Corridor with plastic protection and painter at an archway",
+    "isHome": false
   },
   {
     "id": "pg-104",
@@ -1238,14 +1278,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:00.429Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:39:15.465Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/interior-painting-room-fresh-walls-dark-timber-door-flooring.webp",
-    "featuredImageAlt": "Room with fresh walls and dark timber door before flooring"
+    "featuredImageAlt": "Room with fresh walls and dark timber door before flooring",
+    "isHome": false
   },
   {
     "id": "pg-105",
@@ -1257,14 +1298,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:00.429Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:39:23.147Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/commercial-painting-commercial-exterior-ladders-repaint.webp",
-    "featuredImageAlt": "Commercial exterior with ladders during repaint"
+    "featuredImageAlt": "Commercial exterior with ladders during repaint",
+    "isHome": false
   },
   {
     "id": "pg-106",
@@ -1276,14 +1318,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:00.429Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:39:36.035Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/exterior-painting-narrow-side-path-beside-white-weatherboard-wall.webp",
-    "featuredImageAlt": "Narrow side path beside a white weatherboard wall"
+    "featuredImageAlt": "Narrow side path beside a white weatherboard wall",
+    "isHome": false
   },
   {
     "id": "pg-107",
@@ -1295,14 +1338,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:00.429Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:39:51.036Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/feature-wall-wave-plaster-feature-wall-lit-behind-close.webp",
-    "featuredImageAlt": "Wave plaster feature wall lit from behind, close view"
+    "featuredImageAlt": "Wave plaster feature wall lit from behind, close view",
+    "isHome": false
   },
   {
     "id": "pg-108",
@@ -1314,14 +1358,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:00.429Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:40:04.617Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/staircase-painting-timber-stair-wrought-iron-balusters-freshly-painted.webp",
-    "featuredImageAlt": "Timber stair with wrought iron balusters and freshly painted walls"
+    "featuredImageAlt": "Timber stair with wrought iron balusters and freshly painted walls",
+    "isHome": false
   },
   {
     "id": "pg-109",
@@ -1333,14 +1378,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:06.501Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:40:12.818Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/commercial-painting-corridor-taupe-walls-white-wainscoting.webp",
-    "featuredImageAlt": "Corridor with taupe walls and white wainscoting after painting"
+    "featuredImageAlt": "Corridor with taupe walls and white wainscoting after painting",
+    "isHome": false
   },
   {
     "id": "pg-110",
@@ -1352,14 +1398,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:06.501Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:40:21.139Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/door-painting-grey-painted-door-vents-storeroom.webp",
-    "featuredImageAlt": "Grey painted door with vents in a storeroom"
+    "featuredImageAlt": "Grey painted door with vents in a storeroom",
+    "isHome": false
   },
   {
     "id": "pg-111",
@@ -1371,14 +1418,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:06.501Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:40:34.684Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/exterior-painting-rendered-house-exterior-painted-white-ladder-side.webp",
-    "featuredImageAlt": "Rendered house exterior painted white with ladder at the side"
+    "featuredImageAlt": "Rendered house exterior painted white with ladder at the side",
+    "isHome": false
   },
   {
     "id": "pg-112",
@@ -1390,14 +1438,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:06.501Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:40:41.827Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/feature-wall-marble-look-decorative-feature-wall-mid-application.webp",
-    "featuredImageAlt": "Marble-look decorative feature wall mid application"
+    "featuredImageAlt": "Marble-look decorative feature wall mid application",
+    "isHome": false
   },
   {
     "id": "pg-113",
@@ -1409,14 +1458,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:06.501Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:40:50.046Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/exterior-painting-verandah-side-path-weatherboard-house.webp",
-    "featuredImageAlt": "Verandah and side path of a weatherboard house after painting"
+    "featuredImageAlt": "Verandah and side path of a weatherboard house after painting",
+    "isHome": false
   },
   {
     "id": "pg-114",
@@ -1428,14 +1478,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:06.501Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:40:56.659Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/exterior-painting-weatherboard-cottage-verandah-timber-deck-repaint.webp",
-    "featuredImageAlt": "Weatherboard cottage verandah with timber deck after repaint"
+    "featuredImageAlt": "Weatherboard cottage verandah with timber deck after repaint",
+    "isHome": false
   },
   {
     "id": "pg-115",
@@ -1447,14 +1498,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:06.501Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:41:12.440Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/commercial-painting-drive-through-canopy-red-painted-pick-up.webp",
-    "featuredImageAlt": "Drive-through canopy and red painted pick-up window wall"
+    "featuredImageAlt": "Drive-through canopy and red painted pick-up window wall",
+    "isHome": false
   },
   {
     "id": "pg-116",
@@ -1466,14 +1518,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:06.501Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:41:38.718Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/door-painting-dark-painted-entry-door-commercial-fit-out.webp",
-    "featuredImageAlt": "Dark painted entry door in a commercial fit-out"
+    "featuredImageAlt": "Dark painted entry door in a commercial fit-out",
+    "isHome": false
   },
   {
     "id": "pg-117",
@@ -1485,14 +1538,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:06.501Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:41:50.783Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/interior-painting-wall-mounted-unit-freshly-painted-lined-ceiling.webp",
-    "featuredImageAlt": "Wall-mounted unit on a freshly painted lined ceiling"
+    "featuredImageAlt": "Wall-mounted unit on a freshly painted lined ceiling",
+    "isHome": false
   },
   {
     "id": "pg-118",
@@ -1504,14 +1558,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:06.501Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:42:01.280Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/commercial-painting-childcare-centre-verandah-painted-brick-green-posts.webp",
-    "featuredImageAlt": "Childcare centre verandah with painted brick and green posts"
+    "featuredImageAlt": "Childcare centre verandah with painted brick and green posts",
+    "isHome": false
   },
   {
     "id": "pg-119",
@@ -1523,14 +1578,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:06.501Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:42:24.777Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/exterior-painting-two-storey-house-freshly-coated-driveway-line.webp",
-    "featuredImageAlt": "Two-storey house with freshly coated driveway and line markings"
+    "featuredImageAlt": "Two-storey house with freshly coated driveway and line markings",
+    "isHome": false
   },
   {
     "id": "pg-120",
@@ -1542,14 +1598,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:06.501Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:42:18.022Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/feature-wall-wave-feature-wall-reflected-polished-tiles.webp",
-    "featuredImageAlt": "Wave feature wall reflected in polished tiles"
+    "featuredImageAlt": "Wave feature wall reflected in polished tiles",
+    "isHome": false
   },
   {
     "id": "pg-121",
@@ -1561,14 +1618,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:06.501Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:42:33.293Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/commercial-painting-charcoal-painted-ceiling-over-commercial-servery.webp",
-    "featuredImageAlt": "Charcoal painted ceiling over a commercial servery"
+    "featuredImageAlt": "Charcoal painted ceiling over a commercial servery",
+    "isHome": false
   },
   {
     "id": "pg-122",
@@ -1580,14 +1638,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:06.501Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:42:40.407Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/commercial-painting-office-workspace-desks-commercial-repaint.webp",
-    "featuredImageAlt": "Office workspace with desks after a commercial repaint"
+    "featuredImageAlt": "Office workspace with desks after a commercial repaint",
+    "isHome": false
   },
   {
     "id": "pg-123",
@@ -1599,14 +1658,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:06.501Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:42:46.246Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/commercial-painting-childcare-building-exterior-masking-drop-sheets.webp",
-    "featuredImageAlt": "Childcare building exterior with masking and drop sheets"
+    "featuredImageAlt": "Childcare building exterior with masking and drop sheets",
+    "isHome": false
   },
   {
     "id": "pg-124",
@@ -1618,14 +1678,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:06.501Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:42:59.338Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/staircase-painting-narrow-stair-fresh-walls-skylight-above.webp",
-    "featuredImageAlt": "Narrow stair with fresh walls and skylight above"
+    "featuredImageAlt": "Narrow stair with fresh walls and skylight above",
+    "isHome": false
   },
   {
     "id": "pg-125",
@@ -1637,14 +1698,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:06.501Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:43:06.476Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/painting-preparation-room-plastic-floor-protection.webp",
-    "featuredImageAlt": "Room with plastic floor protection before painting"
+    "featuredImageAlt": "Room with plastic floor protection before painting",
+    "isHome": false
   },
   {
     "id": "pg-126",
@@ -1656,14 +1718,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:06.501Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:43:13.138Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/exterior-painting-cottage-red-roof-white-verandah-exterior-repaint.webp",
-    "featuredImageAlt": "Cottage with red roof and white verandah after an exterior repaint"
+    "featuredImageAlt": "Cottage with red roof and white verandah after an exterior repaint",
+    "isHome": false
   },
   {
     "id": "pg-127",
@@ -1675,14 +1738,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:06.501Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:43:20.622Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/exterior-painting-weatherboard-verandah-side-timber-posts.webp",
-    "featuredImageAlt": "Weatherboard verandah side with timber posts"
+    "featuredImageAlt": "Weatherboard verandah side with timber posts",
+    "isHome": false
   },
   {
     "id": "pg-128",
@@ -1694,14 +1758,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:06.501Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:43:27.550Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/exterior-painting-rendered-wall-painted-grey-black-window-ladders.webp",
-    "featuredImageAlt": "Rendered wall painted grey with black window, ladders below"
+    "featuredImageAlt": "Rendered wall painted grey with black window, ladders below",
+    "isHome": false
   },
   {
     "id": "pg-129",
@@ -1713,14 +1778,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:06.501Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:43:34.984Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/door-painting-black-painted-door-commercial-washroom-corridor.webp",
-    "featuredImageAlt": "Black painted door in a commercial washroom corridor"
+    "featuredImageAlt": "Black painted door in a commercial washroom corridor",
+    "isHome": false
   },
   {
     "id": "pg-130",
@@ -1732,14 +1798,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:06.501Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:43:42.131Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/exterior-painting-white-weatherboard-wall-cream-trims-tiled-verandah.webp",
-    "featuredImageAlt": "White weatherboard wall with cream trims on a tiled verandah"
+    "featuredImageAlt": "White weatherboard wall with cream trims on a tiled verandah",
+    "isHome": false
   },
   {
     "id": "pg-131",
@@ -1751,14 +1818,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:06.501Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:43:50.284Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/commercial-painting-office-room-freshly-painted-white-built-cupboard.webp",
-    "featuredImageAlt": "Office room freshly painted white with built-in cupboard"
+    "featuredImageAlt": "Office room freshly painted white with built-in cupboard",
+    "isHome": false
   },
   {
     "id": "pg-132",
@@ -1770,14 +1838,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:06.501Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:43:57.255Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/painting-preparation-bedroom-furniture-wrapped-plastic.webp",
-    "featuredImageAlt": "Bedroom with furniture wrapped in plastic before painting"
+    "featuredImageAlt": "Bedroom with furniture wrapped in plastic before painting",
+    "isHome": false
   },
   {
     "id": "pg-133",
@@ -1789,14 +1858,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:06.501Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:44:04.724Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/commercial-painting-open-plan-office-exit-sign.webp",
-    "featuredImageAlt": "Open plan office after painting with exit sign"
+    "featuredImageAlt": "Open plan office after painting with exit sign",
+    "isHome": false
   },
   {
     "id": "pg-134",
@@ -1808,14 +1878,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:12.814Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:44:12.626Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/interior-painting-freshly-painted-ceiling-cornice-downlights.webp",
-    "featuredImageAlt": "Freshly painted ceiling and cornice with downlights"
+    "featuredImageAlt": "Freshly painted ceiling and cornice with downlights",
+    "isHome": false
   },
   {
     "id": "pg-135",
@@ -1827,14 +1898,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:12.814Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:44:20.365Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/interior-painting-room-fireplace-surround-fresh-grey-walls.webp",
-    "featuredImageAlt": "Room with fireplace surround and fresh grey walls"
+    "featuredImageAlt": "Room with fireplace surround and fresh grey walls",
+    "isHome": false
   },
   {
     "id": "pg-136",
@@ -1846,14 +1918,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:12.814Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:44:34.158Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/interior-painting-wall-timber-skirting-masked-beside-stone.webp",
-    "featuredImageAlt": "Wall and timber skirting masked beside stone"
+    "featuredImageAlt": "Wall and timber skirting masked beside stone",
+    "isHome": false
   },
   {
     "id": "pg-137",
@@ -1865,14 +1938,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:12.814Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:44:56.893Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/interior-painting-laundry-fresh-white-walls.webp",
-    "featuredImageAlt": "Laundry with fresh white walls"
+    "featuredImageAlt": "Laundry with fresh white walls",
+    "isHome": false
   },
   {
     "id": "pg-138",
@@ -1884,14 +1958,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:12.814Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:45:04.326Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/feature-wall-wave-feature-wall-led-glow-low-angle.webp",
-    "featuredImageAlt": "Wave feature wall with LED glow, low angle"
+    "featuredImageAlt": "Wave feature wall with LED glow, low angle",
+    "isHome": false
   },
   {
     "id": "pg-139",
@@ -1903,14 +1978,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:12.814Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:45:10.630Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/commercial-painting-charcoal-cladded-wall-commercial-building-fresh-paint.webp",
-    "featuredImageAlt": "Charcoal cladded wall of a commercial building with fresh paint"
+    "featuredImageAlt": "Charcoal cladded wall of a commercial building with fresh paint",
+    "isHome": false
   },
   {
     "id": "pg-140",
@@ -1922,14 +1998,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:12.814Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:45:30.940Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/commercial-painting-office-fresh-white-walls-desk.webp",
-    "featuredImageAlt": "Office with fresh white walls and desk"
+    "featuredImageAlt": "Office with fresh white walls and desk",
+    "isHome": false
   },
   {
     "id": "pg-141",
@@ -1941,14 +2018,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:12.814Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:45:37.494Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/commercial-painting-commercial-tenancy-ceiling-walls-painted-white-services.webp",
-    "featuredImageAlt": "Commercial tenancy ceiling and walls painted white with services exposed"
+    "featuredImageAlt": "Commercial tenancy ceiling and walls painted white with services exposed",
+    "isHome": false
   },
   {
     "id": "pg-142",
@@ -1960,14 +2038,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:12.814Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:45:44.110Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/door-painting-garage-interior-roller-door-open-brick-walls.webp",
-    "featuredImageAlt": "Garage interior with roller door open, brick walls"
+    "featuredImageAlt": "Garage interior with roller door open, brick walls",
+    "isHome": false
   },
   {
     "id": "pg-143",
@@ -1979,14 +2058,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:12.814Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:45:50.649Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/commercial-painting-commercial-building-fresh-grey-render-drive-through.webp",
-    "featuredImageAlt": "Commercial building with fresh grey render and drive-through canopy"
+    "featuredImageAlt": "Commercial building with fresh grey render and drive-through canopy",
+    "isHome": false
   },
   {
     "id": "pg-144",
@@ -1998,14 +2078,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:12.814Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:45:57.889Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/door-painting-timber-door-dark-painted-entry.webp",
-    "featuredImageAlt": "Timber door in a dark painted entry"
+    "featuredImageAlt": "Timber door in a dark painted entry",
+    "isHome": false
   },
   {
     "id": "pg-145",
@@ -2017,14 +2098,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:12.814Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:46:05.026Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/interior-painting-long-hallway-fresh-pale-walls-dark-floor.webp",
-    "featuredImageAlt": "Long hallway with fresh pale walls and dark floor"
+    "featuredImageAlt": "Long hallway with fresh pale walls and dark floor",
+    "isHome": false
   },
   {
     "id": "pg-146",
@@ -2036,14 +2118,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:12.814Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:46:17.717Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/staircase-painting-open-timber-staircase-white-walls-steel-balustrade.webp",
-    "featuredImageAlt": "Open timber staircase with white walls and steel balustrade"
+    "featuredImageAlt": "Open timber staircase with white walls and steel balustrade",
+    "isHome": false
   },
   {
     "id": "pg-147",
@@ -2055,14 +2138,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:12.814Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:46:25.804Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/commercial-painting-office-corridor-fresh-walls-dark-carpet.webp",
-    "featuredImageAlt": "Office corridor with fresh walls and dark carpet"
+    "featuredImageAlt": "Office corridor with fresh walls and dark carpet",
+    "isHome": false
   },
   {
     "id": "pg-148",
@@ -2074,14 +2158,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:12.814Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:46:32.902Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/painting-preparation-living-area-timber-doors-masked-drop-sheets.webp",
-    "featuredImageAlt": "Living area with timber doors masked and drop sheets down"
+    "featuredImageAlt": "Living area with timber doors masked and drop sheets down",
+    "isHome": false
   },
   {
     "id": "pg-149",
@@ -2093,14 +2178,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:12.814Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:46:54.997Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/door-painting-pink-beige-painted-door-numbered-2-corridor.webp",
-    "featuredImageAlt": "Pink-beige painted door numbered 2 in a corridor"
+    "featuredImageAlt": "Pink-beige painted door numbered 2 in a corridor",
+    "isHome": false
   },
   {
     "id": "pg-150",
@@ -2112,14 +2198,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:12.814Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:46:39.864Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/door-painting-white-door-frame-freshly-painted-timber-floor.webp",
-    "featuredImageAlt": "White door and frame freshly painted with timber floor"
+    "featuredImageAlt": "White door and frame freshly painted with timber floor",
+    "isHome": false
   },
   {
     "id": "pg-151",
@@ -2131,14 +2218,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:12.814Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:46:48.185Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/painting-preparation-classroom-style-room-fully-protected.webp",
-    "featuredImageAlt": "Classroom-style room fully protected before painting"
+    "featuredImageAlt": "Classroom-style room fully protected before painting",
+    "isHome": false
   },
   {
     "id": "pg-152",
@@ -2150,14 +2238,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:12.814Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:47:01.540Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/door-painting-pink-beige-door-numbered-4-freshly-painted.webp",
-    "featuredImageAlt": "Pink-beige door numbered 4 freshly painted"
+    "featuredImageAlt": "Pink-beige door numbered 4 freshly painted",
+    "isHome": false
   },
   {
     "id": "pg-153",
@@ -2169,14 +2258,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:12.814Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:47:08.022Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/door-painting-timber-front-door-glass-inserts-masking-paint.webp",
-    "featuredImageAlt": "Timber front door with glass inserts after masking for paint"
+    "featuredImageAlt": "Timber front door with glass inserts after masking for paint",
+    "isHome": false
   },
   {
     "id": "pg-154",
@@ -2188,14 +2278,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:12.814Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:47:33.516Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/interior-painting-room-fresh-grey-walls-white-cornice.webp",
-    "featuredImageAlt": "Room with fresh grey walls and white cornice"
+    "featuredImageAlt": "Room with fresh grey walls and white cornice",
+    "isHome": false
   },
   {
     "id": "pg-155",
@@ -2207,14 +2298,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:12.814Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:47:40.573Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/commercial-painting-curved-office-corridor-fresh-paint.webp",
-    "featuredImageAlt": "Curved office corridor with fresh paint"
+    "featuredImageAlt": "Curved office corridor with fresh paint",
+    "isHome": false
   },
   {
     "id": "pg-156",
@@ -2226,14 +2318,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:12.814Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:47:47.164Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/painting-preparation-small-room-masked-blue-tape-drop-sheets.webp",
-    "featuredImageAlt": "Small room masked with blue tape and drop sheets"
+    "featuredImageAlt": "Small room masked with blue tape and drop sheets",
+    "isHome": false
   },
   {
     "id": "pg-157",
@@ -2245,14 +2338,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:12.814Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:48:06.632Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/door-painting-white-panel-door-grey-walls-masking-floor.webp",
-    "featuredImageAlt": "White panel door and grey walls with masking at the floor"
+    "featuredImageAlt": "White panel door and grey walls with masking at the floor",
+    "isHome": false
   },
   {
     "id": "pg-158",
@@ -2264,14 +2358,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:12.814Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:48:12.326Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/exterior-painting-dark-green-painted-cladding-building-wall.webp",
-    "featuredImageAlt": "Dark green painted cladding on a building wall"
+    "featuredImageAlt": "Dark green painted cladding on a building wall",
+    "isHome": false
   },
   {
     "id": "pg-159",
@@ -2283,14 +2378,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:48:19.541Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:48:21.189Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/commercial-painting-small-office-navy-accent-wall-skylight.webp",
-    "featuredImageAlt": "Small office with navy accent wall and skylight"
+    "featuredImageAlt": "Small office with navy accent wall and skylight",
+    "isHome": false
   },
   {
     "id": "pg-160",
@@ -3613,14 +3709,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:53:45.580Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:36:24.683Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/painting-preparation-commercial-room-wrapped-plastic-drop-sheets.webp",
-    "featuredImageAlt": "Commercial room wrapped in plastic with drop sheets"
+    "featuredImageAlt": "Commercial room wrapped in plastic with drop sheets",
+    "isHome": false
   },
   {
     "id": "pg-230",
@@ -3632,14 +3729,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:53:45.580Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:38:42.036Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/interior-painting-bedroom-grey-walls-blue-shutters-painter-s.webp",
-    "featuredImageAlt": "Bedroom with grey walls and blue shutters, painter's step ladder"
+    "featuredImageAlt": "Bedroom with grey walls and blue shutters, painter's step ladder",
+    "isHome": false
   },
   {
     "id": "pg-231",
@@ -3651,14 +3749,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:53:45.580Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:39:57.027Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/commercial-painting-commercial-fit-out-interior-black-ceiling-counters.webp",
-    "featuredImageAlt": "Commercial fit-out interior, black ceiling, counters going in"
+    "featuredImageAlt": "Commercial fit-out interior, black ceiling, counters going in",
+    "isHome": false
   },
   {
     "id": "pg-232",
@@ -3670,14 +3769,15 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-09T08:53:45.580Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:40:27.613Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:32:25.430Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/exterior-painting-granny-flat-exterior-painted-white-black-window.webp",
-    "featuredImageAlt": "Granny flat exterior painted white with black window frames"
+    "featuredImageAlt": "Granny flat exterior painted white with black window frames",
+    "isHome": false
   },
   {
     "id": "pg-233",
