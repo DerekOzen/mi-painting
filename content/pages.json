@@ -179,13 +179,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T08:34:03.104Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:30:12.824Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-18T01:46:30.937Z",
+    "updatedBy": "derek",
     "featuredImage": "/uploads/door-painting-green-door-frame-white-panel-door.webp",
-    "featuredImageAlt": "Green door frame and white panel door after painting"
+    "featuredImageAlt": "Green door frame and white panel door after painting",
+    "isHome": false
   },
   {
     "id": "pg-22",
