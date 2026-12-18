@@ -4251,7 +4251,7 @@
   },
   {
     "id": "pg-348",
-    "path": "/gallery-2",
+    "path": "/gallery",
     "type": "page",
     "title": "Our Projects | Painting & Plastering Work | Mi Painting",
     "seoTitle": "Our Projects | Painting & Plastering Work | Mi Painting",
@@ -4259,10 +4259,10 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T01:13:23.718Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:13:23.718Z",
+    "updatedAt": "2026-12-18T01:22:12.346Z",
     "updatedBy": "derek"
   },
   {
