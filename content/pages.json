@@ -5994,10 +5994,10 @@
     "layout": "mockup",
     "headerPartId": "header-7",
     "footerPartId": "footer-7",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T01:23:58.347Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:23:58.347Z",
+    "updatedAt": "2026-12-18T01:26:20.504Z",
     "updatedBy": "derek"
   },
   {
