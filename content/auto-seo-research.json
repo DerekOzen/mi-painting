@@ -1,13 +1,23 @@
 {
+  "settings": {
+    "location": {
+      "code": 2036,
+      "name": "Australia"
+    }
+  },
   "runs": {
     "pg-9": {
       "pageId": "pg-9",
       "path": "/",
       "keyword": "painters sydney",
-      "createdAt": "2026-12-19T23:28:48.123Z",
+      "createdAt": "2026-12-19T23:51:30.404Z",
       "by": "derek",
-      "serpTaskId": "12192328-2932-0066-0000-b7584249b850",
-      "serpDone": true,
+      "serpTaskId": "12192351-2932-0066-0000-3aafe86ab67c",
+      "serpDone": false,
+      "location": {
+        "code": 2036,
+        "name": "Australia"
+      },
       "competitors": [],
       "keywords": [
         {
