@@ -1,0 +1,269 @@
+{
+  "runs": {
+    "pg-9": {
+      "pageId": "pg-9",
+      "path": "/",
+      "keyword": "painters sydney",
+      "createdAt": "2026-12-19T23:28:48.123Z",
+      "by": "derek",
+      "serpTaskId": "12192328-2932-0066-0000-b7584249b850",
+      "serpDone": false,
+      "competitors": [],
+      "keywords": [
+        {
+          "keyword": "painters sydney",
+          "volume": 1300,
+          "difficulty": 27,
+          "intent": "navigational",
+          "source": "seed"
+        },
+        {
+          "keyword": "painters near me",
+          "volume": 8100,
+          "difficulty": 0,
+          "intent": "commercial",
+          "source": "related"
+        },
+        {
+          "keyword": "house painters sydney",
+          "volume": 260,
+          "difficulty": 20,
+          "intent": "commercial",
+          "source": "related"
+        },
+        {
+          "keyword": "commercial painters sydney",
+          "volume": 260,
+          "difficulty": 3,
+          "intent": "navigational",
+          "source": "related"
+        },
+        {
+          "keyword": "painters northern beaches",
+          "volume": 260,
+          "difficulty": 4,
+          "intent": "navigational",
+          "source": "related"
+        },
+        {
+          "keyword": "painting companies sydney",
+          "volume": 170,
+          "difficulty": 20,
+          "intent": "commercial",
+          "source": "related"
+        },
+        {
+          "keyword": "interior painters sydney",
+          "volume": 140,
+          "difficulty": 27,
+          "intent": "commercial",
+          "source": "related"
+        },
+        {
+          "keyword": "higgins coatings sydney",
+          "volume": 110,
+          "difficulty": 40,
+          "intent": "navigational",
+          "source": "related"
+        },
+        {
+          "keyword": "korean painters sydney",
+          "volume": 90,
+          "difficulty": 27,
+          "intent": "commercial",
+          "source": "related"
+        },
+        {
+          "keyword": "best painters melbourne",
+          "volume": 90,
+          "difficulty": 19,
+          "intent": "commercial",
+          "source": "related"
+        },
+        {
+          "keyword": "painter castle hill",
+          "volume": 90,
+          "difficulty": 0,
+          "intent": "navigational",
+          "source": "related"
+        },
+        {
+          "keyword": "exterior painters sydney",
+          "volume": 50,
+          "difficulty": 29,
+          "intent": "commercial",
+          "source": "related"
+        },
+        {
+          "keyword": "best painters sydney",
+          "volume": 50,
+          "difficulty": 0,
+          "intent": "commercial",
+          "source": "related"
+        },
+        {
+          "keyword": "best painters in sydney",
+          "volume": 50,
+          "difficulty": 0,
+          "intent": "commercial",
+          "source": "related"
+        },
+        {
+          "keyword": "commercial painting job",
+          "volume": 30,
+          "difficulty": null,
+          "intent": "commercial",
+          "source": "related"
+        },
+        {
+          "keyword": "higgins painting jobs",
+          "volume": 30,
+          "difficulty": 44,
+          "intent": "navigational",
+          "source": "related"
+        },
+        {
+          "keyword": "cheap painters sydney",
+          "volume": 20,
+          "difficulty": 23,
+          "intent": "commercial",
+          "source": "related"
+        },
+        {
+          "keyword": "korean painters northern beaches",
+          "volume": 20,
+          "difficulty": 14,
+          "intent": "informational",
+          "source": "related"
+        },
+        {
+          "keyword": "cheap house painters sydney",
+          "volume": 20,
+          "difficulty": 23,
+          "intent": "commercial",
+          "source": "related"
+        },
+        {
+          "keyword": "best house painters sydney",
+          "volume": 10,
+          "difficulty": 59,
+          "intent": "commercial",
+          "source": "related"
+        },
+        {
+          "keyword": "best commercial painters sydney",
+          "volume": 10,
+          "difficulty": null,
+          "intent": "commercial",
+          "source": "related"
+        },
+        {
+          "keyword": "painters jobs sydney",
+          "volume": 10,
+          "difficulty": 0,
+          "intent": "navigational",
+          "source": "related"
+        },
+        {
+          "keyword": "painters sydney prices",
+          "volume": null,
+          "difficulty": null,
+          "intent": "commercial",
+          "source": "related"
+        },
+        {
+          "keyword": "korean painters sydney prices",
+          "volume": null,
+          "difficulty": null,
+          "intent": "commercial",
+          "source": "related"
+        },
+        {
+          "keyword": "residential exterior painters sydney",
+          "volume": null,
+          "difficulty": null,
+          "intent": "commercial",
+          "source": "related"
+        },
+        {
+          "keyword": "best exterior painters sydney",
+          "volume": null,
+          "difficulty": null,
+          "intent": "commercial",
+          "source": "related"
+        },
+        {
+          "keyword": "cheap exterior painters sydney",
+          "volume": null,
+          "difficulty": null,
+          "intent": "commercial",
+          "source": "related"
+        },
+        {
+          "keyword": "house painters sydney prices",
+          "volume": null,
+          "difficulty": null,
+          "intent": "commercial",
+          "source": "related"
+        },
+        {
+          "keyword": "affordable house painters sydney",
+          "volume": null,
+          "difficulty": null,
+          "intent": "commercial",
+          "source": "related"
+        },
+        {
+          "keyword": "best painters sydney reviews",
+          "volume": null,
+          "difficulty": null,
+          "intent": "commercial",
+          "source": "related"
+        },
+        {
+          "keyword": "cheap painters sydney cbd",
+          "volume": null,
+          "difficulty": null,
+          "intent": "commercial",
+          "source": "related"
+        },
+        {
+          "keyword": "cheap painters sydney reddit",
+          "volume": null,
+          "difficulty": null,
+          "intent": "navigational",
+          "source": "related"
+        },
+        {
+          "keyword": "cheap painters sydney reviews",
+          "volume": null,
+          "difficulty": null,
+          "intent": "commercial",
+          "source": "related"
+        },
+        {
+          "keyword": "cheap painters sydney free",
+          "volume": null,
+          "difficulty": null,
+          "intent": "commercial",
+          "source": "related"
+        },
+        {
+          "keyword": "best cheap painters sydney",
+          "volume": null,
+          "difficulty": null,
+          "intent": "commercial",
+          "source": "related"
+        },
+        {
+          "keyword": "cheap painters sydney online",
+          "volume": null,
+          "difficulty": null,
+          "intent": "commercial",
+          "source": "related"
+        }
+      ],
+      "costUsd": 0.0175
+    }
+  }
+}
