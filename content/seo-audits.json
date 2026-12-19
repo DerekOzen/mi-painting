@@ -96,5 +96,104 @@
     "auditedAt": "2026-12-12T02:39:40.595Z",
     "auditedBy": "derek",
     "model": "claude-sonnet-5-5"
+  },
+  "pg-9": {
+    "pageId": "pg-9",
+    "path": "/",
+    "score": 68,
+    "summary": "A strong, answer-rich home page with good schema, a cost-factors block and licence details, but it has a cannibalising twin at /painting-lp, no real data table, unverified claims (free quote, 7 days until 9pm, 5.0 from 156 reviews) and a weak internal link and heading structure.",
+    "suggestedTitle": "Painters Sydney | Licensed House Painters | Mi Painting",
+    "suggestedMeta": "Family-run Sydney painters with 40+ years in the trade. Interior, exterior, strata and commercial painting, plus plaster repairs. Call for a quote today.",
+    "schemaRecommendation": "Keep HomeAndConstructionBusiness (or the most specific LocalBusiness subtype) with WebSite, WebPage and BreadcrumbList. Confirm the FAQPage mirrors the visible FAQs word for word. Add AggregateRating only if it is not self-serving and is allowed under Google's review snippet guidance. Do not publish a street address or opening hours in schema unless the client confirms them; Auburn is the base suburb only. Add a Service node per core service linked to the business entity.",
+    "findings": [
+      {
+        "category": "cannibalization",
+        "severity": "high",
+        "issue": "The home title and H1 target 'painters sydney', and sibling /painting-lp carries the near-twin title 'Painters Sydney | Licensed, Free On-Site Quote | Mi Painting', so two pages own one keyword set.",
+        "fix": "Decide a single owner for 'painters sydney'. Either give /painting-lp a distinct primary term (or noindex it if it is a paid landing page) or move the home page to the umbrella term, and rewrite the loser's title, H1 and meta.",
+        "rule": "M7/M12/M55"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The page asserts 'Free on-site quote' (meta, hero, pricing, H2 and CTA), 'Open 7 days until 9pm', 'Weekend and evening work' and 'after-hours' availability, all claims on the banned or verify-first list.",
+        "fix": "Mark free quotes, 7-day trading, the 9pm hours and after-hours work as 'to verify with the client' in the Fact Register before they stay in the title, meta, H2s and CTAs.",
+        "rule": "M21/2.11"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The '5.0 on Google from 156 reviews', '10,000+ projects completed' and '40+ years' figures are stated without a visible source or date, and the review count may drift.",
+        "fix": "Verify each figure with the client or against the Business Profile, add a source or 'as at' date, and show the licence numbers with a link to the NSW licence register.",
+        "rule": "M16/M21"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The page has no real data table (hasTable is false), and the cost factors are shown as cards rather than a semantic comparison table.",
+        "fix": "Add an HTML table for cost factors or 'which painting service for which job' (service, typical scope, what moves the price, who it suits) and keep it as text.",
+        "rule": "M14"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "The H1 'Painters in Sydney' is bare, and the H2s 'Painters Sydney Homeowners and Strata Managers Call First' and 'Painters Sydney...' read as keyword-stuffed. The H1 also does not name the area actually served.",
+        "fix": "Rewrite the H1 to include the area truthfully (for example 'Licensed House Painters Across Sydney') and make the H2s natural and specific to the page.",
+        "rule": "M10/M55"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The core entity is defined near the top, but several sections (services, 'Where We Work', 'Why Choose') lead with generic copy rather than a direct 40-60 word answer. The scenario set ('Is this what is going on? We can fix it') is also missing.",
+        "fix": "Open each H2 with a direct 40-60 word answer and add a scenario block (for example flaking exterior paint, stains through a repaint, tenant turnaround) linked to the owning service pages.",
+        "rule": "M15/M48"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Service links are mostly card labels with generic anchors ('Interior Painting', 'see every area we cover'). The area chips (Inner West, Penrith and others) show no body-prose links to hub pages, and the blog guides are not woven in.",
+        "fix": "Add descriptive exact-match anchors in the prose, link each area to its hub and the cost section to the cost guide, and put the main services in a line under the H1.",
+        "rule": "M9/M11"
+      },
+      {
+        "category": "schema",
+        "severity": "medium",
+        "issue": "FAQPage schema is present, but Google no longer shows FAQ rich results, and the markup must match the visible FAQs exactly; the visible FAQ was not shown in the excerpt.",
+        "fix": "Confirm the schema questions and answers are identical to the visible ones, and keep the markup only if it mirrors the content.",
+        "rule": "M1/M24"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The page says 'based in Auburn' while the service area spans the Central Coast, Newcastle and the Blue Mountains, so the Sydney market claim may be overstated and the Auburn address detail is risky for a service-area business.",
+        "fix": "Keep Auburn as a fact only (footer, schema) and verify the Central Coast and Newcastle coverage with the client; do not show a street address.",
+        "rule": "M21/2.12"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description runs to roughly 160 characters and leads with a 'Free on-site quote' claim that needs verification, and it is close to the /painting-lp meta pattern.",
+        "fix": "Use a unique meta that leads with the benefit, drops the unverified claim and stays under 160 characters.",
+        "rule": "M7/M8"
+      },
+      {
+        "category": "title",
+        "severity": "low",
+        "issue": "The title is acceptable at about 55 characters, but it shares the 'Painters Sydney | Licensed' formula with /painting-lp and /plastering-lp.",
+        "fix": "Differentiate the home title from the landing pages, for example by leading with the umbrella term and the brand.",
+        "rule": "M7"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The Recent Projects section shows only generic captions ('Completed by the Mi Painting crew') with no suburb, scope or outcome, which adds little information gain.",
+        "fix": "Add a real suburb, job type and one specific detail for each project, using only facts confirmed by the client.",
+        "rule": "M15/M16"
+      }
+    ],
+    "auditedAt": "2026-12-19T22:44:21.461Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5",
+    "brainVersion": "v4.25"
   }
 }
