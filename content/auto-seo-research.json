@@ -46,31 +46,91 @@
       },
       "competitors": [
         {
-          "url": "https://google.com.au/goto?url=CAESZQHEIkXXuAPxcQHdGiRdgc_7f_53WP1Nd061HPTmQ_CU32P9YVnXKFwpeWErR2S8aVMBVM1ervsQh9UvIh0DbBhWSKhJJT2hlCvWI8fffSWE_oMoHNopnezzLJa9UzJqBY6d9ta_&gsessionid=FJ_oZmZRxlT1lvd4w41eA9-ehwhnmGr8kT7MhUZ4AMz1Mg-Hu32NVg",
-          "domain": "localpainterssydney.com.au",
-          "title": "Name Last Modified Size",
-          "position": 9
+          "url": "https://asapsydneypainters.com.au/",
+          "domain": "asapsydneypainters.com.au",
+          "title": "",
+          "position": null,
+          "added": true
         },
         {
-          "url": "https://google.com.au/goto?url=CAESagHEIkXXmvfEYKfBHhpkr1NRyY87QAu1sU_HnJplwezQjHJubLlHmRzDMjWwB4puQ8BxFlV2mLyZaUBuwqxzVHbh_DwoxcZb58ROOGsxlZBro51ZQb5fuGcBT3i3wGZ4AlDazkaPahGyNbE&gsessionid=FJ_oZmZRxlT1lvd4w41eA9-ehwhnmGr8kT7MhUZ4AMz1Mg-Hu32NVg",
-          "domain": "paintbuddyco.com.au",
-          "title": "Painters Sydney | Beaches & North Shore",
-          "position": 11
+          "url": "https://oppapainting.com.au/",
+          "domain": "oppapainting.com.au",
+          "title": "",
+          "position": null,
+          "added": true
         },
         {
-          "url": "https://google.com.au/goto?url=CAESdwHEIkXXcGa95EkNnJzCQDq54eW6M9hmm75oxW_vvw5FBZOyH9QcbWTn7zDxYqqtI5l5C0WllPQjaIe8bOwWswYNsrUY9t2BpVtqDsE_n5rqSWnPN1VJ4pZMKaoEyY7y4d3eao9nCrSyC3KJ9oHjR57AfKVf3wg3&gsessionid=FJ_oZmZRxlT1lvd4w41eA9-ehwhnmGr8kT7MhUZ4AMz1Mg-Hu32NVg",
-          "domain": "auspaintsydney.com.au",
-          "title": "Painters Sydney North West",
-          "position": 14
+          "url": "https://sydneypainters.com.au/",
+          "domain": "sydneypainters.com.au",
+          "title": "",
+          "position": null,
+          "added": true
         },
         {
-          "url": "https://google.com.au/goto?url=CAESZAHEIkXXGikEAAz_9xUoQAMOp8H7HZpv5wCkscWERzPBxoKdKpYvcCcdg1zcowQvQxNPHnip4uvi9WSM9jUgYhMQ5SRhx9GXhc2m7dTaL776w1l9hwDR2gkiJP-X60p7s6ubLWc&gsessionid=FJ_oZmZRxlT1lvd4w41eA9-ehwhnmGr8kT7MhUZ4AMz1Mg-Hu32NVg",
-          "domain": "painterssydney.com.au",
-          "title": "Painting Services Sydney",
-          "position": 16
+          "url": "https://brushworks.com.au/",
+          "domain": "brushworks.com.au",
+          "title": "",
+          "position": null,
+          "added": true
+        },
+        {
+          "url": "https://sydneygoodpainter.com.au/",
+          "domain": "sydneygoodpainter.com.au",
+          "title": "",
+          "position": null,
+          "added": true
+        },
+        {
+          "url": "https://upscalepainting.com.au/",
+          "domain": "upscalepainting.com.au",
+          "title": "",
+          "position": null,
+          "added": true
+        },
+        {
+          "url": "https://kpainting.com.au/",
+          "domain": "kpainting.com.au",
+          "title": "",
+          "position": null,
+          "added": true
+        },
+        {
+          "url": "https://dynamicsydneypainting.com.au/",
+          "domain": "dynamicsydneypainting.com.au",
+          "title": "",
+          "position": null,
+          "added": true
         }
       ],
       "keywords": [
+        {
+          "keyword": "painters near me",
+          "volume": 8100,
+          "difficulty": 0,
+          "intent": "commercial",
+          "source": "related"
+        },
+        {
+          "keyword": "painters",
+          "volume": 1900,
+          "difficulty": 36,
+          "intent": "informational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "painters in sydney",
+          "volume": 1600,
+          "difficulty": 20,
+          "intent": "informational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "sydney painters",
+          "volume": 1600,
+          "difficulty": 24,
+          "intent": "navigational",
+          "source": "competitor"
+        },
         {
           "keyword": "painters sydney",
           "volume": 1300,
@@ -79,11 +139,130 @@
           "source": "seed"
         },
         {
-          "keyword": "painters near me",
-          "volume": 8100,
+          "keyword": "paint job sydney",
+          "volume": 880,
+          "difficulty": 2,
+          "intent": "commercial",
+          "source": "competitor"
+        },
+        {
+          "keyword": "paint jobs sydney",
+          "volume": 880,
+          "difficulty": 0,
+          "intent": "navigational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "painter job in sydney",
+          "volume": 880,
+          "difficulty": 0,
+          "intent": "informational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "painter job sydney",
+          "volume": 880,
+          "difficulty": 0,
+          "intent": "informational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "painting job sydney",
+          "volume": 880,
           "difficulty": 0,
           "intent": "commercial",
-          "source": "related"
+          "source": "competitor"
+        },
+        {
+          "keyword": "painting jobs in sydney",
+          "volume": 880,
+          "difficulty": 0,
+          "intent": "informational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "painting jobs sydney",
+          "volume": 880,
+          "difficulty": 0,
+          "intent": "informational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "painting work sydney",
+          "volume": 880,
+          "difficulty": 0,
+          "intent": "informational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "roof painting in sydney",
+          "volume": 720,
+          "difficulty": 0,
+          "intent": "informational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "sydney roof painting",
+          "volume": 720,
+          "difficulty": 0,
+          "intent": "informational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "asian painting",
+          "volume": 590,
+          "difficulty": 13,
+          "intent": "informational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "painter sydney",
+          "volume": 480,
+          "difficulty": 24,
+          "intent": "informational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "painting sydney",
+          "volume": 480,
+          "difficulty": 25,
+          "intent": "informational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "paint sydney",
+          "volume": 480,
+          "difficulty": 29,
+          "intent": "informational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "roof painting contractors",
+          "volume": 390,
+          "difficulty": 0,
+          "intent": "commercial",
+          "source": "competitor"
+        },
+        {
+          "keyword": "painters cafe",
+          "volume": 390,
+          "difficulty": 0,
+          "intent": "navigational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "panache painting",
+          "volume": 320,
+          "difficulty": 1,
+          "intent": "transactional",
+          "source": "competitor"
+        },
+        {
+          "keyword": "professional painter",
+          "volume": 320,
+          "difficulty": 0,
+          "intent": "informational",
+          "source": "competitor"
         },
         {
           "keyword": "house painters sydney",
@@ -107,11 +286,214 @@
           "source": "related"
         },
         {
+          "keyword": "professional house painters",
+          "volume": 260,
+          "difficulty": 34,
+          "intent": "commercial",
+          "source": "competitor"
+        },
+        {
+          "keyword": "exterior painter sydney",
+          "volume": 260,
+          "difficulty": 27,
+          "intent": "navigational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "house painter sydney",
+          "volume": 260,
+          "difficulty": 27,
+          "intent": "commercial",
+          "source": "competitor"
+        },
+        {
+          "keyword": "house painting sydney",
+          "volume": 260,
+          "difficulty": 19,
+          "intent": "informational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "painters pro",
+          "volume": 260,
+          "difficulty": 0,
+          "intent": "commercial",
+          "source": "competitor"
+        },
+        {
+          "keyword": "pro painters",
+          "volume": 260,
+          "difficulty": 0,
+          "intent": "navigational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "house painters eastern suburbs sydney",
+          "volume": 210,
+          "difficulty": 2,
+          "intent": "commercial",
+          "source": "competitor"
+        },
+        {
+          "keyword": "aussie painters",
+          "volume": 210,
+          "difficulty": 13,
+          "intent": "informational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "aussie painters network",
+          "volume": 210,
+          "difficulty": 9,
+          "intent": "navigational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "exterior painting sydney",
+          "volume": 210,
+          "difficulty": 4,
+          "intent": "commercial",
+          "source": "competitor"
+        },
+        {
+          "keyword": "house painters sydney eastern suburbs",
+          "volume": 210,
+          "difficulty": 0,
+          "intent": "commercial",
+          "source": "competitor"
+        },
+        {
+          "keyword": "north shore painters",
+          "volume": 210,
+          "difficulty": 0,
+          "intent": "navigational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "painter north shore",
+          "volume": 210,
+          "difficulty": 0,
+          "intent": "navigational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "painter sydney inner west",
+          "volume": 210,
+          "difficulty": 7,
+          "intent": "navigational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "painters in north shore",
+          "volume": 210,
+          "difficulty": 0,
+          "intent": "navigational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "painters north shore",
+          "volume": 210,
+          "difficulty": 0,
+          "intent": "navigational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "painters sydney eastern suburbs",
+          "volume": 210,
+          "difficulty": 0,
+          "intent": "commercial",
+          "source": "competitor"
+        },
+        {
+          "keyword": "tony isgrove",
+          "volume": 210,
+          "difficulty": 3,
+          "intent": "informational",
+          "source": "competitor"
+        },
+        {
           "keyword": "painting companies sydney",
           "volume": 170,
           "difficulty": 20,
           "intent": "commercial",
           "source": "related"
+        },
+        {
+          "keyword": "painting companies in sydney",
+          "volume": 170,
+          "difficulty": 32,
+          "intent": "commercial",
+          "source": "competitor"
+        },
+        {
+          "keyword": "painting service in sydney",
+          "volume": 170,
+          "difficulty": 27,
+          "intent": "commercial",
+          "source": "competitor"
+        },
+        {
+          "keyword": "sydney painting companies",
+          "volume": 170,
+          "difficulty": 27,
+          "intent": "commercial",
+          "source": "competitor"
+        },
+        {
+          "keyword": "sydney roof painting reviews",
+          "volume": 170,
+          "difficulty": 0,
+          "intent": "informational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "paint companies sydney",
+          "volume": 170,
+          "difficulty": 35,
+          "intent": "commercial",
+          "source": "competitor"
+        },
+        {
+          "keyword": "painting company in sydney",
+          "volume": 170,
+          "difficulty": 32,
+          "intent": "commercial",
+          "source": "competitor"
+        },
+        {
+          "keyword": "painting company sydney",
+          "volume": 170,
+          "difficulty": 32,
+          "intent": "navigational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "sydney painting",
+          "volume": 170,
+          "difficulty": 18,
+          "intent": "informational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "sydney painting company",
+          "volume": 170,
+          "difficulty": 32,
+          "intent": "navigational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "painting services in sydney",
+          "volume": 170,
+          "difficulty": 25,
+          "intent": "commercial",
+          "source": "competitor"
+        },
+        {
+          "keyword": "sydney paint",
+          "volume": 170,
+          "difficulty": 16,
+          "intent": "navigational",
+          "source": "competitor"
         },
         {
           "keyword": "interior painters sydney",
@@ -121,11 +503,46 @@
           "source": "related"
         },
         {
+          "keyword": "interior house painting sydney",
+          "volume": 140,
+          "difficulty": 27,
+          "intent": "informational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "commercial painter sydney",
+          "volume": 140,
+          "difficulty": 32,
+          "intent": "navigational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "commercial painting sydney",
+          "volume": 140,
+          "difficulty": 0,
+          "intent": "commercial",
+          "source": "competitor"
+        },
+        {
           "keyword": "higgins coatings sydney",
           "volume": 110,
           "difficulty": 40,
           "intent": "navigational",
           "source": "related"
+        },
+        {
+          "keyword": "akd painting",
+          "volume": 110,
+          "difficulty": 0,
+          "intent": "informational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "red star painting",
+          "volume": 110,
+          "difficulty": 0,
+          "intent": "informational",
+          "source": "competitor"
         },
         {
           "keyword": "korean painters sydney",
@@ -149,6 +566,125 @@
           "source": "related"
         },
         {
+          "keyword": "apt painting",
+          "volume": 90,
+          "difficulty": 0,
+          "intent": "informational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "flash painting",
+          "volume": 90,
+          "difficulty": 0,
+          "intent": "informational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "interior painter sydney",
+          "volume": 90,
+          "difficulty": 27,
+          "intent": "commercial",
+          "source": "competitor"
+        },
+        {
+          "keyword": "interior painting sydney",
+          "volume": 90,
+          "difficulty": 27,
+          "intent": "navigational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "k painting",
+          "volume": 90,
+          "difficulty": 0,
+          "intent": "informational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "panther painter",
+          "volume": 90,
+          "difficulty": 2,
+          "intent": "informational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "7 painters",
+          "volume": 90,
+          "difficulty": 22,
+          "intent": "informational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "master painters nsw",
+          "volume": 90,
+          "difficulty": 14,
+          "intent": "navigational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "sydney plaster pty ltd",
+          "volume": 90,
+          "difficulty": 4,
+          "intent": "navigational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "aps painting",
+          "volume": 70,
+          "difficulty": 0,
+          "intent": "transactional",
+          "source": "competitor"
+        },
+        {
+          "keyword": "oppa painting",
+          "volume": 70,
+          "difficulty": 3,
+          "intent": "informational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "painting contractors sydney",
+          "volume": 70,
+          "difficulty": 31,
+          "intent": "commercial",
+          "source": "competitor"
+        },
+        {
+          "keyword": "a one korean painting",
+          "volume": 70,
+          "difficulty": 7,
+          "intent": "informational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "online painters",
+          "volume": 70,
+          "difficulty": 45,
+          "intent": "commercial",
+          "source": "competitor"
+        },
+        {
+          "keyword": "residential painters sydney",
+          "volume": 70,
+          "difficulty": 27,
+          "intent": "commercial",
+          "source": "competitor"
+        },
+        {
+          "keyword": "painters online",
+          "volume": 70,
+          "difficulty": 18,
+          "intent": "commercial",
+          "source": "competitor"
+        },
+        {
+          "keyword": "painting specialists",
+          "volume": 70,
+          "difficulty": 8,
+          "intent": "navigational",
+          "source": "competitor"
+        },
+        {
           "keyword": "exterior painters sydney",
           "volume": 50,
           "difficulty": 29,
@@ -168,6 +704,104 @@
           "difficulty": 0,
           "intent": "commercial",
           "source": "related"
+        },
+        {
+          "keyword": "sydney house painter",
+          "volume": 50,
+          "difficulty": 26,
+          "intent": "informational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "sydney painting services",
+          "volume": 50,
+          "difficulty": 24,
+          "intent": "commercial",
+          "source": "competitor"
+        },
+        {
+          "keyword": "home painting sydney",
+          "volume": 50,
+          "difficulty": 27,
+          "intent": "navigational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "house painter in sydney",
+          "volume": 50,
+          "difficulty": 27,
+          "intent": "commercial",
+          "source": "competitor"
+        },
+        {
+          "keyword": "house painters in sydney",
+          "volume": 50,
+          "difficulty": 19,
+          "intent": "commercial",
+          "source": "competitor"
+        },
+        {
+          "keyword": "house painters orange",
+          "volume": 50,
+          "difficulty": 1,
+          "intent": "transactional",
+          "source": "competitor"
+        },
+        {
+          "keyword": "korean painters",
+          "volume": 50,
+          "difficulty": 13,
+          "intent": "informational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "opal painting",
+          "volume": 50,
+          "difficulty": 10,
+          "intent": "transactional",
+          "source": "competitor"
+        },
+        {
+          "keyword": "painter baulkham hills",
+          "volume": 50,
+          "difficulty": 0,
+          "intent": "navigational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "painters in hills district",
+          "volume": 50,
+          "difficulty": 0,
+          "intent": "navigational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "painting baulkham hills",
+          "volume": 50,
+          "difficulty": 0,
+          "intent": "informational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "sydney cbd painter",
+          "volume": 50,
+          "difficulty": 1,
+          "intent": "informational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "sydney house painters",
+          "volume": 50,
+          "difficulty": 27,
+          "intent": "navigational",
+          "source": "competitor"
+        },
+        {
+          "keyword": "sydney house painting",
+          "volume": 50,
+          "difficulty": 27,
+          "intent": "informational",
+          "source": "competitor"
         },
         {
           "keyword": "commercial painting job",
@@ -324,7 +958,7 @@
           "source": "related"
         }
       ],
-      "costUsd": 0.0203,
+      "costUsd": 0.0724,
       "engine": "both",
       "market": "au",
       "seTaskId": "249571966",
@@ -1156,7 +1790,493 @@
           }
         ],
         "ownPosition": 85
-      }
+      },
+      "chosen": [
+        "https://asapsydneypainters.com.au/",
+        "https://oppapainting.com.au/",
+        "https://sydneypainters.com.au/",
+        "https://brushworks.com.au/",
+        "https://sydneygoodpainter.com.au/",
+        "https://upscalepainting.com.au/",
+        "https://kpainting.com.au/",
+        "https://dynamicsydneypainting.com.au/"
+      ],
+      "chosenAt": "2026-12-20T02:48:06.300Z",
+      "chosenBy": "derek",
+      "ours": {
+        "url": "/",
+        "ok": true,
+        "title": "Painters Sydney | Licensed House Painters | Mi Painting",
+        "meta": "Licensed Sydney house painters, 40+ years in the trade. Interior, exterior, roof, strata and commercial painting. Rated 5.0 on Google. Free on-site quote.",
+        "h1": "Painters in Sydney",
+        "headings": [
+          "H1: Painters in Sydney",
+          "H2: Painters Sydney Homeowners and Strata Managers Call First",
+          "H2: Painting Services We Deliver",
+          "H3: Interior Painting",
+          "H3: Exterior Painting",
+          "H3: Residential Painting",
+          "H3: Commercial Painting",
+          "H3: Strata Painting",
+          "H2: Need Plaster Repairs Before the Repaint?",
+          "H2: What a Typical Repaint Costs in Sydney",
+          "H2: Where We Work Across Sydney",
+          "H2: One Crew From Prep to Final Coat",
+          "H2: Why Choose Mi Painting and Maintenance",
+          "H3: Licensed, Insured and on Time",
+          "H3: Prep Before Paint",
+          "H3: Honest Scopes",
+          "H3: 7 Days, Until 9pm",
+          "H2: Recent Projects",
+          "H2: Reviews from Our Customers",
+          "H2: Painting Questions, Answered",
+          "H2: Book a Free On-Site Quote"
+        ],
+        "words": 1663,
+        "faqs": 8,
+        "schemaTypes": [],
+        "tables": 0
+      },
+      "outlines": [
+        {
+          "url": "https://asapsydneypainters.com.au/",
+          "ok": true,
+          "title": "Professional House & Roof Painting Sydney — 10 Years Warranty",
+          "meta": "Sydney Painters: Quality Painting services in Sydney. ASAP Sydney Painters. All Sydney Covered — Satisfaction Guarantee. CALL 1300 304 599",
+          "h1": "HOUSE PAINTING SYDNEY",
+          "headings": [
+            "H1: HOUSE PAINTING SYDNEY",
+            "H2: 35% OFF THIS MONTH",
+            "H3: Get A Free Quote",
+            "H2: ASAP SYDNEY PAINTERS",
+            "H2: Your Trusted Painters In Sydney & Suburbs",
+            "H3: Residential Painting",
+            "H3: Commercial Painting",
+            "H3: Roof Painting",
+            "H2: Testimonials",
+            "H3: Saba Shahraini",
+            "H3: Orz",
+            "H3: Linda Louskos",
+            "H3: Michelle Carthew",
+            "H3: Ellie",
+            "H2: Some Of Our Previous Projects",
+            "H2: What Painting Services Do We Offer",
+            "H2: Why use our Sydney Painting Services",
+            "H2: Receive your money’s worth",
+            "H2: Request a call"
+          ],
+          "words": 2087,
+          "faqs": 0,
+          "schemaTypes": [
+            "WebPage",
+            "ReadAction",
+            "BreadcrumbList",
+            "ListItem",
+            "WebSite",
+            "SearchAction",
+            "EntryPoint",
+            "PropertyValueSpecification",
+            "Organization",
+            "ImageObject",
+            "LocalBusiness",
+            "AggregateRating"
+          ],
+          "tables": 0
+        },
+        {
+          "url": "https://oppapainting.com.au/",
+          "ok": true,
+          "title": "Oppa Painting - Sydney Painters | Commercial & Residential Painting Company",
+          "meta": "Oppa Painting | Best house painting company in Sydney. Trusted local experts for residential, commercial, office, and strata painting.",
+          "h1": "Painters Sydney | Residential & Commercial Painting Company",
+          "headings": [
+            "H1: Painters Sydney | Residential & Commercial Painting Company",
+            "H2: Sydney’s Local House Painters",
+            "H2: Need House Painting Services?",
+            "H2: Need Commercial Painting Services?",
+            "H2: Our Painting Projects",
+            "H2: Get in touch, for a free consultation",
+            "H2: Why Choose Oppa Painting?",
+            "H3: Personalised Approach",
+            "H3: Professional Workmanship",
+            "H3: Customer Satisfaction",
+            "H3: Commitment to Safety",
+            "H3: Transparent Pricing",
+            "H3: Professional Expertise",
+            "H3: Reliable and Timely Service",
+            "H3: Trusted Reputation",
+            "H3: Quality Results",
+            "H2: Dulux Accredited Painters in Sydney",
+            "H2: We Service All Sydney Suburbs",
+            "H2: Follow us on Instagram",
+            "H3: oppa_painting",
+            "H2: Real Customers, Real Reviews",
+            "H4: SITE MAP",
+            "H4: QUICK LINKS",
+            "H4: SERVICE AREAS",
+            "H4: CONTACT US"
+          ],
+          "words": 2318,
+          "faqs": 0,
+          "schemaTypes": [
+            "PostalAddress",
+            "GeoCoordinates",
+            "PropertyValue",
+            "City",
+            "AdministrativeArea",
+            "OfferCatalog",
+            "Offer",
+            "Service",
+            "OpeningHoursSpecification",
+            "WebSite"
+          ],
+          "tables": 0
+        },
+        {
+          "url": "https://sydneypainters.com.au/",
+          "ok": true,
+          "title": "Painters Sydney | Professional Painting Services by Sydney Painters",
+          "meta": "Painters in Sydney with decades of expertise. Sydney Painters is an established painting company providing you with quality interior and exterior painting services. Professional Painters near me.",
+          "h1": "painters sydney",
+          "headings": [
+            "H3: (02) 8039 6999",
+            "H3: fast inspection & quote",
+            "H1: painters sydney",
+            "H2: Sydney Painters Pty Ltd - Sydney’s Leading Painting Company",
+            "H2: Painting Services",
+            "H3: Fast Inspections & Quotes",
+            "H3: Professional & Reliable Service",
+            "H3: Life Lasting Results",
+            "H2: Commercial Painting",
+            "H2: Strata Painting",
+            "H2: Industrial Painting​",
+            "H2: AbsEiling & rope access",
+            "H2: Office Make Good Painting",
+            "H2: Office Freshen Up",
+            "H2: Apartment Painting",
+            "H2: Exterior Painting",
+            "H2: Interior Painting",
+            "H2: Heritage Painting",
+            "H2: Epoxy Coatings",
+            "H2: Line Marking",
+            "H2: Anti Graffiti",
+            "H2: Lead Paint Testing",
+            "H2: Lead Paint Removal",
+            "H2: Spray Painting",
+            "H2: Floor Painting",
+            "H2: Pressure Cleaning",
+            "H2: Mould and Stain Removal",
+            "H2: Roof Painting",
+            "H2: Timber Staining",
+            "H2: Fence Painting",
+            "H2: Warehouse Painting",
+            "H2: Residential Painting",
+            "H2: Painting Sydney since 1972",
+            "H2: Whatever the requirement our first class team can create the paint outcome you desire.",
+            "H4: “Painting Sydney is our Passion!”",
+            "H2: We offer a complete solution across all sectors:",
+            "H3: Fast Inspections & Written Quotes",
+            "H3: Professional & Reliable Service",
+            "H3: Life Lasting Results",
+            "H3: Need a quote FAST? Call now on (02) 8039 6999"
+          ],
+          "words": 513,
+          "faqs": 0,
+          "schemaTypes": [
+            "WebPage",
+            "ReadAction",
+            "ImageObject",
+            "BreadcrumbList",
+            "ListItem",
+            "WebSite",
+            "SearchAction",
+            "EntryPoint",
+            "PropertyValueSpecification",
+            "Organization"
+          ],
+          "tables": 0
+        },
+        {
+          "url": "https://brushworks.com.au/",
+          "ok": true,
+          "title": "Painters Sydney, Dulux Acc. Every Budget, Small Jobs, Big Jobs, Sydney&#039;s Inner West, Sydney Eastern & South, Sydney CBD, Parramatta, Western Sydney",
+          "meta": "Professional Sydney Painters for Jobs of Every Size, FREE Consult, Licensed &amp; Insured 24/7 NOW OPEN | ☎️ Call 0401 533 408.",
+          "h1": "Painters Sydney Near Me House Painting Services",
+          "headings": [
+            "H1: Painters Sydney Near Me House Painting Services",
+            "H2: Expert Painters. Flexible Pricing. Any Size Job, Big or Small.",
+            "H2: Certified Dulux Residential Painter Near You",
+            "H2: Painting Services Sydney",
+            "H2: Sydney Painting Services For Every Budget and Every Room.",
+            "H2: Painters Sydney Reviews",
+            "H2: Customer Reviews Residential Commercial Paint Jobs",
+            "H2: Sydney Painting Services, Done Properly, Whatever the Scale",
+            "H2: One-Room Repaints",
+            "H2: Touch-Up & Maintenance Painting",
+            "H2: Industrial & Commercial",
+            "H2: Interior Painting",
+            "H2: Exterior Painting",
+            "H2: Graffiti Removal & Repainting",
+            "H2: Mould Removal Anti-Mould Painting",
+            "H2: Residential Painters",
+            "H2: Colorbond Painting",
+            "H2: Quality Paint, Reliable Finish",
+            "H2: Signs You Need a Residential Painter Sydney",
+            "H2: Sydney Homes Transformed This Year",
+            "H2: Your Painting Questions Answered",
+            "H2: What's the typical investment for painting home in Sydney?",
+            "H2: Can we stay in our home during the painting process?",
+            "H2: How do I choose the right painter in Sydney for my project?",
+            "H2: Are Dulux accredited painters in Sydney worth the extra cost?",
+            "H2: Our coastal home needs repainting every 3-4 years. Can you guarantee longer-lasting results?",
+            "H2: Can painting companies in Sydney handle both residential and commercial painting?",
+            "H2: What's included in interior painting versus exterior painting services?",
+            "H2: Can you paint brick, and does it damage the surface?",
+            "H2: How quickly can you start, and what's the typical project timeline?",
+            "H2: How do you protect valuables, furnishings during painting?",
+            "H2: What services does a professional house painter offer",
+            "H2: How can I verify trusted painters in Sydney before hiring?",
+            "H2: What preparation is needed for interior house painting?",
+            "H2: We're overwhelmed by colour choices. Do you provide design guidance?",
+            "H2: Is pre-sale painting actually worth the investment, or should we sell as-is?",
+            "H2: Is roof painting worth it, and how long does it last in Sydney's climate?",
+            "H2: What qualifications and training do your painters have?"
+          ],
+          "words": 3077,
+          "faqs": 0,
+          "schemaTypes": [
+            "OpeningHoursSpecification",
+            "AdministrativeArea",
+            "City",
+            "PostalAddress",
+            "ImageObject",
+            "Offer",
+            "Service",
+            "HousePainter"
+          ],
+          "tables": 0
+        },
+        {
+          "url": "https://sydneygoodpainter.com.au/",
+          "ok": true,
+          "title": "Sydney Korean Residential, Strata, Commercial Painters - NS Painting & Decoration",
+          "meta": "Expert painting team in Sydney. We deliver precise, durable finishes for homes and businesses with years of trusted experience and attention to detail.",
+          "h1": "Sydney’s #1 Korean Painters",
+          "headings": [
+            "H1: Sydney’s #1 Korean Painters",
+            "H2: Our Comprehensive Painting Services in Sydney",
+            "H3: Residential Painting",
+            "H3: Commercial Painting",
+            "H3: Interior Painting",
+            "H3: Exterior Painting",
+            "H3: Capentry",
+            "H2: Quick Turnaround, Budget-Friendly Prices",
+            "H3: Experienced & Professional Team",
+            "H3: Affordable & Efficient Services",
+            "H3: 5-Year Workmanship Guarantee",
+            "H3: Customer-Centric Approach",
+            "H2: Our Recent Projects",
+            "H2: Get the Best Quality Painting Services Now",
+            "H2: Sydney House Painters Premier interior, exterior House Painting Services",
+            "H2: Sydney House Painters Premier interior, exterior House Painting Services",
+            "H2: Our Happy Customers",
+            "H2: Looking for Stress-Free Reliable Expert Painting in Sydney?",
+            "H3: Our experienced team provides a reliable, professional painting and decorating service for domestic and commercial p",
+            "H3: Best Quality Paints For All Projects",
+            "H2: Frequently Asked Questions",
+            "H4: How much will it cost for painting?",
+            "H4: Do you have insurance?",
+            "H4: Who supplies the paint?",
+            "H4: How do I choose paint colours?",
+            "H4: How should I prepare for the painters?",
+            "H4: How long will it take to paint my house?",
+            "H4: How long can I expect my paint job to last?",
+            "H4: What does the 5-year warranty cover?",
+            "H2: Follow Us",
+            "H4: SITE MAP",
+            "H4: OUR SERVICES",
+            "H4: GET IN TOUCH"
+          ],
+          "words": 1942,
+          "faqs": 9,
+          "schemaTypes": [
+            "SiteNavigationElement",
+            "WebSite",
+            "SearchAction",
+            "Organization",
+            "ImageObject",
+            "ContactPoint",
+            "PostalAddress",
+            "GeoCoordinates",
+            "City",
+            "AdministrativeArea",
+            "OfferCatalog",
+            "Offer"
+          ],
+          "tables": 0
+        },
+        {
+          "url": "https://upscalepainting.com.au/",
+          "ok": true,
+          "title": "Painters Sydney | Free Quotes & Dulux Warranty | Upscale Painting",
+          "meta": "Sydney painters since 2016. 5 star rated. Fixed price agreed in writing, Dulux-backed 5-year warranty and a free colour consult. Free quotes.",
+          "h1": "Sydney Painters for every budget , with every promise in writing .",
+          "headings": [
+            "H1: Sydney Painters for every budget , with every promise in writing .",
+            "H2: Five things in writing with every paint job.",
+            "H3: Free Quote",
+            "H3: Fixed Price Guarantee",
+            "H3: Free Dulux Colour Consult",
+            "H3: Our Not-a-Scratch Guarantee",
+            "H3: Dulux 5-Year Warranty",
+            "H2: Painting services across Sydney.",
+            "H3: Interior Painting Sydney",
+            "H3: Exterior Painting Sydney",
+            "H3: Residential Painting",
+            "H3: Commercial Painting",
+            "H3: Strata Painting",
+            "H3: Apartment Painting Sydney",
+            "H2: Painting for Sydney&#8217;s climate",
+            "H2: What does painting cost in Sydney?",
+            "H2: Real Sydney homes, real before-and-afters.",
+            "H4: Blakehurst",
+            "H4: Thornleigh",
+            "H4: Mosman",
+            "H4: Bondi Junction",
+            "H4: Balmain",
+            "H2: First call to final walk-through.",
+            "H3: Free Quote with Esmayel",
+            "H3: Colour Consult & Fixed-Price Sign-Off",
+            "H3: Prep, Protect & Paint",
+            "H3: Final Walk-Through & Warranty",
+            "H2: What Sydney homeowners and businesses are saying.",
+            "H2: Your painting questions, answered.",
+            "H3: What&#8217;s included in your free quote?",
+            "H3: Do I need to move my furniture before the painters arrive?",
+            "H3: How quickly can you start a job in Sydney?",
+            "H3: Do you use eco-friendly or low-VOC paints?",
+            "H3: Are there Upscale Painting & Decorating painters near me?",
+            "H2: Sydney suburbs we service.",
+            "H4: Eastern Suburbs",
+            "H4: North Shore",
+            "H4: Sydney CBD",
+            "H4: Inner West",
+            "H4: Sutherland Shire"
+          ],
+          "words": 2510,
+          "faqs": 0,
+          "schemaTypes": [
+            "WebPage",
+            "ReadAction",
+            "BreadcrumbList",
+            "ListItem",
+            "WebSite",
+            "SearchAction",
+            "EntryPoint",
+            "PropertyValueSpecification",
+            "Organization",
+            "ImageObject"
+          ],
+          "tables": 1
+        },
+        {
+          "url": "https://kpainting.com.au/",
+          "ok": true,
+          "title": "K Painting - Painters Sydney | Interior & Exterior Painting Sydney",
+          "meta": "We offer a comprehensive range of painting services, including house painting, interior and exterior painting, and fence painting.",
+          "h1": "Sydney's Residential Painting Specialists",
+          "headings": [
+            "H1: Sydney's Residential Painting Specialists",
+            "H2: Our Work in Detail",
+            "H3: risagnaemarketing",
+            "H2: Customer Reviews",
+            "H2: What we do",
+            "H3: Whatever the Property, We've Got It Covered",
+            "H4: Interior Painting",
+            "H4: Exterior Painting",
+            "H4: Residential Painting",
+            "H4: Apartment Painting",
+            "H2: How It Works",
+            "H2: Residential Painting for Every Property Situation",
+            "H3: Houses & Family Homes",
+            "H3: Apartments & Units",
+            "H3: New Constructions",
+            "H3: Rental Properties",
+            "H3: Short-Term Rentals",
+            "H3: Offices & Retail Spaces",
+            "H2: Why Choose K Painting",
+            "H4: Transparent, Fixed Pricing",
+            "H2: Frequently Asked Questions",
+            "H2: Our Painting Service Areas",
+            "H2: Ready for a Fresh Start?"
+          ],
+          "words": 1423,
+          "faqs": 7,
+          "schemaTypes": [
+            "product",
+            "aggregateRating",
+            "SiteNavigationElement",
+            "WebSite",
+            "SearchAction",
+            "Organization",
+            "ImageObject",
+            "ContactPoint",
+            "PostalAddress",
+            "PropertyValue",
+            "City",
+            "AdministrativeArea"
+          ],
+          "tables": 0
+        },
+        {
+          "url": "https://dynamicsydneypainting.com.au/",
+          "ok": true,
+          "title": "House Painters Sydney | Licensed Korean-Owned Painters",
+          "meta": "Licensed house painters in Sydney since 2010. Korean-owned family business for interior, exterior and commercial painting across all suburbs. Free quote.",
+          "h1": "House Painters Sydney – Licensed Residential & Commercial Painting",
+          "headings": [
+            "H1: House Painters Sydney – Licensed Residential & Commercial Painting",
+            "H2: Licensed & insured local painting services for homes and businesses in Sydney.",
+            "H3: Residential Painters Sydney",
+            "H3: Commercial Painters Sydney",
+            "H3: Exterior Painters Sydney",
+            "H3: Interior Painters Sydney",
+            "H2: A Korean-Owned Family Painting Business",
+            "H2: Step-by-Step with Dynamic Sydney Painting",
+            "H2: Our Recent Painting Projects",
+            "H3: Mosman",
+            "H3: Castle Hill",
+            "H3: West Pennant Hills",
+            "H3: Dural",
+            "H2: Our Recent Painting Projects",
+            "H2: Trusted House Painters Across Sydney",
+            "H2: Why Sydney Trusts Us",
+            "H3: Family operated business",
+            "H3: Licensed and insured",
+            "H3: Free quote anywhere in Sydney",
+            "H3: Experienced, Quality-Focused Painters",
+            "H2: Frequently Asked Questions",
+            "H2: We cover all Sydney Metro areas."
+          ],
+          "words": 1244,
+          "faqs": 9,
+          "schemaTypes": [
+            "SiteNavigationElement",
+            "WebSite",
+            "SearchAction",
+            "Organization",
+            "ImageObject",
+            "ContactPoint",
+            "PropertyValue",
+            "PostalAddress",
+            "GeoCoordinates",
+            "City",
+            "AdministrativeArea",
+            "Place"
+          ],
+          "tables": 0
+        }
+      ]
     }
   }
 }
