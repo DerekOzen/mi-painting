@@ -1001,7 +1001,391 @@
           ],
           "tables": 0
         }
-      ]
+      ],
+      "report": {
+        "summary": "The home page already covers most of what the ranking Sydney painters cover: a clear service set, a cost factors section, a full Sydney service area list, verified Google reviews, licence numbers and an 8 question FAQ that matches or beats most competitors. It falls behind on structured data (every competitor carries schema, ours carries none), has no cost table, gives roof painting no section of its own, has an empty process section and generic project captions, so the gap is about proof and structure, not length.",
+        "scoreNow": 72,
+        "have": [
+          {
+            "topic": "Primary keyword in H1 and an H2",
+            "evidence": "H1: Painters in Sydney; H2: Painters Sydney Homeowners and Strata Managers Call First"
+          },
+          {
+            "topic": "Core painting services",
+            "evidence": "H2: Painting Services We Deliver, with H3s Interior, Exterior, Residential, Commercial and Strata Painting"
+          },
+          {
+            "topic": "Paint and plaster from one crew",
+            "evidence": "H2: Need Plaster Repairs Before the Repaint? plus the FAQ Do You Do Plastering as Well as Painting?"
+          },
+          {
+            "topic": "Cost factors for a Sydney repaint",
+            "evidence": "H2: What a Typical Repaint Costs in Sydney (size and scope, surface condition, height and access, paint system, colour change, timing)"
+          },
+          {
+            "topic": "Service area coverage with region links",
+            "evidence": "H2: Where We Work Across Sydney, listing 20 Sydney regions plus links for painters on the Central Coast and painters in Newcastle"
+          },
+          {
+            "topic": "Licensing and insurance",
+            "evidence": "Licensed and insured NSW 244708C and 495198C, repeated in H3: Licensed, Insured and on Time and in the FAQ"
+          },
+          {
+            "topic": "Real Google reviews",
+            "evidence": "H2: Reviews from Our Customers, 5.0 from 156 Google reviews, with six named reviews"
+          },
+          {
+            "topic": "Experience and family business story",
+            "evidence": "40+ years in the trade; started as a father and son business, the son joined in 2000"
+          },
+          {
+            "topic": "After hours and weekend availability",
+            "evidence": "H3: 7 Days, Until 9pm and the FAQ Do You Work Weekends or After Hours?"
+          },
+          {
+            "topic": "Commercial decision FAQ",
+            "evidence": "H2: Painting Questions, Answered with 8 FAQs on licensing, cost, timing, coverage, hours and paint brands"
+          }
+        ],
+        "missing": [
+          {
+            "topic": "Structured data for the business, services and reviews",
+            "why": "All 8 ranking competitors ship schema (LocalBusiness, HousePainter, Organization, Service, OfferCatalog, AggregateRating). Our page has none. It is a Nifty mandatory item for the home page on the 1,300 volume head term.",
+            "keywords": [
+              "painters sydney"
+            ],
+            "volume": 1300,
+            "intent": "navigational",
+            "competitorsHaving": 8,
+            "priority": "high"
+          },
+          {
+            "topic": "Cost factors built as a real table",
+            "why": "Upscale ships a cost section with a table, and two others answer cost in FAQs. Our cost factors are cards with no table, and every money page needs at least one real comparison table.",
+            "keywords": [
+              "painters sydney prices",
+              "house painters sydney prices"
+            ],
+            "volume": null,
+            "intent": "commercial",
+            "competitorsHaving": 3,
+            "priority": "high"
+          },
+          {
+            "topic": "Commercial painters Sydney named in copy and anchor",
+            "why": "260 searches a month. Oppa, Sydney Painters and Dynamic use the commercial painters wording. Our card says only Commercial Painting, so the link to the commercial money page should use its KET anchor in prose.",
+            "keywords": [
+              "commercial painters sydney"
+            ],
+            "volume": 260,
+            "intent": "navigational",
+            "competitorsHaving": 3,
+            "priority": "high"
+          },
+          {
+            "topic": "Roof painting as its own service block",
+            "why": "Roof painting is in our hero line and a project photo, but it has no heading or description. ASAP, Sydney Painters and the Dulux accredited competitor give it a section or FAQ.",
+            "keywords": [
+              "roof painting"
+            ],
+            "volume": null,
+            "intent": "commercial",
+            "competitorsHaving": 3,
+            "priority": "medium"
+          },
+          {
+            "topic": "Step by step job process",
+            "why": "Upscale, K Painting and Dynamic set out the process from first call to final walk-through. Our H2 One Crew From Prep to Final Coat holds only a call to action.",
+            "keywords": [
+              "house painters sydney"
+            ],
+            "volume": 260,
+            "intent": "commercial",
+            "competitorsHaving": 3,
+            "priority": "medium"
+          },
+          {
+            "topic": "Visit preparation FAQs (furniture, staying home)",
+            "why": "NS, Upscale and the Dulux accredited competitor answer furniture, staying in the home and preparing for painters. These are decision questions we can answer from facts already on the page.",
+            "keywords": [
+              "house painters sydney"
+            ],
+            "volume": 260,
+            "intent": "commercial",
+            "competitorsHaving": 3,
+            "priority": "medium"
+          },
+          {
+            "topic": "Project write-ups with real suburbs",
+            "why": "Upscale and Dynamic name the suburb for each project. Our three captions say only Completed by the Mi Painting crew. Needs real job details from the client.",
+            "keywords": [
+              "painters sydney"
+            ],
+            "volume": 1300,
+            "intent": "navigational",
+            "competitorsHaving": 2,
+            "priority": "medium"
+          },
+          {
+            "topic": "Warranty or workmanship guarantee",
+            "why": "ASAP, NS and Upscale lead with a written warranty. We must not claim one unless the client confirms its terms, so this is a client input.",
+            "keywords": [
+              "best painters sydney"
+            ],
+            "volume": 50,
+            "intent": "commercial",
+            "competitorsHaving": 3,
+            "priority": "medium"
+          },
+          {
+            "topic": "Apartments, units and rentals",
+            "why": "Sydney Painters, Upscale and K Painting give apartment painting or rental properties their own block. We mention units and landlords only in passing.",
+            "keywords": [
+              "painting companies sydney"
+            ],
+            "volume": 170,
+            "intent": "commercial",
+            "competitorsHaving": 3,
+            "priority": "low"
+          },
+          {
+            "topic": "Paint systems for Sydney climate and mould",
+            "why": "Upscale covers Sydney climate, and Sydney Painters and the Dulux accredited competitor cover mould and anti-mould painting. We mention sun, salt and storms and mould-resistant paint in single lines only.",
+            "keywords": [
+              "exterior painters sydney"
+            ],
+            "volume": 50,
+            "intent": "commercial",
+            "competitorsHaving": 3,
+            "priority": "low"
+          },
+          {
+            "topic": "How to choose a painter in Sydney",
+            "why": "The Dulux accredited competitor answers how to choose and verify a painter. Our licence numbers and Google reviews could answer this directly and target the best painters searches.",
+            "keywords": [
+              "best painters sydney",
+              "best painters in sydney"
+            ],
+            "volume": 50,
+            "intent": "commercial",
+            "competitorsHaving": 1,
+            "priority": "low"
+          }
+        ],
+        "keywordsToTarget": [
+          {
+            "keyword": "painters sydney",
+            "volume": 1300,
+            "intent": "navigational",
+            "inPage": true,
+            "where": "title, H1 close variant (Painters in Sydney), first H2, opening sentence"
+          },
+          {
+            "keyword": "house painters sydney",
+            "volume": 260,
+            "intent": "commercial",
+            "inPage": true,
+            "where": "close variant in the opening section; add once in the process H2 or intro"
+          },
+          {
+            "keyword": "painting companies sydney",
+            "volume": 170,
+            "intent": "commercial",
+            "inPage": true,
+            "where": "close variant in the opening sentence; reinforce in Why Choose section"
+          },
+          {
+            "keyword": "commercial painters sydney",
+            "volume": 260,
+            "intent": "navigational",
+            "inPage": false,
+            "where": "prose anchor in Painting Services section linking to the commercial painting page (owned there)"
+          },
+          {
+            "keyword": "interior painters sydney",
+            "volume": 140,
+            "intent": "commercial",
+            "inPage": false,
+            "where": "prose anchor to the interior painting page (owned there, not targeted on home)"
+          },
+          {
+            "keyword": "exterior painters sydney",
+            "volume": 50,
+            "intent": "commercial",
+            "inPage": false,
+            "where": "prose anchor to the exterior painting page (owned there, not targeted on home)"
+          },
+          {
+            "keyword": "painters northern beaches",
+            "volume": 260,
+            "intent": "navigational",
+            "inPage": false,
+            "where": "Where We Work section, linked to the Northern Beaches hub (owned there)"
+          },
+          {
+            "keyword": "painter castle hill",
+            "volume": 90,
+            "intent": "navigational",
+            "inPage": false,
+            "where": "Hills District hub only, not the home page"
+          },
+          {
+            "keyword": "best painters sydney",
+            "volume": 50,
+            "intent": "commercial",
+            "inPage": false,
+            "where": "Why Choose section or the how to choose a painter FAQ"
+          },
+          {
+            "keyword": "best painters in sydney",
+            "volume": 50,
+            "intent": "commercial",
+            "inPage": false,
+            "where": "close variant in the reviews intro"
+          },
+          {
+            "keyword": "painters sydney prices",
+            "volume": null,
+            "intent": "commercial",
+            "inPage": false,
+            "where": "cost section H2 or table heading"
+          },
+          {
+            "keyword": "house painters sydney prices",
+            "volume": null,
+            "intent": "commercial",
+            "inPage": false,
+            "where": "cost FAQ answer"
+          },
+          {
+            "keyword": "painters near me",
+            "volume": 8100,
+            "intent": "commercial",
+            "inPage": false,
+            "where": "served by area coverage and the Business Profile, never written as near me"
+          }
+        ],
+        "recommended": {
+          "title": "Painters Sydney, House & Strata | Mi Painting & Maintenance",
+          "meta": "Licensed painters in Sydney with 40+ years in the trade. Interior, exterior, roof, strata and commercial painting plus plaster repairs. 5.0 on Google. Free quote.",
+          "h1": "Painters in Sydney for Homes, Strata and Businesses"
+        },
+        "contentPlan": [
+          {
+            "action": "add",
+            "section": "Schema (head)",
+            "what": "Add an Organization and HousePainter or LocalBusiness graph with areaServed (Greater Sydney, Central Coast, Newcastle), the licence numbers as identifiers, an OfferCatalog of the services, and FAQPage mirroring the visible FAQs. No street address: name Auburn as the suburb only. Add AggregateRating only if it complies with current review markup policy for the business's own site."
+          },
+          {
+            "action": "improve",
+            "section": "What a Typical Repaint Costs in Sydney",
+            "what": "Turn the six cost factors into a semantic table (factor, what it changes, how we handle it) under a question heading such as What affects painters Sydney prices? Do not add dollar figures unless the client supplies real indicative ranges, shown with a guide only, not a quote note."
+          },
+          {
+            "action": "improve",
+            "section": "Painting Services We Deliver",
+            "what": "Add one prose sentence per service carrying its KET anchor, for example commercial painters Sydney to the commercial page, placed in paragraph text, not inside the whole-card links. Fix the broken class=\"ic\" fragment under Residential Painting."
+          },
+          {
+            "action": "add",
+            "section": "Roof Painting",
+            "what": "Add an H3 block for roof painting in the services grid, describing the service in the same factual style as the others and linking to the roof painting page if one exists in the KET."
+          },
+          {
+            "action": "improve",
+            "section": "One Crew From Prep to Final Coat",
+            "what": "Fill this empty H2 with the real job sequence: free on-site quote, written scope, plaster repairs, wash, scrape, fill, sand and prime, topcoats, clean up and vacuum. Lead with a 40 to 60 word answer that uses house painters Sydney once."
+          },
+          {
+            "action": "improve",
+            "section": "Recent Projects",
+            "what": "Replace Completed by the Mi Painting crew with a real suburb, property type and scope for each job, taken from client records. Ask the client for these details rather than writing generic captions."
+          },
+          {
+            "action": "add",
+            "section": "Homes, Units and Rentals Between Tenants",
+            "what": "Add a short section on units, townhouses and rental turnarounds for landlords and agents, using the after hours and 7 day facts already on the page."
+          },
+          {
+            "action": "improve",
+            "section": "Why Choose Mi Painting and Maintenance",
+            "what": "Add an answer-first paragraph on how to pick the best painters in Sydney (licence check, insurance certificates, written scope, real reviews), pointing to our own licence numbers and 156 Google reviews. Add a warranty line only once the client confirms its terms."
+          },
+          {
+            "action": "improve",
+            "section": "Painting Questions, Answered",
+            "what": "Add decision FAQs on furniture and staying home, roof painting, strata scopes and where we are based, each answered first in 40 to 60 words from facts on the page. Finish the truncated paint brands answer."
+          },
+          {
+            "action": "improve",
+            "section": "Exterior Painting",
+            "what": "Expand the Sydney sun, salt and storms line into two sentences on paint system choice, including the mould-resistant and washable options already listed under cost factors. Link to the exterior page with its KET anchor."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Do you paint roofs as well as houses?",
+            "a": "Yes. Roof painting is one of the services Mi Painting & Maintenance delivers across Sydney, alongside interior, exterior, strata and commercial painting. Like every job, it starts with proper preparation so the coating sticks and lasts. Book a free on-site quote and we will look at your roof and scope what it needs."
+          },
+          {
+            "q": "Do I need to move my furniture before you start?",
+            "a": "No. For interior painting we move and cover furniture ourselves, then paint the walls, ceilings, doors and trims. Stains and old patches are treated first so they do not show through. At the end, sites are covered, cleaned and vacuumed, so you are not left with a clean up job."
+          },
+          {
+            "q": "Can you paint strata common areas and facades?",
+            "a": "Yes. We paint strata common areas, stairwells and facades, and we write clear scopes for committees and strata managers so everyone knows what is included. We also handle defects work. The same crew can complete plaster repairs before painting, so there is one booking and one team to deal with."
+          },
+          {
+            "q": "Where are you based and which areas do you cover?",
+            "a": "We are based in Auburn and work right across Greater Sydney, from the Northern Beaches to Campbelltown and out to the Blue Mountains. We also take on painting and plastering jobs on the Central Coast and in Newcastle. Every quote is done on site, for free, wherever the job is."
+          },
+          {
+            "q": "Can you paint a rental between tenants?",
+            "a": "Yes. Landlords and agents use us for fast turnarounds between tenants. We are open 7 days and available until 9pm, weekends included, which helps keep the vacant period short. Cracks and holes can be fixed by the same crew before painting, so the property is ready to show sooner."
+          },
+          {
+            "q": "How do I choose the right painters in Sydney?",
+            "a": "Check the licence, insurance, scope and reviews. Mi Painting & Maintenance holds NSW licences 244708C and 495198C, carries insurance and can send certificates with your quote. We quote what the job needs rather than overselling, and we are rated 5.0 on Google from 156 reviews. Ask any painter for the same proof."
+          }
+        ],
+        "competitorNotes": [
+          {
+            "domain": "Upscale Painting",
+            "note": "Puts five written promises up front, includes a real cost table, captions each before and after project with a suburb, and lays out a four step process from quote to walk-through."
+          },
+          {
+            "domain": "Painters Sydney Near Me House Painting Services (Dulux accredited)",
+            "note": "Has the deepest page at 3,077 words, with around 17 decision questions as headings covering staying home, choosing a painter, brick, roof painting and coastal homes."
+          },
+          {
+            "domain": "Oppa Painting",
+            "note": "Uses Service, OfferCatalog and OpeningHoursSpecification schema and gives house and commercial painting separate sections built around the commercial wording."
+          },
+          {
+            "domain": "Sydney Painters Pty Ltd",
+            "note": "Lists over twenty specialist services as headings (heritage, epoxy, lead paint, mould removal, apartment painting), which signals breadth even though the page is thin at 513 words."
+          },
+          {
+            "domain": "Dynamic Sydney Painting",
+            "note": "Names project suburbs (Mosman, Castle Hill, West Pennant Hills, Dural) and uses a step by step process section, giving local proof our generic captions lack."
+          },
+          {
+            "domain": "NS Painting & Decoration",
+            "note": "Answers practical FAQs on paint supply, colour choice, preparing for painters and job length, and states the scope of its warranty."
+          },
+          {
+            "domain": "K Painting",
+            "note": "Breaks residential work into property situations such as rentals, short-term rentals, apartments and new builds, and carries product and aggregateRating schema."
+          },
+          {
+            "domain": "ASAP Sydney Painters",
+            "note": "Gives roof painting its own service block and carries LocalBusiness and AggregateRating schema."
+          }
+        ]
+      },
+      "reportAt": "2026-12-20T03:09:56.073Z",
+      "model": "claude-opus-5-5",
+      "brainVersion": "v4.25"
     }
   }
 }
