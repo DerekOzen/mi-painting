@@ -91,7 +91,23 @@
       "label": "Need Plaster Repairs Before the Repaint?",
       "instructions": "Keep the H2 and the two existing links with their exact anchors. Lead with a 40-60 word answer: cracks, holes and damaged ceilings are fixed before painting so the finish stays flat. Add gyprock installation alongside repairs as a client service, and mention the plastering licence 244708C already shown on the page. Use 'painter and plasterer' once, naturally. Do not add new links.",
       "before": "<section class=\"sec dark on-dark\"><div class=\"wrap\"><div class=\"plaster-short\"><p class=\"eyebrow\">Before the paint goes on</p><h2 class=\"sm\">Need Plaster Repairs <span class=\"mark\">Before the Repaint?</span></h2><p>Paint shows every flaw underneath it, so cracks, holes and damaged ceilings are fixed first. Our licensed team handles <a href=\"https://mipainting.com.au/plastering-sydney/\">plastering services across Sydney</a>, and when you want both trades in one booking, there is one team for plastering and painting.</p></div></div></section>",
-      "status": "pending"
+      "status": "done",
+      "why": "The section now opens with an answer-first explanation of why plaster repairs come before painting. It also adds gyprock installation and the confirmed licence 244708C, keeps the H2 and the existing link unchanged, and adds no new links.",
+      "changes": [
+        "Rewrote the opening paragraph as a lead of about 50 words on fixing cracks, holes and damaged ceilings first so the finish stays flat",
+        "Added the NSW plastering licence 244708C from the client notes",
+        "Added gyprock installation alongside repairs",
+        "Kept the H2 and the 'plastering services across Sydney' link verbatim with the same target",
+        "Added a second paragraph, copying the existing <p> pattern, that uses 'painter and plasterer' once",
+        "No new links added"
+      ],
+      "checks": [
+        "The instructions mention two existing links, but this section contains only one ('plastering services across Sydney' to /plastering-sydney/). Confirm whether a second link was expected here; none was added.",
+        "Confirm that gyprock installation is a service the client offers. The planner instructed it, but it is not listed in the client notes.",
+        "Confirm that licence 244708C is displayed elsewhere on the page as stated, and that it is current on the NSW licence register."
+      ],
+      "after": "<section class=\"sec dark on-dark\"><div class=\"wrap\"><div class=\"plaster-short\"><p class=\"eyebrow\">Before the paint goes on</p><h2 class=\"sm\">Need Plaster Repairs <span class=\"mark\">Before the Repaint?</span></h2><p>Paint shows every flaw underneath it, so cracks, holes and damaged ceilings are repaired before any painting starts, and the finished walls and ceilings stay flat and even. As fully licensed NSW plastering specialists (licence 244708C), our team handles <a href=\"https://mipainting.com.au/plastering-sydney/\">plastering services across Sydney</a>, from patch repairs to gyprock installation.</p><p>If you want both trades in one booking, you deal with a single painter and plasterer crew that takes the job from the plaster work through to the final coat, with no gap between trades.</p></div></div></section>",
+      "issues": []
     },
     {
       "index": 0,
@@ -174,12 +190,12 @@
   "model": "claude-opus-5-5",
   "brainVersion": "v4.29",
   "usage": {
-    "input": 19376,
-    "output": 11694,
-    "cacheRead": 29612,
+    "input": 20317,
+    "output": 12862,
+    "cacheRead": 44418,
     "cacheWrite": 50312,
-    "calls": 4,
-    "usd": 0.5688
+    "calls": 5,
+    "usd": 0.5989
   },
   "schema": {
     "status": "pending",
