@@ -1,9 +1,35 @@
 {
   "settings": {
     "location": {
-      "code": 2036,
-      "name": "Australia"
-    }
+      "code": 1000286,
+      "name": "Sydney, NSW"
+    },
+    "locations": [
+      {
+        "code": 1000286,
+        "name": "Sydney, NSW"
+      },
+      {
+        "code": 1000594,
+        "name": "Central Coast, NSW"
+      },
+      {
+        "code": 1000255,
+        "name": "Newcastle, NSW"
+      }
+    ],
+    "business": "Mi Painting & Maintenance",
+    "services": [],
+    "source": "KET v2 import",
+    "confirmedAt": "2026-12-20T00:19:27.577Z",
+    "confirmedBy": "derek",
+    "keywordLocation": true,
+    "service": "",
+    "competitors": [],
+    "exclude": [],
+    "notes": "",
+    "updatedAt": "2026-12-20T00:19:27.577Z",
+    "updatedBy": "derek"
   },
   "runs": {
     "pg-9": {
