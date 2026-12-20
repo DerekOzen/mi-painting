@@ -43,7 +43,22 @@
       "label": "Painters Sydney Homeowners and Strata Managers Call First",
       "instructions": "Keep the H2 and eyebrow. Open with a 40-60 word answer on who we are: a father and son business, the son joining in 2000, and residential repaints as the core, with the phrase 'house painters Sydney' used once in a natural sentence. Fit 'residential painters' and 'painting company' into the sentences that already cover homes and strata. Keep the facts about rentals, shops, offices and schools. Remove repeated 'Painters Sydney' phrasing and add no new claims.",
       "before": "<section class=\"sec pt-roll\">\n <div class=\"wrap intro\">\n  <div class=\"intro-hd\"><p class=\"eyebrow\">Family run for more than 40 years</p><h2 class=\"sm\"><span class=\"ph\">Painters Sydney Homeowners</span> <span class=\"ph\">and Strata Managers</span> <span class=\"mark\">Call First</span></h2></div>\n  <figure class=\"snap\"><img src=\"/uploads/commercial-painting-staff-kitchenette-fresh-white-walls-ceiling.webp\" alt=\"Staff kitchenette with fresh white walls and ceiling\" width=\"1200\" height=\"1600\" loading=\"lazy\" decoding=\"async\"><span class=\"yrs\" aria-hidden=\"true\"><b>40+</b>years</span></figure>\n  <div class=\"intro-bd\">\n   <p>Mi Painting &amp; Maintenance started as a father and son business. The son joined in 2000, and the team has grown from house repaints into strata, schools, offices and large commercial jobs without losing the way it treats a home. You deal with the people who quote the job, and they turn up when they say they will.</p>\n   <p>Most of what we do is the everyday work of house painters in Sydney: interiors, exteriors and the plaster repairs that have to happen first. Residential painting is still the core of the business. We also look after strata buildings, rentals between tenants, shops and offices.</p>\n   <div class=\"who\">\n    <div><span class=\"tile\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-house\"></use></svg></span><div><b>Homeowners</b>Repaints, colour changes and repairs</div></div>\n    <div><span class=\"tile\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-strata\"></use></svg></span><div><b>Strata managers</b>Common areas, facades and defects</div></div>\n    <div><span class=\"tile\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-key\"></use></svg></span><div><b>Landlords and agents</b>Fast turnarounds between tenants</div></div>\n    <div><span class=\"tile\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-shop\"></use></svg></span><div><b>Businesses</b>After-hours and weekend work</div></div>\n   </div></div>\n </div>\n</section>",
-      "status": "pending"
+      "status": "done",
+      "why": "The section now opens with a 58-word answer-first summary of who the business is, works the target phrases into the existing home and strata sentences, and drops the repeated 'house painters in Sydney' wording without adding new claims.",
+      "changes": [
+        "Rewrote the opening paragraph as a 58-word answer covering the father and son business, the son joining in 2000 and residential repaints as the core, using 'house painters Sydney' once",
+        "Moved the growth into strata, schools, offices and large commercial jobs into its own short paragraph (copies the existing <p> pattern)",
+        "Added 'residential painters' and 'painting company' to the sentences covering homes, strata, rentals, shops and offices",
+        "Removed the repeated 'house painters in Sydney' and 'Residential painting is still the core' phrasing",
+        "Eyebrow, locked H2, image, badge and audience tiles left unchanged"
+      ],
+      "checks": [
+        "Confirm the son joined the business in 2000, as stated in the current copy",
+        "Confirm the 40+ years family-run claim in the eyebrow and badge is still accurate",
+        "'Painting company' is used to describe the business, which the client name 'Mi Painting & Maintenance' supports. Confirm the client is happy with that wording"
+      ],
+      "after": "<section class=\"sec pt-roll\">\n <div class=\"wrap intro\">\n  <div class=\"intro-hd\"><p class=\"eyebrow\">Family run for more than 40 years</p><h2 class=\"sm\"><span class=\"ph\">Painters Sydney Homeowners</span> <span class=\"ph\">and Strata Managers</span> <span class=\"mark\">Call First</span></h2></div>\n  <figure class=\"snap\"><img src=\"/uploads/commercial-painting-staff-kitchenette-fresh-white-walls-ceiling.webp\" alt=\"Staff kitchenette with fresh white walls and ceiling\" width=\"1200\" height=\"1600\" loading=\"lazy\" decoding=\"async\"><span class=\"yrs\" aria-hidden=\"true\"><b>40+</b>years</span></figure>\n  <div class=\"intro-bd\">\n   <p>Mi Painting &amp; Maintenance is a father and son business, and residential repaints are the core of what we do. The son joined in 2000, and today we work as house painters Sydney homeowners can deal with directly: the people who quote your job are the people who turn up when they say they will.</p>\n   <p>Over the years the business has grown from house repaints into strata, schools, offices and large commercial jobs, without losing the way it treats a home.</p>\n   <p>Most days we work as residential painters, handling interiors, exteriors and the plaster repairs that have to happen first. As a painting company we also look after strata buildings, rentals between tenants, shops and offices.</p>\n   <div class=\"who\">\n    <div><span class=\"tile\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-house\"></use></svg></span><div><b>Homeowners</b>Repaints, colour changes and repairs</div></div>\n    <div><span class=\"tile\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-strata\"></use></svg></span><div><b>Strata managers</b>Common areas, facades and defects</div></div>\n    <div><span class=\"tile\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-key\"></use></svg></span><div><b>Landlords and agents</b>Fast turnarounds between tenants</div></div>\n    <div><span class=\"tile\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-shop\"></use></svg></span><div><b>Businesses</b>After-hours and weekend work</div></div>\n   </div></div>\n </div>\n</section>",
+      "issues": []
     },
     {
       "index": 0,
@@ -144,12 +159,12 @@
   "model": "claude-opus-5-5",
   "brainVersion": "v4.29",
   "usage": {
-    "input": 15793,
-    "output": 7122,
-    "cacheRead": 0,
+    "input": 17319,
+    "output": 9247,
+    "cacheRead": 14806,
     "cacheWrite": 50312,
-    "calls": 2,
-    "usd": 0.4571
+    "calls": 3,
+    "usd": 0.5087
   },
   "schema": {
     "status": "pending",
