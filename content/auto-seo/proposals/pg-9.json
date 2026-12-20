@@ -52,7 +52,25 @@
       "afterIndex": 0,
       "label": "Which service do I need table",
       "instructions": "Add an H3 'Which Painting Service Fits Your Job?' with a <table>: Situation, Service, What we do first. Rows: flaking or faded exterior, stains or cracks before an interior repaint, strata common areas or facade, rental between tenants, office or shopfront, roof coating. Use only facts already on the page. Add no new links, because the KET anchors already sit in the prose. Lead with a 40-60 word answer. Keep inside .wrap.",
-      "status": "pending"
+      "status": "done",
+      "why": "Adds the requested service selector table under a question heading with a 40-60 word answer-first lead, using only facts already on the page and no new links.",
+      "changes": [
+        "New section using existing sec alt, wrap, eyebrow and lead-p classes, kept inside .wrap",
+        "H3 'Which Painting Service Fits Your Job?' added",
+        "Answer-first lead paragraph of about 50 words",
+        "Semantic table with Situation, Service, What we do first columns and six rows",
+        "Light inline table styling using existing colour variables and a scroll wrapper for mobile",
+        "No links added, no new claims"
+      ],
+      "checks": [
+        "Confirm roof painting preparation steps and whether the client uses the term 'roof coating' for this service",
+        "Confirm rentals between tenants are handled under residential painting rather than a separate service",
+        "Confirm strata scopes are prepared for committees and managers before work starts as described",
+        "Confirm the KET lists this H3 and table for the home page, or update and re-approve the KET first",
+        "Hero says 'Open 7 days until 9pm' while client facts list Mon to Fri 8am to 5pm and weekends 24 hours; resolve before relying on after-hours wording"
+      ],
+      "html": "<section class=\"sec alt\">\n <div class=\"wrap\">\n  <p class=\"eyebrow\">Service selector</p>\n  <h3>Which Painting Service Fits Your Job?</h3>\n  <p class=\"lead-p\">Across Sydney, the right painting service depends on the surface and who is booking. Exterior painting suits flaking or faded outsides, interior painting with plaster repairs suits stained or cracked rooms, strata painting covers common areas and facades, and commercial painting fits offices and shops. Every job starts with preparation, and we advise on site.</p>\n  <div style=\"overflow-x:auto;-webkit-overflow-scrolling:touch;margin-top:26px\">\n   <table style=\"width:100%;min-width:620px;border-collapse:collapse;background:#fff;border:1.5px solid var(--line);font-size:16px;line-height:1.45\">\n    <caption style=\"text-align:left;font-size:15px;color:var(--muted);padding:0 0 12px\">Match your situation to the service, then see what happens first on the job.</caption>\n    <thead>\n     <tr style=\"background:var(--ink);color:#fff\">\n      <th scope=\"col\" style=\"text-align:left;padding:14px 18px\">Situation</th>\n      <th scope=\"col\" style=\"text-align:left;padding:14px 18px\">Service</th>\n      <th scope=\"col\" style=\"text-align:left;padding:14px 18px\">What we do first</th>\n     </tr>\n    </thead>\n    <tbody>\n     <tr style=\"border-top:1px solid var(--line)\">\n      <td style=\"padding:14px 18px\">Flaking or faded exterior</td>\n      <td style=\"padding:14px 18px\">Exterior painting</td>\n      <td style=\"padding:14px 18px\">Wash, scrape, fill, sand and prime weatherboard, render, brick, eaves and fascias, then finish in a paint system made for Sydney sun, salt and storms.</td>\n     </tr>\n     <tr style=\"border-top:1px solid var(--line)\">\n      <td style=\"padding:14px 18px\">Stains or cracks before an interior repaint</td>\n      <td style=\"padding:14px 18px\">Interior painting with plaster repairs</td>\n      <td style=\"padding:14px 18px\">Fix cracks, holes and damaged ceilings, and treat stains and old patches so they do not show through the new coats.</td>\n     </tr>\n     <tr style=\"border-top:1px solid var(--line)\">\n      <td style=\"padding:14px 18px\">Strata common areas or facade</td>\n      <td style=\"padding:14px 18px\">Strata painting</td>\n      <td style=\"padding:14px 18px\">Set a clear scope for the committee or manager covering common areas, stairwells and facades.</td>\n     </tr>\n     <tr style=\"border-top:1px solid var(--line)\">\n      <td style=\"padding:14px 18px\">Rental between tenants</td>\n      <td style=\"padding:14px 18px\">Residential painting</td>\n      <td style=\"padding:14px 18px\">Plan a fast turnaround, with weekend and evening work available to suit tight deadlines.</td>\n     </tr>\n     <tr style=\"border-top:1px solid var(--line)\">\n      <td style=\"padding:14px 18px\">Office or shopfront</td>\n      <td style=\"padding:14px 18px\">Commercial painting</td>\n      <td style=\"padding:14px 18px\">Schedule the work around your trading hours, including after-hours and weekend work.</td>\n     </tr>\n     <tr style=\"border-top:1px solid var(--line)\">\n      <td style=\"padding:14px 18px\">Roof coating</td>\n      <td style=\"padding:14px 18px\">Roof painting</td>\n      <td style=\"padding:14px 18px\">Measure and quote on site, then prepare the surface before any coat goes on.</td>\n     </tr>\n    </tbody>\n   </table>\n  </div>\n </div>\n</section>",
+      "issues": []
     }
   ],
   "checks": [
@@ -96,11 +114,11 @@
   "model": "claude-opus-5-5",
   "brainVersion": "v4.25",
   "usage": {
-    "input": 133680,
-    "output": 39668,
-    "cacheRead": 14385,
+    "input": 195173,
+    "output": 42608,
+    "cacheRead": 28770,
     "cacheWrite": 49943,
-    "calls": 3
+    "calls": 4
   },
   "schema": {
     "status": "pending",
