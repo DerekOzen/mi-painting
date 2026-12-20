@@ -484,5 +484,104 @@
     "auditedBy": "derek",
     "model": "claude-opus-5-5",
     "brainVersion": "v4.25"
+  },
+  "pg-746": {
+    "pageId": "pg-746",
+    "path": "/plastering-sydney",
+    "score": 61,
+    "summary": "A substantial, answer-first plastering money page with a real cost-factors table and solid schema, held back by a likely cannibalisation clash with /plastering-lp, a detached suburb link strip, and several trust claims that need verifying against the confirmed client facts.",
+    "suggestedTitle": "Plastering Sydney | Walls, Ceilings, Cornices | Mi Painting",
+    "suggestedMeta": "Plastering in Sydney by a licensed team: crack and hole repairs, sagging and water-damaged ceilings, gyprock and cornices, finished paint-ready.",
+    "schemaRecommendation": "Keep Service (serviceType Plastering, areaServed Sydney) referencing the HomeAndConstructionBusiness entity by @id, plus WebPage, BreadcrumbList (Home > Plastering Sydney) and FAQPage regenerated verbatim from the visible Plastering Questions FAQs. Keep openingHours exactly as confirmed (Mon to Fri 8am to 5pm, Sat and Sun open 24 hours). Omit AggregateRating unless it comes from a verified Google Business Profile source. Leave licence 495198C out of schema until the client confirms it.",
+    "findings": [
+      {
+        "category": "cannibalization",
+        "severity": "high",
+        "issue": "This page (title 'Plastering Sydney | Licensed Plasterers') targets the same head term as sibling /plastering-lp ('Plasterers Sydney | Licensed, Free On-Site Quote'), so two URLs compete for plastering/plasterers Sydney.",
+        "fix": "Pick one owner URL for 'plastering sydney' and 'plasterers sydney'. Then 301 or noindex the landing page with approval, or retarget it to a distinct term, and remove 'Plasterers' from whichever title does not own it.",
+        "rule": "M7/M12"
+      },
+      {
+        "category": "links",
+        "severity": "high",
+        "issue": "The Plasterers Across Sydney section dumps a long alphabetical run of 'Plasterers in {Suburb}' links (Arncliffe, Artarmon, Ashfield and more) as a detached strip, not contextual prose.",
+        "fix": "Replace the strip with a few in-prose, KET-listed down-links to the priority suburb or hub pages, and move any full coverage list to a hub page.",
+        "rule": "M9/M11"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The page states 'Open 7 days, until 9pm', but the confirmed hours are Mon to Fri 8am to 5pm and Sat and Sun open 24 hours, so the 9pm closing time is not backed.",
+        "fix": "Change the hours line to match the confirmed hours, or confirm the 9pm cut-off with the client before keeping it.",
+        "rule": "M21/2.12"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "'Free Plastering Quote' and 'Book a Free On-Site Quote' are free-inspection claims that are not in the confirmed client facts.",
+        "fix": "Verify with the client that on-site quotes are free. If not confirmed, reword to 'Book an on-site quote' everywhere, including CTAs and the meta.",
+        "rule": "M21/2.12"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The trust bar shows licence 495198C, but only 244708C is confirmed in the client details.",
+        "fix": "Confirm licence 495198C with the client, then show it on the page and in schema only once it is verified.",
+        "rule": "M16/M21"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "'5.0 ★ from 156 Google reviews' is a rating and count that is not in the confirmed facts and has no verified GBP source shown.",
+        "fix": "Verify the figure against the live Google Business Profile, keep it current, and do not mirror it into AggregateRating schema unless the GBP source is connected.",
+        "rule": "M16/2.11"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "Ten suburb H3s (Potts Point, Rosebery, Chippendale and others) sit under 'City and Inner-City Suburbs We Cover from Here', which reads oddly for a Doonside-based business and looks templated or thin.",
+        "fix": "Remove the suburb-name H3s or fold them into one written coverage paragraph, and confirm that the heading tree matches the KET.",
+        "rule": "M10/M27"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "The H3s under the first H2 are card labels ('Free Plastering Quote', 'Sagging Ceilings') rather than researched section headings, and one repeats the unverified free-quote claim.",
+        "fix": "Turn the symptom cards into styled non-heading elements or rewrite them as researched H3s, and drop the 'Free Plastering Quote' H3.",
+        "rule": "M10"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The cost table sits under a statement heading ('Plastering Cost Factors in Sydney') rather than a question-style heading that answer engines can lift.",
+        "fix": "Retitle it to a question such as 'What Affects the Cost of Plastering in Sydney?' and open with a 40 to 60 word direct answer.",
+        "rule": "M14/M15"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The current meta is about 136 characters, short of the 150 to 160 target, and does not mention the plaster-and-paint-in-one-booking differentiator.",
+        "fix": "Use the suggested meta or extend it to around 150 to 160 characters with the page's own primary term and offer.",
+        "rule": "M7/M8"
+      },
+      {
+        "category": "schema",
+        "severity": "low",
+        "issue": "The FAQPage schema is present, but the excerpt cannot confirm that it mirrors the visible Plastering Questions FAQs word for word.",
+        "fix": "Regenerate FAQPage mainEntity from the rendered FAQ questions and answers and re-validate.",
+        "rule": "M1/M24"
+      },
+      {
+        "category": "links",
+        "severity": "low",
+        "issue": "Symptom cards link out with labels like 'Ceiling Repairs' and 'Gyprock Repairs' inside card elements, which risks nested anchors and duplicate targets alongside the in-prose links.",
+        "fix": "Confirm that no in-body link sits inside a whole-card anchor, and link each target only once using its KET anchor in prose.",
+        "rule": "M9/M11"
+      }
+    ],
+    "auditedAt": "2026-12-20T10:05:11.935Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
   }
 }
