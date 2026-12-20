@@ -194,7 +194,18 @@
     "auditedAt": "2026-12-19T22:44:21.461Z",
     "auditedBy": "derek",
     "model": "claude-sonnet-5-5",
-    "brainVersion": "v4.25"
+    "brainVersion": "v4.25",
+    "applied": [
+      {
+        "field": "content",
+        "label": "Auto-SEO rewrite (approved)",
+        "from": "6 section(s) rewritten, 2 added, SEO title and meta",
+        "to": "The H1, every BUILT heading and all KET links stay exactly as they are. The hero, intro, services, plaster, cost and FAQ copy is rewritten answer-first, with the primary keyword placed early, the missing client services (roof, spray, pressure cleaning, varnishing, fences, gyprock",
+        "at": "2026-12-20T12:42:51.828Z",
+        "by": "derek"
+      }
+    ],
+    "lastAppliedAt": "2026-12-20T12:42:51.828Z"
   },
   "pg-101": {
     "pageId": "pg-101",
