@@ -114,14 +114,224 @@
   "model": "claude-opus-5-5",
   "brainVersion": "v4.25",
   "usage": {
-    "input": 195173,
-    "output": 42608,
+    "input": 199834,
+    "output": 45364,
     "cacheRead": 28770,
     "cacheWrite": 49943,
-    "calls": 4
+    "calls": 5
   },
   "schema": {
-    "status": "pending",
-    "oldTypes": []
+    "status": "done",
+    "oldTypes": [],
+    "items": [
+      {
+        "@context": "https://schema.org",
+        "@type": "HomeAndConstructionBusiness",
+        "@id": "https://mipainting.com.au/#business",
+        "name": "Mi Painting & Maintenance",
+        "legalName": "Mi Painting & Maintenance",
+        "url": "https://mipainting.com.au/",
+        "telephone": "0423 842 125",
+        "email": "info@mipainting.com.au",
+        "priceRange": "$$",
+        "description": "Mi Painting & Maintenance is a family-run, licensed painting company based in Auburn, painting homes, strata buildings and businesses right across Sydney. Interior, exterior, roof, strata and commercial painting with plaster repairs by one crew.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "NSW",
+          "addressCountry": "AU"
+        },
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Sydney"
+          },
+          {
+            "@type": "Place",
+            "name": "Central Coast, NSW"
+          },
+          {
+            "@type": "City",
+            "name": "Newcastle"
+          }
+        ],
+        "hasCredential": [
+          {
+            "@type": "EducationalOccupationalCredential",
+            "credentialCategory": "license",
+            "name": "NSW licence 244708C"
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "credentialCategory": "license",
+            "name": "NSW licence 495198C"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Painting Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Interior Painting",
+                "description": "Walls, ceilings, doors and trims, with furniture moved and covered. Stains and old patches are treated first so they do not show through."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Exterior Painting",
+                "description": "Weatherboard, render, brick, eaves and fascias, prepared properly and finished in paint systems made for Sydney sun, salt and storms."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Painting",
+                "description": "Whole-house repaints, single rooms and pre-sale refreshes for houses, units and townhouses."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Painting",
+                "description": "Offices, shops, schools and warehouses, scheduled around your trading hours."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Strata Painting",
+                "description": "Common areas, stairwells and facades, with clear scopes for committees and managers."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Roof Painting"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Plaster Repairs",
+                "description": "Cracks, holes and damaged ceilings are fixed before the repaint by the same licensed crew."
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "@id": "https://mipainting.com.au/#website",
+        "url": "https://mipainting.com.au/",
+        "name": "Mi Painting & Maintenance",
+        "publisher": {
+          "@id": "https://mipainting.com.au/#business"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://mipainting.com.au/#webpage",
+        "url": "https://mipainting.com.au/",
+        "name": "Painters Sydney | House, Strata & Commercial | Mi Painting",
+        "description": "Licensed painters in Sydney, Central Coast and Newcastle. Interior, exterior, roof, strata and commercial painting with plaster repairs by one crew.",
+        "isPartOf": {
+          "@id": "https://mipainting.com.au/#website"
+        },
+        "about": {
+          "@id": "https://mipainting.com.au/#business"
+        },
+        "breadcrumb": {
+          "@id": "https://mipainting.com.au/#breadcrumb"
+        },
+        "inLanguage": "en-AU"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "@id": "https://mipainting.com.au/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://mipainting.com.au/"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "@id": "https://mipainting.com.au/#faq",
+        "url": "https://mipainting.com.au/",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Are You Licensed and Insured?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Mi Painting & Maintenance holds NSW licences 244708C and 495198C and carries insurance for residential, strata and commercial work. We are happy to send certificates with your quote."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do You Do Plastering as Well as Painting?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, and that is what makes us different. The same crew repairs cracks, holes, sagging or water-damaged ceilings and cornices, then paints the room, so you are not coordinating two trades or waiting on one to finish before the other starts. Plaster repairs on their own are covered on our Sydney plastering page."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How Much Does It Cost to Paint a House in Sydney?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It depends on the size of the home, how much preparation the surfaces need, ceiling height and access, and the paint system. We price every job on site, for free, so the quote reflects your actual walls. Our guide on what it costs to paint a house in Sydney explains each factor."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do You Cover the Central Coast and Newcastle?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We work right across Greater Sydney and also take on painting and plastering jobs on the Central Coast and in Newcastle."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How Long Does a Repaint Take?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A single room is often finished in a day, and a full interior usually takes a few days. Exteriors depend on the size of the house, the prep needed and the weather. You get a start date and a timeline with your quote."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do You Work Weekends or After Hours?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We are open 7 days and available until 9pm, weekends included, which helps with rentals, shops and offices that cannot close during the day."
+            }
+          }
+        ]
+      }
+    ],
+    "types": [
+      "HomeAndConstructionBusiness",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList",
+      "FAQPage"
+    ]
   }
 }
