@@ -24,7 +24,29 @@
       "afterIndex": 0,
       "label": "Cost factors table",
       "instructions": "Under the cost H2's existing copy, add an H3 'What Affects Painters Sydney Prices?' with a semantic <table> (thead/tbody), columns: Factor, What it changes, How we handle it. Rows come only from the six existing cost-factor cards (size, condition and prep, plaster repairs, access, paint system, scope). No dollar figures. Add a visible 'Guide only, not a quote' note. Horizontal scroll on mobile. Keep inside .wrap.",
-      "status": "pending"
+      "status": "done",
+      "why": "Adds an answer-first, extractable cost-factor table under the locked cost H2 using only the six existing factor cards, with no figures and a visible guide-only note.",
+      "changes": [
+        "Added H3 'What Affects Painters Sydney Prices?' with a short answer-first intro paragraph below the existing cost copy and factor cards",
+        "Added a semantic table (thead/tbody, Factor / What it changes / How we handle it) with six rows taken from the existing cards",
+        "Added visible 'Guide only, not a quote' note",
+        "Added scoped CSS: table spans the full .cost grid inside .wrap, horizontal scroll wrapper on narrow screens, styling matched to existing factor cards",
+        "Kept the locked H2, existing copy, link, button and six cards unchanged"
+      ],
+      "checks": [
+        "Planner listed the rows as size, condition and prep, plaster repairs, access, paint system, scope, but the live cards are Size and scope, Surface condition, Height and access, Paint system, Colour change, Timing; the table follows the live cards (plaster repairs folded into Surface condition). Confirm this is acceptable",
+        "Confirm 'How we handle it' wording reflects actual practice, especially that access and coat count are assessed at the on-site quote",
+        "Client facts list opening hours as Mon-Fri 8am-5pm and weekends 24 hours, while the page says open 7 days until 9pm; table avoids hours but the conflict needs client confirmation",
+        "Client facts include a street address (Doonside) while the page says based in Auburn; confirm business model and base suburb",
+        "Paint brands (Dulux, Wattyl, Haymes) are taken from the existing FAQ; confirm still current"
+      ],
+      "html": "<section class=\"sec sandbg\">\n <style>.mi-home .cost-table{grid-column:1/-1;min-width:0}.mi-home .cost-table h3{margin:0 0 16px}.mi-home .cost-table .tbl-scroll{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:20px;background:#fff;box-shadow:0 6px 0 var(--sand-d)}.mi-home .cost-table table{width:100%;min-width:640px;border-collapse:collapse;font-size:16px;line-height:1.45}.mi-home .cost-table th,.mi-home .cost-table td{text-align:left;vertical-align:top;padding:16px 20px;border-bottom:1px solid var(--line)}.mi-home .cost-table thead th{background:var(--ink);color:#fff;font-family:var(--disp);font-stretch:112%;font-weight:800;font-size:14.5px;letter-spacing:.03em;text-transform:uppercase}.mi-home .cost-table tbody th{font-family:var(--disp);font-stretch:112%;font-weight:800;font-size:15.5px;text-transform:uppercase;color:var(--ink);white-space:nowrap}.mi-home .cost-table tbody tr:last-child th,.mi-home .cost-table tbody tr:last-child td{border-bottom:0}.mi-home .cost-table .tbl-note{margin:14px 0 0;font-size:15px;font-weight:600;color:var(--ink)}</style>\n <div class=\"wrap cost\">\n  <div class=\"cost-l\"><p class=\"eyebrow\">Pricing</p><h2 class=\"sm\"><span class=\"ph\">What a Typical Repaint</span> <span class=\"mark\">Costs in Sydney</span></h2>\n   <p>There is no honest flat price for a repaint, because two homes the same size can need very different preparation. These are the factors that move the price. We measure and quote on site for free, and our guide to <a href=\"/cost-to-paint-a-house-in-sydney/\">what it costs to paint a house in Sydney</a> goes into each one.</p>\n   <label class=\"btn btn-red btn-lg\" for=\"mi-qcb\" role=\"button\" tabindex=\"0\">Get a Fixed Quote<svg class=\"ic go\" aria-hidden=\"true\"><use href=\"#i-arrow\"></use></svg></label></div>\n  <ul class=\"factors\">\n   <li><span class=\"tile\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-ruler\"></use></svg></span><div><b>Size and scope</b>Number of rooms, ceilings and trims, or the full exterior.</div></li>\n   <li><span class=\"tile\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-ceiling\"></use></svg></span><div><b>Surface condition</b>Cracks, flaking paint and patches add preparation and plaster time.</div></li>\n   <li><span class=\"tile\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-ladder\"></use></svg></span><div><b>Height and access</b>Two-storey exteriors and high voids can need scaffolding or extra equipment.</div></li>\n   <li><span class=\"tile\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-tin\"></use></svg></span><div><b>Paint system</b>Premium, washable, mould-resistant or exterior coatings cost more but last longer.</div></li>\n   <li><span class=\"tile\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-swatch\"></use></svg></span><div><b>Colour change</b>Going from dark to light usually needs an extra coat.</div></li>\n   <li><span class=\"tile\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-clock\"></use></svg></span><div><b>Timing</b>After-hours or tight deadlines for shops and rentals.</div></li>\n  </ul>\n  <div class=\"cost-table\">\n   <h3>What Affects Painters Sydney Prices?</h3>\n   <p>The price of a repaint with painters in Sydney comes down to six things: how much there is to paint, the state of the surfaces, access, the paint system, any colour change and when the work has to happen. This table sets out what each one changes and how we handle it on your job.</p>\n   <div class=\"tbl-scroll\" role=\"region\" aria-label=\"What affects painting prices in Sydney, scroll sideways to see the full table\" tabindex=\"0\">\n    <table>\n     <thead><tr><th scope=\"col\">Factor</th><th scope=\"col\">What it changes</th><th scope=\"col\">How we handle it</th></tr></thead>\n     <tbody>\n      <tr><th scope=\"row\">Size and scope</th><td>The number of rooms, ceilings and trims, or the full exterior, sets how much labour and paint the job needs.</td><td>We measure on site and quote the actual area, so the scope is clear before work starts.</td></tr>\n      <tr><th scope=\"row\">Surface condition</th><td>Cracks, flaking paint and patches add preparation and plaster time.</td><td>We wash, fill, sand and prime first, and the same crew does the plaster repairs before the paint goes on.</td></tr>\n      <tr><th scope=\"row\">Height and access</th><td>Two-storey exteriors and high voids can need scaffolding or extra equipment.</td><td>We check access when we quote on site, so equipment needs are worked out before you get the quote.</td></tr>\n      <tr><th scope=\"row\">Paint system</th><td>Premium, washable, mould-resistant or exterior coatings cost more but last longer.</td><td>We match the paint system to the surface and where it is, using brands such as Dulux, Wattyl and Haymes.</td></tr>\n      <tr><th scope=\"row\">Colour change</th><td>Going from dark to light usually needs an extra coat.</td><td>We note the colour change at the on-site quote, so the number of coats is clear upfront.</td></tr>\n      <tr><th scope=\"row\">Timing</th><td>After-hours work or tight deadlines for shops and rentals.</td><td>We take on weekend and evening work for rentals, shops and offices that cannot stop during the day.</td></tr>\n     </tbody>\n    </table>\n   </div>\n   <p class=\"tbl-note\">Guide only, not a quote. Your price is set after we measure and inspect on site.</p>\n  </div>\n </div>\n</section>",
+      "issues": [
+        {
+          "level": "check",
+          "text": "Adds link: /cost-to-paint-a-house-in-sydney/."
+        }
+      ]
     },
     {
       "afterIndex": 0,
@@ -74,11 +96,11 @@
   "model": "claude-opus-5-5",
   "brainVersion": "v4.25",
   "usage": {
-    "input": 72179,
-    "output": 35281,
-    "cacheRead": 0,
+    "input": 133680,
+    "output": 39668,
+    "cacheRead": 14385,
     "cacheWrite": 49943,
-    "calls": 2
+    "calls": 3
   },
   "schema": {
     "status": "pending",
