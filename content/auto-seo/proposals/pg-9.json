@@ -116,7 +116,22 @@
       "label": "What a Typical Repaint Costs in Sydney",
       "instructions": "Keep the H2, the factor cards, the button and the anchor 'what it costs to paint a house in Sydney' verbatim. Open with a direct 40-60 word answer to 'how much do painters in Sydney charge': there is no flat price, the cost depends on prep, size, access and paint system, and you get a written quote after an on-site measure. Add an honest-scope line for budget-minded owners without the word cheap and without any dollar figures.",
       "before": "<section class=\"sec sandbg\">\n <div class=\"wrap cost\">\n  <div class=\"cost-l\"><p class=\"eyebrow\">Pricing</p><h2 class=\"sm\"><span class=\"ph\">What a Typical Repaint</span> <span class=\"mark\">Costs in Sydney</span></h2>\n   <p>There is no honest flat price for a repaint, because two homes the same size can need very different preparation. These are the factors that move the price. We measure and quote on site for free, and our guide to <a href=\"/cost-to-paint-a-house-in-sydney/\">what it costs to paint a house in Sydney</a> goes into each one.</p>\n   <label class=\"btn btn-red btn-lg\" for=\"mi-qcb\" role=\"button\" tabindex=\"0\">Get a Fixed Quote<svg class=\"ic go\" aria-hidden=\"true\"><use href=\"#i-arrow\"></use></svg></label></div>\n  <ul class=\"factors\">\n   <li><span class=\"tile\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-ruler\"></use></svg></span><div><b>Size and scope</b>Number of rooms, ceilings and trims, or the full exterior.</div></li>\n   <li><span class=\"tile\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-ceiling\"></use></svg></span><div><b>Surface condition</b>Cracks, flaking paint and patches add preparation and plaster time.</div></li>\n   <li><span class=\"tile\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-ladder\"></use></svg></span><div><b>Height and access</b>Two-storey exteriors and high voids can need scaffolding or extra equipment.</div></li>\n   <li><span class=\"tile\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-tin\"></use></svg></span><div><b>Paint system</b>Premium, washable, mould-resistant or exterior coatings cost more but last longer.</div></li>\n   <li><span class=\"tile\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-swatch\"></use></svg></span><div><b>Colour change</b>Going from dark to light usually needs an extra coat.</div></li>\n   <li><span class=\"tile\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-clock\"></use></svg></span><div><b>Timing</b>After-hours or tight deadlines for shops and rentals.</div></li>\n  </ul>\n </div>\n</section>",
-      "status": "pending"
+      "status": "done",
+      "why": "The section now opens with a direct 56-word answer to how much painters in Sydney charge, keeps the H2, factor cards, button and the KET anchor verbatim, and adds an honest budget-scope line with no dollar figures and no use of the word cheap.",
+      "changes": [
+        "Added an answer-first opening paragraph (56 words) to 'how much do painters in Sydney charge': no flat price, the cost depends on prep, size, access and paint system, and a written quote follows an on-site measure",
+        "Reworded the existing paragraph around the unchanged anchor 'what it costs to paint a house in Sydney' (/cost-to-paint-a-house-in-sydney/)",
+        "Added a budget-minded scope paragraph using the existing <p> pattern, with no dollar figures and without the word cheap",
+        "H2, eyebrow, button, the six factor cards and all nifty-keep comments are unchanged"
+      ],
+      "checks": [
+        "Confirm with the client that quotes are given in writing after an on-site measure.",
+        "Confirm the on-site measure and quote are free. This was carried over from the current page and the 'Book a Free On-Site Quote' heading, but it is not in the Client Fact Register.",
+        "Confirm the client is willing to quote priority rooms or areas separately for owners working to a budget.",
+        "The button reads 'Get a Fixed Quote'. Confirm that quotes are fixed-price so the button and the copy stay consistent."
+      ],
+      "after": "<section class=\"sec sandbg\">\n <div class=\"wrap cost\">\n  <div class=\"cost-l\"><p class=\"eyebrow\">Pricing</p><h2 class=\"sm\"><span class=\"ph\">What a Typical Repaint</span> <span class=\"mark\">Costs in Sydney</span></h2>\n   <p>How much do painters in Sydney charge? There is no honest flat price, because the cost depends on the preparation your surfaces need, the size of the job, height and access, and the paint system you choose. We measure on site and then give you a written quote, so you know the price before work starts.</p>\n   <p>Two homes the same size can still need very different preparation, so these are the factors that move the price. The on-site measure and quote are free, and our guide to <a href=\"/cost-to-paint-a-house-in-sydney/\">what it costs to paint a house in Sydney</a> goes into each one in more detail.</p>\n   <p>Working to a set budget? Tell us when we measure. We can quote the rooms or areas that matter most to you separately, so you can choose the scope that suits you without cutting corners on preparation.</p>\n   <label class=\"btn btn-red btn-lg\" for=\"mi-qcb\" role=\"button\" tabindex=\"0\">Get a Fixed Quote<svg class=\"ic go\" aria-hidden=\"true\"><use href=\"#i-arrow\"></use></svg></label></div>\n  <ul class=\"factors\">\n   <li><span class=\"tile\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-ruler\"></use></svg></span><div><b>Size and scope</b>Number of rooms, ceilings and trims, or the full exterior.</div></li>\n   <li><span class=\"tile\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-ceiling\"></use></svg></span><div><b>Surface condition</b>Cracks, flaking paint and patches add preparation and plaster time.</div></li>\n   <li><span class=\"tile\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-ladder\"></use></svg></span><div><b>Height and access</b>Two-storey exteriors and high voids can need scaffolding or extra equipment.</div></li>\n   <li><span class=\"tile\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-tin\"></use></svg></span><div><b>Paint system</b>Premium, washable, mould-resistant or exterior coatings cost more but last longer.</div></li>\n   <li><span class=\"tile\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-swatch\"></use></svg></span><div><b>Colour change</b>Going from dark to light usually needs an extra coat.</div></li>\n   <li><span class=\"tile\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-clock\"></use></svg></span><div><b>Timing</b>After-hours or tight deadlines for shops and rentals.</div></li>\n  </ul>\n </div>\n</section>",
+      "issues": []
     },
     {
       "index": 0,
@@ -190,12 +205,12 @@
   "model": "claude-opus-5-5",
   "brainVersion": "v4.29",
   "usage": {
-    "input": 20317,
-    "output": 12862,
-    "cacheRead": 44418,
+    "input": 21802,
+    "output": 14983,
+    "cacheRead": 59224,
     "cacheWrite": 50312,
-    "calls": 5,
-    "usd": 0.5989
+    "calls": 6,
+    "usd": 0.6502
   },
   "schema": {
     "status": "pending",
