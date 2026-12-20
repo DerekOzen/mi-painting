@@ -293,5 +293,97 @@
     "auditedBy": "derek",
     "model": "claude-opus-5-5",
     "brainVersion": "v4.25"
+  },
+  "pg-728": {
+    "pageId": "pg-728",
+    "path": "/aluminium-window-spray-painting",
+    "score": 74,
+    "summary": "A well-structured aluminium window spray painting money page with one H1, real decision tables, matching schema types and contextual links, held back by unverified trust and free-quote claims, short FAQ answers, overlap with the aluminium frames blog guide and thin coverage of the service question set.",
+    "suggestedTitle": "Aluminium Window Spray Painting Sydney | Mi Painting",
+    "suggestedMeta": "Aluminium window and sliding door spray painting for Sydney homes and strata. Etch primed and sprayed on site, with no window removal. Request a written quote.",
+    "schemaRecommendation": "Keep Service, BreadcrumbList (Home > Spray Painting > this page), WebPage and FAQPage, but use the more specific HousePainter subtype instead of HomeAndConstructionBusiness. Rebuild FAQPage mainEntity verbatim from the six visible FAQs. Use only confirmed facts in schema: name, phone, url, the confirmed address and areaServed Sydney. Leave out ratings and review counts unless they are sourced from the connected Google Business Profile.",
+    "findings": [
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The page offers a 'Free Quote' and a 'Free On-Site Quote' in the meta, mid-page CTA and closing CTA, but a free inspection or quote is not in the confirmed client facts.",
+        "fix": "Verify with the client that on-site quotes are free and record it in the Fact Register, otherwise change the wording to 'Request a written quote' everywhere, including the meta.",
+        "rule": "M21"
+      },
+      {
+        "category": "eeat",
+        "severity": "high",
+        "issue": "The trust strip claims '40+ yrs in the trade', '5.0 from 156 Google reviews' and licence numbers NSW 244708C and 495198C, none of which are in the confirmed client facts.",
+        "fix": "Confirm the years, live GBP rating and count, and both licence numbers with the client and the NSW register, then record them as verified claims or remove them.",
+        "rule": "M16"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The H2 'Can Aluminium Window Frames Be Painted?' and the FAQ 'Can You Paint Aluminium Windows?' target the primary question owned by the sibling blog /can-you-paint-aluminium-window-frames.",
+        "fix": "Reframe the H2 around the commercial outcome, for example 'Is a Respray Right for Your Frames?', keep only a short summary, and leave the full answer to the guide through the existing link.",
+        "rule": "M12"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The FAQ answers are only 10 to 25 words each, so they do not lead with a self-contained answer of about 40 to 60 words.",
+        "fix": "Expand each FAQ answer to roughly 40 to 60 words, opening with a direct answer and adding a specific detail such as the coating type, the prep step or the job duration.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The page leaves out several money-page questions: how long a respray takes, whether the finish carries a warranty or guarantee, which areas are covered, and what happens to the house during the job.",
+        "fix": "Add short answer-first sections or FAQs on job duration, guarantee terms (only once confirmed by the client), suburbs and regions served, and a step-by-step outline of the visit.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The information gain is thin: the lifespan, coating and colour sections stay generic, with no named coating systems, real durability ranges or job examples, at 798 words.",
+        "fix": "Add client-verified specifics such as the coating systems used, a realistic durability range and one or two real Sydney job examples with their own photos.",
+        "rule": "M15"
+      },
+      {
+        "category": "title",
+        "severity": "low",
+        "issue": "The title uses 'Aluminium Window Painting' while the H1 and the page's primary term are 'Aluminium Window Spray Painting', and the title carries no brand.",
+        "fix": "Align the title with the primary keyword, for example 'Aluminium Window Spray Painting Sydney | Mi Painting'.",
+        "rule": "M7"
+      },
+      {
+        "category": "schema",
+        "severity": "low",
+        "issue": "The business node uses the generic HomeAndConstructionBusiness type when a more specific HousePainter subtype fits the business.",
+        "fix": "Change the LocalBusiness @type to HousePainter and reference it by @id from the Service node.",
+        "rule": "M1"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "The H3 'Strata and Apartment Windows' is nested under the H2 'Sliding Doors and Aluminium Doors', while 'Sliding and stacker doors' is plain card text rather than a heading.",
+        "fix": "Promote strata windows to its own H2 or place it under a relevant parent heading, and render the sliding and stacker doors block as a real H3.",
+        "rule": "M10"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "The colour and cost factor tables sit under statement headings rather than question-style headings, which makes them weaker for snippet extraction.",
+        "fix": "Reword these headings as questions, for example 'How Long Does a Window Respray Last?' and 'What Affects the Cost of Aluminium Window Painting?'.",
+        "rule": "M14"
+      },
+      {
+        "category": "eeat",
+        "severity": "low",
+        "issue": "The Lauren Brincat review quote and its star rating cannot be confirmed against the connected Google Business Profile from the information provided.",
+        "fix": "Verify the quote word for word against the GBP, and ideally use a review that mentions window or door spraying.",
+        "rule": "M16"
+      }
+    ],
+    "auditedAt": "2026-12-20T03:28:32.898Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.25"
   }
 }
