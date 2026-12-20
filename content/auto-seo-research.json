@@ -36,9 +36,9 @@
       "pageId": "pg-9",
       "path": "/",
       "keyword": "painters sydney",
-      "createdAt": "2026-12-20T00:27:09.757Z",
+      "createdAt": "2026-12-20T00:46:39.034Z",
       "by": "derek",
-      "serpTaskId": "12200027-2932-0066-0000-c224091a49bd",
+      "serpTaskId": "12200046-2932-0066-0000-80376866bc43",
       "serpDone": false,
       "location": {
         "code": 1000286,
@@ -299,7 +299,7 @@
           "source": "related"
         }
       ],
-      "costUsd": 0.0175
+      "costUsd": 0.0187
     }
   }
 }
