@@ -195,5 +195,103 @@
     "auditedBy": "derek",
     "model": "claude-sonnet-5-5",
     "brainVersion": "v4.25"
+  },
+  "pg-101": {
+    "pageId": "pg-101",
+    "path": "/commercial-painting",
+    "score": 74,
+    "summary": "A strong, well-structured commercial service page with real tables, compliance detail and sensible headings. It is let down by unverified trust and capability claims, FAQ answers that are too thin to work answer-first, forced exact-match keyword phrasing, and internal link targets that need checking.",
+    "suggestedMeta": "Commercial painters in Sydney for offices, retail, warehouses, schools and clinics. Staged work around trading hours, SWMS supplied. Book a site inspection.",
+    "schemaRecommendation": "Keep Service, BreadcrumbList, WebPage and FAQPage. Swap the generic HomeAndConstructionBusiness node for the more specific HousePainter subtype with a stable @id and the confirmed Doonside address. Set Service areaServed to Sydney, Central Coast and Newcastle. Regenerate FAQPage mainEntity from all seven visible FAQs word for word, including the truncated site rules question. Write openingHours with hyphens or ISO times, not the en dash in the source facts. Include AggregateRating only if it comes from the connected Google Business Profile, otherwise omit it.",
+    "findings": [
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The hero states '40+ yrs in the trade', '5.0 stars from 156 Google reviews', NSW licences 244708C and 495198C, and public liability cover, but none of these are in the confirmed client facts.",
+        "fix": "Verify each figure and licence number with the client and the live Google Business Profile, and remove any that cannot be confirmed.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The meta, hero, FAQ and staging table promise after-hours, overnight and night painting, but the confirmed hours only cover weekdays 8am to 5pm plus weekends.",
+        "fix": "Confirm with the client that overnight and after-hours weekday work is offered, and hold or reword those claims until it is signed off.",
+        "rule": "2.12"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "Every FAQ answer runs about 10 to 25 words, for example 'Yes. Most occupied sites are painted at night', so none gives a self-contained 40 to 60 word answer.",
+        "fix": "Expand each FAQ answer to roughly 40 to 60 words, leading with the direct answer and adding specifics such as notice periods, staging steps and paint types.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "Exact-match keywords are forced into ungrammatical phrases: 'commercial painters Sydney businesses use', 'industrial painters Sydney sites can rely on' and 'commercial painting Sydney clients ask for'.",
+        "fix": "Rewrite these sentences naturally, for example 'industrial painters across Sydney', so no sentence exists only to hold a keyword.",
+        "rule": "M27"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The page links to strata painting, office painting and location pages (Blue Mountains, Fairfield, Newcastle), but none of these appear in the site's page list, so they may be broken or point to unplanned targets.",
+        "fix": "Confirm each target URL returns 200 and is a KET-planned destination, and remove or redirect any link to a page that does not exist.",
+        "rule": "M9"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The 'Commercial painting near you' block is a tacked-on run of location links that names the Blue Mountains and Fairfield but omits the Central Coast priority area.",
+        "fix": "Weave the location anchors into the relevant prose, and align them to the priority areas (Sydney, Central Coast, Newcastle) and the KET link plan.",
+        "rule": "M11"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The page has no real project detail or verbatim Google review quote, only a generic caption reading 'A commercial interior painted by our crew'.",
+        "fix": "Add one or two real commercial jobs from the gallery (building type, scope, staging used) and verbatim Google Business Profile review quotes from commercial clients.",
+        "rule": "M16"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "Neither table sits under a question-style heading: the staging table is under 'After-Hours and Staged Painting' and the cost table under 'Commercial Painting Cost Factors'.",
+        "fix": "Retitle the headings above the tables as questions, such as 'How Is Commercial Painting Staged Around Your Business?' and 'What Affects the Cost of Commercial Painting?'.",
+        "rule": "M14"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "'Strata and residential buildings' looks like a sub-section of the sectors H2 but is not rendered as an H3 like its siblings, Retail and Hospitality and Offices.",
+        "fix": "Render it as a real H3 if the KET lists it, or fold it into prose if it does not.",
+        "rule": "M10"
+      },
+      {
+        "category": "schema",
+        "severity": "low",
+        "issue": "The business node uses the generic HomeAndConstructionBusiness type when the more specific HousePainter subtype exists.",
+        "fix": "Change the LocalBusiness node to HousePainter with the confirmed name, phone, address and areaServed.",
+        "rule": "M1"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "At about 143 characters the meta is slightly short, has no call to action, and leans on the unverified after-hours claim.",
+        "fix": "Use the suggested meta, which is about 155 characters, ends with a site inspection call to action, and leaves out the unverified claim.",
+        "rule": "M7"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The cost FAQ and cost table give factors only, with no visible statement on whether the site inspection or quote is charged.",
+        "fix": "Confirm the inspection and quote policy with the client and state it in the cost section and FAQ, without adding dollar figures unless they are approved.",
+        "rule": "M21"
+      }
+    ],
+    "auditedAt": "2026-12-20T03:27:33.328Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.25"
   }
 }
