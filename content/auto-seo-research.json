@@ -32,6 +32,32 @@
     "updatedBy": "derek"
   },
   "runs": {
+    "pg-728": {
+      "pageId": "pg-728",
+      "path": "/aluminium-window-spray-painting",
+      "keyword": "aluminium window painting sydney",
+      "createdAt": "2026-12-20T03:29:00.146Z",
+      "by": "derek",
+      "serpTaskId": "dfs-live:mxvae824",
+      "serpDone": false,
+      "location": {
+        "code": 1000286,
+        "name": "Sydney, NSW"
+      },
+      "competitors": [],
+      "keywords": [
+        {
+          "keyword": "aluminium window painting sydney",
+          "volume": 10,
+          "difficulty": 35,
+          "intent": "commercial",
+          "source": "seed"
+        }
+      ],
+      "costUsd": 0.0121,
+      "engine": "dataforseo",
+      "market": "au"
+    },
     "pg-9": {
       "pageId": "pg-9",
       "path": "/",
