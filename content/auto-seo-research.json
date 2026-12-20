@@ -45,311 +45,33 @@
     "market": "au"
   },
   "runs": {
-    "pg-728": {
-      "pageId": "pg-728",
-      "path": "/aluminium-window-spray-painting",
-      "keyword": "aluminium window painting sydney",
-      "createdAt": "2026-12-20T03:29:34.845Z",
-      "by": "derek",
-      "serpTaskId": "dfs-live:mxvaeyw1",
-      "serpDone": true,
-      "location": {
-        "code": 1000286,
-        "name": "Sydney, NSW"
-      },
-      "competitors": [
-        {
-          "url": "https://google.com.au/goto?url=CAESbQHEIkXXuGVuOoddEOZc7ccnGTH3On6uvqoqlv_ejrg7T0E-IqGshTHsIR_u0VgEF6iyLaEVvGZHTlSuz6V3EV696W83ghf7SI8PCy1L9W1wOqpzNVl8pdPu2QTj5ioXvvhePo38fifrPGM-Sl0&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
-          "domain": "alphacoatings.com.au",
-          "title": "Window Frame Spray Painting Sydney",
-          "position": 1
-        },
-        {
-          "url": "https://google.com.au/goto?url=CAESiAEBxCJF18OXH6HYXm07s5xRWU0bDOoEi6KSYB4h3OyQR2vhVUhQ31-oIoGoO0u_U_ken7-V7C5BAX0saEXO9IiamiLNlxdk2DxbB8Gves4Zg9JU-Uk5rRBJ2zDn-PTeoSZDbVpgJz1-PXecUS7hpUUx-CdUuVKPYXOS3MumHh2Wb-lJePtOuvyO&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
-          "domain": "colourisepainting.com.au",
-          "title": "Aluminium Window Spray Painting Sydney",
-          "position": 2
-        },
-        {
-          "url": "https://google.com.au/goto?url=CAESWwHEIkXXNvbUQHnsjv5qdlmUR0iEoN9YotHvxtaRU2MXfWp8bkFSR7O0D8-GRQjZah2EZOOiVs6YI49dBvUHtuMuZT_xUe9mrRTWoat2vcJXqKkz4Ig7VdEwA8o&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
-          "domain": "cremetone.com.au",
-          "title": "Cremetone Pty. Ltd. - Master Painters",
-          "position": 3
-        },
-        {
-          "url": "https://google.com.au/goto?url=CAES2AEBxCJF12CnWnYV1Z6E7rBTAqH1rpsBo54pIYdoRZ3YyjqK92_7RIi5A3Yz9k3xp2voIqk6RX2dh8LPyP_JKNQDgDFIPklsalNiAdmEFdwDJxoEDe71PsOdmAqnD6pQ5MvQOedOSCM-ubtVDus7yUOZKlhS3Z8jP_gnqoLfMrS3hCCrZJ2fmeZsp-YOnU7CvvI09okVdUxReQ3zmQCe92LhjEAnwBZGYT9n5t0UlJG1mQdadFpVs0yJZdORddj4jGz3t1eYm85GAz-swvtDzV87ofBbIsigbPs&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
-          "domain": "6 months ago",
-          "title": "Transform your old aluminium windows without replacing ...",
-          "position": 4
-        },
-        {
-          "url": "https://google.com.au/goto?url=CAESewHEIkXXy3oQ9kuxDfxHoCIle9T8yq6RDFM08Va0u8DHDkrMJsrP-A7daUNfzkRBFbSeV9jTSzjvxu6xOCTCqe5mthb7By0ZXd9LNdDWy74Fcm81ollf016sHafQJkrAgKSoYqhCRY-HGVgvDD-24ir1KeW-ggETYYnQow&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
-          "domain": "3colours.com.au",
-          "title": "Aluminium Windows",
-          "position": 5
-        },
-        {
-          "url": "https://google.com.au/goto?url=CAESjAEBxCJF17Z-zUGaltamkvz0QS_GspWA8c1qNTNKiI0r7Lt_Q9XlWa6bo2dotaLnwZ5Kf1lM2dCF223yXV1CDCpjqBMXuFM3uzOoQgvPx4GSf04m2sOww1Yig81fvdcwUleKg3cATfYNb6xgMyaEw-MjaNliZoFl7HLU2P35eSdBbsjNgmEpKFy_IGBwbw&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
-          "domain": "skypaintinganddecorating.com.au",
-          "title": "Painting Aluminium Windows in Sydney — Repaint or Replace?",
-          "position": 6
-        },
-        {
-          "url": "https://google.com.au/goto?url=CAEShwEBxCJF1yGduxiGym2lM97tONuE929PEOU214gJgdCIXnTcoWrOo8yXVsDNajxA1KibsMoWub9avJiilc8vgYOQw--8rHd1udG9lxj_tEfnYRwZhib_wuEC5CoiM1kLQSGYYWARCClq4PGhk8ORVIu23M6e4HYSJFhEJwQKK5RRR5-FHeSHjvQ&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
-          "domain": "easternbeachespainting.com.au",
-          "title": "Aluminium Window Painting Sydney",
-          "position": 7
-        },
-        {
-          "url": "https://google.com.au/goto?url=CAEShgEBxCJF13Id6MIaa-t4thC_dyl8OAw0PvQG_Xh-w50tnCOKcTiFGTDdGVRq6XuvS1cmpoF6yQZbv1BFNTG5-tx_cOU-3tg6AJ8EFbsT_XTMfhTDuudd4btHfBckVYCZPTO1H6n-XyybZW1eiuFH8v8C3KiSD2LBUkQC9gnK8mMLoEaus-kIzw&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
-          "domain": "armour-shield.com.au",
-          "title": "WINDOW FRAME RECOATING - Onsite Protective Coating ...",
-          "position": 8
-        }
-      ],
-      "keywords": [
-        {
-          "keyword": "aluminium window painting sydney",
-          "volume": 10,
-          "difficulty": 35,
-          "intent": "commercial",
-          "source": "seed"
-        }
-      ],
-      "costUsd": 0.0181,
-      "engine": "dataforseo",
-      "market": "au",
-      "liveCalls": 1,
-      "serp": {
-        "at": "2026-12-20T03:29:52.625Z",
-        "rows": [
-          {
-            "position": 1,
-            "url": "https://google.com.au/goto?url=CAESbQHEIkXXuGVuOoddEOZc7ccnGTH3On6uvqoqlv_ejrg7T0E-IqGshTHsIR_u0VgEF6iyLaEVvGZHTlSuz6V3EV696W83ghf7SI8PCy1L9W1wOqpzNVl8pdPu2QTj5ioXvvhePo38fifrPGM-Sl0&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
-            "domain": "alphacoatings.com.au",
-            "title": "Window Frame Spray Painting Sydney",
-            "kind": "competitor"
-          },
-          {
-            "position": 2,
-            "url": "https://google.com.au/goto?url=CAESiAEBxCJF18OXH6HYXm07s5xRWU0bDOoEi6KSYB4h3OyQR2vhVUhQ31-oIoGoO0u_U_ken7-V7C5BAX0saEXO9IiamiLNlxdk2DxbB8Gves4Zg9JU-Uk5rRBJ2zDn-PTeoSZDbVpgJz1-PXecUS7hpUUx-CdUuVKPYXOS3MumHh2Wb-lJePtOuvyO&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
-            "domain": "colourisepainting.com.au",
-            "title": "Aluminium Window Spray Painting Sydney",
-            "kind": "competitor"
-          },
-          {
-            "position": 3,
-            "url": "https://google.com.au/goto?url=CAESWwHEIkXXNvbUQHnsjv5qdlmUR0iEoN9YotHvxtaRU2MXfWp8bkFSR7O0D8-GRQjZah2EZOOiVs6YI49dBvUHtuMuZT_xUe9mrRTWoat2vcJXqKkz4Ig7VdEwA8o&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
-            "domain": "cremetone.com.au",
-            "title": "Cremetone Pty. Ltd. - Master Painters",
-            "kind": "competitor"
-          },
-          {
-            "position": 4,
-            "url": "https://google.com.au/goto?url=CAES2AEBxCJF12CnWnYV1Z6E7rBTAqH1rpsBo54pIYdoRZ3YyjqK92_7RIi5A3Yz9k3xp2voIqk6RX2dh8LPyP_JKNQDgDFIPklsalNiAdmEFdwDJxoEDe71PsOdmAqnD6pQ5MvQOedOSCM-ubtVDus7yUOZKlhS3Z8jP_gnqoLfMrS3hCCrZJ2fmeZsp-YOnU7CvvI09okVdUxReQ3zmQCe92LhjEAnwBZGYT9n5t0UlJG1mQdadFpVs0yJZdORddj4jGz3t1eYm85GAz-swvtDzV87ofBbIsigbPs&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
-            "domain": "6 months ago",
-            "title": "Transform your old aluminium windows without replacing ...",
-            "kind": "competitor"
-          },
-          {
-            "position": 5,
-            "url": "https://google.com.au/goto?url=CAESewHEIkXXy3oQ9kuxDfxHoCIle9T8yq6RDFM08Va0u8DHDkrMJsrP-A7daUNfzkRBFbSeV9jTSzjvxu6xOCTCqe5mthb7By0ZXd9LNdDWy74Fcm81ollf016sHafQJkrAgKSoYqhCRY-HGVgvDD-24ir1KeW-ggETYYnQow&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
-            "domain": "3colours.com.au",
-            "title": "Aluminium Windows",
-            "kind": "competitor"
-          },
-          {
-            "position": 6,
-            "url": "https://google.com.au/goto?url=CAESjAEBxCJF17Z-zUGaltamkvz0QS_GspWA8c1qNTNKiI0r7Lt_Q9XlWa6bo2dotaLnwZ5Kf1lM2dCF223yXV1CDCpjqBMXuFM3uzOoQgvPx4GSf04m2sOww1Yig81fvdcwUleKg3cATfYNb6xgMyaEw-MjaNliZoFl7HLU2P35eSdBbsjNgmEpKFy_IGBwbw&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
-            "domain": "skypaintinganddecorating.com.au",
-            "title": "Painting Aluminium Windows in Sydney — Repaint or Replace?",
-            "kind": "competitor"
-          },
-          {
-            "position": 7,
-            "url": "https://google.com.au/goto?url=CAEShwEBxCJF1yGduxiGym2lM97tONuE929PEOU214gJgdCIXnTcoWrOo8yXVsDNajxA1KibsMoWub9avJiilc8vgYOQw--8rHd1udG9lxj_tEfnYRwZhib_wuEC5CoiM1kLQSGYYWARCClq4PGhk8ORVIu23M6e4HYSJFhEJwQKK5RRR5-FHeSHjvQ&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
-            "domain": "easternbeachespainting.com.au",
-            "title": "Aluminium Window Painting Sydney",
-            "kind": "competitor"
-          },
-          {
-            "position": 8,
-            "url": "https://google.com.au/goto?url=CAEShgEBxCJF13Id6MIaa-t4thC_dyl8OAw0PvQG_Xh-w50tnCOKcTiFGTDdGVRq6XuvS1cmpoF6yQZbv1BFNTG5-tx_cOU-3tg6AJ8EFbsT_XTMfhTDuudd4btHfBckVYCZPTO1H6n-XyybZW1eiuFH8v8C3KiSD2LBUkQC9gnK8mMLoEaus-kIzw&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
-            "domain": "armour-shield.com.au",
-            "title": "WINDOW FRAME RECOATING - Onsite Protective Coating ...",
-            "kind": "competitor"
-          },
-          {
-            "position": 9,
-            "url": "https://google.com.au/goto?url=CAESzgEBxCJF1x_ajQ0AK48geDC9O_CEpsXkUYGZb3Uk4FBbAD8oPaLGH--u-8S2DV-_tXmKHHqTIcAt6fIHOvje1AJ1WdWlXZZcs856KGPfWT8I4B5GalPbEF6XF0ZFqoTxffI8arTypl_l-5Vxpip5SnshbWrhXfU8Dz0vtECX87AgDQQ41qzqpgUuc5FbtYX2QcziOx1hZN7LC5N3mJdMnmGwMYZgUdqy6v51SrV4y9s6IKYhBU3RIegYrQaM9Nb34AtsRhtdVZvacHsdmJcTCQ&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
-            "domain": "230+ reactions  ·  2 months ago",
-            "title": "Painting Aluminium Windows DIY Prep Guide Part 1: Cost ...",
-            "kind": "competitor"
-          },
-          {
-            "position": 10,
-            "url": "https://google.com.au/goto?url=CAESgQEBxCJF1zBeZiJrHYaAFBwYwDM1yiMfmwCCLoVfkaS8sdrnBC_QklPu025K5UPD97NqVbjM3pz9KO12FmBKoP7Rumnj2iWyQvojQI726i0tCbU39VUaTG8WA6gNtO7E3SqECXEKRe-ckyF2P3ng-tMmyFIJsz1QRPubBnWu-RAP6F8&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
-            "domain": "designerelectro.com.au",
-            "title": "Aluminium Window Frame Painting Sydney",
-            "kind": "competitor"
-          },
-          {
-            "position": 11,
-            "url": "https://google.com.au/goto?url=CAESXwHEIkXX5Pw6G5znneuk9fEYNaytMJHOxnKwLJnBJ0SBDsZLHICUIraUBzpXtTSr6kBoMPykI-Z110Ea3YsP6GXUS1A1-HuIuZBGjgAqgDbvWUSrDdkAhjQp6Sv4v8N6&gsessionid=F7cY4Gc745fzSs3SlLZO-tMqd18suZOdH3TMV1Hi-G6qWFd8SoaKEA",
-            "domain": "alphacoatings.com.au",
-            "title": "Onsite Spray Painting - ALPHA COATINGS",
-            "kind": "competitor"
-          },
-          {
-            "position": 12,
-            "url": "https://google.com.au/goto?url=CAESZQHEIkXX12KLelhHAnjI-ayz9S0UeeAmnKVdJrdIR0kxeanuxaDaYdr5hIcAlPuEVqAaM8gRZNJ7cW02lrbw0ds7LrtryYsJeqp2iYt18A74O1EDunFKBphPdm2Smr_VqcAAZoM0&gsessionid=F7cY4Gc745fzSs3SlLZO-tMqd18suZOdH3TMV1Hi-G6qWFd8SoaKEA",
-            "domain": "ransburgelectropainters.com.au",
-            "title": "Ransburg Electro Painters: Home",
-            "kind": "competitor"
-          },
-          {
-            "position": 13,
-            "url": "https://google.com.au/goto?url=CAESYgHEIkXXkrybuXlbN4RamkOyr7LoBJVyenNlyZY4sWo8yKANNFbnLv__M_N2JcY98W5UkMe4mQdLGY1sD_zY9E-_s_AW7XABKcXV9YIp4mkG9eJq4gDlIHGZFXJHv6AOV8e8&gsessionid=F7cY4Gc745fzSs3SlLZO-tMqd18suZOdH3TMV1Hi-G6qWFd8SoaKEA",
-            "domain": "aluminiumwindowpainting.com",
-            "title": "Aluminium Window Painting - Northern NSW & South East QLD",
-            "kind": "competitor"
-          },
-          {
-            "position": 14,
-            "url": "https://google.com.au/goto?url=CAESZgHEIkXXtVmzh7l0N785hhIkRw8wXSmGTZgHOl5QMp4lDYOzMKwpDcbR1ThRSMBj8lDIKyoFcpLh1PjGobuL4n-FQeqiaeIdd2IQ1MTfeUkgj_hwuA9gsyyHWkSN1I4-bUa1-B9oJw&gsessionid=F7cY4Gc745fzSs3SlLZO-tMqd18suZOdH3TMV1Hi-G6qWFd8SoaKEA",
-            "domain": "6 likes  ·  6 months ago",
-            "title": "Transform your old aluminium windows without replacing ...",
-            "kind": "competitor"
-          },
-          {
-            "position": 15,
-            "url": "https://google.com.au/goto?url=CAESkAEBxCJF19hzKv6KGHzYjf82c1aCjgayPIV2sPdj31ilTvd8__TsJIGxJ5Csp4UyIBfHjeZkPLM0-OWFKc2hH0jz0SvsbSf68W76D3g3xMRskWbOuT2CaBDrXGDimP3M7kyqF-xbC0H_nFvbZWEPfRS7qctEghfwx6wMTPdSIZACJ5TKiucMzLBeM9i8a-R6-QA&gsessionid=F7cY4Gc745fzSs3SlLZO-tMqd18suZOdH3TMV1Hi-G6qWFd8SoaKEA",
-            "domain": "airtasker.com",
-            "title": "Top 10 Best Window Frame Repairs in Outer South West ...",
-            "kind": "directory"
-          },
-          {
-            "position": 16,
-            "url": "https://google.com.au/goto?url=CAESbwHEIkXXT2j_9qXfY8paoJ8KG8Ks3L4G2QxO1F4I7vIwx11aSjDmcCXEejW4FGnCXHwDRxDOpKmUA2i_zVwFoVdXYG2_X34rEeP5yU7SWMEzShVDsUJpVQ7LIdl2S3YGYP6X6CFulec1T2TLVYUyxA&gsessionid=F7cY4Gc745fzSs3SlLZO-tMqd18suZOdH3TMV1Hi-G6qWFd8SoaKEA",
-            "domain": "220+ likes  ·  1 year ago",
-            "title": "Part 10 | final wipe down and priming the window frame ...",
-            "kind": "competitor"
-          },
-          {
-            "position": 17,
-            "url": "https://google.com.au/goto?url=CAESeQHEIkXXxHRiH3aor7ZKMtYtaLPGkcpJoDQjHS7IOwVSIzn-8ogGOHWvWtNOj79Mw2DOgOB01VkKXDdzwxWw-ttvtu0oqgVsqrHg7fEsiY4gRamjAXPM5nt1wEg3Ez9jie9E1VepM25c2jfWiuVoJhwWys6WgZE_k8g&gsessionid=F7cY4Gc745fzSs3SlLZO-tMqd18suZOdH3TMV1Hi-G6qWFd8SoaKEA",
-            "domain": "mbdpainting.com.au",
-            "title": "Residential Painting Services Sydney - MBD Painting",
-            "kind": "competitor"
-          },
-          {
-            "position": 18,
-            "url": "https://google.com.au/goto?url=CAESywEBxCJF1y2B9sDFX2R4WICitNHetFGgyiW7X_GBn0rgXfCKxvePFqnE353oVl3LvVyTXDG76g2m4tqYiH8Z1JxaXkz4kkG-tZKM3QwuKRwqM-KshI0ucuQuz6hLgBqwxcp6Hn3yBF58jkaV83IM3vXZqhybj9WiJn3PbzDGRvReK3pl8pEznxIOOS89Be0bpM2JiNblVShkr63H7E_5qNxzzE5f5TsFY45lySV6IaJfPo2UJbmc8MouY2N1rYJdZD1Qta07xLZ8Fpv_Wg&gsessionid=F7cY4Gc745fzSs3SlLZO-tMqd18suZOdH3TMV1Hi-G6qWFd8SoaKEA",
-            "domain": "5 reactions  ·  1 year ago",
-            "title": "🪟 Spraying aluminium windows — it's what we do, every ...",
-            "kind": "competitor"
-          },
-          {
-            "position": 19,
-            "url": "https://google.com.au/goto?url=CAESfwHEIkXX2lOVNUbL42Wnc992DFjWbYjErFrACWhbto1sS2KQBemXLgV7TWfVvq7Xa5d8Q0M9aTL4uEUdxu7Ex1zxcbx6y2BKzBAlWZ1j12TCdWVzffKf2QNQHp7BNxVgVNIuuiXjNrKTyuoC_pe5S-n14a6KmsFcTf4J4ut84fA&gsessionid=F7cY4Gc745fzSs3SlLZO-tMqd18suZOdH3TMV1Hi-G6qWFd8SoaKEA",
-            "domain": "zafpainting.com.au",
-            "title": "Can You Paint Aluminium Window Frames? What Sydney ...",
-            "kind": "competitor"
-          },
-          {
-            "position": 20,
-            "url": "https://google.com.au/goto?url=CAEShwEBxCJF19ASHAWY3gTd8NvYUBsQH9ykzU9kaVX5UPUxDjnum7xZ6TRL1YBNBRxlNjKtglneGJVfw3K0e1IfKjczilSAPESUcde1C_djyeimuRShbo_WCEw2YvEdcmD6lEZLbzfSuAG0lf4WMxR00WTYiEzv_GgT0Ux880mo8PhoFm2KIVKRHZ8&gsessionid=F7cY4Gc745fzSs3SlLZO-tMqd18suZOdH3TMV1Hi-G6qWFd8SoaKEA",
-            "domain": "pricelesspaintingnsw.com.au",
-            "title": "Aluminium Window Spray Finish Sydney | Frame Painting",
-            "kind": "competitor"
-          }
-        ],
-        "ownPosition": null,
-        "itemTypes": [
-          "local_pack",
-          "ai_overview",
-          "organic",
-          "people_also_ask"
-        ],
-        "checkUrl": "https://www.google.com.au/search?q=aluminium%20window%20painting%20sydney&hl=en&gl=AU&ie=UTF-8&uule=w+CAIQIFISCT-Yix5ArhJrEcDMMhZofQEF"
-      }
-    },
     "pg-9": {
       "pageId": "pg-9",
       "path": "/",
       "keyword": "painters sydney",
-      "createdAt": "2026-12-20T03:02:35.775Z",
+      "createdAt": "2026-12-20T03:47:16.423Z",
       "by": "derek",
-      "serpTaskId": "dfs-live:mxv9g8te",
-      "serpDone": true,
+      "serpTaskId": "dfs-live:mxvb1oa6",
+      "serpDone": false,
       "location": {
         "code": 1000286,
         "name": "Sydney, NSW"
       },
-      "competitors": [
-        {
-          "url": "https://google.com.au/goto?url=CAESYAHEIkXXPXN6CPZnKo5DOH6xnLoThuWQd3KWn7WmJefnmTui5KRwJEuQ3Pi5ZKvokXuENPsjIolrrdNFVJMehj4_kOCn-rR78J6q6PuX-5yvudXNzG0J76v4E8uh4iUrEw&gsessionid=ym0aDNpZOwjJq4OXUrrfcv3rQZG-K2RMtuJBO2lbkE7Al2W44eX08Q",
-          "domain": "asapsydneypainters.com.au",
-          "title": "ASAP Sydney Painters",
-          "position": 1
-        },
-        {
-          "url": "https://google.com.au/goto?url=CAESWgHEIkXXeOewVxfTvHgupMY39_EuOMovvhsbudikPebxNnER7LBzJEWUor3VWKzCkG6Cmh_LK017yUw9bfEf7NhvnEx_9LyK-GbagS-zQgIss4Qd9MW8-B1mUA&gsessionid=ym0aDNpZOwjJq4OXUrrfcv3rQZG-K2RMtuJBO2lbkE7Al2W44eX08Q",
-          "domain": "oppapainting.com.au",
-          "title": "Oppa Painting - Sydney Painters | Commercial & Residential ...",
-          "position": 2
-        },
-        {
-          "url": "https://google.com.au/goto?url=CAESXAHEIkXXsJ8c2thKA-brivmnqtMieHgnhA_-6zomkMhgeAlTsTmos03KnmqbChIg3H6d-mr0da0dICh6TdTY_ZqAP6BJE4680DTvxTe_3x2MhDOpUGq881XBB1Ej&gsessionid=ym0aDNpZOwjJq4OXUrrfcv3rQZG-K2RMtuJBO2lbkE7Al2W44eX08Q",
-          "domain": "sydneypainters.com.au",
-          "title": "Professional Painting Services by Sydney Painters",
-          "position": 3
-        },
-        {
-          "url": "https://google.com.au/goto?url=CAESWAHEIkXXnriVpQXx2JtTwvgUSWCReAYLXugFg__IbNtfwjfTFEPtN5f1hGdXPP01a_4iHBWERofJ4sfDuNPR9bdJprEev3NRsFPKFzsFAAd2gx317ylFrBI&gsessionid=ym0aDNpZOwjJq4OXUrrfcv3rQZG-K2RMtuJBO2lbkE7Al2W44eX08Q",
-          "domain": "brushworks.com.au",
-          "title": "Painters Sydney, Dulux Acc. Every Budget, Small Jobs ...",
-          "position": 4
-        },
-        {
-          "url": "https://google.com.au/goto?url=CAESXwHEIkXXofJ3F94UKhMlFteTtlPp80LXHuMqWl6m9lNXYiXK3XjRVy8xXaGr2U54AeOoBny0L_K8KxgeCNpVayiySFnp9TUe70PtpnrHWkVrocRV2JhAnFCTbqxK745i&gsessionid=ym0aDNpZOwjJq4OXUrrfcv3rQZG-K2RMtuJBO2lbkE7Al2W44eX08Q",
-          "domain": "sydneygoodpainter.com.au",
-          "title": "Sydney Korean Residential, Strata, Commercial Painters",
-          "position": 5
-        },
-        {
-          "url": "https://google.com.au/goto?url=CAESXQHEIkXXHOfB7R_qVJy1c8fsnVIvQpU1tvbdngZFBZqsz5uvbJkCq5bXyAx828qmVqwELjhpYq9wF8KLGW7OUXgBccKka5ZGJR-IjdPB6iEl4uOpRzWEkJYghhqqGQ&gsessionid=ym0aDNpZOwjJq4OXUrrfcv3rQZG-K2RMtuJBO2lbkE7Al2W44eX08Q",
-          "domain": "upscalepainting.com.au",
-          "title": "Upscale Painting: Painters Sydney | Free Quotes & Dulux ...",
-          "position": 6
-        },
-        {
-          "url": "https://google.com.au/goto?url=CAESVwHEIkXXcEh84ATu7OPXkuA9xEtEAPXOhW1_4YSX_4Pr2B0hWJwcdr6HMfzgEgYdgjPbgh52Vulxx4jeKTZHhhiktZIaysHL7Hu-vMifixfaNm5pcupalw&gsessionid=ym0aDNpZOwjJq4OXUrrfcv3rQZG-K2RMtuJBO2lbkE7Al2W44eX08Q",
-          "domain": "kpainting.com.au",
-          "title": "K Painting - Painters Sydney | Interior & Exterior Painting Sydney",
-          "position": 7
-        },
-        {
-          "url": "https://google.com.au/goto?url=CAESYwHEIkXXYj9nMaC9uYQIrBumdyAkbxK87UqKj7MqeSE9rX4OP9ksBsLd_8zvYEB-vygl1VxazNx0DRKTd5iY8s8ZIMmVGsnoYrWOPtPbI3-qGBvUYE5sYnzBCXbwhIYXpn_PQg&gsessionid=ym0aDNpZOwjJq4OXUrrfcv3rQZG-K2RMtuJBO2lbkE7Al2W44eX08Q",
-          "domain": "dynamicsydneypainting.com.au",
-          "title": "House Painters Sydney | Licensed Korean-Owned Painters",
-          "position": 8
-        }
-      ],
+      "competitors": [],
       "keywords": [
-        {
-          "keyword": "painters near me",
-          "volume": 8100,
-          "difficulty": 0,
-          "intent": "commercial",
-          "source": "related"
-        },
         {
           "keyword": "painters sydney",
           "volume": 1300,
           "difficulty": 27,
           "intent": "navigational",
           "source": "seed"
+        },
+        {
+          "keyword": "painters near me",
+          "volume": 8100,
+          "difficulty": 0,
+          "intent": "commercial",
+          "source": "related"
         },
         {
           "keyword": "house painters sydney",
@@ -590,1044 +312,244 @@
           "source": "related"
         }
       ],
-      "costUsd": 0.0583,
+      "costUsd": 0.0163,
       "engine": "both",
       "market": "au",
-      "seTaskId": "249571978",
-      "seDone": true,
+      "language": "en",
+      "device": "desktop",
+      "seTaskId": "249571981",
+      "seDone": false,
       "seCityUsed": true,
-      "seCredits": 10,
+      "seCredits": 10
+    },
+    "pg-728": {
+      "pageId": "pg-728",
+      "path": "/aluminium-window-spray-painting",
+      "keyword": "aluminium window painting sydney",
+      "createdAt": "2026-12-20T03:29:34.845Z",
+      "by": "derek",
+      "serpTaskId": "dfs-live:mxvaeyw1",
+      "serpDone": true,
+      "location": {
+        "code": 1000286,
+        "name": "Sydney, NSW"
+      },
+      "competitors": [
+        {
+          "url": "https://google.com.au/goto?url=CAESbQHEIkXXuGVuOoddEOZc7ccnGTH3On6uvqoqlv_ejrg7T0E-IqGshTHsIR_u0VgEF6iyLaEVvGZHTlSuz6V3EV696W83ghf7SI8PCy1L9W1wOqpzNVl8pdPu2QTj5ioXvvhePo38fifrPGM-Sl0&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
+          "domain": "alphacoatings.com.au",
+          "title": "Window Frame Spray Painting Sydney",
+          "position": 1
+        },
+        {
+          "url": "https://google.com.au/goto?url=CAESiAEBxCJF18OXH6HYXm07s5xRWU0bDOoEi6KSYB4h3OyQR2vhVUhQ31-oIoGoO0u_U_ken7-V7C5BAX0saEXO9IiamiLNlxdk2DxbB8Gves4Zg9JU-Uk5rRBJ2zDn-PTeoSZDbVpgJz1-PXecUS7hpUUx-CdUuVKPYXOS3MumHh2Wb-lJePtOuvyO&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
+          "domain": "colourisepainting.com.au",
+          "title": "Aluminium Window Spray Painting Sydney",
+          "position": 2
+        },
+        {
+          "url": "https://google.com.au/goto?url=CAESWwHEIkXXNvbUQHnsjv5qdlmUR0iEoN9YotHvxtaRU2MXfWp8bkFSR7O0D8-GRQjZah2EZOOiVs6YI49dBvUHtuMuZT_xUe9mrRTWoat2vcJXqKkz4Ig7VdEwA8o&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
+          "domain": "cremetone.com.au",
+          "title": "Cremetone Pty. Ltd. - Master Painters",
+          "position": 3
+        },
+        {
+          "url": "https://google.com.au/goto?url=CAES2AEBxCJF12CnWnYV1Z6E7rBTAqH1rpsBo54pIYdoRZ3YyjqK92_7RIi5A3Yz9k3xp2voIqk6RX2dh8LPyP_JKNQDgDFIPklsalNiAdmEFdwDJxoEDe71PsOdmAqnD6pQ5MvQOedOSCM-ubtVDus7yUOZKlhS3Z8jP_gnqoLfMrS3hCCrZJ2fmeZsp-YOnU7CvvI09okVdUxReQ3zmQCe92LhjEAnwBZGYT9n5t0UlJG1mQdadFpVs0yJZdORddj4jGz3t1eYm85GAz-swvtDzV87ofBbIsigbPs&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
+          "domain": "6 months ago",
+          "title": "Transform your old aluminium windows without replacing ...",
+          "position": 4
+        },
+        {
+          "url": "https://google.com.au/goto?url=CAESewHEIkXXy3oQ9kuxDfxHoCIle9T8yq6RDFM08Va0u8DHDkrMJsrP-A7daUNfzkRBFbSeV9jTSzjvxu6xOCTCqe5mthb7By0ZXd9LNdDWy74Fcm81ollf016sHafQJkrAgKSoYqhCRY-HGVgvDD-24ir1KeW-ggETYYnQow&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
+          "domain": "3colours.com.au",
+          "title": "Aluminium Windows",
+          "position": 5
+        },
+        {
+          "url": "https://google.com.au/goto?url=CAESjAEBxCJF17Z-zUGaltamkvz0QS_GspWA8c1qNTNKiI0r7Lt_Q9XlWa6bo2dotaLnwZ5Kf1lM2dCF223yXV1CDCpjqBMXuFM3uzOoQgvPx4GSf04m2sOww1Yig81fvdcwUleKg3cATfYNb6xgMyaEw-MjaNliZoFl7HLU2P35eSdBbsjNgmEpKFy_IGBwbw&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
+          "domain": "skypaintinganddecorating.com.au",
+          "title": "Painting Aluminium Windows in Sydney — Repaint or Replace?",
+          "position": 6
+        },
+        {
+          "url": "https://google.com.au/goto?url=CAEShwEBxCJF1yGduxiGym2lM97tONuE929PEOU214gJgdCIXnTcoWrOo8yXVsDNajxA1KibsMoWub9avJiilc8vgYOQw--8rHd1udG9lxj_tEfnYRwZhib_wuEC5CoiM1kLQSGYYWARCClq4PGhk8ORVIu23M6e4HYSJFhEJwQKK5RRR5-FHeSHjvQ&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
+          "domain": "easternbeachespainting.com.au",
+          "title": "Aluminium Window Painting Sydney",
+          "position": 7
+        },
+        {
+          "url": "https://google.com.au/goto?url=CAEShgEBxCJF13Id6MIaa-t4thC_dyl8OAw0PvQG_Xh-w50tnCOKcTiFGTDdGVRq6XuvS1cmpoF6yQZbv1BFNTG5-tx_cOU-3tg6AJ8EFbsT_XTMfhTDuudd4btHfBckVYCZPTO1H6n-XyybZW1eiuFH8v8C3KiSD2LBUkQC9gnK8mMLoEaus-kIzw&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
+          "domain": "armour-shield.com.au",
+          "title": "WINDOW FRAME RECOATING - Onsite Protective Coating ...",
+          "position": 8
+        }
+      ],
+      "keywords": [
+        {
+          "keyword": "aluminium window painting sydney",
+          "volume": 10,
+          "difficulty": 35,
+          "intent": "commercial",
+          "source": "seed"
+        }
+      ],
+      "costUsd": 0.0181,
+      "engine": "dataforseo",
+      "market": "au",
       "liveCalls": 1,
       "serp": {
-        "at": "2026-12-20T03:02:46.976Z",
+        "at": "2026-12-20T03:29:52.625Z",
         "rows": [
           {
             "position": 1,
-            "url": "https://google.com.au/goto?url=CAESYAHEIkXXPXN6CPZnKo5DOH6xnLoThuWQd3KWn7WmJefnmTui5KRwJEuQ3Pi5ZKvokXuENPsjIolrrdNFVJMehj4_kOCn-rR78J6q6PuX-5yvudXNzG0J76v4E8uh4iUrEw&gsessionid=ym0aDNpZOwjJq4OXUrrfcv3rQZG-K2RMtuJBO2lbkE7Al2W44eX08Q",
-            "domain": "asapsydneypainters.com.au",
-            "title": "ASAP Sydney Painters",
+            "url": "https://google.com.au/goto?url=CAESbQHEIkXXuGVuOoddEOZc7ccnGTH3On6uvqoqlv_ejrg7T0E-IqGshTHsIR_u0VgEF6iyLaEVvGZHTlSuz6V3EV696W83ghf7SI8PCy1L9W1wOqpzNVl8pdPu2QTj5ioXvvhePo38fifrPGM-Sl0&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
+            "domain": "alphacoatings.com.au",
+            "title": "Window Frame Spray Painting Sydney",
             "kind": "competitor"
           },
           {
             "position": 2,
-            "url": "https://google.com.au/goto?url=CAESWgHEIkXXeOewVxfTvHgupMY39_EuOMovvhsbudikPebxNnER7LBzJEWUor3VWKzCkG6Cmh_LK017yUw9bfEf7NhvnEx_9LyK-GbagS-zQgIss4Qd9MW8-B1mUA&gsessionid=ym0aDNpZOwjJq4OXUrrfcv3rQZG-K2RMtuJBO2lbkE7Al2W44eX08Q",
-            "domain": "oppapainting.com.au",
-            "title": "Oppa Painting - Sydney Painters | Commercial & Residential ...",
+            "url": "https://google.com.au/goto?url=CAESiAEBxCJF18OXH6HYXm07s5xRWU0bDOoEi6KSYB4h3OyQR2vhVUhQ31-oIoGoO0u_U_ken7-V7C5BAX0saEXO9IiamiLNlxdk2DxbB8Gves4Zg9JU-Uk5rRBJ2zDn-PTeoSZDbVpgJz1-PXecUS7hpUUx-CdUuVKPYXOS3MumHh2Wb-lJePtOuvyO&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
+            "domain": "colourisepainting.com.au",
+            "title": "Aluminium Window Spray Painting Sydney",
             "kind": "competitor"
           },
           {
             "position": 3,
-            "url": "https://google.com.au/goto?url=CAESXAHEIkXXsJ8c2thKA-brivmnqtMieHgnhA_-6zomkMhgeAlTsTmos03KnmqbChIg3H6d-mr0da0dICh6TdTY_ZqAP6BJE4680DTvxTe_3x2MhDOpUGq881XBB1Ej&gsessionid=ym0aDNpZOwjJq4OXUrrfcv3rQZG-K2RMtuJBO2lbkE7Al2W44eX08Q",
-            "domain": "sydneypainters.com.au",
-            "title": "Professional Painting Services by Sydney Painters",
+            "url": "https://google.com.au/goto?url=CAESWwHEIkXXNvbUQHnsjv5qdlmUR0iEoN9YotHvxtaRU2MXfWp8bkFSR7O0D8-GRQjZah2EZOOiVs6YI49dBvUHtuMuZT_xUe9mrRTWoat2vcJXqKkz4Ig7VdEwA8o&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
+            "domain": "cremetone.com.au",
+            "title": "Cremetone Pty. Ltd. - Master Painters",
             "kind": "competitor"
           },
           {
             "position": 4,
-            "url": "https://google.com.au/goto?url=CAESWAHEIkXXnriVpQXx2JtTwvgUSWCReAYLXugFg__IbNtfwjfTFEPtN5f1hGdXPP01a_4iHBWERofJ4sfDuNPR9bdJprEev3NRsFPKFzsFAAd2gx317ylFrBI&gsessionid=ym0aDNpZOwjJq4OXUrrfcv3rQZG-K2RMtuJBO2lbkE7Al2W44eX08Q",
-            "domain": "brushworks.com.au",
-            "title": "Painters Sydney, Dulux Acc. Every Budget, Small Jobs ...",
+            "url": "https://google.com.au/goto?url=CAES2AEBxCJF12CnWnYV1Z6E7rBTAqH1rpsBo54pIYdoRZ3YyjqK92_7RIi5A3Yz9k3xp2voIqk6RX2dh8LPyP_JKNQDgDFIPklsalNiAdmEFdwDJxoEDe71PsOdmAqnD6pQ5MvQOedOSCM-ubtVDus7yUOZKlhS3Z8jP_gnqoLfMrS3hCCrZJ2fmeZsp-YOnU7CvvI09okVdUxReQ3zmQCe92LhjEAnwBZGYT9n5t0UlJG1mQdadFpVs0yJZdORddj4jGz3t1eYm85GAz-swvtDzV87ofBbIsigbPs&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
+            "domain": "6 months ago",
+            "title": "Transform your old aluminium windows without replacing ...",
             "kind": "competitor"
           },
           {
             "position": 5,
-            "url": "https://google.com.au/goto?url=CAESXwHEIkXXofJ3F94UKhMlFteTtlPp80LXHuMqWl6m9lNXYiXK3XjRVy8xXaGr2U54AeOoBny0L_K8KxgeCNpVayiySFnp9TUe70PtpnrHWkVrocRV2JhAnFCTbqxK745i&gsessionid=ym0aDNpZOwjJq4OXUrrfcv3rQZG-K2RMtuJBO2lbkE7Al2W44eX08Q",
-            "domain": "sydneygoodpainter.com.au",
-            "title": "Sydney Korean Residential, Strata, Commercial Painters",
+            "url": "https://google.com.au/goto?url=CAESewHEIkXXy3oQ9kuxDfxHoCIle9T8yq6RDFM08Va0u8DHDkrMJsrP-A7daUNfzkRBFbSeV9jTSzjvxu6xOCTCqe5mthb7By0ZXd9LNdDWy74Fcm81ollf016sHafQJkrAgKSoYqhCRY-HGVgvDD-24ir1KeW-ggETYYnQow&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
+            "domain": "3colours.com.au",
+            "title": "Aluminium Windows",
             "kind": "competitor"
           },
           {
             "position": 6,
-            "url": "https://google.com.au/goto?url=CAESXQHEIkXXHOfB7R_qVJy1c8fsnVIvQpU1tvbdngZFBZqsz5uvbJkCq5bXyAx828qmVqwELjhpYq9wF8KLGW7OUXgBccKka5ZGJR-IjdPB6iEl4uOpRzWEkJYghhqqGQ&gsessionid=ym0aDNpZOwjJq4OXUrrfcv3rQZG-K2RMtuJBO2lbkE7Al2W44eX08Q",
-            "domain": "upscalepainting.com.au",
-            "title": "Upscale Painting: Painters Sydney | Free Quotes & Dulux ...",
+            "url": "https://google.com.au/goto?url=CAESjAEBxCJF17Z-zUGaltamkvz0QS_GspWA8c1qNTNKiI0r7Lt_Q9XlWa6bo2dotaLnwZ5Kf1lM2dCF223yXV1CDCpjqBMXuFM3uzOoQgvPx4GSf04m2sOww1Yig81fvdcwUleKg3cATfYNb6xgMyaEw-MjaNliZoFl7HLU2P35eSdBbsjNgmEpKFy_IGBwbw&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
+            "domain": "skypaintinganddecorating.com.au",
+            "title": "Painting Aluminium Windows in Sydney — Repaint or Replace?",
             "kind": "competitor"
           },
           {
             "position": 7,
-            "url": "https://google.com.au/goto?url=CAESVwHEIkXXcEh84ATu7OPXkuA9xEtEAPXOhW1_4YSX_4Pr2B0hWJwcdr6HMfzgEgYdgjPbgh52Vulxx4jeKTZHhhiktZIaysHL7Hu-vMifixfaNm5pcupalw&gsessionid=ym0aDNpZOwjJq4OXUrrfcv3rQZG-K2RMtuJBO2lbkE7Al2W44eX08Q",
-            "domain": "kpainting.com.au",
-            "title": "K Painting - Painters Sydney | Interior & Exterior Painting Sydney",
+            "url": "https://google.com.au/goto?url=CAEShwEBxCJF1yGduxiGym2lM97tONuE929PEOU214gJgdCIXnTcoWrOo8yXVsDNajxA1KibsMoWub9avJiilc8vgYOQw--8rHd1udG9lxj_tEfnYRwZhib_wuEC5CoiM1kLQSGYYWARCClq4PGhk8ORVIu23M6e4HYSJFhEJwQKK5RRR5-FHeSHjvQ&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
+            "domain": "easternbeachespainting.com.au",
+            "title": "Aluminium Window Painting Sydney",
             "kind": "competitor"
           },
           {
             "position": 8,
-            "url": "https://google.com.au/goto?url=CAESYwHEIkXXYj9nMaC9uYQIrBumdyAkbxK87UqKj7MqeSE9rX4OP9ksBsLd_8zvYEB-vygl1VxazNx0DRKTd5iY8s8ZIMmVGsnoYrWOPtPbI3-qGBvUYE5sYnzBCXbwhIYXpn_PQg&gsessionid=ym0aDNpZOwjJq4OXUrrfcv3rQZG-K2RMtuJBO2lbkE7Al2W44eX08Q",
-            "domain": "dynamicsydneypainting.com.au",
-            "title": "House Painters Sydney | Licensed Korean-Owned Painters",
+            "url": "https://google.com.au/goto?url=CAEShgEBxCJF13Id6MIaa-t4thC_dyl8OAw0PvQG_Xh-w50tnCOKcTiFGTDdGVRq6XuvS1cmpoF6yQZbv1BFNTG5-tx_cOU-3tg6AJ8EFbsT_XTMfhTDuudd4btHfBckVYCZPTO1H6n-XyybZW1eiuFH8v8C3KiSD2LBUkQC9gnK8mMLoEaus-kIzw&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
+            "domain": "armour-shield.com.au",
+            "title": "WINDOW FRAME RECOATING - Onsite Protective Coating ...",
             "kind": "competitor"
           },
           {
             "position": 9,
-            "url": "https://google.com.au/goto?url=CAEScQHEIkXXWxYKxr4MMRCcehBB9mJNtH8vvOvh3V04ams0VMpINtmyzJUMs1DZuQt2sX2ruf0zW2bOFIdA8RQHaOUmfzl66EBkzoVRlNNcfU77-oeK-jTbF8SGxkIvRftg-AKzNMfSnuN7MW9xyANYC-TC&gsessionid=ym0aDNpZOwjJq4OXUrrfcv3rQZG-K2RMtuJBO2lbkE7Al2W44eX08Q",
-            "domain": "service.com.au",
-            "title": "Painters in Sydney, NSW | Get Free Quotes",
-            "kind": "directory"
+            "url": "https://google.com.au/goto?url=CAESzgEBxCJF1x_ajQ0AK48geDC9O_CEpsXkUYGZb3Uk4FBbAD8oPaLGH--u-8S2DV-_tXmKHHqTIcAt6fIHOvje1AJ1WdWlXZZcs856KGPfWT8I4B5GalPbEF6XF0ZFqoTxffI8arTypl_l-5Vxpip5SnshbWrhXfU8Dz0vtECX87AgDQQ41qzqpgUuc5FbtYX2QcziOx1hZN7LC5N3mJdMnmGwMYZgUdqy6v51SrV4y9s6IKYhBU3RIegYrQaM9Nb34AtsRhtdVZvacHsdmJcTCQ&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
+            "domain": "230+ reactions  ·  2 months ago",
+            "title": "Painting Aluminium Windows DIY Prep Guide Part 1: Cost ...",
+            "kind": "competitor"
           },
           {
             "position": 10,
-            "url": "https://google.com.au/goto?url=CAESYQHEIkXXa8pjfGlszaGmZxeFK2f7TigAYMmb_3nJxOHCYE3UyjS0heHSUBgfoeyqSAm988lIS07O35XZUJhGQTrcz6ngXDxJxpP1z3QDzXfu06DkQpiaJl0d9V_lA5_Y-sQ&gsessionid=ym0aDNpZOwjJq4OXUrrfcv3rQZG-K2RMtuJBO2lbkE7Al2W44eX08Q",
-            "domain": "jsydneypainters.com.au",
-            "title": "J'Sydney Painters - House Painting Services in Sydney, Inner ...",
+            "url": "https://google.com.au/goto?url=CAESgQEBxCJF1zBeZiJrHYaAFBwYwDM1yiMfmwCCLoVfkaS8sdrnBC_QklPu025K5UPD97NqVbjM3pz9KO12FmBKoP7Rumnj2iWyQvojQI726i0tCbU39VUaTG8WA6gNtO7E3SqECXEKRe-ckyF2P3ng-tMmyFIJsz1QRPubBnWu-RAP6F8&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
+            "domain": "designerelectro.com.au",
+            "title": "Aluminium Window Frame Painting Sydney",
             "kind": "competitor"
           },
           {
             "position": 11,
-            "url": "https://google.com.au/goto?url=CAEScQHEIkXXqX-tPSNUaIQFdjFAO5Y9c6q_ZWY6vxCrX9xxTDary4dwcciQfiBHh3jdYZF6f5jb4i5177ujdEpJ0WB531gSMuZXdt0fMRuBcpU_1lxWkmrOw8KPyWHhF3ambq7UynezVh3k2dnxagF6nIu4&gsessionid=W4H9bXUU82ZSJYzvltl1nfHvft7O5kNrAvkhr8NFWPJxfr58IxDDag",
-            "domain": "thebestsydney.com",
-            "title": "The 6 best painters in Sydney for beautiful new coats [2026 ]",
+            "url": "https://google.com.au/goto?url=CAESXwHEIkXX5Pw6G5znneuk9fEYNaytMJHOxnKwLJnBJ0SBDsZLHICUIraUBzpXtTSr6kBoMPykI-Z110Ea3YsP6GXUS1A1-HuIuZBGjgAqgDbvWUSrDdkAhjQp6Sv4v8N6&gsessionid=F7cY4Gc745fzSs3SlLZO-tMqd18suZOdH3TMV1Hi-G6qWFd8SoaKEA",
+            "domain": "alphacoatings.com.au",
+            "title": "Onsite Spray Painting - ALPHA COATINGS",
             "kind": "competitor"
           },
           {
             "position": 12,
-            "url": "https://google.com.au/goto?url=CAESZwHEIkXXhu1-F7TTuNa51TkjwJCaDde2VinAyeNGSeT8eynZmjUJk9Mxao1PNGVRwIAMUONRQJN-1Nlm1KtfYERjwW4GWLNoBUQmExkDbay9vE5C6HROl5zRql1i5xnoTNxyBIBOfbg&gsessionid=W4H9bXUU82ZSJYzvltl1nfHvft7O5kNrAvkhr8NFWPJxfr58IxDDag",
-            "domain": "sydney10.com",
-            "title": "The 21 Best Commercial Painters in Sydney - Sydney10",
-            "kind": "directory"
+            "url": "https://google.com.au/goto?url=CAESZQHEIkXX12KLelhHAnjI-ayz9S0UeeAmnKVdJrdIR0kxeanuxaDaYdr5hIcAlPuEVqAaM8gRZNJ7cW02lrbw0ds7LrtryYsJeqp2iYt18A74O1EDunFKBphPdm2Smr_VqcAAZoM0&gsessionid=F7cY4Gc745fzSs3SlLZO-tMqd18suZOdH3TMV1Hi-G6qWFd8SoaKEA",
+            "domain": "ransburgelectropainters.com.au",
+            "title": "Ransburg Electro Painters: Home",
+            "kind": "competitor"
           },
           {
             "position": 13,
-            "url": "https://google.com.au/goto?url=CAESfgHEIkXXhmw72rQH7i_o-G-w9HFqL3jes0N0rgeqSmo3gvICCixvg9W8By8BhqIKJnxUsB2u7qgLTtiXwWG-z5Xjo4mB6cCmxCItSf2RVPTFIjWwIMUmf5Pu2iwXRWevuwPpK77RVEtZVlXyoZvyEa7TAgZ98WAN4aNEz_bP0A&gsessionid=W4H9bXUU82ZSJYzvltl1nfHvft7O5kNrAvkhr8NFWPJxfr58IxDDag",
-            "domain": "houzz.com.au",
-            "title": "https://www.houzz.com.au/pro/painting-pros/paintin...",
-            "kind": "directory"
+            "url": "https://google.com.au/goto?url=CAESYgHEIkXXkrybuXlbN4RamkOyr7LoBJVyenNlyZY4sWo8yKANNFbnLv__M_N2JcY98W5UkMe4mQdLGY1sD_zY9E-_s_AW7XABKcXV9YIp4mkG9eJq4gDlIHGZFXJHv6AOV8e8&gsessionid=F7cY4Gc745fzSs3SlLZO-tMqd18suZOdH3TMV1Hi-G6qWFd8SoaKEA",
+            "domain": "aluminiumwindowpainting.com",
+            "title": "Aluminium Window Painting - Northern NSW & South East QLD",
+            "kind": "competitor"
           },
           {
             "position": 14,
-            "url": "https://google.com.au/goto?url=CAESeQHEIkXXJo9hMSuQuoiALl-LoiQscpjJJTNBzTWixrXNGrRsws9ppkax94pDvNXGdrVB-WE0Oa762G2sPQ2ZapTjbozUyF52n7xfT_RzvUsx-Ah5h3aDnMoja4KjPNbkieTzlqTYzaUhumoX1thuH5AV1IpjxNpaHDk&gsessionid=W4H9bXUU82ZSJYzvltl1nfHvft7O5kNrAvkhr8NFWPJxfr58IxDDag",
-            "domain": "findyourlocal.io",
-            "title": "Painters & Paint Services in Sydney | Find Your Local",
+            "url": "https://google.com.au/goto?url=CAESZgHEIkXXtVmzh7l0N785hhIkRw8wXSmGTZgHOl5QMp4lDYOzMKwpDcbR1ThRSMBj8lDIKyoFcpLh1PjGobuL4n-FQeqiaeIdd2IQ1MTfeUkgj_hwuA9gsyyHWkSN1I4-bUa1-B9oJw&gsessionid=F7cY4Gc745fzSs3SlLZO-tMqd18suZOdH3TMV1Hi-G6qWFd8SoaKEA",
+            "domain": "6 likes  ·  6 months ago",
+            "title": "Transform your old aluminium windows without replacing ...",
             "kind": "competitor"
           },
           {
             "position": 15,
-            "url": "https://google.com.au/goto?url=CAESawHEIkXXVUf-KHjbEDSn7CjoLDV3jq7g7UaYDsKS_MLf4l8Bt0g7Ls_07K9knuP0X1nXDm5qAfrevVP7t1g77uLMiIFl-eKvw1yvk0uys9ts8S2grSBw3NaiOSQfQ9E6qyYDtdTCjjXAFA9w&gsessionid=W4H9bXUU82ZSJYzvltl1nfHvft7O5kNrAvkhr8NFWPJxfr58IxDDag",
-            "domain": "mipainting.com.au",
-            "title": "Painters Sydney CBD for Residential & Commercial Painting",
-            "kind": "own"
+            "url": "https://google.com.au/goto?url=CAESkAEBxCJF19hzKv6KGHzYjf82c1aCjgayPIV2sPdj31ilTvd8__TsJIGxJ5Csp4UyIBfHjeZkPLM0-OWFKc2hH0jz0SvsbSf68W76D3g3xMRskWbOuT2CaBDrXGDimP3M7kyqF-xbC0H_nFvbZWEPfRS7qctEghfwx6wMTPdSIZACJ5TKiucMzLBeM9i8a-R6-QA&gsessionid=F7cY4Gc745fzSs3SlLZO-tMqd18suZOdH3TMV1Hi-G6qWFd8SoaKEA",
+            "domain": "airtasker.com",
+            "title": "Top 10 Best Window Frame Repairs in Outer South West ...",
+            "kind": "directory"
           },
           {
             "position": 16,
-            "url": "https://google.com.au/goto?url=CAESbgHEIkXX0HqqNmcIsO3kQ58Gd2WD8Z_6PSBtSkZRSeZVqNRizHVwpP5QtGp43fOugEHQyDJqFsc1NEUb6Of85GCO0H_5djN0oDHquthzWeif8Q_OoKDhxnhWXk_bRLGcVUvSsYvqzk1q-83gdPWz&gsessionid=W4H9bXUU82ZSJYzvltl1nfHvft7O5kNrAvkhr8NFWPJxfr58IxDDag",
-            "domain": "industrytop5.com.au",
-            "title": "Sydney's Top Painting Services",
-            "kind": "directory"
+            "url": "https://google.com.au/goto?url=CAESbwHEIkXXT2j_9qXfY8paoJ8KG8Ks3L4G2QxO1F4I7vIwx11aSjDmcCXEejW4FGnCXHwDRxDOpKmUA2i_zVwFoVdXYG2_X34rEeP5yU7SWMEzShVDsUJpVQ7LIdl2S3YGYP6X6CFulec1T2TLVYUyxA&gsessionid=F7cY4Gc745fzSs3SlLZO-tMqd18suZOdH3TMV1Hi-G6qWFd8SoaKEA",
+            "domain": "220+ likes  ·  1 year ago",
+            "title": "Part 10 | final wipe down and priming the window frame ...",
+            "kind": "competitor"
           },
           {
             "position": 17,
-            "url": "https://google.com.au/goto?url=CAESfwHEIkXXYzzk32DgO375a80crQcy-gQpAtwDZH8AYy9eGZaK-mQ8DOJVBcOy_vnnvEauYnoyP3NeHX6XgQXYoh7b3KCy9G12daK5pU8Sd6VNEKmgXV6bO-vUFKQMSXor_Bwd0DoN_lMRVayrq387wBHxQNfGva4iQfNsAR7hj5A&gsessionid=W4H9bXUU82ZSJYzvltl1nfHvft7O5kNrAvkhr8NFWPJxfr58IxDDag",
-            "domain": "facebook.com",
-            "title": "Painting Companies in Sydney",
-            "kind": "directory"
+            "url": "https://google.com.au/goto?url=CAESeQHEIkXXxHRiH3aor7ZKMtYtaLPGkcpJoDQjHS7IOwVSIzn-8ogGOHWvWtNOj79Mw2DOgOB01VkKXDdzwxWw-ttvtu0oqgVsqrHg7fEsiY4gRamjAXPM5nt1wEg3Ez9jie9E1VepM25c2jfWiuVoJhwWys6WgZE_k8g&gsessionid=F7cY4Gc745fzSs3SlLZO-tMqd18suZOdH3TMV1Hi-G6qWFd8SoaKEA",
+            "domain": "mbdpainting.com.au",
+            "title": "Residential Painting Services Sydney - MBD Painting",
+            "kind": "competitor"
           },
           {
             "position": 18,
-            "url": "https://google.com.au/goto?url=CAESpgEBxCJF14gdOzqhXQOguHgMuX3I_1-YFAR-2F8phG6a20HZfANTyl-Ku0IXgWayB0bx8tsJTuZa-Jk4A0B6J_G1wRoNXQINlygMJoqAHW297pzQ0JQpW2P-fEGmJel-2UTTjjIRZyQmmJVecpsqMsi5Srr8TGpixeAsBxnGikH1v08Lc9vXphzMMbLJrd7TE5occr-YfYsvByyJlLG4eV1rFoXcF8yR&gsessionid=W4H9bXUU82ZSJYzvltl1nfHvft7O5kNrAvkhr8NFWPJxfr58IxDDag",
-            "domain": "localbusinessguide.com.au",
-            "title": "THE BEST 10 Painters in North Sydney, NSW",
-            "kind": "directory"
+            "url": "https://google.com.au/goto?url=CAESywEBxCJF1y2B9sDFX2R4WICitNHetFGgyiW7X_GBn0rgXfCKxvePFqnE353oVl3LvVyTXDG76g2m4tqYiH8Z1JxaXkz4kkG-tZKM3QwuKRwqM-KshI0ucuQuz6hLgBqwxcp6Hn3yBF58jkaV83IM3vXZqhybj9WiJn3PbzDGRvReK3pl8pEznxIOOS89Be0bpM2JiNblVShkr63H7E_5qNxzzE5f5TsFY45lySV6IaJfPo2UJbmc8MouY2N1rYJdZD1Qta07xLZ8Fpv_Wg&gsessionid=F7cY4Gc745fzSs3SlLZO-tMqd18suZOdH3TMV1Hi-G6qWFd8SoaKEA",
+            "domain": "5 reactions  ·  1 year ago",
+            "title": "🪟 Spraying aluminium windows — it's what we do, every ...",
+            "kind": "competitor"
           },
           {
             "position": 19,
-            "url": "https://google.com.au/goto?url=CAESagHEIkXXd17zSA8PZcTjhGmP4gSdn1x9lsN2HyYpvXoUETs5-0sLcKyt3pNKrfbubn9Lvpy7X-h1mZLACNxSYer8c5eu2Yjt5U9PFpgLkDVkW-JadPyCk5P3FhISLaI_TB5NVVllTGxCrP4&gsessionid=W4H9bXUU82ZSJYzvltl1nfHvft7O5kNrAvkhr8NFWPJxfr58IxDDag",
-            "domain": "paintbuddyco.com.au",
-            "title": "Painters Sydney | Beaches & North Shore",
+            "url": "https://google.com.au/goto?url=CAESfwHEIkXX2lOVNUbL42Wnc992DFjWbYjErFrACWhbto1sS2KQBemXLgV7TWfVvq7Xa5d8Q0M9aTL4uEUdxu7Ex1zxcbx6y2BKzBAlWZ1j12TCdWVzffKf2QNQHp7BNxVgVNIuuiXjNrKTyuoC_pe5S-n14a6KmsFcTf4J4ut84fA&gsessionid=F7cY4Gc745fzSs3SlLZO-tMqd18suZOdH3TMV1Hi-G6qWFd8SoaKEA",
+            "domain": "zafpainting.com.au",
+            "title": "Can You Paint Aluminium Window Frames? What Sydney ...",
             "kind": "competitor"
           },
           {
             "position": 20,
-            "url": "https://google.com.au/goto?url=CAESZQHEIkXXYRVbjsfbaem9C7huBgbjX1xM_1GaLl4XhS2aXRfk1pRazYh1oQneBVmadS8PRTbznB0w50ZzIp9iBvLiH2qZq_Igqxqce3Z1SYEck_GnlrPWgOE7sRGEo1gBw9nRkHD-&gsessionid=W4H9bXUU82ZSJYzvltl1nfHvft7O5kNrAvkhr8NFWPJxfr58IxDDag",
-            "domain": "localpainterssydney.com.au",
-            "title": "Name Last Modified Size",
+            "url": "https://google.com.au/goto?url=CAEShwEBxCJF19ASHAWY3gTd8NvYUBsQH9ykzU9kaVX5UPUxDjnum7xZ6TRL1YBNBRxlNjKtglneGJVfw3K0e1IfKjczilSAPESUcde1C_djyeimuRShbo_WCEw2YvEdcmD6lEZLbzfSuAG0lf4WMxR00WTYiEzv_GgT0Ux880mo8PhoFm2KIVKRHZ8&gsessionid=F7cY4Gc745fzSs3SlLZO-tMqd18suZOdH3TMV1Hi-G6qWFd8SoaKEA",
+            "domain": "pricelesspaintingnsw.com.au",
+            "title": "Aluminium Window Spray Finish Sydney | Frame Painting",
             "kind": "competitor"
           }
         ],
-        "ownPosition": 15,
+        "ownPosition": null,
         "itemTypes": [
           "local_pack",
           "ai_overview",
           "organic",
-          "people_also_ask",
-          "related_searches"
-        ]
-      },
-      "compare": {
-        "engine": "seranking",
-        "at": "2026-12-20T03:06:40.778Z",
-        "rows": [],
-        "ownPosition": null,
-        "note": "SE Ranking took longer than 4 minutes — skipped for this run."
-      },
-      "chosen": [
-        "https://google.com.au/goto?url=CAESYAHEIkXXPXN6CPZnKo5DOH6xnLoThuWQd3KWn7WmJefnmTui5KRwJEuQ3Pi5ZKvokXuENPsjIolrrdNFVJMehj4_kOCn-rR78J6q6PuX-5yvudXNzG0J76v4E8uh4iUrEw&gsessionid=ym0aDNpZOwjJq4OXUrrfcv3rQZG-K2RMtuJBO2lbkE7Al2W44eX08Q",
-        "https://google.com.au/goto?url=CAESWgHEIkXXeOewVxfTvHgupMY39_EuOMovvhsbudikPebxNnER7LBzJEWUor3VWKzCkG6Cmh_LK017yUw9bfEf7NhvnEx_9LyK-GbagS-zQgIss4Qd9MW8-B1mUA&gsessionid=ym0aDNpZOwjJq4OXUrrfcv3rQZG-K2RMtuJBO2lbkE7Al2W44eX08Q",
-        "https://google.com.au/goto?url=CAESXAHEIkXXsJ8c2thKA-brivmnqtMieHgnhA_-6zomkMhgeAlTsTmos03KnmqbChIg3H6d-mr0da0dICh6TdTY_ZqAP6BJE4680DTvxTe_3x2MhDOpUGq881XBB1Ej&gsessionid=ym0aDNpZOwjJq4OXUrrfcv3rQZG-K2RMtuJBO2lbkE7Al2W44eX08Q",
-        "https://google.com.au/goto?url=CAESWAHEIkXXnriVpQXx2JtTwvgUSWCReAYLXugFg__IbNtfwjfTFEPtN5f1hGdXPP01a_4iHBWERofJ4sfDuNPR9bdJprEev3NRsFPKFzsFAAd2gx317ylFrBI&gsessionid=ym0aDNpZOwjJq4OXUrrfcv3rQZG-K2RMtuJBO2lbkE7Al2W44eX08Q",
-        "https://google.com.au/goto?url=CAESXwHEIkXXofJ3F94UKhMlFteTtlPp80LXHuMqWl6m9lNXYiXK3XjRVy8xXaGr2U54AeOoBny0L_K8KxgeCNpVayiySFnp9TUe70PtpnrHWkVrocRV2JhAnFCTbqxK745i&gsessionid=ym0aDNpZOwjJq4OXUrrfcv3rQZG-K2RMtuJBO2lbkE7Al2W44eX08Q",
-        "https://google.com.au/goto?url=CAESXQHEIkXXHOfB7R_qVJy1c8fsnVIvQpU1tvbdngZFBZqsz5uvbJkCq5bXyAx828qmVqwELjhpYq9wF8KLGW7OUXgBccKka5ZGJR-IjdPB6iEl4uOpRzWEkJYghhqqGQ&gsessionid=ym0aDNpZOwjJq4OXUrrfcv3rQZG-K2RMtuJBO2lbkE7Al2W44eX08Q",
-        "https://google.com.au/goto?url=CAESVwHEIkXXcEh84ATu7OPXkuA9xEtEAPXOhW1_4YSX_4Pr2B0hWJwcdr6HMfzgEgYdgjPbgh52Vulxx4jeKTZHhhiktZIaysHL7Hu-vMifixfaNm5pcupalw&gsessionid=ym0aDNpZOwjJq4OXUrrfcv3rQZG-K2RMtuJBO2lbkE7Al2W44eX08Q",
-        "https://google.com.au/goto?url=CAESYwHEIkXXYj9nMaC9uYQIrBumdyAkbxK87UqKj7MqeSE9rX4OP9ksBsLd_8zvYEB-vygl1VxazNx0DRKTd5iY8s8ZIMmVGsnoYrWOPtPbI3-qGBvUYE5sYnzBCXbwhIYXpn_PQg&gsessionid=ym0aDNpZOwjJq4OXUrrfcv3rQZG-K2RMtuJBO2lbkE7Al2W44eX08Q"
-      ],
-      "chosenAt": "2026-12-20T03:08:28.614Z",
-      "chosenBy": "derek",
-      "ours": {
-        "url": "/",
-        "ok": true,
-        "title": "Painters Sydney | Licensed House Painters | Mi Painting",
-        "meta": "Licensed Sydney house painters, 40+ years in the trade. Interior, exterior, roof, strata and commercial painting. Rated 5.0 on Google. Free on-site quote.",
-        "h1": "Painters in Sydney",
-        "headings": [
-          "H1: Painters in Sydney",
-          "H2: Painters Sydney Homeowners and Strata Managers Call First",
-          "H2: Painting Services We Deliver",
-          "H3: Interior Painting",
-          "H3: Exterior Painting",
-          "H3: Residential Painting",
-          "H3: Commercial Painting",
-          "H3: Strata Painting",
-          "H2: Need Plaster Repairs Before the Repaint?",
-          "H2: What a Typical Repaint Costs in Sydney",
-          "H2: Where We Work Across Sydney",
-          "H2: One Crew From Prep to Final Coat",
-          "H2: Why Choose Mi Painting and Maintenance",
-          "H3: Licensed, Insured and on Time",
-          "H3: Prep Before Paint",
-          "H3: Honest Scopes",
-          "H3: 7 Days, Until 9pm",
-          "H2: Recent Projects",
-          "H2: Reviews from Our Customers",
-          "H2: Painting Questions, Answered",
-          "H2: Book a Free On-Site Quote"
+          "people_also_ask"
         ],
-        "words": 1663,
-        "faqs": 8,
-        "schemaTypes": [],
-        "tables": 0
-      },
-      "outlines": [
-        {
-          "url": "https://google.com.au/goto?url=CAESYAHEIkXXPXN6CPZnKo5DOH6xnLoThuWQd3KWn7WmJefnmTui5KRwJEuQ3Pi5ZKvokXuENPsjIolrrdNFVJMehj4_kOCn-rR78J6q6PuX-5yvudXNzG0J76v4E8uh4iUrEw&gsessionid=ym0aDNpZOwjJq4OXUrrfcv3rQZG-K2RMtuJBO2lbkE7Al2W44eX08Q",
-          "ok": true,
-          "title": "Professional House & Roof Painting Sydney — 10 Years Warranty",
-          "meta": "Sydney Painters: Quality Painting services in Sydney. ASAP Sydney Painters. All Sydney Covered — Satisfaction Guarantee. CALL 1300 304 599",
-          "h1": "HOUSE PAINTING SYDNEY",
-          "headings": [
-            "H1: HOUSE PAINTING SYDNEY",
-            "H2: 35% OFF THIS MONTH",
-            "H3: Get A Free Quote",
-            "H2: ASAP SYDNEY PAINTERS",
-            "H2: Your Trusted Painters In Sydney & Suburbs",
-            "H3: Residential Painting",
-            "H3: Commercial Painting",
-            "H3: Roof Painting",
-            "H2: Testimonials",
-            "H3: Saba Shahraini",
-            "H3: Orz",
-            "H3: Linda Louskos",
-            "H3: Michelle Carthew",
-            "H3: Ellie",
-            "H2: Some Of Our Previous Projects",
-            "H2: What Painting Services Do We Offer",
-            "H2: Why use our Sydney Painting Services",
-            "H2: Receive your money’s worth",
-            "H2: Request a call"
-          ],
-          "words": 2087,
-          "faqs": 0,
-          "schemaTypes": [
-            "WebPage",
-            "ReadAction",
-            "BreadcrumbList",
-            "ListItem",
-            "WebSite",
-            "SearchAction",
-            "EntryPoint",
-            "PropertyValueSpecification",
-            "Organization",
-            "ImageObject",
-            "LocalBusiness",
-            "AggregateRating"
-          ],
-          "tables": 0
-        },
-        {
-          "url": "https://google.com.au/goto?url=CAESWgHEIkXXeOewVxfTvHgupMY39_EuOMovvhsbudikPebxNnER7LBzJEWUor3VWKzCkG6Cmh_LK017yUw9bfEf7NhvnEx_9LyK-GbagS-zQgIss4Qd9MW8-B1mUA&gsessionid=ym0aDNpZOwjJq4OXUrrfcv3rQZG-K2RMtuJBO2lbkE7Al2W44eX08Q",
-          "ok": true,
-          "title": "Oppa Painting - Sydney Painters | Commercial & Residential Painting Company",
-          "meta": "Oppa Painting | Best house painting company in Sydney. Trusted local experts for residential, commercial, office, and strata painting.",
-          "h1": "Painters Sydney | Residential & Commercial Painting Company",
-          "headings": [
-            "H1: Painters Sydney | Residential & Commercial Painting Company",
-            "H2: Sydney’s Local House Painters",
-            "H2: Need House Painting Services?",
-            "H2: Need Commercial Painting Services?",
-            "H2: Our Painting Projects",
-            "H2: Get in touch, for a free consultation",
-            "H2: Why Choose Oppa Painting?",
-            "H3: Personalised Approach",
-            "H3: Professional Workmanship",
-            "H3: Customer Satisfaction",
-            "H3: Commitment to Safety",
-            "H3: Transparent Pricing",
-            "H3: Professional Expertise",
-            "H3: Reliable and Timely Service",
-            "H3: Trusted Reputation",
-            "H3: Quality Results",
-            "H2: Dulux Accredited Painters in Sydney",
-            "H2: We Service All Sydney Suburbs",
-            "H2: Follow us on Instagram",
-            "H3: oppa_painting",
-            "H2: Real Customers, Real Reviews",
-            "H4: SITE MAP",
-            "H4: QUICK LINKS",
-            "H4: SERVICE AREAS",
-            "H4: CONTACT US"
-          ],
-          "words": 2318,
-          "faqs": 0,
-          "schemaTypes": [
-            "PostalAddress",
-            "GeoCoordinates",
-            "PropertyValue",
-            "City",
-            "AdministrativeArea",
-            "OfferCatalog",
-            "Offer",
-            "Service",
-            "OpeningHoursSpecification",
-            "WebSite"
-          ],
-          "tables": 0
-        },
-        {
-          "url": "https://google.com.au/goto?url=CAESXAHEIkXXsJ8c2thKA-brivmnqtMieHgnhA_-6zomkMhgeAlTsTmos03KnmqbChIg3H6d-mr0da0dICh6TdTY_ZqAP6BJE4680DTvxTe_3x2MhDOpUGq881XBB1Ej&gsessionid=ym0aDNpZOwjJq4OXUrrfcv3rQZG-K2RMtuJBO2lbkE7Al2W44eX08Q",
-          "ok": true,
-          "title": "Painters Sydney | Professional Painting Services by Sydney Painters",
-          "meta": "Painters in Sydney with decades of expertise. Sydney Painters is an established painting company providing you with quality interior and exterior painting services. Professional Painters near me.",
-          "h1": "painters sydney",
-          "headings": [
-            "H3: (02) 8039 6999",
-            "H3: fast inspection & quote",
-            "H1: painters sydney",
-            "H2: Sydney Painters Pty Ltd - Sydney’s Leading Painting Company",
-            "H2: Painting Services",
-            "H3: Fast Inspections & Quotes",
-            "H3: Professional & Reliable Service",
-            "H3: Life Lasting Results",
-            "H2: Commercial Painting",
-            "H2: Strata Painting",
-            "H2: Industrial Painting​",
-            "H2: AbsEiling & rope access",
-            "H2: Office Make Good Painting",
-            "H2: Office Freshen Up",
-            "H2: Apartment Painting",
-            "H2: Exterior Painting",
-            "H2: Interior Painting",
-            "H2: Heritage Painting",
-            "H2: Epoxy Coatings",
-            "H2: Line Marking",
-            "H2: Anti Graffiti",
-            "H2: Lead Paint Testing",
-            "H2: Lead Paint Removal",
-            "H2: Spray Painting",
-            "H2: Floor Painting",
-            "H2: Pressure Cleaning",
-            "H2: Mould and Stain Removal",
-            "H2: Roof Painting",
-            "H2: Timber Staining",
-            "H2: Fence Painting",
-            "H2: Warehouse Painting",
-            "H2: Residential Painting",
-            "H2: Painting Sydney since 1972",
-            "H2: Whatever the requirement our first class team can create the paint outcome you desire.",
-            "H4: “Painting Sydney is our Passion!”",
-            "H2: We offer a complete solution across all sectors:",
-            "H3: Fast Inspections & Written Quotes",
-            "H3: Professional & Reliable Service",
-            "H3: Life Lasting Results",
-            "H3: Need a quote FAST? Call now on (02) 8039 6999"
-          ],
-          "words": 513,
-          "faqs": 0,
-          "schemaTypes": [
-            "WebPage",
-            "ReadAction",
-            "ImageObject",
-            "BreadcrumbList",
-            "ListItem",
-            "WebSite",
-            "SearchAction",
-            "EntryPoint",
-            "PropertyValueSpecification",
-            "Organization"
-          ],
-          "tables": 0
-        },
-        {
-          "url": "https://google.com.au/goto?url=CAESWAHEIkXXnriVpQXx2JtTwvgUSWCReAYLXugFg__IbNtfwjfTFEPtN5f1hGdXPP01a_4iHBWERofJ4sfDuNPR9bdJprEev3NRsFPKFzsFAAd2gx317ylFrBI&gsessionid=ym0aDNpZOwjJq4OXUrrfcv3rQZG-K2RMtuJBO2lbkE7Al2W44eX08Q",
-          "ok": true,
-          "title": "Painters Sydney, Dulux Acc. Every Budget, Small Jobs, Big Jobs, Sydney&#039;s Inner West, Sydney Eastern & South, Sydney CBD, Parramatta, Western Sydney",
-          "meta": "Professional Sydney Painters for Jobs of Every Size, FREE Consult, Licensed &amp; Insured 24/7 NOW OPEN | ☎️ Call 0401 533 408.",
-          "h1": "Painters Sydney Near Me House Painting Services",
-          "headings": [
-            "H1: Painters Sydney Near Me House Painting Services",
-            "H2: Expert Painters. Flexible Pricing. Any Size Job, Big or Small.",
-            "H2: Certified Dulux Residential Painter Near You",
-            "H2: Painting Services Sydney",
-            "H2: Sydney Painting Services For Every Budget and Every Room.",
-            "H2: Painters Sydney Reviews",
-            "H2: Customer Reviews Residential Commercial Paint Jobs",
-            "H2: Sydney Painting Services, Done Properly, Whatever the Scale",
-            "H2: One-Room Repaints",
-            "H2: Touch-Up & Maintenance Painting",
-            "H2: Industrial & Commercial",
-            "H2: Interior Painting",
-            "H2: Exterior Painting",
-            "H2: Graffiti Removal & Repainting",
-            "H2: Mould Removal Anti-Mould Painting",
-            "H2: Residential Painters",
-            "H2: Colorbond Painting",
-            "H2: Quality Paint, Reliable Finish",
-            "H2: Signs You Need a Residential Painter Sydney",
-            "H2: Sydney Homes Transformed This Year",
-            "H2: Your Painting Questions Answered",
-            "H2: What's the typical investment for painting home in Sydney?",
-            "H2: Can we stay in our home during the painting process?",
-            "H2: How do I choose the right painter in Sydney for my project?",
-            "H2: Are Dulux accredited painters in Sydney worth the extra cost?",
-            "H2: Our coastal home needs repainting every 3-4 years. Can you guarantee longer-lasting results?",
-            "H2: Can painting companies in Sydney handle both residential and commercial painting?",
-            "H2: What's included in interior painting versus exterior painting services?",
-            "H2: Can you paint brick, and does it damage the surface?",
-            "H2: How quickly can you start, and what's the typical project timeline?",
-            "H2: How do you protect valuables, furnishings during painting?",
-            "H2: What services does a professional house painter offer",
-            "H2: How can I verify trusted painters in Sydney before hiring?",
-            "H2: What preparation is needed for interior house painting?",
-            "H2: We're overwhelmed by colour choices. Do you provide design guidance?",
-            "H2: Is pre-sale painting actually worth the investment, or should we sell as-is?",
-            "H2: Is roof painting worth it, and how long does it last in Sydney's climate?",
-            "H2: What qualifications and training do your painters have?"
-          ],
-          "words": 3077,
-          "faqs": 0,
-          "schemaTypes": [
-            "OpeningHoursSpecification",
-            "AdministrativeArea",
-            "City",
-            "PostalAddress",
-            "ImageObject",
-            "Offer",
-            "Service",
-            "HousePainter"
-          ],
-          "tables": 0
-        },
-        {
-          "url": "https://google.com.au/goto?url=CAESXwHEIkXXofJ3F94UKhMlFteTtlPp80LXHuMqWl6m9lNXYiXK3XjRVy8xXaGr2U54AeOoBny0L_K8KxgeCNpVayiySFnp9TUe70PtpnrHWkVrocRV2JhAnFCTbqxK745i&gsessionid=ym0aDNpZOwjJq4OXUrrfcv3rQZG-K2RMtuJBO2lbkE7Al2W44eX08Q",
-          "ok": true,
-          "title": "Sydney Korean Residential, Strata, Commercial Painters - NS Painting & Decoration",
-          "meta": "Expert painting team in Sydney. We deliver precise, durable finishes for homes and businesses with years of trusted experience and attention to detail.",
-          "h1": "Sydney’s #1 Korean Painters",
-          "headings": [
-            "H1: Sydney’s #1 Korean Painters",
-            "H2: Our Comprehensive Painting Services in Sydney",
-            "H3: Residential Painting",
-            "H3: Commercial Painting",
-            "H3: Interior Painting",
-            "H3: Exterior Painting",
-            "H3: Capentry",
-            "H2: Quick Turnaround, Budget-Friendly Prices",
-            "H3: Experienced & Professional Team",
-            "H3: Affordable & Efficient Services",
-            "H3: 5-Year Workmanship Guarantee",
-            "H3: Customer-Centric Approach",
-            "H2: Our Recent Projects",
-            "H2: Get the Best Quality Painting Services Now",
-            "H2: Sydney House Painters Premier interior, exterior House Painting Services",
-            "H2: Sydney House Painters Premier interior, exterior House Painting Services",
-            "H2: Our Happy Customers",
-            "H2: Looking for Stress-Free Reliable Expert Painting in Sydney?",
-            "H3: Our experienced team provides a reliable, professional painting and decorating service for domestic and commercial p",
-            "H3: Best Quality Paints For All Projects",
-            "H2: Frequently Asked Questions",
-            "H4: How much will it cost for painting?",
-            "H4: Do you have insurance?",
-            "H4: Who supplies the paint?",
-            "H4: How do I choose paint colours?",
-            "H4: How should I prepare for the painters?",
-            "H4: How long will it take to paint my house?",
-            "H4: How long can I expect my paint job to last?",
-            "H4: What does the 5-year warranty cover?",
-            "H2: Follow Us",
-            "H4: SITE MAP",
-            "H4: OUR SERVICES",
-            "H4: GET IN TOUCH"
-          ],
-          "words": 1942,
-          "faqs": 9,
-          "schemaTypes": [
-            "SiteNavigationElement",
-            "WebSite",
-            "SearchAction",
-            "Organization",
-            "ImageObject",
-            "ContactPoint",
-            "PostalAddress",
-            "GeoCoordinates",
-            "City",
-            "AdministrativeArea",
-            "OfferCatalog",
-            "Offer"
-          ],
-          "tables": 0
-        },
-        {
-          "url": "https://google.com.au/goto?url=CAESXQHEIkXXHOfB7R_qVJy1c8fsnVIvQpU1tvbdngZFBZqsz5uvbJkCq5bXyAx828qmVqwELjhpYq9wF8KLGW7OUXgBccKka5ZGJR-IjdPB6iEl4uOpRzWEkJYghhqqGQ&gsessionid=ym0aDNpZOwjJq4OXUrrfcv3rQZG-K2RMtuJBO2lbkE7Al2W44eX08Q",
-          "ok": true,
-          "title": "Painters Sydney | Free Quotes & Dulux Warranty | Upscale Painting",
-          "meta": "Sydney painters since 2016. 5 star rated. Fixed price agreed in writing, Dulux-backed 5-year warranty and a free colour consult. Free quotes.",
-          "h1": "Sydney Painters for every budget , with every promise in writing .",
-          "headings": [
-            "H1: Sydney Painters for every budget , with every promise in writing .",
-            "H2: Five things in writing with every paint job.",
-            "H3: Free Quote",
-            "H3: Fixed Price Guarantee",
-            "H3: Free Dulux Colour Consult",
-            "H3: Our Not-a-Scratch Guarantee",
-            "H3: Dulux 5-Year Warranty",
-            "H2: Painting services across Sydney.",
-            "H3: Interior Painting Sydney",
-            "H3: Exterior Painting Sydney",
-            "H3: Residential Painting",
-            "H3: Commercial Painting",
-            "H3: Strata Painting",
-            "H3: Apartment Painting Sydney",
-            "H2: Painting for Sydney&#8217;s climate",
-            "H2: What does painting cost in Sydney?",
-            "H2: Real Sydney homes, real before-and-afters.",
-            "H4: Blakehurst",
-            "H4: Thornleigh",
-            "H4: Mosman",
-            "H4: Bondi Junction",
-            "H4: Balmain",
-            "H2: First call to final walk-through.",
-            "H3: Free Quote with Esmayel",
-            "H3: Colour Consult & Fixed-Price Sign-Off",
-            "H3: Prep, Protect & Paint",
-            "H3: Final Walk-Through & Warranty",
-            "H2: What Sydney homeowners and businesses are saying.",
-            "H2: Your painting questions, answered.",
-            "H3: What&#8217;s included in your free quote?",
-            "H3: Do I need to move my furniture before the painters arrive?",
-            "H3: How quickly can you start a job in Sydney?",
-            "H3: Do you use eco-friendly or low-VOC paints?",
-            "H3: Are there Upscale Painting & Decorating painters near me?",
-            "H2: Sydney suburbs we service.",
-            "H4: Eastern Suburbs",
-            "H4: North Shore",
-            "H4: Sydney CBD",
-            "H4: Inner West",
-            "H4: Sutherland Shire"
-          ],
-          "words": 2510,
-          "faqs": 0,
-          "schemaTypes": [
-            "WebPage",
-            "ReadAction",
-            "BreadcrumbList",
-            "ListItem",
-            "WebSite",
-            "SearchAction",
-            "EntryPoint",
-            "PropertyValueSpecification",
-            "Organization",
-            "ImageObject"
-          ],
-          "tables": 1
-        },
-        {
-          "url": "https://google.com.au/goto?url=CAESVwHEIkXXcEh84ATu7OPXkuA9xEtEAPXOhW1_4YSX_4Pr2B0hWJwcdr6HMfzgEgYdgjPbgh52Vulxx4jeKTZHhhiktZIaysHL7Hu-vMifixfaNm5pcupalw&gsessionid=ym0aDNpZOwjJq4OXUrrfcv3rQZG-K2RMtuJBO2lbkE7Al2W44eX08Q",
-          "ok": true,
-          "title": "K Painting - Painters Sydney | Interior & Exterior Painting Sydney",
-          "meta": "We offer a comprehensive range of painting services, including house painting, interior and exterior painting, and fence painting.",
-          "h1": "Sydney's Residential Painting Specialists",
-          "headings": [
-            "H1: Sydney's Residential Painting Specialists",
-            "H2: Our Work in Detail",
-            "H3: risagnaemarketing",
-            "H2: Customer Reviews",
-            "H2: What we do",
-            "H3: Whatever the Property, We've Got It Covered",
-            "H4: Interior Painting",
-            "H4: Exterior Painting",
-            "H4: Residential Painting",
-            "H4: Apartment Painting",
-            "H2: How It Works",
-            "H2: Residential Painting for Every Property Situation",
-            "H3: Houses & Family Homes",
-            "H3: Apartments & Units",
-            "H3: New Constructions",
-            "H3: Rental Properties",
-            "H3: Short-Term Rentals",
-            "H3: Offices & Retail Spaces",
-            "H2: Why Choose K Painting",
-            "H4: Transparent, Fixed Pricing",
-            "H2: Frequently Asked Questions",
-            "H2: Our Painting Service Areas",
-            "H2: Ready for a Fresh Start?"
-          ],
-          "words": 1423,
-          "faqs": 7,
-          "schemaTypes": [
-            "product",
-            "aggregateRating",
-            "SiteNavigationElement",
-            "WebSite",
-            "SearchAction",
-            "Organization",
-            "ImageObject",
-            "ContactPoint",
-            "PostalAddress",
-            "PropertyValue",
-            "City",
-            "AdministrativeArea"
-          ],
-          "tables": 0
-        },
-        {
-          "url": "https://google.com.au/goto?url=CAESYwHEIkXXYj9nMaC9uYQIrBumdyAkbxK87UqKj7MqeSE9rX4OP9ksBsLd_8zvYEB-vygl1VxazNx0DRKTd5iY8s8ZIMmVGsnoYrWOPtPbI3-qGBvUYE5sYnzBCXbwhIYXpn_PQg&gsessionid=ym0aDNpZOwjJq4OXUrrfcv3rQZG-K2RMtuJBO2lbkE7Al2W44eX08Q",
-          "ok": true,
-          "title": "House Painters Sydney | Licensed Korean-Owned Painters",
-          "meta": "Licensed house painters in Sydney since 2010. Korean-owned family business for interior, exterior and commercial painting across all suburbs. Free quote.",
-          "h1": "House Painters Sydney – Licensed Residential & Commercial Painting",
-          "headings": [
-            "H1: House Painters Sydney – Licensed Residential & Commercial Painting",
-            "H2: Licensed & insured local painting services for homes and businesses in Sydney.",
-            "H3: Residential Painters Sydney",
-            "H3: Commercial Painters Sydney",
-            "H3: Exterior Painters Sydney",
-            "H3: Interior Painters Sydney",
-            "H2: A Korean-Owned Family Painting Business",
-            "H2: Step-by-Step with Dynamic Sydney Painting",
-            "H2: Our Recent Painting Projects",
-            "H3: Mosman",
-            "H3: Castle Hill",
-            "H3: West Pennant Hills",
-            "H3: Dural",
-            "H2: Our Recent Painting Projects",
-            "H2: Trusted House Painters Across Sydney",
-            "H2: Why Sydney Trusts Us",
-            "H3: Family operated business",
-            "H3: Licensed and insured",
-            "H3: Free quote anywhere in Sydney",
-            "H3: Experienced, Quality-Focused Painters",
-            "H2: Frequently Asked Questions",
-            "H2: We cover all Sydney Metro areas."
-          ],
-          "words": 1244,
-          "faqs": 9,
-          "schemaTypes": [
-            "SiteNavigationElement",
-            "WebSite",
-            "SearchAction",
-            "Organization",
-            "ImageObject",
-            "ContactPoint",
-            "PropertyValue",
-            "PostalAddress",
-            "GeoCoordinates",
-            "City",
-            "AdministrativeArea",
-            "Place"
-          ],
-          "tables": 0
-        }
-      ],
-      "report": {
-        "summary": "The home page already covers most of what the ranking Sydney painters cover: a clear service set, a cost factors section, a full Sydney service area list, verified Google reviews, licence numbers and an 8 question FAQ that matches or beats most competitors. It falls behind on structured data (every competitor carries schema, ours carries none), has no cost table, gives roof painting no section of its own, has an empty process section and generic project captions, so the gap is about proof and structure, not length.",
-        "scoreNow": 72,
-        "have": [
-          {
-            "topic": "Primary keyword in H1 and an H2",
-            "evidence": "H1: Painters in Sydney; H2: Painters Sydney Homeowners and Strata Managers Call First"
-          },
-          {
-            "topic": "Core painting services",
-            "evidence": "H2: Painting Services We Deliver, with H3s Interior, Exterior, Residential, Commercial and Strata Painting"
-          },
-          {
-            "topic": "Paint and plaster from one crew",
-            "evidence": "H2: Need Plaster Repairs Before the Repaint? plus the FAQ Do You Do Plastering as Well as Painting?"
-          },
-          {
-            "topic": "Cost factors for a Sydney repaint",
-            "evidence": "H2: What a Typical Repaint Costs in Sydney (size and scope, surface condition, height and access, paint system, colour change, timing)"
-          },
-          {
-            "topic": "Service area coverage with region links",
-            "evidence": "H2: Where We Work Across Sydney, listing 20 Sydney regions plus links for painters on the Central Coast and painters in Newcastle"
-          },
-          {
-            "topic": "Licensing and insurance",
-            "evidence": "Licensed and insured NSW 244708C and 495198C, repeated in H3: Licensed, Insured and on Time and in the FAQ"
-          },
-          {
-            "topic": "Real Google reviews",
-            "evidence": "H2: Reviews from Our Customers, 5.0 from 156 Google reviews, with six named reviews"
-          },
-          {
-            "topic": "Experience and family business story",
-            "evidence": "40+ years in the trade; started as a father and son business, the son joined in 2000"
-          },
-          {
-            "topic": "After hours and weekend availability",
-            "evidence": "H3: 7 Days, Until 9pm and the FAQ Do You Work Weekends or After Hours?"
-          },
-          {
-            "topic": "Commercial decision FAQ",
-            "evidence": "H2: Painting Questions, Answered with 8 FAQs on licensing, cost, timing, coverage, hours and paint brands"
-          }
-        ],
-        "missing": [
-          {
-            "topic": "Structured data for the business, services and reviews",
-            "why": "All 8 ranking competitors ship schema (LocalBusiness, HousePainter, Organization, Service, OfferCatalog, AggregateRating). Our page has none. It is a Nifty mandatory item for the home page on the 1,300 volume head term.",
-            "keywords": [
-              "painters sydney"
-            ],
-            "volume": 1300,
-            "intent": "navigational",
-            "competitorsHaving": 8,
-            "priority": "high"
-          },
-          {
-            "topic": "Cost factors built as a real table",
-            "why": "Upscale ships a cost section with a table, and two others answer cost in FAQs. Our cost factors are cards with no table, and every money page needs at least one real comparison table.",
-            "keywords": [
-              "painters sydney prices",
-              "house painters sydney prices"
-            ],
-            "volume": null,
-            "intent": "commercial",
-            "competitorsHaving": 3,
-            "priority": "high"
-          },
-          {
-            "topic": "Commercial painters Sydney named in copy and anchor",
-            "why": "260 searches a month. Oppa, Sydney Painters and Dynamic use the commercial painters wording. Our card says only Commercial Painting, so the link to the commercial money page should use its KET anchor in prose.",
-            "keywords": [
-              "commercial painters sydney"
-            ],
-            "volume": 260,
-            "intent": "navigational",
-            "competitorsHaving": 3,
-            "priority": "high"
-          },
-          {
-            "topic": "Roof painting as its own service block",
-            "why": "Roof painting is in our hero line and a project photo, but it has no heading or description. ASAP, Sydney Painters and the Dulux accredited competitor give it a section or FAQ.",
-            "keywords": [
-              "roof painting"
-            ],
-            "volume": null,
-            "intent": "commercial",
-            "competitorsHaving": 3,
-            "priority": "medium"
-          },
-          {
-            "topic": "Step by step job process",
-            "why": "Upscale, K Painting and Dynamic set out the process from first call to final walk-through. Our H2 One Crew From Prep to Final Coat holds only a call to action.",
-            "keywords": [
-              "house painters sydney"
-            ],
-            "volume": 260,
-            "intent": "commercial",
-            "competitorsHaving": 3,
-            "priority": "medium"
-          },
-          {
-            "topic": "Visit preparation FAQs (furniture, staying home)",
-            "why": "NS, Upscale and the Dulux accredited competitor answer furniture, staying in the home and preparing for painters. These are decision questions we can answer from facts already on the page.",
-            "keywords": [
-              "house painters sydney"
-            ],
-            "volume": 260,
-            "intent": "commercial",
-            "competitorsHaving": 3,
-            "priority": "medium"
-          },
-          {
-            "topic": "Project write-ups with real suburbs",
-            "why": "Upscale and Dynamic name the suburb for each project. Our three captions say only Completed by the Mi Painting crew. Needs real job details from the client.",
-            "keywords": [
-              "painters sydney"
-            ],
-            "volume": 1300,
-            "intent": "navigational",
-            "competitorsHaving": 2,
-            "priority": "medium"
-          },
-          {
-            "topic": "Warranty or workmanship guarantee",
-            "why": "ASAP, NS and Upscale lead with a written warranty. We must not claim one unless the client confirms its terms, so this is a client input.",
-            "keywords": [
-              "best painters sydney"
-            ],
-            "volume": 50,
-            "intent": "commercial",
-            "competitorsHaving": 3,
-            "priority": "medium"
-          },
-          {
-            "topic": "Apartments, units and rentals",
-            "why": "Sydney Painters, Upscale and K Painting give apartment painting or rental properties their own block. We mention units and landlords only in passing.",
-            "keywords": [
-              "painting companies sydney"
-            ],
-            "volume": 170,
-            "intent": "commercial",
-            "competitorsHaving": 3,
-            "priority": "low"
-          },
-          {
-            "topic": "Paint systems for Sydney climate and mould",
-            "why": "Upscale covers Sydney climate, and Sydney Painters and the Dulux accredited competitor cover mould and anti-mould painting. We mention sun, salt and storms and mould-resistant paint in single lines only.",
-            "keywords": [
-              "exterior painters sydney"
-            ],
-            "volume": 50,
-            "intent": "commercial",
-            "competitorsHaving": 3,
-            "priority": "low"
-          },
-          {
-            "topic": "How to choose a painter in Sydney",
-            "why": "The Dulux accredited competitor answers how to choose and verify a painter. Our licence numbers and Google reviews could answer this directly and target the best painters searches.",
-            "keywords": [
-              "best painters sydney",
-              "best painters in sydney"
-            ],
-            "volume": 50,
-            "intent": "commercial",
-            "competitorsHaving": 1,
-            "priority": "low"
-          }
-        ],
-        "keywordsToTarget": [
-          {
-            "keyword": "painters sydney",
-            "volume": 1300,
-            "intent": "navigational",
-            "inPage": true,
-            "where": "title, H1 close variant (Painters in Sydney), first H2, opening sentence"
-          },
-          {
-            "keyword": "house painters sydney",
-            "volume": 260,
-            "intent": "commercial",
-            "inPage": true,
-            "where": "close variant in the opening section; add once in the process H2 or intro"
-          },
-          {
-            "keyword": "painting companies sydney",
-            "volume": 170,
-            "intent": "commercial",
-            "inPage": true,
-            "where": "close variant in the opening sentence; reinforce in Why Choose section"
-          },
-          {
-            "keyword": "commercial painters sydney",
-            "volume": 260,
-            "intent": "navigational",
-            "inPage": false,
-            "where": "prose anchor in Painting Services section linking to the commercial painting page (owned there)"
-          },
-          {
-            "keyword": "interior painters sydney",
-            "volume": 140,
-            "intent": "commercial",
-            "inPage": false,
-            "where": "prose anchor to the interior painting page (owned there, not targeted on home)"
-          },
-          {
-            "keyword": "exterior painters sydney",
-            "volume": 50,
-            "intent": "commercial",
-            "inPage": false,
-            "where": "prose anchor to the exterior painting page (owned there, not targeted on home)"
-          },
-          {
-            "keyword": "painters northern beaches",
-            "volume": 260,
-            "intent": "navigational",
-            "inPage": false,
-            "where": "Where We Work section, linked to the Northern Beaches hub (owned there)"
-          },
-          {
-            "keyword": "painter castle hill",
-            "volume": 90,
-            "intent": "navigational",
-            "inPage": false,
-            "where": "Hills District hub only, not the home page"
-          },
-          {
-            "keyword": "best painters sydney",
-            "volume": 50,
-            "intent": "commercial",
-            "inPage": false,
-            "where": "Why Choose section or the how to choose a painter FAQ"
-          },
-          {
-            "keyword": "best painters in sydney",
-            "volume": 50,
-            "intent": "commercial",
-            "inPage": false,
-            "where": "close variant in the reviews intro"
-          },
-          {
-            "keyword": "painters sydney prices",
-            "volume": null,
-            "intent": "commercial",
-            "inPage": false,
-            "where": "cost section H2 or table heading"
-          },
-          {
-            "keyword": "house painters sydney prices",
-            "volume": null,
-            "intent": "commercial",
-            "inPage": false,
-            "where": "cost FAQ answer"
-          },
-          {
-            "keyword": "painters near me",
-            "volume": 8100,
-            "intent": "commercial",
-            "inPage": false,
-            "where": "served by area coverage and the Business Profile, never written as near me"
-          }
-        ],
-        "recommended": {
-          "title": "Painters Sydney, House & Strata | Mi Painting & Maintenance",
-          "meta": "Licensed painters in Sydney with 40+ years in the trade. Interior, exterior, roof, strata and commercial painting plus plaster repairs. 5.0 on Google. Free quote.",
-          "h1": "Painters in Sydney for Homes, Strata and Businesses"
-        },
-        "contentPlan": [
-          {
-            "action": "add",
-            "section": "Schema (head)",
-            "what": "Add an Organization and HousePainter or LocalBusiness graph with areaServed (Greater Sydney, Central Coast, Newcastle), the licence numbers as identifiers, an OfferCatalog of the services, and FAQPage mirroring the visible FAQs. No street address: name Auburn as the suburb only. Add AggregateRating only if it complies with current review markup policy for the business's own site."
-          },
-          {
-            "action": "improve",
-            "section": "What a Typical Repaint Costs in Sydney",
-            "what": "Turn the six cost factors into a semantic table (factor, what it changes, how we handle it) under a question heading such as What affects painters Sydney prices? Do not add dollar figures unless the client supplies real indicative ranges, shown with a guide only, not a quote note."
-          },
-          {
-            "action": "improve",
-            "section": "Painting Services We Deliver",
-            "what": "Add one prose sentence per service carrying its KET anchor, for example commercial painters Sydney to the commercial page, placed in paragraph text, not inside the whole-card links. Fix the broken class=\"ic\" fragment under Residential Painting."
-          },
-          {
-            "action": "add",
-            "section": "Roof Painting",
-            "what": "Add an H3 block for roof painting in the services grid, describing the service in the same factual style as the others and linking to the roof painting page if one exists in the KET."
-          },
-          {
-            "action": "improve",
-            "section": "One Crew From Prep to Final Coat",
-            "what": "Fill this empty H2 with the real job sequence: free on-site quote, written scope, plaster repairs, wash, scrape, fill, sand and prime, topcoats, clean up and vacuum. Lead with a 40 to 60 word answer that uses house painters Sydney once."
-          },
-          {
-            "action": "improve",
-            "section": "Recent Projects",
-            "what": "Replace Completed by the Mi Painting crew with a real suburb, property type and scope for each job, taken from client records. Ask the client for these details rather than writing generic captions."
-          },
-          {
-            "action": "add",
-            "section": "Homes, Units and Rentals Between Tenants",
-            "what": "Add a short section on units, townhouses and rental turnarounds for landlords and agents, using the after hours and 7 day facts already on the page."
-          },
-          {
-            "action": "improve",
-            "section": "Why Choose Mi Painting and Maintenance",
-            "what": "Add an answer-first paragraph on how to pick the best painters in Sydney (licence check, insurance certificates, written scope, real reviews), pointing to our own licence numbers and 156 Google reviews. Add a warranty line only once the client confirms its terms."
-          },
-          {
-            "action": "improve",
-            "section": "Painting Questions, Answered",
-            "what": "Add decision FAQs on furniture and staying home, roof painting, strata scopes and where we are based, each answered first in 40 to 60 words from facts on the page. Finish the truncated paint brands answer."
-          },
-          {
-            "action": "improve",
-            "section": "Exterior Painting",
-            "what": "Expand the Sydney sun, salt and storms line into two sentences on paint system choice, including the mould-resistant and washable options already listed under cost factors. Link to the exterior page with its KET anchor."
-          }
-        ],
-        "faq": [
-          {
-            "q": "Do you paint roofs as well as houses?",
-            "a": "Yes. Roof painting is one of the services Mi Painting & Maintenance delivers across Sydney, alongside interior, exterior, strata and commercial painting. Like every job, it starts with proper preparation so the coating sticks and lasts. Book a free on-site quote and we will look at your roof and scope what it needs."
-          },
-          {
-            "q": "Do I need to move my furniture before you start?",
-            "a": "No. For interior painting we move and cover furniture ourselves, then paint the walls, ceilings, doors and trims. Stains and old patches are treated first so they do not show through. At the end, sites are covered, cleaned and vacuumed, so you are not left with a clean up job."
-          },
-          {
-            "q": "Can you paint strata common areas and facades?",
-            "a": "Yes. We paint strata common areas, stairwells and facades, and we write clear scopes for committees and strata managers so everyone knows what is included. We also handle defects work. The same crew can complete plaster repairs before painting, so there is one booking and one team to deal with."
-          },
-          {
-            "q": "Where are you based and which areas do you cover?",
-            "a": "We are based in Auburn and work right across Greater Sydney, from the Northern Beaches to Campbelltown and out to the Blue Mountains. We also take on painting and plastering jobs on the Central Coast and in Newcastle. Every quote is done on site, for free, wherever the job is."
-          },
-          {
-            "q": "Can you paint a rental between tenants?",
-            "a": "Yes. Landlords and agents use us for fast turnarounds between tenants. We are open 7 days and available until 9pm, weekends included, which helps keep the vacant period short. Cracks and holes can be fixed by the same crew before painting, so the property is ready to show sooner."
-          },
-          {
-            "q": "How do I choose the right painters in Sydney?",
-            "a": "Check the licence, insurance, scope and reviews. Mi Painting & Maintenance holds NSW licences 244708C and 495198C, carries insurance and can send certificates with your quote. We quote what the job needs rather than overselling, and we are rated 5.0 on Google from 156 reviews. Ask any painter for the same proof."
-          }
-        ],
-        "competitorNotes": [
-          {
-            "domain": "Upscale Painting",
-            "note": "Puts five written promises up front, includes a real cost table, captions each before and after project with a suburb, and lays out a four step process from quote to walk-through."
-          },
-          {
-            "domain": "Painters Sydney Near Me House Painting Services (Dulux accredited)",
-            "note": "Has the deepest page at 3,077 words, with around 17 decision questions as headings covering staying home, choosing a painter, brick, roof painting and coastal homes."
-          },
-          {
-            "domain": "Oppa Painting",
-            "note": "Uses Service, OfferCatalog and OpeningHoursSpecification schema and gives house and commercial painting separate sections built around the commercial wording."
-          },
-          {
-            "domain": "Sydney Painters Pty Ltd",
-            "note": "Lists over twenty specialist services as headings (heritage, epoxy, lead paint, mould removal, apartment painting), which signals breadth even though the page is thin at 513 words."
-          },
-          {
-            "domain": "Dynamic Sydney Painting",
-            "note": "Names project suburbs (Mosman, Castle Hill, West Pennant Hills, Dural) and uses a step by step process section, giving local proof our generic captions lack."
-          },
-          {
-            "domain": "NS Painting & Decoration",
-            "note": "Answers practical FAQs on paint supply, colour choice, preparing for painters and job length, and states the scope of its warranty."
-          },
-          {
-            "domain": "K Painting",
-            "note": "Breaks residential work into property situations such as rentals, short-term rentals, apartments and new builds, and carries product and aggregateRating schema."
-          },
-          {
-            "domain": "ASAP Sydney Painters",
-            "note": "Gives roof painting its own service block and carries LocalBusiness and AggregateRating schema."
-          }
-        ]
-      },
-      "reportAt": "2026-12-20T03:09:56.073Z",
-      "model": "claude-opus-5-5",
-      "brainVersion": "v4.25"
+        "checkUrl": "https://www.google.com.au/search?q=aluminium%20window%20painting%20sydney&hl=en&gl=AU&ie=UTF-8&uule=w+CAIQIFISCT-Yix5ArhJrEcDMMhZofQEF"
+      }
     }
   }
 }
