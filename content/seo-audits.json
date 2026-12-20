@@ -385,5 +385,104 @@
     "auditedBy": "derek",
     "model": "claude-opus-5-5",
     "brainVersion": "v4.25"
+  },
+  "pg-731": {
+    "pageId": "pg-731",
+    "path": "/ceiling-demolition",
+    "score": 54,
+    "summary": "The ceiling demolition page has a clean single H1, an answer-first opening, visible licence numbers and a solid schema set, but it is thin for a money page: no comparison table, only four one-line FAQs, no cost or timing coverage, and a free quote claim and trust figures that need client sign-off.",
+    "suggestedTitle": "Ceiling Demolition Sydney | Sagging & Water-Damaged Ceilings",
+    "suggestedMeta": "Ceiling demolition in Sydney for sagging, cracked or water-damaged ceilings. Taken down to the joists, debris removed, asbestos tested first. Get a quote.",
+    "schemaRecommendation": "Keep Service, WebPage, BreadcrumbList and the HomeAndConstructionBusiness entity, referenced by a stable @id. The confirmed street address may appear because it is in the client facts. Regenerate FAQPage mainEntity verbatim from the final visible FAQs once they are expanded to at least 6. Make sure the BreadcrumbList runs Home > Internal Demolition > Ceiling Demolition. Include no AggregateRating or Review unless it comes from a verified Google Business Profile source (OMIT_SELF_SERVING).",
+    "findings": [
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The page has no comparison or decision table, which every money page must carry.",
+        "fix": "Add a semantic table under a question heading, such as 'Should you repair or replace a damaged ceiling?' (patch vs full demolition by damage type) or a cost-factor table with a 'guide only, not a quote' note, using real figures only.",
+        "rule": "M14"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "At 416 words the page skips most of the money page question set: no cost, how long the job takes, how soon you can start, guarantee, or what is removed and disturbed.",
+        "fix": "Add answer-first H2 sections covering ceiling demolition cost factors, job duration and scheduling, the step-by-step process, and repair vs replace scope, each opening with a direct 40 to 60 word answer.",
+        "rule": "M15"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "'Free quote' in the meta and 'Request My Free On-Site Quote' in the CTA are not backed by the confirmed client facts.",
+        "fix": "Confirm with the client whether on-site quotes are free; until then use wording such as 'Request an on-site quote'.",
+        "rule": "M21"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "There are only 4 FAQs, below the floor of 6, and each answer is a one-line reply rather than a 40 to 60 word direct answer.",
+        "fix": "Expand to at least 6 commercial FAQs (cost, how long, insulation removal, whether the room is usable, electrician coordination, waste disposal), each led by a full answer, then regenerate FAQPage to match.",
+        "rule": "M15"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The claims '40+ yrs in the trade', '5.0 from 156 Google reviews' and 'We call back the same day' are not in the confirmed client facts.",
+        "fix": "Verify the years in trade, the current Google review count and rating, and the same-day callback commitment with the client, and update or remove any that cannot be confirmed.",
+        "rule": "M16"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The prose mentions 'internal demolition work' and 'ceiling repairs', but the excerpt does not show these as styled contextual links up to the parent and across to the plastering service.",
+        "fix": "Make sure 'internal demolition' links up to the Internal Demolition parent and 'ceiling repairs' links to /plastering-lp, using the exact KET anchors, visibly styled and inside body prose.",
+        "rule": "M9"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Closely related guides are not linked where their topics are discussed.",
+        "fix": "In the relevant sentences, link to /sagging-ceiling-causes-and-dangers, /water-damaged-ceiling-what-to-do and /can-asbestos-be-an-issue-during-bathroom-demolition, using descriptive anchors per the KET.",
+        "rule": "M11"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "low",
+        "issue": "The FAQ 'Is a Sagging Ceiling Dangerous?' overlaps the informational question owned by /sagging-ceiling-causes-and-dangers.",
+        "fix": "Keep a short commercial answer focused on when demolition is needed, and link to the sagging ceiling guide as that question's primary home.",
+        "rule": "M32"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "There is little demolition-specific experience evidence beyond one generic review and a 'recent work' caption.",
+        "fix": "Add real ceiling demolition job details (suburb, ceiling type, what was found) and any review that mentions ceiling work, verbatim from the Google Business Profile.",
+        "rule": "M16"
+      },
+      {
+        "category": "meta",
+        "severity": "medium",
+        "issue": "At about 131 characters the meta is under length and relies on an unverified 'Free quote' close.",
+        "fix": "Use the suggested 154-character meta, which adds the asbestos-first and debris removal specifics.",
+        "rule": "M7"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "The H2 'Dust, Insulation and Safety' combines topics, and insulation removal and disposal is not explained.",
+        "fix": "Split it into a process H2 and an H3 on insulation and electrical make-safe, each opening with a direct answer.",
+        "rule": "M10"
+      },
+      {
+        "category": "title",
+        "severity": "low",
+        "issue": "At 49 characters the title is a little short and repeats the vague 'Old & Damaged' rather than the specific damage types searchers use.",
+        "fix": "Use 'Ceiling Demolition Sydney | Sagging & Water-Damaged Ceilings' to stay unique and within 60 characters.",
+        "rule": "M7"
+      }
+    ],
+    "auditedAt": "2026-12-20T03:38:42.462Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.25"
   }
 }
