@@ -39,12 +39,61 @@
       "createdAt": "2026-12-20T03:29:34.845Z",
       "by": "derek",
       "serpTaskId": "dfs-live:mxvaeyw1",
-      "serpDone": false,
+      "serpDone": true,
       "location": {
         "code": 1000286,
         "name": "Sydney, NSW"
       },
-      "competitors": [],
+      "competitors": [
+        {
+          "url": "https://google.com.au/goto?url=CAESbQHEIkXXuGVuOoddEOZc7ccnGTH3On6uvqoqlv_ejrg7T0E-IqGshTHsIR_u0VgEF6iyLaEVvGZHTlSuz6V3EV696W83ghf7SI8PCy1L9W1wOqpzNVl8pdPu2QTj5ioXvvhePo38fifrPGM-Sl0&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
+          "domain": "alphacoatings.com.au",
+          "title": "Window Frame Spray Painting Sydney",
+          "position": 1
+        },
+        {
+          "url": "https://google.com.au/goto?url=CAESiAEBxCJF18OXH6HYXm07s5xRWU0bDOoEi6KSYB4h3OyQR2vhVUhQ31-oIoGoO0u_U_ken7-V7C5BAX0saEXO9IiamiLNlxdk2DxbB8Gves4Zg9JU-Uk5rRBJ2zDn-PTeoSZDbVpgJz1-PXecUS7hpUUx-CdUuVKPYXOS3MumHh2Wb-lJePtOuvyO&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
+          "domain": "colourisepainting.com.au",
+          "title": "Aluminium Window Spray Painting Sydney",
+          "position": 2
+        },
+        {
+          "url": "https://google.com.au/goto?url=CAESWwHEIkXXNvbUQHnsjv5qdlmUR0iEoN9YotHvxtaRU2MXfWp8bkFSR7O0D8-GRQjZah2EZOOiVs6YI49dBvUHtuMuZT_xUe9mrRTWoat2vcJXqKkz4Ig7VdEwA8o&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
+          "domain": "cremetone.com.au",
+          "title": "Cremetone Pty. Ltd. - Master Painters",
+          "position": 3
+        },
+        {
+          "url": "https://google.com.au/goto?url=CAES2AEBxCJF12CnWnYV1Z6E7rBTAqH1rpsBo54pIYdoRZ3YyjqK92_7RIi5A3Yz9k3xp2voIqk6RX2dh8LPyP_JKNQDgDFIPklsalNiAdmEFdwDJxoEDe71PsOdmAqnD6pQ5MvQOedOSCM-ubtVDus7yUOZKlhS3Z8jP_gnqoLfMrS3hCCrZJ2fmeZsp-YOnU7CvvI09okVdUxReQ3zmQCe92LhjEAnwBZGYT9n5t0UlJG1mQdadFpVs0yJZdORddj4jGz3t1eYm85GAz-swvtDzV87ofBbIsigbPs&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
+          "domain": "6 months ago",
+          "title": "Transform your old aluminium windows without replacing ...",
+          "position": 4
+        },
+        {
+          "url": "https://google.com.au/goto?url=CAESewHEIkXXy3oQ9kuxDfxHoCIle9T8yq6RDFM08Va0u8DHDkrMJsrP-A7daUNfzkRBFbSeV9jTSzjvxu6xOCTCqe5mthb7By0ZXd9LNdDWy74Fcm81ollf016sHafQJkrAgKSoYqhCRY-HGVgvDD-24ir1KeW-ggETYYnQow&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
+          "domain": "3colours.com.au",
+          "title": "Aluminium Windows",
+          "position": 5
+        },
+        {
+          "url": "https://google.com.au/goto?url=CAESjAEBxCJF17Z-zUGaltamkvz0QS_GspWA8c1qNTNKiI0r7Lt_Q9XlWa6bo2dotaLnwZ5Kf1lM2dCF223yXV1CDCpjqBMXuFM3uzOoQgvPx4GSf04m2sOww1Yig81fvdcwUleKg3cATfYNb6xgMyaEw-MjaNliZoFl7HLU2P35eSdBbsjNgmEpKFy_IGBwbw&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
+          "domain": "skypaintinganddecorating.com.au",
+          "title": "Painting Aluminium Windows in Sydney — Repaint or Replace?",
+          "position": 6
+        },
+        {
+          "url": "https://google.com.au/goto?url=CAEShwEBxCJF1yGduxiGym2lM97tONuE929PEOU214gJgdCIXnTcoWrOo8yXVsDNajxA1KibsMoWub9avJiilc8vgYOQw--8rHd1udG9lxj_tEfnYRwZhib_wuEC5CoiM1kLQSGYYWARCClq4PGhk8ORVIu23M6e4HYSJFhEJwQKK5RRR5-FHeSHjvQ&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
+          "domain": "easternbeachespainting.com.au",
+          "title": "Aluminium Window Painting Sydney",
+          "position": 7
+        },
+        {
+          "url": "https://google.com.au/goto?url=CAEShgEBxCJF13Id6MIaa-t4thC_dyl8OAw0PvQG_Xh-w50tnCOKcTiFGTDdGVRq6XuvS1cmpoF6yQZbv1BFNTG5-tx_cOU-3tg6AJ8EFbsT_XTMfhTDuudd4btHfBckVYCZPTO1H6n-XyybZW1eiuFH8v8C3KiSD2LBUkQC9gnK8mMLoEaus-kIzw&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
+          "domain": "armour-shield.com.au",
+          "title": "WINDOW FRAME RECOATING - Onsite Protective Coating ...",
+          "position": 8
+        }
+      ],
       "keywords": [
         {
           "keyword": "aluminium window painting sydney",
@@ -54,9 +103,163 @@
           "source": "seed"
         }
       ],
-      "costUsd": 0.0121,
+      "costUsd": 0.0181,
       "engine": "dataforseo",
-      "market": "au"
+      "market": "au",
+      "liveCalls": 1,
+      "serp": {
+        "at": "2026-12-20T03:29:52.625Z",
+        "rows": [
+          {
+            "position": 1,
+            "url": "https://google.com.au/goto?url=CAESbQHEIkXXuGVuOoddEOZc7ccnGTH3On6uvqoqlv_ejrg7T0E-IqGshTHsIR_u0VgEF6iyLaEVvGZHTlSuz6V3EV696W83ghf7SI8PCy1L9W1wOqpzNVl8pdPu2QTj5ioXvvhePo38fifrPGM-Sl0&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
+            "domain": "alphacoatings.com.au",
+            "title": "Window Frame Spray Painting Sydney",
+            "kind": "competitor"
+          },
+          {
+            "position": 2,
+            "url": "https://google.com.au/goto?url=CAESiAEBxCJF18OXH6HYXm07s5xRWU0bDOoEi6KSYB4h3OyQR2vhVUhQ31-oIoGoO0u_U_ken7-V7C5BAX0saEXO9IiamiLNlxdk2DxbB8Gves4Zg9JU-Uk5rRBJ2zDn-PTeoSZDbVpgJz1-PXecUS7hpUUx-CdUuVKPYXOS3MumHh2Wb-lJePtOuvyO&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
+            "domain": "colourisepainting.com.au",
+            "title": "Aluminium Window Spray Painting Sydney",
+            "kind": "competitor"
+          },
+          {
+            "position": 3,
+            "url": "https://google.com.au/goto?url=CAESWwHEIkXXNvbUQHnsjv5qdlmUR0iEoN9YotHvxtaRU2MXfWp8bkFSR7O0D8-GRQjZah2EZOOiVs6YI49dBvUHtuMuZT_xUe9mrRTWoat2vcJXqKkz4Ig7VdEwA8o&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
+            "domain": "cremetone.com.au",
+            "title": "Cremetone Pty. Ltd. - Master Painters",
+            "kind": "competitor"
+          },
+          {
+            "position": 4,
+            "url": "https://google.com.au/goto?url=CAES2AEBxCJF12CnWnYV1Z6E7rBTAqH1rpsBo54pIYdoRZ3YyjqK92_7RIi5A3Yz9k3xp2voIqk6RX2dh8LPyP_JKNQDgDFIPklsalNiAdmEFdwDJxoEDe71PsOdmAqnD6pQ5MvQOedOSCM-ubtVDus7yUOZKlhS3Z8jP_gnqoLfMrS3hCCrZJ2fmeZsp-YOnU7CvvI09okVdUxReQ3zmQCe92LhjEAnwBZGYT9n5t0UlJG1mQdadFpVs0yJZdORddj4jGz3t1eYm85GAz-swvtDzV87ofBbIsigbPs&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
+            "domain": "6 months ago",
+            "title": "Transform your old aluminium windows without replacing ...",
+            "kind": "competitor"
+          },
+          {
+            "position": 5,
+            "url": "https://google.com.au/goto?url=CAESewHEIkXXy3oQ9kuxDfxHoCIle9T8yq6RDFM08Va0u8DHDkrMJsrP-A7daUNfzkRBFbSeV9jTSzjvxu6xOCTCqe5mthb7By0ZXd9LNdDWy74Fcm81ollf016sHafQJkrAgKSoYqhCRY-HGVgvDD-24ir1KeW-ggETYYnQow&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
+            "domain": "3colours.com.au",
+            "title": "Aluminium Windows",
+            "kind": "competitor"
+          },
+          {
+            "position": 6,
+            "url": "https://google.com.au/goto?url=CAESjAEBxCJF17Z-zUGaltamkvz0QS_GspWA8c1qNTNKiI0r7Lt_Q9XlWa6bo2dotaLnwZ5Kf1lM2dCF223yXV1CDCpjqBMXuFM3uzOoQgvPx4GSf04m2sOww1Yig81fvdcwUleKg3cATfYNb6xgMyaEw-MjaNliZoFl7HLU2P35eSdBbsjNgmEpKFy_IGBwbw&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
+            "domain": "skypaintinganddecorating.com.au",
+            "title": "Painting Aluminium Windows in Sydney — Repaint or Replace?",
+            "kind": "competitor"
+          },
+          {
+            "position": 7,
+            "url": "https://google.com.au/goto?url=CAEShwEBxCJF1yGduxiGym2lM97tONuE929PEOU214gJgdCIXnTcoWrOo8yXVsDNajxA1KibsMoWub9avJiilc8vgYOQw--8rHd1udG9lxj_tEfnYRwZhib_wuEC5CoiM1kLQSGYYWARCClq4PGhk8ORVIu23M6e4HYSJFhEJwQKK5RRR5-FHeSHjvQ&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
+            "domain": "easternbeachespainting.com.au",
+            "title": "Aluminium Window Painting Sydney",
+            "kind": "competitor"
+          },
+          {
+            "position": 8,
+            "url": "https://google.com.au/goto?url=CAEShgEBxCJF13Id6MIaa-t4thC_dyl8OAw0PvQG_Xh-w50tnCOKcTiFGTDdGVRq6XuvS1cmpoF6yQZbv1BFNTG5-tx_cOU-3tg6AJ8EFbsT_XTMfhTDuudd4btHfBckVYCZPTO1H6n-XyybZW1eiuFH8v8C3KiSD2LBUkQC9gnK8mMLoEaus-kIzw&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
+            "domain": "armour-shield.com.au",
+            "title": "WINDOW FRAME RECOATING - Onsite Protective Coating ...",
+            "kind": "competitor"
+          },
+          {
+            "position": 9,
+            "url": "https://google.com.au/goto?url=CAESzgEBxCJF1x_ajQ0AK48geDC9O_CEpsXkUYGZb3Uk4FBbAD8oPaLGH--u-8S2DV-_tXmKHHqTIcAt6fIHOvje1AJ1WdWlXZZcs856KGPfWT8I4B5GalPbEF6XF0ZFqoTxffI8arTypl_l-5Vxpip5SnshbWrhXfU8Dz0vtECX87AgDQQ41qzqpgUuc5FbtYX2QcziOx1hZN7LC5N3mJdMnmGwMYZgUdqy6v51SrV4y9s6IKYhBU3RIegYrQaM9Nb34AtsRhtdVZvacHsdmJcTCQ&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
+            "domain": "230+ reactions  ·  2 months ago",
+            "title": "Painting Aluminium Windows DIY Prep Guide Part 1: Cost ...",
+            "kind": "competitor"
+          },
+          {
+            "position": 10,
+            "url": "https://google.com.au/goto?url=CAESgQEBxCJF1zBeZiJrHYaAFBwYwDM1yiMfmwCCLoVfkaS8sdrnBC_QklPu025K5UPD97NqVbjM3pz9KO12FmBKoP7Rumnj2iWyQvojQI726i0tCbU39VUaTG8WA6gNtO7E3SqECXEKRe-ckyF2P3ng-tMmyFIJsz1QRPubBnWu-RAP6F8&gsessionid=kubnvJicfEjMQuTAdsH-y_1ROCIfrNSOKfXHuMVrZO7RQf1iiOYDTg",
+            "domain": "designerelectro.com.au",
+            "title": "Aluminium Window Frame Painting Sydney",
+            "kind": "competitor"
+          },
+          {
+            "position": 11,
+            "url": "https://google.com.au/goto?url=CAESXwHEIkXX5Pw6G5znneuk9fEYNaytMJHOxnKwLJnBJ0SBDsZLHICUIraUBzpXtTSr6kBoMPykI-Z110Ea3YsP6GXUS1A1-HuIuZBGjgAqgDbvWUSrDdkAhjQp6Sv4v8N6&gsessionid=F7cY4Gc745fzSs3SlLZO-tMqd18suZOdH3TMV1Hi-G6qWFd8SoaKEA",
+            "domain": "alphacoatings.com.au",
+            "title": "Onsite Spray Painting - ALPHA COATINGS",
+            "kind": "competitor"
+          },
+          {
+            "position": 12,
+            "url": "https://google.com.au/goto?url=CAESZQHEIkXX12KLelhHAnjI-ayz9S0UeeAmnKVdJrdIR0kxeanuxaDaYdr5hIcAlPuEVqAaM8gRZNJ7cW02lrbw0ds7LrtryYsJeqp2iYt18A74O1EDunFKBphPdm2Smr_VqcAAZoM0&gsessionid=F7cY4Gc745fzSs3SlLZO-tMqd18suZOdH3TMV1Hi-G6qWFd8SoaKEA",
+            "domain": "ransburgelectropainters.com.au",
+            "title": "Ransburg Electro Painters: Home",
+            "kind": "competitor"
+          },
+          {
+            "position": 13,
+            "url": "https://google.com.au/goto?url=CAESYgHEIkXXkrybuXlbN4RamkOyr7LoBJVyenNlyZY4sWo8yKANNFbnLv__M_N2JcY98W5UkMe4mQdLGY1sD_zY9E-_s_AW7XABKcXV9YIp4mkG9eJq4gDlIHGZFXJHv6AOV8e8&gsessionid=F7cY4Gc745fzSs3SlLZO-tMqd18suZOdH3TMV1Hi-G6qWFd8SoaKEA",
+            "domain": "aluminiumwindowpainting.com",
+            "title": "Aluminium Window Painting - Northern NSW & South East QLD",
+            "kind": "competitor"
+          },
+          {
+            "position": 14,
+            "url": "https://google.com.au/goto?url=CAESZgHEIkXXtVmzh7l0N785hhIkRw8wXSmGTZgHOl5QMp4lDYOzMKwpDcbR1ThRSMBj8lDIKyoFcpLh1PjGobuL4n-FQeqiaeIdd2IQ1MTfeUkgj_hwuA9gsyyHWkSN1I4-bUa1-B9oJw&gsessionid=F7cY4Gc745fzSs3SlLZO-tMqd18suZOdH3TMV1Hi-G6qWFd8SoaKEA",
+            "domain": "6 likes  ·  6 months ago",
+            "title": "Transform your old aluminium windows without replacing ...",
+            "kind": "competitor"
+          },
+          {
+            "position": 15,
+            "url": "https://google.com.au/goto?url=CAESkAEBxCJF19hzKv6KGHzYjf82c1aCjgayPIV2sPdj31ilTvd8__TsJIGxJ5Csp4UyIBfHjeZkPLM0-OWFKc2hH0jz0SvsbSf68W76D3g3xMRskWbOuT2CaBDrXGDimP3M7kyqF-xbC0H_nFvbZWEPfRS7qctEghfwx6wMTPdSIZACJ5TKiucMzLBeM9i8a-R6-QA&gsessionid=F7cY4Gc745fzSs3SlLZO-tMqd18suZOdH3TMV1Hi-G6qWFd8SoaKEA",
+            "domain": "airtasker.com",
+            "title": "Top 10 Best Window Frame Repairs in Outer South West ...",
+            "kind": "directory"
+          },
+          {
+            "position": 16,
+            "url": "https://google.com.au/goto?url=CAESbwHEIkXXT2j_9qXfY8paoJ8KG8Ks3L4G2QxO1F4I7vIwx11aSjDmcCXEejW4FGnCXHwDRxDOpKmUA2i_zVwFoVdXYG2_X34rEeP5yU7SWMEzShVDsUJpVQ7LIdl2S3YGYP6X6CFulec1T2TLVYUyxA&gsessionid=F7cY4Gc745fzSs3SlLZO-tMqd18suZOdH3TMV1Hi-G6qWFd8SoaKEA",
+            "domain": "220+ likes  ·  1 year ago",
+            "title": "Part 10 | final wipe down and priming the window frame ...",
+            "kind": "competitor"
+          },
+          {
+            "position": 17,
+            "url": "https://google.com.au/goto?url=CAESeQHEIkXXxHRiH3aor7ZKMtYtaLPGkcpJoDQjHS7IOwVSIzn-8ogGOHWvWtNOj79Mw2DOgOB01VkKXDdzwxWw-ttvtu0oqgVsqrHg7fEsiY4gRamjAXPM5nt1wEg3Ez9jie9E1VepM25c2jfWiuVoJhwWys6WgZE_k8g&gsessionid=F7cY4Gc745fzSs3SlLZO-tMqd18suZOdH3TMV1Hi-G6qWFd8SoaKEA",
+            "domain": "mbdpainting.com.au",
+            "title": "Residential Painting Services Sydney - MBD Painting",
+            "kind": "competitor"
+          },
+          {
+            "position": 18,
+            "url": "https://google.com.au/goto?url=CAESywEBxCJF1y2B9sDFX2R4WICitNHetFGgyiW7X_GBn0rgXfCKxvePFqnE353oVl3LvVyTXDG76g2m4tqYiH8Z1JxaXkz4kkG-tZKM3QwuKRwqM-KshI0ucuQuz6hLgBqwxcp6Hn3yBF58jkaV83IM3vXZqhybj9WiJn3PbzDGRvReK3pl8pEznxIOOS89Be0bpM2JiNblVShkr63H7E_5qNxzzE5f5TsFY45lySV6IaJfPo2UJbmc8MouY2N1rYJdZD1Qta07xLZ8Fpv_Wg&gsessionid=F7cY4Gc745fzSs3SlLZO-tMqd18suZOdH3TMV1Hi-G6qWFd8SoaKEA",
+            "domain": "5 reactions  ·  1 year ago",
+            "title": "🪟 Spraying aluminium windows — it's what we do, every ...",
+            "kind": "competitor"
+          },
+          {
+            "position": 19,
+            "url": "https://google.com.au/goto?url=CAESfwHEIkXX2lOVNUbL42Wnc992DFjWbYjErFrACWhbto1sS2KQBemXLgV7TWfVvq7Xa5d8Q0M9aTL4uEUdxu7Ex1zxcbx6y2BKzBAlWZ1j12TCdWVzffKf2QNQHp7BNxVgVNIuuiXjNrKTyuoC_pe5S-n14a6KmsFcTf4J4ut84fA&gsessionid=F7cY4Gc745fzSs3SlLZO-tMqd18suZOdH3TMV1Hi-G6qWFd8SoaKEA",
+            "domain": "zafpainting.com.au",
+            "title": "Can You Paint Aluminium Window Frames? What Sydney ...",
+            "kind": "competitor"
+          },
+          {
+            "position": 20,
+            "url": "https://google.com.au/goto?url=CAEShwEBxCJF19ASHAWY3gTd8NvYUBsQH9ykzU9kaVX5UPUxDjnum7xZ6TRL1YBNBRxlNjKtglneGJVfw3K0e1IfKjczilSAPESUcde1C_djyeimuRShbo_WCEw2YvEdcmD6lEZLbzfSuAG0lf4WMxR00WTYiEzv_GgT0Ux880mo8PhoFm2KIVKRHZ8&gsessionid=F7cY4Gc745fzSs3SlLZO-tMqd18suZOdH3TMV1Hi-G6qWFd8SoaKEA",
+            "domain": "pricelesspaintingnsw.com.au",
+            "title": "Aluminium Window Spray Finish Sydney | Frame Painting",
+            "kind": "competitor"
+          }
+        ],
+        "ownPosition": null,
+        "itemTypes": [
+          "local_pack",
+          "ai_overview",
+          "organic",
+          "people_also_ask"
+        ],
+        "checkUrl": "https://www.google.com.au/search?q=aluminium%20window%20painting%20sydney&hl=en&gl=AU&ie=UTF-8&uule=w+CAIQIFISCT-Yix5ArhJrEcDMMhZofQEF"
+      }
     },
     "pg-9": {
       "pageId": "pg-9",
