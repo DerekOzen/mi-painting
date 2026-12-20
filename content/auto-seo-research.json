@@ -19,17 +19,30 @@
       }
     ],
     "business": "Mi Painting & Maintenance",
-    "services": [],
-    "source": "KET v2 import",
-    "confirmedAt": "2026-12-20T00:19:27.577Z",
+    "services": [
+      "Interior Painting",
+      "Exterior Painting",
+      "Residential Painting",
+      "Commercial Painting",
+      "Plastering",
+      "Gyprock Installation",
+      "Spray Painting",
+      "Pressure Cleaning",
+      "Timber Varnishing",
+      "Fence Painting",
+      "Strata Painting"
+    ],
+    "source": "Auto-SEO settings",
+    "confirmedAt": "2026-12-20T03:46:39.182Z",
     "confirmedBy": "derek",
     "keywordLocation": true,
-    "service": "",
+    "service": "Painting & Property Maintenance Services",
     "competitors": [],
     "exclude": [],
-    "notes": "",
-    "updatedAt": "2026-12-20T00:19:27.577Z",
-    "updatedBy": "derek"
+    "notes": "Services not offered: Demolition. Licence: Fully Licensed NSW Plastering Specialists (244708C). Years in business: 40+ Years. Audience: Residential and Commercial space owners across Sydney, AU. Write in Australian English.",
+    "updatedAt": "2026-12-20T03:46:39.182Z",
+    "updatedBy": "derek",
+    "market": "au"
   },
   "runs": {
     "pg-728": {
