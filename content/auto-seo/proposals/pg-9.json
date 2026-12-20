@@ -52,7 +52,23 @@
       "exEnd": 105211,
       "label": "Which Painting Service Do I Need? table",
       "instructions": "Add H2 'Which Painting Service Do I Need?' with a 40-60 word answer-first intro, then a <table> with thead and tbody. Columns: situation, service, what to expect. Rows: pre-sale refresh, cracked ceiling before repaint, strata facade, office or shop repaint, weathered exterior, faded fence or timber deck. Name spray painting, pressure cleaning, timber varnishing and fence painting as plain text. Add no new links, no prices or invented timings. Make it mobile scrollable and place it inside .wrap.",
-      "status": "pending"
+      "status": "done",
+      "why": "Adds an answer-first, mobile-scrollable service selector table inside .wrap so the home page carries a real which-service-do-I-need comparison without new links, prices or timings.",
+      "changes": [
+        "Added new section with H2 'Which Painting Service Do I Need?' using existing sec, wrap, eyebrow, mark and lead-p patterns",
+        "Added 57-word answer-first intro",
+        "Added semantic table with thead and tbody, three columns and six requested rows",
+        "Wrapped table in an overflow-x:auto div with inline style for mobile scrolling",
+        "Named spray painting, pressure cleaning, timber varnishing and fence painting as plain text, no links added"
+      ],
+      "checks": [
+        "Confirm Mi Painting offers spray painting, pressure cleaning, timber varnishing and fence painting, as none of these appear elsewhere on the current page",
+        "Confirm pressure cleaning is used on strata facades and weathered exteriors as described",
+        "Check table styling renders acceptably in the theme (borders, padding, header contrast), since no table styles exist in the current stylesheet",
+        "Confirm placement of this section on the home page (suggested after Painting Services We Deliver)"
+      ],
+      "html": "<section class=\"sec\"><div class=\"wrap\"><p class=\"eyebrow\">Service guide</p><h2>Which Painting Service <span class=\"mark\">Do I Need?</span></h2><p class=\"lead-p\">The right painting service depends on the surface and the reason for the job. Homes going to market suit a residential refresh, cracked ceilings need plaster repairs first, strata buildings and businesses need a clear scope, and weathered exteriors, fences and decks need cleaning and preparation before any coat. We confirm the fit at a free on-site quote.</p><div style=\"overflow-x:auto;-webkit-overflow-scrolling:touch\"><table style=\"width:100%;min-width:600px;border-collapse:collapse;text-align:left\"><thead><tr><th scope=\"col\">Your situation</th><th scope=\"col\">The service that fits</th><th scope=\"col\">What to expect</th></tr></thead><tbody><tr><td>Selling soon and the home needs a pre-sale refresh</td><td>Residential and interior painting</td><td>Marks, stains and old patches treated first, then walls, ceilings, doors and trims repainted with furniture moved and covered.</td></tr><tr><td>Cracked ceiling that needs fixing before the repaint</td><td>Plaster repairs, then interior painting</td><td>The same crew repairs the crack or damaged ceiling, then paints the room, so you book one team instead of two trades.</td></tr><tr><td>Strata facade that is tired or flaking</td><td>Strata painting</td><td>A clear scope for the committee and strata manager, with the facade cleaned, prepared and primed before the topcoat goes on.</td></tr><tr><td>Office or shop that needs a repaint</td><td>Commercial painting, including spray painting where it suits the surface</td><td>Work scheduled around your trading hours, with evening and weekend work available.</td></tr><tr><td>Weathered exterior with peeling or chalky paint</td><td>Exterior painting with pressure cleaning</td><td>Surfaces washed, scraped, filled, sanded and primed, then finished in a paint system suited to Sydney sun, salt and storms.</td></tr><tr><td>Faded fence or timber deck</td><td>Fence painting and timber varnishing</td><td>Timber cleaned and prepared, then painted or varnished to suit the finish you want.</td></tr></tbody></table></div></div></section>",
+      "issues": []
     }
   ],
   "checks": [
@@ -95,12 +111,12 @@
   "model": "claude-opus-5-5",
   "brainVersion": "v4.29",
   "usage": {
-    "input": 22747,
-    "output": 20701,
-    "cacheRead": 0,
+    "input": 34867,
+    "output": 22795,
+    "cacheRead": 14667,
     "cacheWrite": 50173,
-    "calls": 2,
-    "usd": 0.7558
+    "calls": 3,
+    "usd": 0.8491
   },
   "schema": {
     "status": "pending",
