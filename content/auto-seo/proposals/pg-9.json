@@ -203,7 +203,25 @@
       "exEnd": 95296,
       "label": "How to Choose Painters in Sydney",
       "instructions": "Short H2 section on how to choose the best painters Sydney has, with an answer-first 40-60 word lead, then a 4-point list: check the NSW licence numbers, ask for insurance certificates, read Google reviews, and confirm prep is written into the scope. Tie each point to our own existing proof (244708C and 495198C, certificates sent with the quote, the reviews section, prep before paint). No links and no new claims.",
-      "status": "pending"
+      "status": "done",
+      "why": "Adds an answer-first buyer's checklist targeting 'best painters Sydney' that ties each check to proof already on the page, using only the example section's structure and classes.",
+      "changes": [
+        "New section copied from the 'Why Choose' example structure (sec, wrap, eyebrow, h2 with ph/mark spans, why grid)",
+        "Used class 'sec' without 'alt' so it alternates visually with the example section above it",
+        "Added a 54-word answer-first lead paragraph",
+        "Four checklist cards: licence numbers, insurance certificates, Google reviews, prep in the scope",
+        "Omitted the icon tiles because the nifty-keep icon markers belong to the example section and must not be duplicated",
+        "No links added, no em or en dashes"
+      ],
+      "checks": [
+        "Confirm what licences 244708C and 495198C each cover (client notes describe 244708C as a plastering licence) and that both are current on the NSW licence register",
+        "Confirm insurance certificates are actually sent with every quote, as stated",
+        "Confirm the reviews shown in the reviews section are Google reviews from the connected Business Profile",
+        "Confirm 'prep before paint on every job' (wash, fill, sand, prime) matches how scopes are written",
+        "Consider whether the empty icon area is acceptable or whether new icons should be supplied for the cards"
+      ],
+      "html": "<section class=\"sec\">\n <div class=\"wrap\">\n  <p class=\"eyebrow\">Before you hire</p><h2><span class=\"ph\">How to Choose</span> <span class=\"ph\">the Best Painters <span class=\"mark\">Sydney Has</span></span></h2>\n  <p>The best painters Sydney has are easy to check: a current NSW licence number, insurance certificates you can see, genuine Google reviews and a written scope that spells out preparation. Ask for all four before you sign. Here is how Mi Painting and Maintenance measures up on each, so you can compare quotes fairly.</p>\n  <div class=\"why\">\n   <div><h3>Check the NSW Licence Numbers</h3><p>Ask any painter for their licence numbers and look them up before you book. Ours are 244708C and 495198C, listed here so you can check them yourself.</p></div>\n   <div><h3>Ask for Insurance Certificates</h3><p>Saying you are insured is not the same as proving it. We send our insurance certificates with the quote, so you have them in hand before any work is booked.</p></div>\n   <div><h3>Read the Google Reviews</h3><p>Look for recent reviews that mention preparation, tidiness and finishing on time. You can read what our customers say in the reviews section on this page.</p></div>\n   <div><h3>Confirm Prep Is in the Scope</h3><p>Most paint failures start with poor preparation, so make sure washing, filling, sanding and priming are written into the quote. Prep before paint is how we work on every job.</p></div>\n  </div>\n </div>\n</section>",
+      "issues": []
     }
   ],
   "checks": [
@@ -246,12 +264,12 @@
   "model": "claude-opus-5-5",
   "brainVersion": "v4.29",
   "usage": {
-    "input": 24806,
-    "output": 20536,
-    "cacheRead": 88836,
+    "input": 26011,
+    "output": 22807,
+    "cacheRead": 103642,
     "cacheWrite": 50312,
-    "calls": 8,
-    "usd": 0.7792
+    "calls": 9,
+    "usd": 0.8324
   },
   "schema": {
     "status": "pending",
