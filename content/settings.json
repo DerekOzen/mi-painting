@@ -1,10 +1,10 @@
 {
   "name": "Mi Painting & Maintenance",
-  "tagline": "Painting & Plastering Services Sydney",
+  "tagline": "Professional Painting Services in Sydney",
   "phone": "0423 842 125",
   "email": "info@mipainting.com.au",
   "areas": "Sydney, NSW Australia",
   "hoursWeek": "Monday to Friday - 8 am–5 pm Saturday and Sunday - Open 24 hours",
-  "hoursSat": "",
-  "siteUrl": "https://mipainting.com.au"
+  "hoursSat": "Open 24 hours",
+  "siteUrl": "https://mipainting.com.au/"
 }
