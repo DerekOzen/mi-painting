@@ -36,13 +36,13 @@
       "pageId": "pg-9",
       "path": "/",
       "keyword": "painters sydney",
-      "createdAt": "2026-12-19T23:51:30.404Z",
+      "createdAt": "2026-12-20T00:27:09.757Z",
       "by": "derek",
-      "serpTaskId": "12192351-2932-0066-0000-3aafe86ab67c",
-      "serpDone": true,
+      "serpTaskId": "12200027-2932-0066-0000-c224091a49bd",
+      "serpDone": false,
       "location": {
-        "code": 2036,
-        "name": "Australia"
+        "code": 1000286,
+        "name": "Sydney, NSW"
       },
       "competitors": [],
       "keywords": [
@@ -299,76 +299,7 @@
           "source": "related"
         }
       ],
-      "costUsd": 0.0175,
-      "serp": {
-        "at": "2026-12-19T23:51:39.084Z",
-        "rows": [
-          {
-            "position": 1,
-            "url": "https://google.com/goto?url=CAESfgHEIkXXAQZULsJwHjfRhhBTV9jtO1O9zM8M6tpmUDO2dXClugwhb5vcR58d08I2_tNCBepOxfC1naYNnVPiuYJttJcNFWNLCasjvHJm-rJMjlgLhY1KAA1nmzGVj9xTlWBv8ucWNkz06bB7m-cRF5RQs01r32VGPo_nFsAXJw&gsessionid=f5FkQ-Jh9_xaLjaPWH8tNY6JQJ8CfZ5mqzGackaGX4145-f1RWlrVA",
-            "domain": "google.com",
-            "title": "https://www.houzz.com.au/pro/painting-pros/paintin...",
-            "kind": "directory"
-          },
-          {
-            "position": 2,
-            "url": "https://google.com/goto?url=CAESeQHEIkXXT51FkI_r6LMndmDjSzv1rnyPkYX2ktIhG9XhaAanCy37B2JSO8cQl0FqJjkNtWvkDui8kVYNjnyS48qZthOTIUEpYQoczJjwazITAerSH21_XWERyXRhzqkW34Zxa2Yuizx7FVAIn--vBpx3jjsyx8C7_go&gsessionid=f5FkQ-Jh9_xaLjaPWH8tNY6JQJ8CfZ5mqzGackaGX4145-f1RWlrVA",
-            "domain": "google.com",
-            "title": "Painters & Paint Services in Sydney | Find Your Local",
-            "kind": "directory"
-          },
-          {
-            "position": 3,
-            "url": "https://google.com/goto?url=CAESZwHEIkXXh6BXLoapktJEB-aAzoqHY5__TW-_K6nCohZV1wstDNn_lN9FhFuxoKIVzWbj-qlZKjnwGqa0285lsK7vr9_rF8IUzbLNxkNYmvjU8zMTSBuenDH0Ff9z8K1XyM5J_4xj8P4&gsessionid=f5FkQ-Jh9_xaLjaPWH8tNY6JQJ8CfZ5mqzGackaGX4145-f1RWlrVA",
-            "domain": "google.com",
-            "title": "The 21 Best Commercial Painters in Sydney - Sydney10",
-            "kind": "directory"
-          },
-          {
-            "position": 4,
-            "url": "https://google.com/goto?url=CAESfwHEIkXXm-S7pUNW6B9wWuggFo95eLPZopfV3kyS-55sC0f9qSyvcIzDSD5pP87aw5X5qdTwTlVxtbvZA-wXbFjL0e6TYss2dRKzVxt3zRx9steR8eEhtuX7IfG-HquAW4soHJOn4ke239gRp6J_--EbNYRICBTDv-tNJSraQL8&gsessionid=f5FkQ-Jh9_xaLjaPWH8tNY6JQJ8CfZ5mqzGackaGX4145-f1RWlrVA",
-            "domain": "google.com",
-            "title": "Painting Companies in Sydney",
-            "kind": "directory"
-          },
-          {
-            "position": 5,
-            "url": "https://google.com/goto?url=CAEScgHEIkXXEBr-5plhBwAdQME6E4Dsvas97w2P4llrl1QYuEh4bYCZaw7sQyePzQ3q9By-PsEM8yj1M2hx-lZ5omQ0Qou61fojDCU4erOvSaqr3-j395PikSxrUBCA4AJB-bpfrQL1EVbrCRCagc0HttIHKA&gsessionid=f5FkQ-Jh9_xaLjaPWH8tNY6JQJ8CfZ5mqzGackaGX4145-f1RWlrVA",
-            "domain": "google.com",
-            "title": "Painters in Sydney, NSW: ranks 201 to 250 | Calso Directory",
-            "kind": "directory"
-          },
-          {
-            "position": 6,
-            "url": "https://google.com/goto?url=CAESeQHEIkXX-aP8QfZnUhEtVCPTPcY51M7g0sbGUCQZKGfaxeb2JacA6V6SIry8MlFWXOFEASbljf5LbZ7o7iSO6gLDzuj6UTh_aCJ4GaPhJSUvZq9NcqWkTZDyB4FGSWMvNVE1wJCmd71Ib0ojQc55rkUx5_RVBbi_wWA&gsessionid=f5FkQ-Jh9_xaLjaPWH8tNY6JQJ8CfZ5mqzGackaGX4145-f1RWlrVA",
-            "domain": "google.com",
-            "title": "Painters in Sydney, NSW — 50 Local Businesses",
-            "kind": "directory"
-          },
-          {
-            "position": 7,
-            "url": "https://google.com/goto?url=CAESawHEIkXXzt6mA3KG4E7sZU4MBLxmX6n8GLfVTW9CDaYyhhe4KfaiZltF8NsgEVRkEyX1stCvDuEHmjohzvSPGXHkTn0EkW7nkyMH1UlerHsN0BffTCa3KiL1ftMIUWOSx_csqvuSIE5Y-tVZ&gsessionid=f5FkQ-Jh9_xaLjaPWH8tNY6JQJ8CfZ5mqzGackaGX4145-f1RWlrVA",
-            "domain": "google.com",
-            "title": "Painters Sydney CBD for Residential & Commercial Painting",
-            "kind": "directory"
-          },
-          {
-            "position": 8,
-            "url": "https://google.com/goto?url=CAESpgEBxCJF133iEh6Np1UFdcgjCuH7XvYD1mCTtOHo2WZVzu9stxSHjHIvehWbSASo5SjvJaD3oV2xQ8mTu920EAsU7jAZ8a7YTAP0DUlz1rCdIHfg4MHKU6fpxah8oYtSmJevcIfcKqtN_VLFy-IhuZUrLiXy9kE4GTJYpP91K7jgpSyTyu_2kUqUHt2IS9CgzAtFoaWV_oug2dCFeqd1PXxwwvMfFhmH&gsessionid=f5FkQ-Jh9_xaLjaPWH8tNY6JQJ8CfZ5mqzGackaGX4145-f1RWlrVA",
-            "domain": "google.com",
-            "title": "THE BEST 10 Painters in North Sydney, NSW",
-            "kind": "directory"
-          }
-        ],
-        "ownPosition": null,
-        "itemTypes": [
-          "local_pack",
-          "ai_overview",
-          "organic",
-          "people_also_ask",
-          "related_searches"
-        ]
-      }
+      "costUsd": 0.0175
     }
   }
 }
