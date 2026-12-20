@@ -174,7 +174,26 @@
       "exEnd": 88201,
       "label": "Which Painting Service Do I Need?",
       "instructions": "Question-style H2 with one answer-first sentence, then a semantic <table> with thead and tbody inside .wrap, mobile scroll. Columns: Your situation, Service, What is involved. Rows: tired interior walls before sale, flaking weatherboard or render, cracked ceiling before repaint, strata facade or common areas, shop or office refresh after hours, weathered fence or deck. Use text only, with no links (KET lock) and no prices or timeframes.",
-      "status": "pending"
+      "status": "done",
+      "why": "Adds a question-led, answer-first service selector table that helps visitors match their job to the right service, built from the example section's structure with no links, prices or timeframes.",
+      "changes": [
+        "New sibling section copying the example's sec dark on-dark, wrap and plaster-short structure",
+        "Question-style H2 using the existing sm and mark pattern",
+        "One answer-first intro sentence",
+        "Semantic table with thead and tbody, wrapped in an overflow-x:auto div for mobile scrolling",
+        "Six rows covering interior, exterior, ceiling plaster, strata, commercial and fence or deck situations",
+        "Text only, no internal links, prices or timeframes"
+      ],
+      "checks": [
+        "Confirm Mi Painting offers fence and deck painting (and whether staining is included)",
+        "Confirm after-hours work is available for shop and office painting",
+        "Confirm exterior work covers weatherboard and rendered surfaces",
+        "Confirm the team liaises directly with strata managers on access and scheduling",
+        "Check that the table inherits readable styling on the dark background, since no new classes were added",
+        "Confirm the plain overflow-x:auto wrapper is acceptable in place of a dedicated stylesheet class"
+      ],
+      "html": "<section class=\"sec dark on-dark\"><div class=\"wrap\"><div class=\"plaster-short\"><p class=\"eyebrow\">Find the right service</p><h2 class=\"sm\">Which Painting Service <span class=\"mark\">Do You Need?</span></h2><p>Find your situation in the table below to see which painting service suits the job and what the work involves, from preparation through to the final coat.</p><div style=\"overflow-x:auto\"><table><thead><tr><th scope=\"col\">Your situation</th><th scope=\"col\">Service</th><th scope=\"col\">What is involved</th></tr></thead><tbody><tr><td>Tired interior walls before a sale</td><td>Interior repainting</td><td>Filling marks and small holes, light sanding, then fresh coats in colours that present well to buyers.</td></tr><tr><td>Flaking weatherboard or render</td><td>Exterior painting</td><td>Scraping and sanding back loose paint, priming bare areas, then applying exterior-grade coats.</td></tr><tr><td>Cracked ceiling before a repaint</td><td>Plaster repairs and ceiling painting</td><td>Repairing cracks and damaged plaster first, then sealing and painting so the repairs do not show through.</td></tr><tr><td>Strata facade or common areas</td><td>Strata painting</td><td>Working with the strata manager on access, then preparing and repainting facades, stairwells and hallways.</td></tr><tr><td>Shop or office refresh after hours</td><td>Commercial painting</td><td>Planning the work around your trading so staff and customers are not disrupted, then preparing and repainting.</td></tr><tr><td>Weathered fence or deck</td><td>Fence and deck painting</td><td>Cleaning and sanding the timber, then applying protective coats suited to outdoor conditions.</td></tr></tbody></table></div></div></div></section>",
+      "issues": []
     },
     {
       "afterIndex": 0,
@@ -227,12 +246,12 @@
   "model": "claude-opus-5-5",
   "brainVersion": "v4.29",
   "usage": {
-    "input": 23841,
-    "output": 18627,
-    "cacheRead": 74030,
+    "input": 24806,
+    "output": 20536,
+    "cacheRead": 88836,
     "cacheWrite": 50312,
-    "calls": 7,
-    "usd": 0.7342
+    "calls": 8,
+    "usd": 0.7792
   },
   "schema": {
     "status": "pending",
