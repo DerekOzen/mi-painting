@@ -10815,13 +10815,6 @@
     "fromRaw": "/painter-sydney-cbd"
   },
   {
-    "from": "/painting-lp",
-    "to": "/painting-sydney-lp",
-    "code": 301,
-    "at": "2026-12-18T09:21:31.410Z",
-    "fromRaw": "/painting-lp"
-  },
-  {
     "from": "/painting-vs-staining-a-timber-fence-sydney",
     "to": "/fence-painting",
     "code": 301,
