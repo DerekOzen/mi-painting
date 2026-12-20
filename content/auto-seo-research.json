@@ -52,12 +52,61 @@
       "createdAt": "2026-12-20T04:04:48.174Z",
       "by": "derek",
       "serpTaskId": "dfs-live:mxvbo7g4",
-      "serpDone": false,
+      "serpDone": true,
       "location": {
         "code": 1000286,
         "name": "Sydney, NSW"
       },
-      "competitors": [],
+      "competitors": [
+        {
+          "url": "https://google.com.au/goto?url=CAESYAHEIkXXRAD4Z-vKELoHc-S-MxyPLQDj-EUlL73QlrskGT6503Z9PDDokMHqxhtsGvK2_YESL6SI47LuFnkn1XY1swdQCS6KK7jruz-LTyir6AmwyWcHvCAVn8g0O2tejw&gsessionid=zusqiFugbNyiq0FBrO9vb5eYgc1SMAsyXfmEOecOfjsvzQVEKD1vGw",
+          "domain": "asapsydneypainters.com.au",
+          "title": "ASAP Sydney Painters",
+          "position": 1
+        },
+        {
+          "url": "https://google.com.au/goto?url=CAESWgHEIkXXjlgfG7eAgbOOJezQlWG_GMY2AapDXhwFz9kO5DGXqW2JzatoLY4JFg1Mk34JFDfQfHRcXdADUbDF2uACVZB-xeECJnbirC5NrjfxowcP5T7rR7rhuw&gsessionid=zusqiFugbNyiq0FBrO9vb5eYgc1SMAsyXfmEOecOfjsvzQVEKD1vGw",
+          "domain": "oppapainting.com.au",
+          "title": "Oppa Painting - Sydney Painters | Commercial & Residential ...",
+          "position": 2
+        },
+        {
+          "url": "https://google.com.au/goto?url=CAESXAHEIkXXnU5wX5HYFrvEQwBM2FDK6Cdq3ePE0TWM0BpVkiqXnMjSG6rBSs3c0FztzWJueLkfBmgGVj9M6G7upxVtZ1ini7WXGaWfmM4u3rSH0iYIt1UXTACItr9k&gsessionid=zusqiFugbNyiq0FBrO9vb5eYgc1SMAsyXfmEOecOfjsvzQVEKD1vGw",
+          "domain": "sydneypainters.com.au",
+          "title": "Professional Painting Services by Sydney Painters",
+          "position": 3
+        },
+        {
+          "url": "https://google.com.au/goto?url=CAESWAHEIkXXfMr6cVDyPUzyivHuzbxhF76MqqAXYyNij0bEfgNsZY_FDicKlUu3ooEWvKEVL6JiKS4pPatCBHypXhEmTC25i-LYZdC7fIZ8tveomZolV8kK-0M&gsessionid=zusqiFugbNyiq0FBrO9vb5eYgc1SMAsyXfmEOecOfjsvzQVEKD1vGw",
+          "domain": "brushworks.com.au",
+          "title": "Painters Sydney, Dulux Acc. Every Budget, Small Jobs ...",
+          "position": 4
+        },
+        {
+          "url": "https://google.com.au/goto?url=CAESXwHEIkXXpP9isLmrhFXpkbfKnD3NaL_aMrGq6JYo5nS4U97Etoeyb_ocE5-yH4A3W52wDr-9oZw4DDoCIIfnwpGAppJ3x8sBE-U7CSw5Qzkj22BNacFvuWci8GaHWprX&gsessionid=zusqiFugbNyiq0FBrO9vb5eYgc1SMAsyXfmEOecOfjsvzQVEKD1vGw",
+          "domain": "sydneygoodpainter.com.au",
+          "title": "Sydney Korean Residential, Strata, Commercial Painters",
+          "position": 5
+        },
+        {
+          "url": "https://google.com.au/goto?url=CAESXQHEIkXXToD2NW9oqNtkmAdzdvQ-OTjbiKbGM_sTKx41j8EvT-VbAkzWg8w7JoA8Fc5oBUzHKICzDxB2nO1vU35OwRQDMV7_z6GFokievBKin0XXL7VphZ0mca18YQ&gsessionid=zusqiFugbNyiq0FBrO9vb5eYgc1SMAsyXfmEOecOfjsvzQVEKD1vGw",
+          "domain": "upscalepainting.com.au",
+          "title": "Upscale Painting: Painters Sydney | Free Quotes & Dulux ...",
+          "position": 6
+        },
+        {
+          "url": "https://google.com.au/goto?url=CAESVwHEIkXXky_0gNF8cMJc3sv2gsXU9obS4l5wV6gFxYzwaSI7FAvU9Lb0s5t7RMWHzv5Vssd9fwteOjYptA_RWU6iW5qbK9PZsy7AzrUj94IsDx9T97OTXw&gsessionid=zusqiFugbNyiq0FBrO9vb5eYgc1SMAsyXfmEOecOfjsvzQVEKD1vGw",
+          "domain": "kpainting.com.au",
+          "title": "K Painting - Painters Sydney | Interior & Exterior Painting Sydney",
+          "position": 7
+        },
+        {
+          "url": "https://google.com.au/goto?url=CAESYwHEIkXX9KdZ7iqzxzqz_0K_Zpsb7wwHMWkqw4S3OkP-qQ7tXM_XMYNgZZALkp6B-ebvJwbtJNB9ik5TaqXqqkZJ7oNJdD2ao61e5B5hQ6DsTB3hqvoVA3k6PiB1bxNC0gw-dw&gsessionid=zusqiFugbNyiq0FBrO9vb5eYgc1SMAsyXfmEOecOfjsvzQVEKD1vGw",
+          "domain": "dynamicsydneypainting.com.au",
+          "title": "House Painters Sydney | Licensed Korean-Owned Painters",
+          "position": 8
+        }
+      ],
       "keywords": [
         {
           "keyword": "painters sydney",
@@ -312,15 +361,177 @@
           "source": "related"
         }
       ],
-      "costUsd": 0.0163,
+      "costUsd": 0.0223,
       "engine": "both",
       "market": "au",
       "language": "en",
       "device": "desktop",
       "seTaskId": "249571993",
-      "seDone": false,
+      "seDone": true,
       "seCityUsed": true,
-      "seCredits": 10
+      "seCredits": 10,
+      "liveCalls": 1,
+      "serp": {
+        "at": "2026-12-20T04:04:58.429Z",
+        "rows": [
+          {
+            "position": 1,
+            "url": "https://google.com.au/goto?url=CAESYAHEIkXXRAD4Z-vKELoHc-S-MxyPLQDj-EUlL73QlrskGT6503Z9PDDokMHqxhtsGvK2_YESL6SI47LuFnkn1XY1swdQCS6KK7jruz-LTyir6AmwyWcHvCAVn8g0O2tejw&gsessionid=zusqiFugbNyiq0FBrO9vb5eYgc1SMAsyXfmEOecOfjsvzQVEKD1vGw",
+            "domain": "asapsydneypainters.com.au",
+            "title": "ASAP Sydney Painters",
+            "kind": "competitor"
+          },
+          {
+            "position": 2,
+            "url": "https://google.com.au/goto?url=CAESWgHEIkXXjlgfG7eAgbOOJezQlWG_GMY2AapDXhwFz9kO5DGXqW2JzatoLY4JFg1Mk34JFDfQfHRcXdADUbDF2uACVZB-xeECJnbirC5NrjfxowcP5T7rR7rhuw&gsessionid=zusqiFugbNyiq0FBrO9vb5eYgc1SMAsyXfmEOecOfjsvzQVEKD1vGw",
+            "domain": "oppapainting.com.au",
+            "title": "Oppa Painting - Sydney Painters | Commercial & Residential ...",
+            "kind": "competitor"
+          },
+          {
+            "position": 3,
+            "url": "https://google.com.au/goto?url=CAESXAHEIkXXnU5wX5HYFrvEQwBM2FDK6Cdq3ePE0TWM0BpVkiqXnMjSG6rBSs3c0FztzWJueLkfBmgGVj9M6G7upxVtZ1ini7WXGaWfmM4u3rSH0iYIt1UXTACItr9k&gsessionid=zusqiFugbNyiq0FBrO9vb5eYgc1SMAsyXfmEOecOfjsvzQVEKD1vGw",
+            "domain": "sydneypainters.com.au",
+            "title": "Professional Painting Services by Sydney Painters",
+            "kind": "competitor"
+          },
+          {
+            "position": 4,
+            "url": "https://google.com.au/goto?url=CAESWAHEIkXXfMr6cVDyPUzyivHuzbxhF76MqqAXYyNij0bEfgNsZY_FDicKlUu3ooEWvKEVL6JiKS4pPatCBHypXhEmTC25i-LYZdC7fIZ8tveomZolV8kK-0M&gsessionid=zusqiFugbNyiq0FBrO9vb5eYgc1SMAsyXfmEOecOfjsvzQVEKD1vGw",
+            "domain": "brushworks.com.au",
+            "title": "Painters Sydney, Dulux Acc. Every Budget, Small Jobs ...",
+            "kind": "competitor"
+          },
+          {
+            "position": 5,
+            "url": "https://google.com.au/goto?url=CAESXwHEIkXXpP9isLmrhFXpkbfKnD3NaL_aMrGq6JYo5nS4U97Etoeyb_ocE5-yH4A3W52wDr-9oZw4DDoCIIfnwpGAppJ3x8sBE-U7CSw5Qzkj22BNacFvuWci8GaHWprX&gsessionid=zusqiFugbNyiq0FBrO9vb5eYgc1SMAsyXfmEOecOfjsvzQVEKD1vGw",
+            "domain": "sydneygoodpainter.com.au",
+            "title": "Sydney Korean Residential, Strata, Commercial Painters",
+            "kind": "competitor"
+          },
+          {
+            "position": 6,
+            "url": "https://google.com.au/goto?url=CAESXQHEIkXXToD2NW9oqNtkmAdzdvQ-OTjbiKbGM_sTKx41j8EvT-VbAkzWg8w7JoA8Fc5oBUzHKICzDxB2nO1vU35OwRQDMV7_z6GFokievBKin0XXL7VphZ0mca18YQ&gsessionid=zusqiFugbNyiq0FBrO9vb5eYgc1SMAsyXfmEOecOfjsvzQVEKD1vGw",
+            "domain": "upscalepainting.com.au",
+            "title": "Upscale Painting: Painters Sydney | Free Quotes & Dulux ...",
+            "kind": "competitor"
+          },
+          {
+            "position": 7,
+            "url": "https://google.com.au/goto?url=CAESVwHEIkXXky_0gNF8cMJc3sv2gsXU9obS4l5wV6gFxYzwaSI7FAvU9Lb0s5t7RMWHzv5Vssd9fwteOjYptA_RWU6iW5qbK9PZsy7AzrUj94IsDx9T97OTXw&gsessionid=zusqiFugbNyiq0FBrO9vb5eYgc1SMAsyXfmEOecOfjsvzQVEKD1vGw",
+            "domain": "kpainting.com.au",
+            "title": "K Painting - Painters Sydney | Interior & Exterior Painting Sydney",
+            "kind": "competitor"
+          },
+          {
+            "position": 8,
+            "url": "https://google.com.au/goto?url=CAESYwHEIkXX9KdZ7iqzxzqz_0K_Zpsb7wwHMWkqw4S3OkP-qQ7tXM_XMYNgZZALkp6B-ebvJwbtJNB9ik5TaqXqqkZJ7oNJdD2ao61e5B5hQ6DsTB3hqvoVA3k6PiB1bxNC0gw-dw&gsessionid=zusqiFugbNyiq0FBrO9vb5eYgc1SMAsyXfmEOecOfjsvzQVEKD1vGw",
+            "domain": "dynamicsydneypainting.com.au",
+            "title": "House Painters Sydney | Licensed Korean-Owned Painters",
+            "kind": "competitor"
+          },
+          {
+            "position": 9,
+            "url": "https://google.com.au/goto?url=CAESbQHEIkXX-ALRmuyTsclGgqgfAVkvum2T7qRDtBEEw2TpE0OvC9NQ8os-biGIsy4P2P0bx24RjgDB1Mh04yRa1x-TvjwPRxhI9aSMUihcqQO-i1OMKUUXYuU9kUNVH2eMJCxPb834LcIUkahdoXY&gsessionid=zusqiFugbNyiq0FBrO9vb5eYgc1SMAsyXfmEOecOfjsvzQVEKD1vGw",
+            "domain": "hipages.com.au",
+            "title": "Best Painters in Sydney NSW (3 Free Quotes)",
+            "kind": "directory"
+          },
+          {
+            "position": 10,
+            "url": "https://google.com.au/goto?url=CAESYQHEIkXXOZuFe5kaScssZ87hTCA9rnBfJWvUu3GlBBH8DX5PPzIbGko5Dw3KETvexGj8GdetGDZ_DhQBMeMblakP-Yh2Z6vnNDWhFrQB7Ahndtw13gmK16P_QcWVHgX6s0Q&gsessionid=zusqiFugbNyiq0FBrO9vb5eYgc1SMAsyXfmEOecOfjsvzQVEKD1vGw",
+            "domain": "jsydneypainters.com.au",
+            "title": "J'Sydney Painters - House Painting Services in Sydney, Inner ...",
+            "kind": "competitor"
+          },
+          {
+            "position": 11,
+            "url": "https://google.com.au/goto?url=CAESfgHEIkXX7_9jHITC2mXNpsVWrKnV82cLMph_TTe4eQyePukh3nxOvDWfeD4JVTJV5g9YsE0fUAz4lmCSGgurZKYALdhdhQCurC6VzTMmIF99AfyN6BVI4DAJgGwxClKg8qojUWz4CSsNEXVeIXopEHl257f2sk5fosiOzPXZ5Q&gsessionid=9owzB0cy3crWt1RfZfvE4kiWceu_Gc7pqNGePPBatR_d4-SDzgQeZQ",
+            "domain": "houzz.com.au",
+            "title": "https://www.houzz.com.au/pro/painting-pros/paintin...",
+            "kind": "directory"
+          },
+          {
+            "position": 12,
+            "url": "https://google.com.au/goto?url=CAESZwHEIkXXgugHhopKuUyjxHQlldJyJTpryOb6epQlYHv1hNRx8ICaOqKEW5cwnrb2ifQ-UMewtamfyZbZrKxEeY_CgR9ke0vY_MILFg5yx9OftsQtMX0B8K4l6mtMZxCk_-fRww6_cHc&gsessionid=9owzB0cy3crWt1RfZfvE4kiWceu_Gc7pqNGePPBatR_d4-SDzgQeZQ",
+            "domain": "sydney10.com",
+            "title": "The 21 Best Commercial Painters in Sydney - Sydney10",
+            "kind": "directory"
+          },
+          {
+            "position": 13,
+            "url": "https://google.com.au/goto?url=CAESpgEBxCJF13jcFa-I8fR5AyKpk4p3Y6gJqddozYEZLNHhFG-aal6Tio0WxouqnUKYANysLhhxQ_E2XymnGroH6_vR3FvzAnIETGTu8GG0DVMwQ6Ql3Ol4cJhSv6JoKOtr2_z719MkHP8yC4ln8HZKgpSQlDe_4xioraNhwYye2rZNarcvzjGQWsXaSjONv8D4gwWFP6HvP5ztHSrCIOwTngWsALxIbwb8&gsessionid=9owzB0cy3crWt1RfZfvE4kiWceu_Gc7pqNGePPBatR_d4-SDzgQeZQ",
+            "domain": "localbusinessguide.com.au",
+            "title": "THE BEST 10 Painters in North Sydney, NSW",
+            "kind": "directory"
+          },
+          {
+            "position": 14,
+            "url": "https://google.com.au/goto?url=CAESegHEIkXXlfkQ_qkgnm4rXfTP0MSn99xPLv_LKUGsR95EJ447gNaLiIRcuyni_E-3QmcthrYwi2CGtD7hFy5G4Dp_xNvodpbyMZGjjFYt2S2N6I6u1kGiVQgZMSC4PuPdEJBRzsSo0IqbUTBuevlwNBK_a3flfs2pgc3h&gsessionid=9owzB0cy3crWt1RfZfvE4kiWceu_Gc7pqNGePPBatR_d4-SDzgQeZQ",
+            "domain": "trustedtradienetwork.com",
+            "title": "Hire Sydney Painters for Fast & Professional Painting Work",
+            "kind": "directory"
+          },
+          {
+            "position": 15,
+            "url": "https://google.com.au/goto?url=CAESfwHEIkXX2QKhWvsi47RtToQjxwWbmCR717x7Msx4E-zgv9I4vVsWvyMdBywGxeEVE0dJpD8YHp9roFG4HGYmJNjtYXMIbAadxD76b6FYCLP9vsCo5_z6LpHmFoJ50rQbV9oOKfDrselg2GzMD1TJ1KJGZtMQGWv1O1-YdRbCKJs&gsessionid=9owzB0cy3crWt1RfZfvE4kiWceu_Gc7pqNGePPBatR_d4-SDzgQeZQ",
+            "domain": "facebook.com",
+            "title": "Painting Companies in Sydney",
+            "kind": "directory"
+          },
+          {
+            "position": 16,
+            "url": "https://google.com.au/goto?url=CAEShgEBxCJF1zBEa8Y3nuXdfcD5Uug_pB5OKZL7dVZW6snVz73rm3XHJnB9nrkxqSsXDiuwdYC-FUUtYFkgBQnXRkSIpi6luZ-Eo9-0U1uo6b3CyhNjTw-Ulz-hEiZzDaoyVKCAPKql8ubQSFvlASOmTPNL-gBTMVqGI8GwOCg0eyKsOYXk6YfuGA&gsessionid=9owzB0cy3crWt1RfZfvE4kiWceu_Gc7pqNGePPBatR_d4-SDzgQeZQ",
+            "domain": "truelocal.com.au",
+            "title": "Painters Decorators in Greater Sydney, NSW 1044",
+            "kind": "directory"
+          },
+          {
+            "position": 17,
+            "url": "https://google.com.au/goto?url=CAESigEBxCJF15A8XjL2OFEp4pCfr0_guWTnEIqbk6ZCJnbupO5oa4S0vkDD-dDrf4fnJyMYL22EwRd9lPuRC7chaooznOvnS-fd3ygCqYhB5uF8KN1Im15dGawR6Rltc4TxA-4o2dh9QqmGIX3I5DZWjiT4TtB6pyMEYSu_1Wykm_HZe0ZYyvKhGg6FdpU&gsessionid=9owzB0cy3crWt1RfZfvE4kiWceu_Gc7pqNGePPBatR_d4-SDzgQeZQ",
+            "domain": "airtasker.com",
+            "title": "Top 10 Best Rated Interior Painters in Sydney City CBD",
+            "kind": "directory"
+          },
+          {
+            "position": 18,
+            "url": "https://google.com.au/goto?url=CAEScwHEIkXXQKGeWAUZywNbCSx022eQla_mE4sdjU6LB6darJQ-_RjQn4TTksDS3Ra89fTmzzypSo-jIgSI6ielKlh7T3_hgGy6Kzv0pCPhQvecXt_jOy_LoBg4FDipLJZUzm5lAlL4yoEj61QQ6Ewbz69aOhY&gsessionid=9owzB0cy3crWt1RfZfvE4kiWceu_Gc7pqNGePPBatR_d4-SDzgQeZQ",
+            "domain": "calso.com.au",
+            "title": "Painters in Sydney, NSW: ranks 801 to 850 | Calso Directory",
+            "kind": "directory"
+          },
+          {
+            "position": 19,
+            "url": "https://google.com.au/goto?url=CAESZQHEIkXXC__I4CejRAq6RrfltoSDVZ4OCtbcREFTKc-mIq7-AEqi1q3JQZmuVpfjIQ3YlrYXctvctB38juUb23QLyBzouGsS_XYbGNh5lD7R2tMlngT8sRy6foixk5vkwXhR5nRO&gsessionid=9owzB0cy3crWt1RfZfvE4kiWceu_Gc7pqNGePPBatR_d4-SDzgQeZQ",
+            "domain": "localpainterssydney.com.au",
+            "title": "Name Last Modified Size",
+            "kind": "competitor"
+          },
+          {
+            "position": 20,
+            "url": "https://google.com.au/goto?url=CAESbgHEIkXXrOeq8jdvt0f01uzrLPvS3XVBO_Q3fuiBq052gcTzi9AYqMVVzAqFWKEfg5Rp0fijTTzK_bWpSOj86zSbHvLQOBQ4ihVRuVlRF2kWAJ55Wv5y68E5zVtuGMZ0fGi39b_q8Zgu2F9jZXFL&gsessionid=9owzB0cy3crWt1RfZfvE4kiWceu_Gc7pqNGePPBatR_d4-SDzgQeZQ",
+            "domain": "industrytop5.com.au",
+            "title": "Sydney's Top Painting Services",
+            "kind": "directory"
+          }
+        ],
+        "ownPosition": null,
+        "itemTypes": [
+          "local_pack",
+          "ai_overview",
+          "organic",
+          "people_also_ask",
+          "related_searches"
+        ],
+        "checkUrl": "https://www.google.com.au/search?q=painters%20sydney&hl=en&gl=AU&ie=UTF-8&uule=w+CAIQIFISCT-Yix5ArhJrEcDMMhZofQEF"
+      },
+      "compare": {
+        "engine": "seranking",
+        "at": "2026-12-20T04:08:51.311Z",
+        "rows": [],
+        "ownPosition": null,
+        "note": "SE Ranking took longer than 4 minutes — skipped for this run."
+      }
     },
     "pg-728": {
       "pageId": "pg-728",
