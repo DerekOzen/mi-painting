@@ -4,12 +4,19 @@
   "phone": "0423 842 125",
   "email": "info@mipainting.com.au",
   "url": "https://mipainting.com.au/",
-  "streetAddress": "5 Verge Place",
-  "suburb": "Doonside",
+  "streetAddress": "Unit 3/44-46 Harrow Rd",
+  "suburb": "Auburn",
   "state": "NSW",
-  "postcode": "2767",
+  "postcode": "2144",
   "country": "AU",
   "areaServed": "Sydney",
   "openingHours": "Monday to Friday - 8 am–5 pm Saturday and Sunday - Open 24 hours",
-  "priceRange": "$$"
+  "priceRange": "$$-$$$",
+  "latitude": "-33.85529382786973",
+  "longitude": "151.0309865576717",
+  "logo": "https://mipainting.com.au/uploads/mi-painting-logo.webp",
+  "image": "https://mipainting.com.au/uploads/interior-painting-painter-kneeling-paint-green-panel-door-hand.webp",
+  "facebook": "https://www.facebook.com/mipaintingmaintenance/",
+  "instagram": "https://www.instagram.com/mipainting__/",
+  "linkedin": "https://www.linkedin.com/company/mi-painting-maintenance/"
 }
