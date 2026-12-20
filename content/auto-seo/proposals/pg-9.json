@@ -111,15 +111,250 @@
   "model": "claude-opus-5-5",
   "brainVersion": "v4.29",
   "usage": {
-    "input": 34867,
-    "output": 22795,
+    "input": 39480,
+    "output": 25181,
     "cacheRead": 14667,
     "cacheWrite": 50173,
-    "calls": 3,
-    "usd": 0.8491
+    "calls": 4,
+    "usd": 0.9153
   },
   "schema": {
-    "status": "pending",
-    "oldTypes": []
+    "status": "done",
+    "oldTypes": [],
+    "items": [
+      {
+        "@context": "https://schema.org",
+        "@type": "HomeAndConstructionBusiness",
+        "@id": "https://mipainting.com.au/#business",
+        "name": "Mi Painting & Maintenance",
+        "legalName": "Mi Painting & Maintenance",
+        "url": "https://mipainting.com.au/",
+        "telephone": "+61 423 842 125",
+        "email": "info@mipainting.com.au",
+        "priceRange": "$$",
+        "description": "Family-run, licensed painting and plastering company with 40+ years in the trade, painting homes, strata buildings and commercial properties across Sydney. Interior, exterior, residential, strata, commercial and roof painting, plus plaster repairs by the same crew. NSW licences 244708C and 495198C.",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "5 Verge Place",
+          "addressLocality": "Doonside",
+          "addressRegion": "NSW",
+          "postalCode": "2767",
+          "addressCountry": "AU"
+        },
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Sydney"
+          },
+          {
+            "@type": "Place",
+            "name": "Central Coast, NSW"
+          },
+          {
+            "@type": "City",
+            "name": "Newcastle"
+          },
+          {
+            "@type": "Place",
+            "name": "Lake Macquarie"
+          },
+          {
+            "@type": "Place",
+            "name": "Inner West"
+          },
+          {
+            "@type": "Place",
+            "name": "Northern Beaches"
+          },
+          {
+            "@type": "Place",
+            "name": "North Shore"
+          },
+          {
+            "@type": "Place",
+            "name": "Eastern Suburbs"
+          },
+          {
+            "@type": "Place",
+            "name": "Hills District"
+          },
+          {
+            "@type": "Place",
+            "name": "Sutherland Shire"
+          },
+          {
+            "@type": "Place",
+            "name": "Canterbury-Bankstown"
+          },
+          {
+            "@type": "Place",
+            "name": "Bayside"
+          },
+          {
+            "@type": "Place",
+            "name": "Hurstville"
+          },
+          {
+            "@type": "Place",
+            "name": "Parramatta"
+          },
+          {
+            "@type": "Place",
+            "name": "Auburn and Cumberland"
+          },
+          {
+            "@type": "Place",
+            "name": "Blacktown"
+          },
+          {
+            "@type": "Place",
+            "name": "Penrith"
+          },
+          {
+            "@type": "Place",
+            "name": "Fairfield"
+          },
+          {
+            "@type": "Place",
+            "name": "Liverpool"
+          },
+          {
+            "@type": "Place",
+            "name": "Campbelltown and Macarthur"
+          },
+          {
+            "@type": "Place",
+            "name": "Hornsby"
+          },
+          {
+            "@type": "Place",
+            "name": "Ryde"
+          },
+          {
+            "@type": "Place",
+            "name": "Blue Mountains"
+          },
+          {
+            "@type": "Place",
+            "name": "Hawkesbury"
+          }
+        ],
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "5.0",
+          "reviewCount": "156",
+          "bestRating": "5"
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Painting Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Interior Painting",
+                "description": "Walls, ceilings, doors and trims, with furniture moved and covered. Stains and old patches are treated first so they do not show through."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Exterior Painting",
+                "description": "Weatherboard, render, brick, eaves and fascias, prepared properly and finished in paint systems made for Sydney sun, salt and storms."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Painting",
+                "description": "Whole-house repaints, single rooms and pre-sale refreshes for houses, units and townhouses."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Painting",
+                "description": "Offices, shops, schools and warehouses, scheduled around your trading hours."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Strata Painting",
+                "description": "Common areas, stairwells and facades, with clear scopes for committees and managers."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Plaster Repairs",
+                "description": "Cracks, holes and damaged ceilings and cornices fixed before the repaint, plus gyprock installation where new sheets are needed."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Roof Painting"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "@id": "https://mipainting.com.au/#website",
+        "url": "https://mipainting.com.au/",
+        "name": "Mi Painting & Maintenance",
+        "publisher": {
+          "@id": "https://mipainting.com.au/#business"
+        },
+        "inLanguage": "en-AU"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://mipainting.com.au/#webpage",
+        "url": "https://mipainting.com.au/",
+        "name": "Painters Sydney | House, Strata & Commercial | Mi Painting",
+        "description": "Licensed painters in Sydney, 40+ years in the trade. Interior, exterior, strata and commercial painting, plus plaster repairs by the same crew.",
+        "isPartOf": {
+          "@id": "https://mipainting.com.au/#website"
+        },
+        "about": {
+          "@id": "https://mipainting.com.au/#business"
+        },
+        "breadcrumb": {
+          "@id": "https://mipainting.com.au/#breadcrumb"
+        },
+        "inLanguage": "en-AU"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "@id": "https://mipainting.com.au/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://mipainting.com.au/"
+          }
+        ]
+      }
+    ],
+    "types": [
+      "HomeAndConstructionBusiness",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList"
+    ]
   }
 }
