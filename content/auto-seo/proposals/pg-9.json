@@ -1,1 +1,141 @@
-{}
+{
+  "pageId": "pg-9",
+  "path": "/",
+  "createdAt": "2026-12-20T04:30:22.350Z",
+  "by": "derek",
+  "basedOnUpdatedAt": "2026-12-18T22:08:17.119Z",
+  "summary": "The H1, every BUILT heading and all KET links stay exactly as they are. The hero, intro, services, plaster, cost and FAQ copy is rewritten answer-first, with the primary keyword placed early, the missing client services (roof, spray, pressure cleaning, varnishing, fences, gyprock) named in prose and the keyword-stuffed tone removed. Two sections are added: a 'which painting service do I need' table, which the home page requires and the page currently lacks, and a short guide to choosing a painter. Unverified hours, review and address claims go to checks rather than being repeated.",
+  "seoTitle": "Painters Sydney | House and Strata Painting | Mi Painting",
+  "seoDescription": "Licensed painters in Sydney with 40+ years in the trade. Interior, exterior, strata and commercial painting, plus plaster repairs by the same crew.",
+  "oldSeoTitle": "Painters Sydney | Licensed House Painters | Mi Painting",
+  "oldSeoDescription": "Licensed Sydney house painters, 40+ years in the trade. Interior, exterior, roof, strata and commercial painting. Rated 5.0 on Google. Free on-site quote.",
+  "sections": [
+    {
+      "index": 0,
+      "start": 77893,
+      "end": 81342,
+      "label": "Painters in Sydney",
+      "instructions": "Keep the H1 'Painters in Sydney' word for word, and keep the eyebrow, buttons, phone link and stat blocks. Rewrite only the opening paragraph so it starts answer-first: 'Mi Painting & Maintenance are licensed painters Sydney homeowners, strata managers and businesses use for interior, exterior, strata and commercial painting, with plaster repairs done first.' Then add one sentence on prep and finish. Keep the existing service links and their anchors. Do not add new figures, and keep the stats wording unchanged.",
+      "before": "<section class=\"hero\">\n <div class=\"wall\" aria-hidden=\"true\">\n  <div class=\"coat\">\n   <i style=\"--x:134px;--n:0\"></i>\n   <i style=\"--x:92px;--n:1\"></i>\n   <i style=\"--x:118px;--n:2\"></i>\n   <i class=\"act\" style=\"--n:5\"><svg class=\"bigroll\"><use href=\"#o-rollv\"></use></svg></i>\n   <i style=\"--x:104px;--n:3\"></i>\n   <i style=\"--x:80px;--n:4\"></i>\n  </div>\n  <svg class=\"ladder\"><use href=\"#o-ladder\"></use></svg>\n  <div class=\"floor\"><span class=\"skirt\"></span><span class=\"sheet\"></span></div>\n  <svg class=\"fbrush\"><use href=\"#o-brush\"></use></svg>\n  <svg class=\"ftin\"><use href=\"#o-tin\"></use></svg>\n </div>\n <div class=\"wrap hero-grid\">\n  <div class=\"hero-copy\">\n   <p class=\"eyebrow\">Licensed house painters</p>\n   <h1><span class=\"h1-big\">Painters</span> <span class=\"h1-sub\"><span class=\"h1-l\">in Sydney</span></span></h1>\n   <p class=\"lead\">Mi Painting &amp; Maintenance is a family-run, licensed painting company based in Auburn, painting homes, strata buildings and businesses right across Sydney. Every job gets proper preparation, clean lines and a finish that lasts.</p><p class=\"svc-line\"><a href=\"https://mipainting.com.au/interior-painting/\">Interior painting</a>, <a href=\"https://mipainting.com.au/exterior-painting/\">exterior painting</a>, <a href=\"https://mipainting.com.au/strata-painting/\">strata painting</a>, <a href=\"https://mipainting.com.au/commercial-painting/\">commercial painting</a> and <a href=\"https://mipainting.com.au/roof-painting/\">roof painting</a>, with plaster repairs done before the paint goes on.</p>\n   <div class=\"btns\"><label class=\"btn btn-white btn-lg\" for=\"mi-qcb\" role=\"button\" tabindex=\"0\">Book a Free On-Site Quote<svg class=\"ic go\" aria-hidden=\"true\"><use href=\"#i-arrow\"></use></svg></label><a class=\"btn btn-ghost lt btn-lg\" href=\"tel:0423842125\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-phone\"></use></svg>Call 0423 842 125</a></div>\n   <div class=\"proof\">\n    <div class=\"pf\"><span class=\"x3d\">5.0</span><div><span class=\"stars\" aria-hidden=\"true\">★★★★★</span><b>5.0 on Google</b>from 156 reviews</div></div><i aria-hidden=\"true\"></i>\n    <div class=\"pf\"><span class=\"x3d\" data-count=\"40\" data-suffix=\"+\">40+</span><div><b>40+ years</b>in the trade</div></div><i aria-hidden=\"true\"></i>\n    <div class=\"pf\"><span class=\"x3d\">7</span><div><b>Open 7 days</b>until 9pm</div></div>\n   </div>\n   <svg class=\"mroll\" aria-hidden=\"true\"><use href=\"#o-rollv\"></use></svg>\n  </div>\n  <div class=\"hero-vis\">\n   <div class=\"hero-stage\">\n    <div class=\"fan\" aria-hidden=\"true\"><i style=\"--c:#FAF6F0;--r:84deg;--i:0\"></i><i style=\"--c:#E7D7C1;--r:65deg;--i:1\"></i><i style=\"--c:#26262A;--r:46deg;--i:2\"></i><i style=\"--c:#D40000;--r:27deg;--i:3\"></i><i style=\"--c:#FF0000;--r:8deg;--i:4\"></i></div>\n    <figure class=\"hero-card\"><img class=\"hero-photo\" src=\"/uploads/interior-painting-painter-kneeling-paint-green-panel-door-hand.webp\" alt=\"Mi Painting and Maintenance house painter kneeling to brush a green panel door by hand, one of our licensed house painters in Sydney\" width=\"1000\" height=\"1250\" fetchpriority=\"high\"></figure>\n    <div class=\"hbadge\"><b class=\"x3d sm\" data-count=\"10000\" data-suffix=\"+\">10,000+</b><span>painting and plastering projects completed across Sydney</span></div>\n    <div class=\"hchip\"><span class=\"stars\" aria-label=\"5 out of 5 stars\">★★★★★</span><b>high quality finish</b><small>Natalie Britten, Google review</small></div>\n   </div>\n  </div>\n </div>\n</section>",
+      "status": "pending"
+    },
+    {
+      "index": 0,
+      "start": 82409,
+      "end": 84396,
+      "label": "Painters Sydney Homeowners and Strata Managers Call First",
+      "instructions": "Keep the H2 and eyebrow. Open with a 40-60 word answer on who we are: a father and son business, the son joining in 2000, and residential repaints as the core, with the phrase 'house painters Sydney' used once in a natural sentence. Fit 'residential painters' and 'painting company' into the sentences that already cover homes and strata. Keep the facts about rentals, shops, offices and schools. Remove repeated 'Painters Sydney' phrasing and add no new claims.",
+      "before": "<section class=\"sec pt-roll\">\n <div class=\"wrap intro\">\n  <div class=\"intro-hd\"><p class=\"eyebrow\">Family run for more than 40 years</p><h2 class=\"sm\"><span class=\"ph\">Painters Sydney Homeowners</span> <span class=\"ph\">and Strata Managers</span> <span class=\"mark\">Call First</span></h2></div>\n  <figure class=\"snap\"><img src=\"/uploads/commercial-painting-staff-kitchenette-fresh-white-walls-ceiling.webp\" alt=\"Staff kitchenette with fresh white walls and ceiling\" width=\"1200\" height=\"1600\" loading=\"lazy\" decoding=\"async\"><span class=\"yrs\" aria-hidden=\"true\"><b>40+</b>years</span></figure>\n  <div class=\"intro-bd\">\n   <p>Mi Painting &amp; Maintenance started as a father and son business. The son joined in 2000, and the team has grown from house repaints into strata, schools, offices and large commercial jobs without losing the way it treats a home. You deal with the people who quote the job, and they turn up when they say they will.</p>\n   <p>Most of what we do is the everyday work of house painters in Sydney: interiors, exteriors and the plaster repairs that have to happen first. Residential painting is still the core of the business. We also look after strata buildings, rentals between tenants, shops and offices.</p>\n   <div class=\"who\">\n    <div><span class=\"tile\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-house\"></use></svg></span><div><b>Homeowners</b>Repaints, colour changes and repairs</div></div>\n    <div><span class=\"tile\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-strata\"></use></svg></span><div><b>Strata managers</b>Common areas, facades and defects</div></div>\n    <div><span class=\"tile\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-key\"></use></svg></span><div><b>Landlords and agents</b>Fast turnarounds between tenants</div></div>\n    <div><span class=\"tile\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-shop\"></use></svg></span><div><b>Businesses</b>After-hours and weekend work</div></div>\n   </div></div>\n </div>\n</section>",
+      "status": "pending"
+    },
+    {
+      "index": 0,
+      "start": 84398,
+      "end": 87653,
+      "label": "Painting Services We Deliver",
+      "instructions": "Keep the H2, all five H3 cards and the card links ('Interior Painting', 'Exterior Painting Services', 'Commercial Painting', 'Strata Painting') unchanged. Rewrite only the intro paragraph so it answers first: say what the painting services Sydney clients book from us cover, then name the other services in plain prose without links: roof painting, spray painting, pressure cleaning, timber varnishing and fence painting. Card text can be tightened, but keep it free of links.",
+      "before": "<section class=\"sec alt\">\n <div class=\"wrap\">\n  <p class=\"eyebrow\">What we do</p>\n  <h2>Painting Services <span class=\"mark\">We Deliver</span></h2>\n  <p class=\"lead-p\">Every painting service we deliver in Sydney starts with preparation: washing, scraping, filling, sanding and priming so the topcoat sticks and the finish stays even. Pick the service that fits, or tell us about the job and we will advise on site.</p>\n  <div class=\"bento\">\n   <div class=\"svc wide js-tilt\"><div class=\"svc-img\"><img src=\"/uploads/interior-painting-open-plan-kitchen-living-area-full-interior.webp\" alt=\"Open plan kitchen and living area after a full interior repaint\" width=\"1200\" height=\"760\" loading=\"lazy\" decoding=\"async\"></div><div class=\"svc-bd\"><span class=\"tile lg\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-roller\"></use></svg></span><h3>Interior Painting</h3><p>Walls, ceilings, doors and trims, with furniture moved and covered. Stains and old patches are treated first so they do not show through.</p><a class=\"more\" href=\"/interior-painting/\">Interior Painting<svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-arrow\"></use></svg></a></div></div>\n   <div class=\"svc wide js-tilt\"><div class=\"svc-img\"><img src=\"/uploads/exterior-painting-pale-grey-weatherboard-cottage-freshly-painted-garden.webp\" alt=\"Pale grey weatherboard cottage after a fresh exterior repaint\" width=\"1200\" height=\"760\" loading=\"lazy\" decoding=\"async\"></div><div class=\"svc-bd\"><span class=\"tile lg\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-exterior\"></use></svg></span><h3>Exterior Painting</h3><p>Weatherboard, render, brick, eaves and fascias, prepared properly and finished in paint systems made for Sydney sun, salt and storms.</p><a class=\"more\" href=\"/exterior-painting/\">Exterior Painting Services<svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-arrow\"></use></svg></a></div></div>\n   <div class=\"svc js-tilt\"><span class=\"tile lg\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-house\"></use></svg></span><h3>Residential Painting</h3><p>Whole-house repaints, single rooms and pre-sale refreshes for houses, units and townhouses.</p> class=\"ic\" aria-hidden=\"true\"&gt;<use href=\"#i-arrow\"></use></div>\n   <div class=\"svc js-tilt\"><span class=\"tile lg\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-shop\"></use></svg></span><h3>Commercial Painting</h3><p>Offices, shops, schools and warehouses, scheduled around your trading hours.</p><a class=\"more\" href=\"/commercial-painting/\">Commercial Painting<svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-arrow\"></use></svg></a></div>\n   <div class=\"svc js-tilt\"><span class=\"tile lg\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-strata\"></use></svg></span><h3>Strata Painting</h3><p>Common areas, stairwells and facades, with clear scopes for committees and managers.</p><a class=\"more\" href=\"/strata-painting/\">Strata Painting<svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-arrow\"></use></svg></a></div>\n  </div>\n  <div class=\"svc-cta\"><p>Not sure which service fits? Tell us about the job and we will advise on site.</p><label class=\"btn btn-red\" for=\"mi-qcb\" role=\"button\" tabindex=\"0\">Get a Free Quote<svg class=\"ic go\" aria-hidden=\"true\"><use href=\"#i-arrow\"></use></svg></label></div>\n </div>\n</section>",
+      "status": "pending"
+    },
+    {
+      "index": 0,
+      "start": 87655,
+      "end": 88201,
+      "label": "Need Plaster Repairs Before the Repaint?",
+      "instructions": "Keep the H2 and the two existing links with their exact anchors. Lead with a 40-60 word answer: cracks, holes and damaged ceilings are fixed before painting so the finish stays flat. Add gyprock installation alongside repairs as a client service, and mention the plastering licence 244708C already shown on the page. Use 'painter and plasterer' once, naturally. Do not add new links.",
+      "before": "<section class=\"sec dark on-dark\"><div class=\"wrap\"><div class=\"plaster-short\"><p class=\"eyebrow\">Before the paint goes on</p><h2 class=\"sm\">Need Plaster Repairs <span class=\"mark\">Before the Repaint?</span></h2><p>Paint shows every flaw underneath it, so cracks, holes and damaged ceilings are fixed first. Our licensed team handles <a href=\"https://mipainting.com.au/plastering-sydney/\">plastering services across Sydney</a>, and when you want both trades in one booking, there is one team for plastering and painting.</p></div></div></section>",
+      "status": "pending"
+    },
+    {
+      "index": 0,
+      "start": 88205,
+      "end": 90207,
+      "label": "What a Typical Repaint Costs in Sydney",
+      "instructions": "Keep the H2, the factor cards, the button and the anchor 'what it costs to paint a house in Sydney' verbatim. Open with a direct 40-60 word answer to 'how much do painters in Sydney charge': there is no flat price, the cost depends on prep, size, access and paint system, and you get a written quote after an on-site measure. Add an honest-scope line for budget-minded owners without the word cheap and without any dollar figures.",
+      "before": "<section class=\"sec sandbg\">\n <div class=\"wrap cost\">\n  <div class=\"cost-l\"><p class=\"eyebrow\">Pricing</p><h2 class=\"sm\"><span class=\"ph\">What a Typical Repaint</span> <span class=\"mark\">Costs in Sydney</span></h2>\n   <p>There is no honest flat price for a repaint, because two homes the same size can need very different preparation. These are the factors that move the price. We measure and quote on site for free, and our guide to <a href=\"/cost-to-paint-a-house-in-sydney/\">what it costs to paint a house in Sydney</a> goes into each one.</p>\n   <label class=\"btn btn-red btn-lg\" for=\"mi-qcb\" role=\"button\" tabindex=\"0\">Get a Fixed Quote<svg class=\"ic go\" aria-hidden=\"true\"><use href=\"#i-arrow\"></use></svg></label></div>\n  <ul class=\"factors\">\n   <li><span class=\"tile\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-ruler\"></use></svg></span><div><b>Size and scope</b>Number of rooms, ceilings and trims, or the full exterior.</div></li>\n   <li><span class=\"tile\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-ceiling\"></use></svg></span><div><b>Surface condition</b>Cracks, flaking paint and patches add preparation and plaster time.</div></li>\n   <li><span class=\"tile\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-ladder\"></use></svg></span><div><b>Height and access</b>Two-storey exteriors and high voids can need scaffolding or extra equipment.</div></li>\n   <li><span class=\"tile\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-tin\"></use></svg></span><div><b>Paint system</b>Premium, washable, mould-resistant or exterior coatings cost more but last longer.</div></li>\n   <li><span class=\"tile\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-swatch\"></use></svg></span><div><b>Colour change</b>Going from dark to light usually needs an extra coat.</div></li>\n   <li><span class=\"tile\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-clock\"></use></svg></span><div><b>Timing</b>After-hours or tight deadlines for shops and rentals.</div></li>\n  </ul>\n </div>\n</section>",
+      "status": "pending"
+    },
+    {
+      "index": 0,
+      "start": 100178,
+      "end": 103529,
+      "label": "Painting Questions, Answered",
+      "instructions": "Keep the H2, the intro, the 'painting and plastering guides' anchor, the phone link and the CTA. Keep exactly the 8 KET questions with their wording unchanged. Rewrite each answer to open with a self-contained 40-60 word answer, using only facts already on the page: licences, plaster and paint by one crew, cost factors, Central Coast and Newcastle coverage, clean-up and furniture covering. Leave the paint brands and repaint duration answers as they are unless the client confirms them. Update the FAQPage schema to match the visible text word for word.",
+      "before": "<section class=\"sec\">\n <div class=\"wrap faqwrap\">\n  <div class=\"faq-l\"><p class=\"eyebrow\">FAQ</p><h2 class=\"sm\"><span class=\"ph\">Painting Questions,</span> <span class=\"ph\"><span class=\"mark\">Answered</span></span></h2><p>Still unsure? Call us on <a href=\"tel:0423842125\">0423 842 125</a> or read our <a href=\"/blogs/\">painting and plastering guides</a>.</p>\n   <div class=\"faq-card\"><div class=\"fc-top\"><span class=\"tile lg\"><svg class=\"ic3\" aria-hidden=\"true\"><use href=\"#i-quote\"></use></svg></span><b>Free on-site quotes<span>no hidden costs</span></b></div><label class=\"btn btn-red\" for=\"mi-qcb\" role=\"button\" tabindex=\"0\">Get a Free Quote<svg class=\"ic go\" aria-hidden=\"true\"><use href=\"#i-arrow\"></use></svg></label><span class=\"fc-art\" aria-hidden=\"true\"><svg class=\"ic3 a1\"><use href=\"#i-clipboard\"></use></svg><svg class=\"ic3 a2\"><use href=\"#i-ruler\"></use></svg></span></div></div>\n  <div class=\"faq\"><details><summary>Are You Licensed and Insured?</summary><div><p>Yes. Mi Painting &amp; Maintenance holds NSW licences 244708C and 495198C and carries insurance for residential, strata and commercial work. We are happy to send certificates with your quote.</p></div></details><details><summary>Do You Do Plastering as Well as Painting?</summary><div><p>Yes, and that is what makes us different. The same crew repairs cracks, holes, sagging or water-damaged ceilings and cornices, then paints the room, so you are not coordinating two trades or waiting on one to finish before the other starts. Plaster repairs on their own are covered on our <a href=\"https://mipainting.com.au/plastering-sydney/\">Sydney plastering page</a>.</p></div></details><details><summary>How Much Does It Cost to Paint a House in Sydney?</summary><div><p>It depends on the size of the home, how much preparation the surfaces need, ceiling height and access, and the paint system. We price every job on site, for free, so the quote reflects your actual walls. Our guide on <a href=\"/cost-to-paint-a-house-in-sydney/\">what it costs to paint a house in Sydney</a> explains each factor.</p></div></details><details><summary>Do You Cover the Central Coast and Newcastle?</summary><div><p>Yes. We work right across Greater Sydney and also take on painting and plastering jobs on the Central Coast and in Newcastle.</p></div></details><details><summary>How Long Does a Repaint Take?</summary><div><p>A single room is often finished in a day, and a full interior usually takes a few days. Exteriors depend on the size of the house, the prep needed and the weather. You get a start date and a timeline with your quote.</p></div></details><details><summary>Do You Work Weekends or After Hours?</summary><div><p>Yes. We are open 7 days and available until 9pm, weekends included, which helps with rentals, shops and offices that cannot close during the day.</p></div></details><details><summary>Which Paint Brands Do You Use?</summary><div><p>We use quality paint systems from brands such as Dulux, Wattyl and Haymes, matched to the surface and whether it is inside, outside or in a wet area.</p></div></details><details><summary>Will You Clean Up After the Job?</summary><div><p>Yes. Floors and furniture are covered before we start, and the site is cleaned and vacuumed before we leave. Several of our Google reviews mention it.</p></div></details></div>\n </div>\n</section>",
+      "status": "pending"
+    }
+  ],
+  "added": [
+    {
+      "afterIndex": 0,
+      "block": 0,
+      "at": 88201,
+      "exStart": 87655,
+      "exEnd": 88201,
+      "label": "Which Painting Service Do I Need?",
+      "instructions": "Question-style H2 with one answer-first sentence, then a semantic <table> with thead and tbody inside .wrap, mobile scroll. Columns: Your situation, Service, What is involved. Rows: tired interior walls before sale, flaking weatherboard or render, cracked ceiling before repaint, strata facade or common areas, shop or office refresh after hours, weathered fence or deck. Use text only, with no links (KET lock) and no prices or timeframes.",
+      "status": "pending"
+    },
+    {
+      "afterIndex": 0,
+      "block": 0,
+      "at": 95296,
+      "exStart": 94066,
+      "exEnd": 95296,
+      "label": "How to Choose Painters in Sydney",
+      "instructions": "Short H2 section on how to choose the best painters Sydney has, with an answer-first 40-60 word lead, then a 4-point list: check the NSW licence numbers, ask for insurance certificates, read Google reviews, and confirm prep is written into the scope. Tie each point to our own existing proof (244708C and 495198C, certificates sent with the quote, the reviews section, prep before paint). No links and no new claims.",
+      "status": "pending"
+    }
+  ],
+  "checks": [
+    "Opening hours conflict: the page says 'Open 7 days until 9pm', but the client facts say Mon-Fri 8am-5pm and Sat-Sun open 24 hours. Confirm the true hours before go-live and align the hero, CTA, H3 '7 Days, Until 9pm' (BUILT) and FAQ.",
+    "Base location conflict: the page says 'based in Auburn', but the client facts list 5 Verge Place, Doonside. Confirm the correct base, and confirm whether this is a service-area business, in which case no street address goes in copy or schema.",
+    "Confirm that quotes are genuinely free and that 'no hidden costs' holds, since this claim appears in the meta, hero, trust strip and CTAs.",
+    "Verify '5.0 from 156 Google reviews', '10,000+ projects' and '40+ years' against the Business Profile and the client, and add an 'as at' date for the review count.",
+    "Confirm whether licence 495198C is a painting licence (the client notes list only 244708C, plastering) and that insurance certificates can be sent with quotes.",
+    "Confirm that roof painting, spray painting, pressure cleaning, timber varnishing, fence painting and gyprock installation are all current services before they are named.",
+    "Resolve the cannibalisation with /painting-lp (near-twin title): noindex it if it is a paid landing page, or give it a distinct primary term.",
+    "Supply a real suburb, property type and scope for each Recent Project so the captions can be improved.",
+    "Confirm the paint brands and typical repaint duration if the FAQ answers are to state them.",
+    "Confirm whether to add links to the money pages from the new service table. This needs a KET update and re-approval first.",
+    "Make sure the HomeAndConstructionBusiness schema has no aggregateRating unless review markup rules are confirmed, and no opening hours until they are confirmed."
+  ],
+  "locks": {
+    "h1": "Painters in Sydney",
+    "primary": "painters sydney",
+    "headings": [
+      "Painters Sydney Homeowners and Strata Managers Call First",
+      "Painting Services We Deliver",
+      "Need Plaster Repairs Before the Repaint?",
+      "What a Typical Repaint Costs in Sydney",
+      "Where We Work Across Sydney",
+      "One Crew From Prep to Final Coat",
+      "Why Choose Mi Painting and Maintenance",
+      "Recent Projects",
+      "Reviews from Our Customers",
+      "Painting Questions, Answered",
+      "Book a Free On-Site Quote"
+    ]
+  },
+  "used": [
+    "Audit",
+    "Competitor research",
+    "KET card",
+    "Client details",
+    "Brain §2 §6 §6C §6D §6E §6F §7 §9"
+  ],
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29",
+  "usage": {
+    "input": 13333,
+    "output": 4239,
+    "cacheRead": 0,
+    "cacheWrite": 35506,
+    "calls": 1,
+    "usd": 0.3156
+  },
+  "schema": {
+    "status": "pending",
+    "oldTypes": []
+  }
+}
