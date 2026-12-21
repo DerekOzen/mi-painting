@@ -14153,5 +14153,22 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-21T02:27:16.162Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-758",
+    "path": "/plastering-penrith-2",
+    "type": "plastering-locations",
+    "title": "Plasterer Penrith | Ceilings for Hot Western Summers",
+    "seoTitle": "Plasterer Penrith | Ceilings for Hot Western Summers",
+    "seoDescription": "Plasterers in Penrith for sagging and cracked ceilings, plaster patching, gyprock and cornices in Jordan Springs, Glenmore Park and beyond. Free quote.",
+    "layout": "mockup",
+    "headerPartId": "header-6",
+    "footerPartId": "footer-6",
+    "status": "draft",
+    "category": "Plastering Locations",
+    "createdAt": "2026-12-21T02:27:32.149Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-21T02:27:32.149Z",
+    "updatedBy": "derek"
   }
 ]
