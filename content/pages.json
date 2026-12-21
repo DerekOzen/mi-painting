@@ -14127,7 +14127,7 @@
   },
   {
     "id": "pg-756",
-    "path": "/index",
+    "path": "/",
     "type": "page",
     "title": "Painters Sydney | Licensed House Painters | Mi Painting",
     "seoTitle": "Painters Sydney | Licensed House Painters | Mi Painting",
@@ -14135,11 +14135,12 @@
     "layout": "mockup",
     "headerPartId": "header-6",
     "footerPartId": "footer-6",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-21T02:27:02.222Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-21T02:27:02.222Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-21T02:32:54.669Z",
+    "updatedBy": "derek",
+    "isHome": true
   },
   {
     "id": "pg-757",
