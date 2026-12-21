@@ -14159,7 +14159,7 @@
   },
   {
     "id": "pg-758",
-    "path": "/plastering-penrith-2",
+    "path": "/plastering-penrith",
     "type": "plastering-locations",
     "title": "Plasterer Penrith | Ceilings for Hot Western Summers",
     "seoTitle": "Plasterer Penrith | Ceilings for Hot Western Summers",
@@ -14167,11 +14167,11 @@
     "layout": "mockup",
     "headerPartId": "header-6",
     "footerPartId": "footer-6",
-    "status": "draft",
+    "status": "published",
     "category": "Plastering Locations",
     "createdAt": "2026-12-21T02:27:32.149Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-21T02:27:32.149Z",
+    "updatedAt": "2026-12-21T02:30:50.826Z",
     "updatedBy": "derek"
   },
   {
