@@ -1,5 +1,60 @@
 [
  {
+  "id": "run-mxwsyo2l",
+  "at": "2026-12-21T04:56:32.350Z",
+  "author": "sebastian",
+  "changes": [
+   {
+    "id": "pg-756",
+    "title": "Painters Sydney | Licensed House Painters | Mi Painting",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/interior-painting-painter-kneeling-paint-green-panel-door-hand.webp",
+     "alt": "Mi Painting and Maintenance house painter kneeling to brush a green panel door by hand, one of our licensed house painters in Sydney"
+    }
+   },
+   {
+    "id": "pg-757",
+    "title": "Areas We Serve | Sydney, Central Coast & Newcastle",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/commercial-painting-covered-entry-red-walls-charcoal-soffit.webp",
+     "alt": "Covered entry with red walls and charcoal soffit after painting"
+    }
+   },
+   {
+    "id": "pg-758",
+    "title": "Plasterer Penrith | Ceilings for Hot Western Summers",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-penrith-local-project.webp",
+     "alt": "Plastering job in or near Penrith"
+    }
+   },
+   {
+    "id": "pg-759",
+    "title": "Plastering Sydney | Licensed Plasterers | Mi Painting",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/plastering-plasterer-working-under-set-raked-ceiling-exposed.webp",
+     "alt": "Mi Painting and Maintenance plasterer working under a newly set raked ceiling with exposed beams"
+    }
+   }
+  ]
+ },
+ {
   "id": "run-mxtjj370",
   "at": "2026-12-18T22:09:09.881Z",
   "author": "derek",
