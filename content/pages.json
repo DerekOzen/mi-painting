@@ -14170,5 +14170,21 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-21T02:27:32.149Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-759",
+    "path": "/plastering-sydney-2",
+    "type": "service",
+    "title": "Plastering Sydney | Licensed Plasterers | Mi Painting",
+    "seoTitle": "Plastering Sydney | Licensed Plasterers | Mi Painting",
+    "seoDescription": "Licensed plasterers in Sydney for wall and ceiling repairs, gyprock installation and cornices. Assessed properly, finished ready to paint.",
+    "layout": "mockup",
+    "headerPartId": "header-6",
+    "footerPartId": "footer-6",
+    "status": "draft",
+    "createdAt": "2026-12-21T02:27:46.333Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-21T02:27:46.333Z",
+    "updatedBy": "derek"
   }
 ]
