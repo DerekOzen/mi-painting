@@ -1810,14 +1810,15 @@
     "layout": "mockup",
     "headerPartId": "header-6",
     "footerPartId": "footer-6",
-    "status": "published",
+    "status": "deleted",
     "category": "Pressure Cleaning Locations",
     "createdAt": "2026-12-18T09:11:18.145Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T09:17:41.172Z",
+    "updatedAt": "2026-12-21T02:29:56.296Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/commercial-painting-covered-entry-red-walls-charcoal-soffit.webp",
-    "featuredImageAlt": "Covered entry with red walls and charcoal soffit after painting"
+    "featuredImageAlt": "Covered entry with red walls and charcoal soffit after painting",
+    "isHome": false
   },
   {
     "id": "pg-104",
