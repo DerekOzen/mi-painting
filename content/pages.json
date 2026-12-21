@@ -14137,5 +14137,21 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-21T02:27:02.222Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-757",
+    "path": "/areas-we-serve-2",
+    "type": "location",
+    "title": "Areas We Serve | Sydney, Central Coast & Newcastle",
+    "seoTitle": "Areas We Serve | Sydney, Central Coast & Newcastle",
+    "seoDescription": "See every region Mi Painting covers for painting and plastering, from Sydney suburbs to the Central Coast and Newcastle, and find your local page.",
+    "layout": "mockup",
+    "headerPartId": "header-6",
+    "footerPartId": "footer-6",
+    "status": "draft",
+    "createdAt": "2026-12-21T02:27:16.162Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-21T02:27:16.162Z",
+    "updatedBy": "derek"
   }
 ]
