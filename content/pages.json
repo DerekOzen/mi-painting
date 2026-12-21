@@ -14142,7 +14142,7 @@
   },
   {
     "id": "pg-757",
-    "path": "/areas-we-serve-2",
+    "path": "/areas-we-serve",
     "type": "location",
     "title": "Areas We Serve | Sydney, Central Coast & Newcastle",
     "seoTitle": "Areas We Serve | Sydney, Central Coast & Newcastle",
@@ -14150,10 +14150,10 @@
     "layout": "mockup",
     "headerPartId": "header-6",
     "footerPartId": "footer-6",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-21T02:27:16.162Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-21T02:27:16.162Z",
+    "updatedAt": "2026-12-21T02:30:06.857Z",
     "updatedBy": "derek"
   },
   {
