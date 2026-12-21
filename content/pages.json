@@ -12356,14 +12356,15 @@
     "layout": "mockup",
     "headerPartId": "header-6",
     "footerPartId": "footer-6",
-    "status": "published",
+    "status": "deleted",
     "category": "Plastering Locations",
     "createdAt": "2026-12-18T09:14:25.029Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T09:18:26.177Z",
+    "updatedAt": "2026-12-21T02:30:38.937Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/plastering-penrith-local-project.webp",
-    "featuredImageAlt": "Plastering job in or near Penrith"
+    "featuredImageAlt": "Plastering job in or near Penrith",
+    "isHome": false
   },
   {
     "id": "pg-662",
