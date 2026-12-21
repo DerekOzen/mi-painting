@@ -14121,5 +14121,21 @@
     "updatedBy": "derek",
     "featuredImage": "/uploads/wallpaper-installation-photo.webp",
     "featuredImageAlt": "Olive leaf wallpaper above a linen sofa in a living room."
+  },
+  {
+    "id": "pg-756",
+    "path": "/index",
+    "type": "page",
+    "title": "Painters Sydney | Licensed House Painters | Mi Painting",
+    "seoTitle": "Painters Sydney | Licensed House Painters | Mi Painting",
+    "seoDescription": "Licensed Sydney house painters, 40+ years in the trade. Interior, exterior, roof, strata and commercial painting. Rated 5.0 on Google. Free on-site quote.",
+    "layout": "mockup",
+    "headerPartId": "header-6",
+    "footerPartId": "footer-6",
+    "status": "draft",
+    "createdAt": "2026-12-21T02:27:02.222Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-21T02:27:02.222Z",
+    "updatedBy": "derek"
   }
 ]
