@@ -6979,14 +6979,15 @@
     "layout": "mockup",
     "headerPartId": "header-6",
     "footerPartId": "footer-6",
-    "status": "published",
+    "status": "deleted",
     "category": "Painting Locations",
     "createdAt": "2026-12-18T09:12:50.163Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T09:18:02.447Z",
-    "updatedBy": "derek",
+    "updatedAt": "2026-12-23T03:10:38.836Z",
+    "updatedBy": "sebastian",
     "featuredImage": "/uploads/painter-north-sydney-job.webp",
-    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with cool white walls and a tall sash beneath a ceiling rose."
+    "featuredImageAlt": "A painter folding a drop sheet in a freshly painted living room with cool white walls and a tall sash beneath a ceiling rose.",
+    "isHome": false
   },
   {
     "id": "pg-379",
